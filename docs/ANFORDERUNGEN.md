@@ -1,0 +1,164 @@
+# Habla Pana – Anforderungen
+
+Stand: 14.12.2026 · Status: Entwurf, zur Abstimmung
+
+## 1. Vision
+
+Eine Android-App zum Spanischlernen für Gespräche im Alltag, mit Schwerpunkt auf
+lateinamerikanischem bzw. venezolanischem Spanisch. Vorbild ist die Methode von
+„Russian Made Easy“: Sätze werden aus Bausteinen aufgebaut, ein Lehrer erklärt im
+Kontext, es gibt eine klare Reihenfolge. Anders als bei einem Podcast spricht der
+Lernende aber aktiv und bekommt Rückmeldung.
+
+**Was wir ausdrücklich vermeiden wollen** (Erfahrung mit Language Transfer):
+- zu hohes Tempo
+- zu wenige Übungen zwischen den Erklärungen
+- dadurch schnell verlorene Motivation
+
+## 2. Nutzerprofil
+
+| Merkmal | Ausprägung |
+|---|---|
+| Niveau | Versteht etwas Spanisch, hat es aber nie systematisch gelernt (A0/A1) |
+| Ziel | Gespräche, Alltag |
+| Varietät | Lateinamerika, bevorzugt Venezuela |
+| Muttersprache | Deutsch; Englisch ist ebenfalls möglich |
+| Zeit | 15–30 Minuten pro Tag |
+| Situation | Mit Bildschirm; später auch beim Joggen (freihändig) |
+| Gerät | Google Pixel 7, Android 17 |
+| Budget | Keine laufenden Kosten |
+
+## 3. Didaktische Grundsätze
+
+1. **Kleine Schritte:** Pro Lerneinheit kommen höchstens 1–2 neue Strukturen
+   oder 5–8 neue Wörter dazu.
+2. **Mehr Übung als Erklärung:** Auf eine Erklärung folgen mindestens 3 Übungen.
+   Eine Lektion besteht zu rund 70 % aus Übungen.
+3. **Aktiv bilden statt wiedererkennen:** Der Kern ist „Deutscher Satz → selbst
+   auf Spanisch sagen → Lösung hören“. Multiple Choice gibt es nur als
+   Einstiegshilfe.
+4. **Ständige Wiederholung:** Jede Lektion mischt Strukturen aus früheren
+   Lektionen ein.
+5. **Der Lernende bestimmt das Tempo:**
+   - Pausenlänge ist einstellbar
+   - Sprechtempo ist einstellbar
+   - Wiederholen-Taste
+   - Eine Lektion lässt sich jederzeit unterbrechen und fortsetzen
+6. **Venezolanischer Alltag als Kontext:**
+   - *ustedes* statt *vosotros*
+   - typischer Wortschatz (*chamo, pana, chévere, ¿qué más?, arepa, vaina*)
+   - Situationen wie Arepera, Familie, Bus, Markt oder Telefonieren
+
+## 4. Funktionen
+
+Die Priorität folgt der Rangfolge des Nutzers. Bezeichner a–g entsprechen der
+Abstimmung.
+
+### MVP (Version 1)
+
+**a) Aufbauende Lektionen (Kern)**
+- 25 Lektionen zum Start, je 15–20 Minuten
+- Ablauf einer Lektion:
+  1. Kurze Wiederholung
+  2. Neue Struktur erklärt
+  3. Viele Übungen dazu
+  4. Mini-Dialog
+  5. Zusammenfassung
+- Erklärungen werden vorgelesen und sind gleichzeitig als Transkript sichtbar,
+  damit man sie auch ohne Kopfhörer nachlesen kann
+- Sprache der Erklärungen: Deutsch oder Englisch (siehe offene Fragen)
+- Lektionen werden der Reihe nach freigeschaltet; jede kann wiederholt werden
+
+**c) Hörverstehen**
+- Kurze Alltagsdialoge pro Lektion
+- Mit und ohne Transkript abspielbar
+- Verständnisfragen dazu
+- Abspielen in langsamem und normalem Tempo
+
+**b) Vokabeln mit intelligenter Wiederholung**
+- Wörter und Sätze aus den Lektionen landen automatisch im Wiederholungsstapel
+- Spaced Repetition: Was vergessen wird, kommt öfter
+- Abfrage in beide Richtungen, Spanisch wird vorgelesen
+
+**d) Sprechen mit Rückmeldung**
+- Android-Spracherkennung prüft den gesprochenen Satz gegen die erwartete Antwort
+- Die Prüfung ist tolerant (Akzente, Groß-/Kleinschreibung, kleine Abweichungen)
+- Wenn die Erkennung unsicher ist, kann der Nutzer selbst bewerten
+  („Hatte ich richtig“)
+
+**f) Fortschritt**
+- Lernserie (Tage in Folge), Lernzeit, abgeschlossene Lektionen
+- Anzahl Vokabeln je Wiederholungsstatus
+- Bewusst schlicht: keine Punkte, Ranglisten oder Spielmechanik
+
+### Version 2
+
+**e) Lauf-Modus (freihändig)**
+- Läuft bei gesperrtem Bildschirm, bedient über Kopfhörertasten
+- Ablauf: Deutscher Satz → Pause → Lösung auf Spanisch → nochmals nachsprechen
+- Variante ohne Spracherkennung als Standard, weil Atmung, Wind und Lärm die
+  Erkennung stören; Spracherkennung als Option
+
+### Später / optional
+
+**g) Freies Gespräch mit einer KI**
+- Nur mit Gratiskontingent eines Anbieters (z. B. Gemini-API), standardmäßig aus
+- Hinweis an den Nutzer: Nutzungslimits; Daten können zum Training verwendet
+  werden
+
+## 5. Nicht-funktionale Anforderungen
+
+- **Keine laufenden Kosten:** Alle Inhalte sind in der App enthalten.
+  Sprachausgabe und Spracherkennung kommen vom Android-System.
+- **Internet nicht nötig für Lektionen:** Wo die Spracherkennung des Systems
+  ohne Netz arbeitet, funktioniert auch das Sprechen offline.
+- **Datenschutz:** Kein Konto, keine Analyse, keine Werbung. Der Fortschritt
+  bleibt auf dem Gerät; Export/Import als Datei für Gerätewechsel.
+- **Bedienung:** Große Tasten, Dunkelmodus, mit einer Hand bedienbar.
+- **Updates:** Eine neue APK lässt sich über die alte installieren, ohne den
+  Fortschritt zu verlieren. Dafür ist ein gleichbleibender Signaturschlüssel
+  nötig.
+
+## 6. Technik
+
+| Thema | Entscheidung |
+|---|---|
+| Plattform | Native Android-App, Kotlin + Jetpack Compose |
+| Mindestversion | Android 10 (API 29), Zielversion aktuellste API |
+| Inhalte | JSON-Dateien in der App (`assets/`), getrennt vom Code |
+| Speicherung | Room (Fortschritt, Wiederholungsdaten), DataStore (Einstellungen) |
+| Sprachausgabe | Android TextToSpeech, Stimme `es-US` bzw. `es-MX`; Deutsch/Englisch für Erklärungen |
+| Spracherkennung | Android SpeechRecognizer, Sprache `es-US` bzw. `es-419` |
+| Wiederholungs-Algorithmus | FSRS (moderner Nachfolger von SM-2) |
+| Hintergrundbetrieb (V2) | Foreground Service mit MediaSession |
+| Build | GitHub Actions baut bei jedem Release die APK und hängt sie an das GitHub-Release |
+| Installation | APK vom GitHub-Release direkt auf dem Pixel herunterladen und installieren |
+
+## 7. Arbeitsweise
+
+- Entwicklung durch Claude in diesem Repository, Tests durch den Nutzer auf dem
+  Pixel 7
+- Arbeit in Feature-Branches mit Pull Requests; Releases mit Versionsnummern
+- Rückmeldungen über GitHub Issues oder direkt im Chat
+
+## 8. Risiken und Gegenmaßnahmen
+
+| Risiko | Gegenmaßnahme |
+|---|---|
+| Inhalte zu schnell oder zu dicht (wie bei Language Transfer) | Feste Regeln aus Abschnitt 3; nach Lektion 3 eine bewusste Tempo-Rückmeldung einholen |
+| Fehler oder unnatürliches Spanisch in den Inhalten | Strukturierte Inhaltsdateien, die ein Muttersprachler leicht gegenlesen kann |
+| Kein venezolanischer Akzent in der Sprachausgabe | Akzeptiert; Varietät kommt über Wortschatz und Kontext |
+| Spracherkennung ist bei Anfängern unzuverlässig | Tolerante Prüfung und Selbstbewertung als Ausweg |
+| Künstliche Stimme ist bei langen Erklärungen anstrengend | Erklärungen kurz halten; Transkript immer sichtbar |
+| Umfang wächst ausufernd | Strikte Versionsplanung (MVP → V2 → später) |
+| Signaturschlüssel geht verloren, Updates nicht mehr möglich | Schlüssel als GitHub-Secret und zusätzlich vom Nutzer sicher verwahrt |
+
+## 9. Offene Fragen
+
+1. Erklärungen auf Deutsch **oder** Englisch? Beides verdoppelt den
+   Inhaltsaufwand. Vorschlag: Deutsch, mit Englisch als spätere Option.
+2. Soll eine durchgehende Figur bzw. Geschichte die Lektionen verbinden?
+   Beispiel: ein Pana aus Caracas, der dich durch seinen Alltag führt.
+3. Gibt es jemanden mit venezolanischem Spanisch, der Inhalte gegenlesen kann?
+4. Ist das Repository privat oder öffentlich? GitHub Actions funktioniert bei
+   beiden.
