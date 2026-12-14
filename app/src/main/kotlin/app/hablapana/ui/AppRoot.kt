@@ -1,0 +1,59 @@
+package app.hablapana.ui
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import app.hablapana.HablaApp
+import app.hablapana.data.ProgressRepository
+
+sealed interface Screen {
+    data object Home : Screen
+    data class Lesson(val id: String) : Screen
+    data object Review : Screen
+    data object Settings : Screen
+}
+
+@Composable
+fun AppRoot(app: HablaApp) {
+    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    BackHandler(enabled = screen != Screen.Home) { screen = Screen.Home }
+    val home = { screen = Screen.Home }
+
+    when (val s = screen) {
+        Screen.Home -> HomeScreen(
+            app = app,
+            openLesson = { screen = Screen.Lesson(it) },
+            openReview = { screen = Screen.Review },
+            openSettings = { screen = Screen.Settings },
+        )
+        is Screen.Lesson -> {
+            val lesson = app.lessons.byId(s.id)
+            if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
+                StudyTimer(app)
+                LessonScreen(app, lesson, onExit = home)
+            }
+        }
+        Screen.Review -> {
+            StudyTimer(app)
+            ReviewScreen(app, onExit = home)
+        }
+        Screen.Settings -> SettingsScreen(app, onBack = home)
+    }
+}
+
+/** Zählt die Zeit, solange eine Lektion oder Wiederholung offen ist. */
+@Composable
+private fun StudyTimer(app: HablaApp) {
+    DisposableEffect(Unit) {
+        val start = System.currentTimeMillis()
+        onDispose {
+            val seconds = (System.currentTimeMillis() - start) / 1000
+            app.progress.update { it.withStudyTime(ProgressRepository.today(), seconds) }
+        }
+    }
+}

@@ -1,0 +1,45 @@
+"""Erzeugt aus den Lektionsdateien eine gut lesbare Fassung zum Gegenlesen (docs/lesefassung)."""
+import json, pathlib
+
+root = pathlib.Path(__file__).resolve().parent.parent
+src = root / "app/src/main/assets/lessons"
+out = root / "docs/lesefassung"
+out.mkdir(parents=True, exist_ok=True)
+
+def cell(s):
+    return (s or "").replace("|", "\\|")
+
+for f in sorted(src.glob("*.json")):
+    L = json.loads(f.read_text(encoding="utf-8"))
+    md = [f"# Lektion {L['number']}: {L['title']}", "", f"*{L.get('subtitle','')}*", "",
+          "Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? "
+          "Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.", ""]
+    table = []
+    def flush():
+        if table:
+            md.extend(["| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |", "|---|---|---|---|---|", *table, ""])
+            table.clear()
+    n = 0
+    for st in L["steps"]:
+        t = st["type"]
+        if t == "practice":
+            n += 1
+            table.append(f"| {n} | {cell(st['de'])} | **{cell(st['es'])}** | {cell(' / '.join(st.get('alt', [])))} | {cell(st.get('note') or st.get('hint'))} |")
+            continue
+        flush()
+        if t == "section":
+            md += [f"## {st['title']}", ""]
+        elif t == "explain":
+            md += ["> " + " ".join(f"**{s['es']}**" if "es" in s else s["de"] for s in st["segments"]), ""]
+        elif t == "vocab":
+            md += ["### Vokabeln", "", "| Spanisch | Deutsch | Hinweis |", "|---|---|---|"]
+            md += [f"| **{cell(w['es'])}** | {cell(w['de'])} | {cell(w.get('note'))} |" for w in st["words"]] + [""]
+        elif t == "dialog":
+            md += [f"### Dialog: {st['title']}", "", f"*{st.get('intro','')}*", "", "| Wer | Spanisch | Deutsch |", "|---|---|---|"]
+            md += [f"| {l['speaker']} | **{cell(l['es'])}** | {cell(l['de'])} |" for l in st["lines"]] + [""]
+        elif t == "quiz":
+            opts = " · ".join(("✔ " if i == st["answer"] else "") + o for i, o in enumerate(st["options"]))
+            md += [f"**Frage:** {st['question']}  ", f"{opts}", ""]
+    flush()
+    (out / f"lektion-{L['number']:02d}.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / f"lektion-{L['number']:02d}.md")
