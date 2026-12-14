@@ -3,7 +3,9 @@ package app.hablapana.audio
 import android.content.Context
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import app.hablapana.core.Lang
+import app.hablapana.core.Settings
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -21,8 +23,24 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
     private val pending = ConcurrentHashMap<String, CompletableDeferred<Unit>>()
     @Volatile private var currentId: String? = null
 
-    /** Sprechtempo, 1.0 = normal */
+    /** Sprechtempo Spanisch, 1.0 = normal */
     @Volatile var rate: Float = 0.9f
+    /** Sprechtempo Deutsch */
+    @Volatile var germanRate: Float = 1.0f
+    @Volatile private var germanVoiceName: String? = null
+    @Volatile private var spanishVoiceName: String? = null
+    private var voicesByName: Map<String, Voice> = emptyMap()
+
+    private val _voices = MutableStateFlow<Map<Lang, List<VoiceOption>>>(emptyMap())
+    /** Installierte Stimmen je Sprache, zur Auswahl in den Einstellungen */
+    val voices: StateFlow<Map<Lang, List<VoiceOption>>> = _voices
+
+    fun apply(settings: Settings) {
+        rate = settings.speechRate
+        germanRate = settings.germanRate
+        germanVoiceName = settings.germanVoice
+        spanishVoiceName = settings.spanishVoice
+    }
 
     private var spanish: Locale? = null
     private val _spanishVoice = MutableStateFlow<String?>(null)
@@ -47,7 +65,35 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             .map { Locale.forLanguageTag(it) }
             .firstOrNull { tts.isLanguageAvailable(it) >= TextToSpeech.LANG_AVAILABLE }
         _spanishVoice.value = spanish?.toLanguageTag()
+        loadVoices()
         ready.complete(true)
+    }
+
+    private fun loadVoices() {
+        val all = runCatching { tts.voices.orEmpty() }.getOrDefault(emptySet())
+            .filter { TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features }
+        voicesByName = all.associateBy { it.name }
+        fun options(lang: String, preferred: List<String>) = all
+            .filter { it.locale.language == lang }
+            .sortedWith(
+                compareBy<Voice>(
+                    { preferred.indexOf(it.locale.country).let { i -> if (i < 0) preferred.size else i } },
+                    { it.isNetworkConnectionRequired },
+                    { it.name },
+                ),
+            )
+            .groupBy { it.locale.country }
+            .flatMap { (_, list) ->
+                list.mapIndexed { i, v ->
+                    val where = v.locale.getDisplayCountry(Locale.GERMAN).ifBlank { v.locale.country }
+                    val online = if (v.isNetworkConnectionRequired) " · online, oft natürlicher" else ""
+                    VoiceOption(v.name, "$where · Stimme ${i + 1}$online")
+                }
+            }
+        _voices.value = mapOf(
+            Lang.DE to options("de", listOf("DE", "AT", "CH")),
+            Lang.ES to options("es", listOf("US", "MX", "CO", "VE", "419", "AR", "ES")),
+        )
     }
 
     private fun finish(id: String?) {
@@ -64,8 +110,13 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
         val done = CompletableDeferred<Unit>()
         pending[id] = done
         currentId = id
-        tts.setLanguage(locale)
-        tts.setSpeechRate(if (slow) rate * 0.65f else rate)
+        val chosen = when (lang) {
+            Lang.DE -> germanVoiceName
+            Lang.ES -> spanishVoiceName
+        }?.let { voicesByName[it] }
+        if (chosen != null) tts.setVoice(chosen) else tts.setLanguage(locale)
+        val base = if (lang == Lang.DE) germanRate else rate
+        tts.setSpeechRate(if (slow) base * 0.65f else base)
         tts.setPitch(pitch)
         if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) != TextToSpeech.SUCCESS) {
             pending.remove(id)
@@ -86,3 +137,5 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
         tts.stop()
     }
 }
+
+data class VoiceOption(val name: String, val label: String)

@@ -2,6 +2,7 @@ package app.hablapana.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -21,6 +22,8 @@ sealed interface Screen {
 @Composable
 fun AppRoot(app: HablaApp) {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    val progress by app.progress.state.collectAsState()
+    LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
     BackHandler(enabled = screen != Screen.Home) { screen = Screen.Home }
     val home = { screen = Screen.Home }
 

@@ -12,7 +12,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = application as HablaApp
-        app.speaker.rate = app.progress.state.value.settings.speechRate
+        app.speaker.apply(app.progress.state.value.settings)
         setContent {
             HablaTheme {
                 AppRoot(app)

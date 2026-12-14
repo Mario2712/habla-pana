@@ -4,7 +4,13 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data class Settings(
+    /** Sprechtempo Spanisch, 1.0 = normal */
     val speechRate: Float = 0.9f,
+    /** Sprechtempo Deutsch (Erklärungen, Übungssätze) */
+    val germanRate: Float = 1.0f,
+    /** Gewählte Stimmen (Name der Android-Stimme); null = automatisch */
+    val germanVoice: String? = null,
+    val spanishVoice: String? = null,
     val autoPlay: Boolean = true,
     val showTranslations: Boolean = false,
     val unlockAll: Boolean = false,
