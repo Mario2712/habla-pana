@@ -228,6 +228,21 @@
    ]
   },
   {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Apropos Kaffee:"
+    },
+    {
+     "de": "Kolumbien gehört zu den größten Kaffeeproduzenten der Welt."
+    },
+    {
+     "de": "Und getrunken wird er in vielen Ländern klein, stark und süß."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
    "type": "section",
    "title": "Mit oder ohne?"
   },
@@ -323,6 +338,24 @@
    "type": "practice",
    "de": "Ich möchte eine Empanada mit Fleisch, bitte.",
    "es": "Quiero una empanada de carne, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Empanadas gibt's fast überall in Lateinamerika."
+    },
+    {
+     "de": "Aber jede Region macht sie anders!"
+    },
+    {
+     "de": "In Argentinien aus Weizenteig, oft im Ofen gebacken."
+    },
+    {
+     "de": "In Venezuela und Kolumbien aus Maisteig, und frittiert."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
   },
   {
    "type": "explain",
@@ -541,6 +574,35 @@
    "type": "explain",
    "segments": [
     {
+     "de": "Und das Trinkgeld?"
+    },
+    {
+     "es": "La propina."
+    },
+    {
+     "de": "In vielen Ländern sind etwa zehn Prozent üblich."
+    },
+    {
+     "de": "Manchmal steht es schon auf der Rechnung. Ein kurzer Blick lohnt sich!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt Trinkgeld auf Spanisch?",
+   "options": [
+    "la cuenta",
+    "la propina",
+    "el azúcar"
+   ],
+   "answer": 1,
+   "explanation": "„La cuenta“ ist die Rechnung, „la propina“ das Trinkgeld."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
      "de": "Und jetzt: Kaffee auf Venezolanisch!"
     },
     {
@@ -700,6 +762,10 @@
     {
      "es": "la cuenta",
      "de": "die Rechnung"
+    },
+    {
+     "es": "la propina",
+     "de": "das Trinkgeld"
     },
     {
      "es": "de nada",

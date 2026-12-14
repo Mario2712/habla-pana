@@ -56,6 +56,9 @@ Lernende aber aktiv und bekommt Rückmeldung.
      etwa *¡epa!, pana, chévere, ¿qué más?, un marrón, ¡a la orden!*
    - Höchstens etwa ein Fünftel einer Lektion; geübt wird vor allem das allgemeine Spanisch
    - Vokabeln mit regionaler Bedeutung tragen den Hinweis „Venezuela“
+9. **Wissenswertes, wo es passt:** Kurze Einschübe „🌎 Gut zu wissen“ zu Gesellschaft,
+   Geschichte, Politik und Gepflogenheiten Lateinamerikas, jeweils mit einer Quizfrage.
+   Sachlich und neutral formuliert; sie zählen nicht als Lernstoff.
 
 ## 4. Funktionen
 

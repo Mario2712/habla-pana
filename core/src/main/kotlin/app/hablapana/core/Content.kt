@@ -20,7 +20,7 @@ object Content {
         if (lesson.steps.isEmpty()) p += "$where: keine Schritte"
         lesson.steps.forEachIndexed { i, step -> p += check(step, "$where, Schritt ${i + 1}") }
         lesson.exercises.forEachIndexed { i, step -> p += check(step, "$where, Übung ${i + 1}") }
-        val explains = lesson.steps.count { it is Step.Explain }
+        val explains = lesson.steps.count { it is Step.Explain && !it.isCulture }
         val practices = lesson.steps.count { it is Step.Practice }
         if (practices < 2 * explains) {
             p += "$where: zu wenig Übung ($practices Übungen auf $explains Erklärungen, mindestens doppelt so viele nötig)"

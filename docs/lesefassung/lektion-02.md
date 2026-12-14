@@ -42,6 +42,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 15 | Hallo, woher bist du? | **Hola, ¿de dónde eres?** |  |  |
 | 16 | Ich bin aus Österreich. Und du? | **Soy de Austria, ¿y tú?** |  |  |
 
+> **🌎 Gut zu wissen** In 18 Ländern Lateinamerikas ist Spanisch Amtssprache. Aber Achtung: Im größten Land, in Brasilien, spricht man Portugiesisch!
+
+**Frage:** Welche Sprache spricht man in Brasilien?  
+Spanisch · ✔ Portugiesisch · Englisch
+
 🧩 **Satzbau:** Woher bist du? → **¿De dónde eres?** (Ablenkwörter: soy)
 
 ## Er und sie
@@ -81,6 +86,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Mexikaner, Mexikanerin
 
+> **🌎 Gut zu wissen** Ein Name, den du in Venezuela überall hörst: Simón Bolívar. Er wurde 1783 in Caracas geboren. Im 19. Jahrhundert führte er mehrere Länder in die Unabhängigkeit von Spanien. Venezuela, Kolumbien, Ecuador, Peru und Bolivien. Bolivien trägt sogar seinen Namen. Und Venezuelas Geld heißt: **el bolívar.**
+
+**Frage:** Nach wem ist Bolivien benannt?  
+Nach einem Fluss · ✔ Nach Simón Bolívar · Nach einer Königin
+
 > Andrés sagt auch: **Soy venezolano.** Und seine Schwester Daniela? **Soy venezolana.** Merkst du's? O für Männer. A für Frauen. Das klappt bei vielen Wörtern!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -101,6 +111,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 ✏️ **Lücke:** Daniela ist Venezolanerin. → **Daniela es ___.**  (Auswahl: venezolano / venezolana; richtig: venezolana)
 
 > **🇻🇪 Typisch Venezuela** Ein Wort, das du in Venezuela hören könntest: **musiú.** So nennt man dort liebevoll Ausländer, vor allem hellhäutige. Es kommt vom französischen Monsieur. Also nicht wundern, wenn Andrés' Tante sagt: **¡Hola, musiú!**
+
+> **🌎 Gut zu wissen** Venezuela hat in den letzten Jahren eine schwere wirtschaftliche und politische Krise erlebt. Mehr als sieben Millionen Menschen haben das Land verlassen. Viele leben heute in Kolumbien, Peru oder Spanien. Darum hörst du venezolanisches Spanisch inzwischen fast überall.
 
 💬 **Antworten:** Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte! Valentina: **¡Buenas! ¿De dónde eres?**  
 Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / soy austríaco / soy austriaca / soy de alemania / soy alemán / soy alemana / soy de. Zum Beispiel: Soy de Austria. ¿Y tú?

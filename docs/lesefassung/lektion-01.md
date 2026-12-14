@@ -10,6 +10,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 > Begleitet wirst du von Andrés. Er ist 32 und kommt aus Acarigua, in Venezuela. Ab und zu verrät er dir, wie man's bei ihm zu Hause sagt. Das erkennst du an der kleinen Flagge.
 
+> **🌎 Gut zu wissen** Wusstest du das? Rund 500 Millionen Menschen sprechen Spanisch als Muttersprache. Die meisten leben in Lateinamerika. Und das Land mit den meisten Sprechern? Nicht Spanien. Sondern Mexiko!
+
 > So läuft's: Du hörst einen deutschen Satz. Du sagst ihn auf Spanisch. Laut! Dann hörst du die Lösung. Fehler? Super! Genau so lernst du. Los geht's!
 
 ## Hallo sagen
@@ -122,6 +124,13 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 32 | Gleichfalls. | **Igualmente.** |  |  |
 | 33 | Ich bin Ana. Freut mich. | **Soy Ana, mucho gusto.** | Soy Ana. Mucho gusto. |  |
 | 34 | Hallo! Ich heiße Andrés. Freut mich. | **¡Hola! Me llamo Andrés, mucho gusto.** |  |  |
+
+> **🌎 Gut zu wissen** Wie begrüßt man sich eigentlich? In Lateinamerika geht's herzlich zu. Frauen bekommen meist einen Kuss auf die Wange. Einen, nicht zwei! Unter Männern gibt's einen Handschlag. Unter Freunden auch eine Umarmung.
+
+**Frage:** Wie viele Wangenküsse gibt es in Lateinamerika meist zur Begrüßung?  
+✔ Einen · Zwei · Drei
+
+> **🌎 Gut zu wissen** Hast du's gemerkt? Wir duzen hier. Mit **tú.** Bei Älteren und Fremden sagt man oft **usted.** Das ist das Sie. Und in Kolumbien? Da siezen sich sogar Freunde manchmal!
 
 💬 **Antworten:** Carmen begrüßt dich auf der Straße. Antworte ihr! Carmen: **¡Hola! ¿Qué tal? ¿Cómo estás?**  
 Gilt als richtig, wenn die Antwort enthält: bien / muy bien / estoy bien / todo bien. Zum Beispiel: Muy bien, gracias. ¿Y tú?

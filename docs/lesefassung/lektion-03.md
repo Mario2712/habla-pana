@@ -34,6 +34,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 10 | Ich möchte einen Tee, bitte. | **Quiero un té, por favor.** |  |  |
 | 11 | Guten Morgen! Ich möchte einen Kaffee, bitte. | **¡Buenos días! Quiero un café, por favor.** | ¡Buenas! Quiero un café, por favor. |  |
 
+> **🌎 Gut zu wissen** Apropos Kaffee: Kolumbien gehört zu den größten Kaffeeproduzenten der Welt. Und getrunken wird er in vielen Ländern klein, stark und süß.
+
 ## Mit oder ohne?
 
 > Mit heißt: **con.** Ohne heißt: **sin.** Kaffee mit Milch: **café con leche.** Ohne Zucker: **sin azúcar.**
@@ -52,6 +54,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 16 | Eine Empanada mit Käse. | **Una empanada de queso.** |  |  |
 | 17 | Ich möchte eine Empanada mit Hähnchen. | **Quiero una empanada de pollo.** |  |  |
 | 18 | Ich möchte eine Empanada mit Fleisch, bitte. | **Quiero una empanada de carne, por favor.** |  |  |
+
+> **🌎 Gut zu wissen** Empanadas gibt's fast überall in Lateinamerika. Aber jede Region macht sie anders! In Argentinien aus Weizenteig, oft im Ofen gebacken. In Venezuela und Kolumbien aus Maisteig, und frittiert.
 
 > Eins allein? Zu wenig! Und heißt einfach: **y.** **Quiero un café y una empanada.**
 
@@ -103,6 +107,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 30 | Gern geschehen. | **De nada.** |  |  |
 | 31 | Danke! Was macht das? | **¡Gracias! ¿Cuánto es?** |  |  |
 
+> **🌎 Gut zu wissen** Und das Trinkgeld? **La propina.** In vielen Ländern sind etwa zehn Prozent üblich. Manchmal steht es schon auf der Rechnung. Ein kurzer Blick lohnt sich!
+
+**Frage:** Wie heißt Trinkgeld auf Spanisch?  
+la cuenta · ✔ la propina · el azúcar
+
 > **🇻🇪 Typisch Venezuela** Und jetzt: Kaffee auf Venezolanisch! Dort hat er eigene Namen. **Un negrito:** klein und schwarz. **Un marrón:** mit etwas Milch. Und statt de nada hörst du oft: **¡A la orden!** Zu Diensten!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -142,6 +151,7 @@ Gilt als richtig, wenn die Antwort enthält: quiero un café / quiero un té / q
 | **¿me da …?** | bekomme ich …? |  |
 | **¿cuánto es?** | was macht das? |  |
 | **la cuenta** | die Rechnung |  |
+| **la propina** | das Trinkgeld |  |
 | **de nada** | gern geschehen |  |
 | **un marrón** | Kaffee mit Milch | Venezuela |
 | **¡a la orden!** | gern geschehen | Venezuela |

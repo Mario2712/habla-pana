@@ -131,6 +131,24 @@
    "type": "explain",
    "segments": [
     {
+     "de": "Wusstest du das?"
+    },
+    {
+     "de": "Rund 500 Millionen Menschen sprechen Spanisch als Muttersprache."
+    },
+    {
+     "de": "Die meisten leben in Lateinamerika."
+    },
+    {
+     "de": "Und das Land mit den meisten Sprechern? Nicht Spanien. Sondern Mexiko!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
      "de": "So läuft's: Du hörst einen deutschen Satz."
     },
     {
@@ -620,6 +638,59 @@
    "type": "practice",
    "de": "Hallo! Ich heiße Andrés. Freut mich.",
    "es": "¡Hola! Me llamo Andrés, mucho gusto."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie begrüßt man sich eigentlich?"
+    },
+    {
+     "de": "In Lateinamerika geht's herzlich zu."
+    },
+    {
+     "de": "Frauen bekommen meist einen Kuss auf die Wange. Einen, nicht zwei!"
+    },
+    {
+     "de": "Unter Männern gibt's einen Handschlag. Unter Freunden auch eine Umarmung."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viele Wangenküsse gibt es in Lateinamerika meist zur Begrüßung?",
+   "options": [
+    "Einen",
+    "Zwei",
+    "Drei"
+   ],
+   "answer": 0,
+   "explanation": "Meist nur einen, anders als in Österreich oder Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hast du's gemerkt? Wir duzen hier. Mit"
+    },
+    {
+     "es": "tú."
+    },
+    {
+     "de": "Bei Älteren und Fremden sagt man oft"
+    },
+    {
+     "es": "usted."
+    },
+    {
+     "de": "Das ist das Sie."
+    },
+    {
+     "de": "Und in Kolumbien? Da siezen sich sogar Freunde manchmal!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
   },
   {
    "type": "respond",

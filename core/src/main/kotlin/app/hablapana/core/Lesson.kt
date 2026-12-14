@@ -30,7 +30,9 @@ sealed class Step {
     /** Erklärung: abwechselnd deutsche und spanische Abschnitte, die vorgelesen werden. */
     @Serializable
     @SerialName("explain")
-    data class Explain(val segments: List<Segment>, val badge: String? = null) : Step()
+    data class Explain(val segments: List<Segment>, val badge: String? = null) : Step() {
+        val isCulture: Boolean get() = badge == CULTURE_BADGE
+    }
 
     /** Neue Wörter; sie landen danach im Wiederholungsstapel. */
     @Serializable
@@ -121,6 +123,9 @@ data class Segment(val de: String? = null, val es: String? = null) {
 }
 
 const val GAP = "___"
+
+/** Abzeichen für Wissenswertes (Gesellschaft, Geschichte, Gepflogenheiten); zählt nicht als Lernstoff. */
+const val CULTURE_BADGE = "🌎 Gut zu wissen"
 
 @Serializable
 data class WordPair(val es: String, val de: String)

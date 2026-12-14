@@ -214,7 +214,8 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
     }) {
         val badge = step.badge
         if (badge != null) {
-            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
+            val color = if (step.isCulture) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.secondaryContainer
+            Card(colors = CardDefaults.cardColors(containerColor = color)) {
                 Text(badge, modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
                     style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
             }

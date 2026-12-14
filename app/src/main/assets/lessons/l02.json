@@ -249,6 +249,29 @@
    "es": "Soy de Austria, ¿y tú?"
   },
   {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In 18 Ländern Lateinamerikas ist Spanisch Amtssprache."
+    },
+    {
+     "de": "Aber Achtung: Im größten Land, in Brasilien, spricht man Portugiesisch!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Welche Sprache spricht man in Brasilien?",
+   "options": [
+    "Spanisch",
+    "Portugiesisch",
+    "Englisch"
+   ],
+   "answer": 1,
+   "explanation": "In Brasilien spricht man Portugiesisch. Viele Brasilianer verstehen aber recht gut Spanisch."
+  },
+  {
    "type": "build",
    "de": "Woher bist du?",
    "es": "¿De dónde eres?",
@@ -436,6 +459,41 @@
    "type": "explain",
    "segments": [
     {
+     "de": "Ein Name, den du in Venezuela überall hörst: Simón Bolívar."
+    },
+    {
+     "de": "Er wurde 1783 in Caracas geboren."
+    },
+    {
+     "de": "Im 19. Jahrhundert führte er mehrere Länder in die Unabhängigkeit von Spanien."
+    },
+    {
+     "de": "Venezuela, Kolumbien, Ecuador, Peru und Bolivien."
+    },
+    {
+     "de": "Bolivien trägt sogar seinen Namen. Und Venezuelas Geld heißt:"
+    },
+    {
+     "es": "el bolívar."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Nach wem ist Bolivien benannt?",
+   "options": [
+    "Nach einem Fluss",
+    "Nach Simón Bolívar",
+    "Nach einer Königin"
+   ],
+   "answer": 1,
+   "explanation": "Simón Bolívar, genannt „el Libertador“, der Befreier."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
      "de": "Andrés sagt auch:"
     },
     {
@@ -550,6 +608,24 @@
     }
    ],
    "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezuela hat in den letzten Jahren eine schwere wirtschaftliche und politische Krise erlebt."
+    },
+    {
+     "de": "Mehr als sieben Millionen Menschen haben das Land verlassen."
+    },
+    {
+     "de": "Viele leben heute in Kolumbien, Peru oder Spanien."
+    },
+    {
+     "de": "Darum hörst du venezolanisches Spanisch inzwischen fast überall."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
   },
   {
    "type": "respond",
