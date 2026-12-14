@@ -4,6 +4,82 @@
  "title": "Quiero una arepa",
  "subtitle": "In der Arepera bestellen",
  "minutes": 18,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich möchte eine Empanada.",
+   "es": "Quiero ___ empanada.",
+   "options": [
+    "un",
+    "una"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Eine Arepa mit Käse.",
+   "es": "Una arepa ___ queso.",
+   "options": [
+    "de",
+    "y",
+    "por"
+   ],
+   "answer": 0,
+   "explanation": "Die Füllung kommt mit „de“."
+  },
+  {
+   "type": "gap",
+   "de": "Die Rechnung, bitte.",
+   "es": "La ___, por favor.",
+   "options": [
+    "cuenta",
+    "quiero",
+    "orden"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich möchte keinen Kaffee.",
+   "es": "No quiero ___.",
+   "options": [
+    "un café",
+    "café"
+   ],
+   "answer": 1,
+   "explanation": "Bei „kein“ fällt „un“ weg."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du einen Kaffee willst.",
+   "speaker": "Andrés",
+   "prompt": "¿Quieres un café?",
+   "accepted": [
+    "sí quiero un café",
+    "no gracias",
+    "quiero un marrón",
+    "quiero un negrito",
+    "no quiero café",
+    "sí"
+   ],
+   "tip": "Zum Beispiel: Sí, quiero un marrón, por favor."
+  },
+  {
+   "type": "respond",
+   "situation": "Du hast bezahlt und sagst danke. Carmen antwortet. Was sagst du zum Abschied?",
+   "speaker": "Carmen",
+   "prompt": "¡A la orden, mijo!",
+   "accepted": [
+    "gracias",
+    "chao",
+    "hasta luego",
+    "adiós",
+    "muchas gracias"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Gracias! ¡Chao!"
+  }
+ ],
  "steps": [
   {
    "type": "section",
@@ -37,19 +113,28 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Heute gehen wir mit Andrés in die Arepera seiner Tante, der señora Carmen. Das wichtigste Wort zum Bestellen:"
+     "de": "Hunger? Wir gehen mit Andrés frühstücken!"
     },
     {
-     "es": "quiero,"
+     "de": "Seine Tante Carmen hat eine Arepera."
     },
     {
-     "de": "ich möchte, wörtlich ich will. Das klingt auf Deutsch direkt, ist auf Spanisch aber völlig normal, vor allem mit"
+     "de": "Das wichtigste Wort zum Bestellen:"
     },
     {
-     "es": "por favor,"
+     "es": "quiero."
     },
     {
-     "de": "bitte."
+     "de": "Ich möchte. Wörtlich: ich will."
+    },
+    {
+     "de": "Klingt frech? Ist es nicht! Vor allem mit"
+    },
+    {
+     "es": "por favor."
+    },
+    {
+     "de": "Bitte."
     }
    ]
   },
@@ -57,31 +142,34 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Eine Arepa ist"
+     "de": "Eine Arepa:"
     },
     {
-     "es": "una arepa,"
+     "es": "una arepa."
     },
     {
-     "de": "mit"
+     "de": "Ein Kaffee:"
+    },
+    {
+     "es": "un café."
+    },
+    {
+     "de": "Warum mal"
     },
     {
      "es": "una,"
     },
     {
-     "de": "weil arepa weiblich ist. Ein Kaffee ist"
+     "de": "mal"
     },
     {
-     "es": "un café,"
+     "es": "un?"
     },
     {
-     "de": "mit"
+     "de": "Arepa ist weiblich. Café ist männlich. Fertig!"
     },
     {
-     "es": "un,"
-    },
-    {
-     "de": "weil café männlich ist. Ich möchte eine Arepa:"
+     "de": "Also:"
     },
     {
      "es": "Quiero una arepa."
@@ -112,13 +200,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Noch zwei Dinge: Ein Saft heißt in Lateinamerika"
+     "de": "Noch zwei Sachen für den Tresen. Ein Saft:"
     },
     {
-     "es": "un jugo,"
+     "es": "un jugo."
     },
     {
-     "de": "und eine Empanada ist"
+     "de": "Und eine Empanada:"
     },
     {
      "es": "una empanada."
@@ -151,13 +239,16 @@
    "type": "explain",
    "segments": [
     {
+     "de": "Jetzt die wichtigste Frage: Was kommt rein?"
+    },
+    {
      "de": "Die Füllung kommt mit"
     },
     {
-     "es": "de"
+     "es": "de."
     },
     {
-     "de": "dazu. Eine Arepa mit Käse ist"
+     "de": "Mit Käse:"
     },
     {
      "es": "una arepa de queso."
@@ -200,19 +291,22 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ein Klassiker in jeder Arepera ist die"
+     "de": "Und jetzt die Stars der Arepera!"
     },
     {
-     "es": "reina pepiada,"
+     "es": "La reina pepiada."
     },
     {
-     "de": "mit Hähnchen und Avocado. Und die"
+     "de": "Hähnchen mit Avocado. Mmm!"
     },
     {
-     "es": "arepa de carne mechada"
+     "de": "Und:"
     },
     {
-     "de": "ist mit gezupftem Rindfleisch gefüllt."
+     "es": "la arepa de carne mechada."
+    },
+    {
+     "de": "Mit gezupftem Rindfleisch."
     }
    ]
   },
@@ -233,13 +327,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Und heißt"
+     "de": "Eine Arepa allein? Zu wenig!"
+    },
+    {
+     "de": "Und heißt einfach:"
     },
     {
      "es": "y."
-    },
-    {
-     "de": "Ich möchte eine Arepa mit Käse und einen Saft:"
     },
     {
      "es": "Quiero una arepa de queso y un jugo."
@@ -262,6 +356,26 @@
    "es": "Quiero una empanada y un café, por favor."
   },
   {
+   "type": "gap",
+   "de": "Ich möchte einen Saft.",
+   "es": "Quiero ___ jugo.",
+   "options": [
+    "un",
+    "una"
+   ],
+   "answer": 0,
+   "explanation": "Jugo ist männlich: un jugo."
+  },
+  {
+   "type": "build",
+   "de": "Ich möchte eine Arepa mit Käse.",
+   "es": "Quiero una arepa de queso.",
+   "extra": [
+    "un",
+    "pollo"
+   ]
+  },
+  {
    "type": "section",
    "title": "Was möchtest du?"
   },
@@ -269,19 +383,22 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Du möchtest heißt"
+     "de": "Jetzt fragt Carmen dich!"
+    },
+    {
+     "de": "Du möchtest:"
     },
     {
      "es": "quieres."
     },
     {
-     "de": "Was möchtest du? heißt"
+     "de": "Was möchtest du?"
     },
     {
-     "es": "¿Qué quieres?,"
+     "es": "¿Qué quieres?"
     },
     {
-     "de": "und Möchtest du einen Kaffee?"
+     "de": "Möchtest du einen Kaffee?"
     },
     {
      "es": "¿Quieres un café?"
@@ -312,19 +429,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ich möchte keinen Kaffee heißt"
+     "de": "Kein Kaffee? Kein Problem!"
     },
     {
      "es": "No quiero café."
     },
     {
-     "de": "Bei „kein“ fällt das"
+     "de": "Siehst du? Das"
     },
     {
      "es": "un"
     },
     {
-     "de": "einfach weg."
+     "de": "fällt einfach weg."
     }
    ]
   },
@@ -346,25 +463,28 @@
    "type": "explain",
    "segments": [
     {
-     "de": "In Venezuela bestellt man Kaffee mit eigenen Namen."
+     "de": "Achtung, jetzt wird's echt venezolanisch!"
     },
     {
-     "es": "Un negrito"
+     "de": "Kaffee hat dort eigene Namen."
     },
     {
-     "de": "ist ein kleiner schwarzer Kaffee."
+     "es": "Un negrito:"
     },
     {
-     "es": "Un marrón"
+     "de": "klein und schwarz."
     },
     {
-     "de": "ist Kaffee mit etwas Milch, und"
+     "es": "Un marrón:"
     },
     {
-     "es": "un guayoyo"
+     "de": "mit etwas Milch."
     },
     {
-     "de": "ist ein milder, verdünnter schwarzer Kaffee, wie man ihn zu Hause trinkt."
+     "es": "Un guayoyo:"
+    },
+    {
+     "de": "mild und schwarz. Wie bei Oma zu Hause."
     }
    ]
   },
@@ -384,6 +504,16 @@
    "es": "¿Quieres un guayoyo?"
   },
   {
+   "type": "listen",
+   "es": "Quiero un marrón, por favor.",
+   "options": [
+    "Ich möchte einen kleinen schwarzen Kaffee, bitte.",
+    "Ich möchte einen Kaffee mit Milch, bitte.",
+    "Ich möchte einen Saft, bitte."
+   ],
+   "answer": 1
+  },
+  {
    "type": "section",
    "title": "Bezahlen"
   },
@@ -391,7 +521,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Was macht das? heißt"
+     "de": "Zahlen, bitte! Was macht das?"
     },
     {
      "es": "¿Cuánto es?"
@@ -403,13 +533,13 @@
      "es": "La cuenta, por favor."
     },
     {
-     "de": "Und wenn du dich bedankst, antworten Venezolaner oft"
+     "de": "Und wenn du danke sagst? Hörst du oft:"
     },
     {
-     "es": "¡A la orden!,"
+     "es": "¡A la orden!"
     },
     {
-     "de": "gern geschehen, wörtlich „zu Diensten“."
+     "de": "Gern geschehen! Wörtlich: Zu Diensten."
     }
    ]
   },
@@ -432,6 +562,24 @@
    "type": "practice",
    "de": "Danke! Was macht das?",
    "es": "¡Gracias! ¿Cuánto es?"
+  },
+  {
+   "type": "respond",
+   "situation": "Du stehst am Tresen. Carmen fragt, was du möchtest. Bestell etwas!",
+   "speaker": "Carmen",
+   "prompt": "¡Buenos días! ¿Qué quieres?",
+   "accepted": [
+    "quiero una arepa",
+    "quiero un café",
+    "quiero un jugo",
+    "quiero una empanada",
+    "quiero un marrón",
+    "quiero un negrito",
+    "quiero una reina pepiada",
+    "quiero"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Quiero una arepa de queso y un marrón, por favor."
   },
   {
    "type": "practice",
@@ -609,7 +757,16 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Chévere! Du kannst jetzt in einer Arepera bestellen, nachfragen und bezahlen. Das waren die ersten drei Lektionen. Sag mir gern, ob dir das Tempo passt: zu schnell, zu langsam oder genau richtig?"
+     "de": "¡Chévere! Du hast es geschafft!"
+    },
+    {
+     "de": "Du bestellst. Du fragst nach. Und du zahlst."
+    },
+    {
+     "de": "Das waren die ersten drei Lektionen. ¡Qué bueno!"
+    },
+    {
+     "de": "Probier jetzt den Übungsmix aus. Und dann? ¡Buen provecho!"
     }
    ]
   }

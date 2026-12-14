@@ -4,6 +4,80 @@
  "title": "¡Epa, pana!",
  "subtitle": "Grüßen und sich vorstellen",
  "minutes": 15,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Guten Morgen!",
+   "es": "¡Buenos ___!",
+   "options": [
+    "días",
+    "tardes",
+    "noches"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie geht's dir?",
+   "es": "¿Cómo ___?",
+   "options": [
+    "estás",
+    "llamas",
+    "más"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie heißt du?",
+   "es": "¿Cómo te ___?",
+   "options": [
+    "llamo",
+    "llamas",
+    "estás"
+   ],
+   "answer": 1,
+   "explanation": "Ich heiße: me llamo. Du heißt: te llamas."
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Freund grüßt dich auf der Straße.",
+   "speaker": "Andrés",
+   "prompt": "¡Epa, pana! ¿Qué más?",
+   "accepted": [
+    "todo bien",
+    "bien",
+    "chévere",
+    "estoy bien"
+   ],
+   "tip": "Zum Beispiel: Todo bien, ¿y tú?"
+  },
+  {
+   "type": "respond",
+   "situation": "Jemand stellt sich dir vor. Antworte freundlich!",
+   "speaker": "Carmen",
+   "prompt": "Hola, me llamo Carmen. Mucho gusto.",
+   "accepted": [
+    "igualmente",
+    "mucho gusto",
+    "me llamo",
+    "soy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Igualmente. Me llamo Ana."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will wissen, wie du heißt.",
+   "speaker": "Andrés",
+   "prompt": "¿Cómo te llamas?",
+   "accepted": [
+    "me llamo",
+    "soy"
+   ],
+   "tip": "Zum Beispiel: Me llamo Lukas."
+  }
+ ],
  "steps": [
   {
    "type": "section",
@@ -14,10 +88,33 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Hallo! Schön, dass du da bist. In diesem Kurs begleitet dich Andrés. Er ist 32 und kommt aus Acarigua, einer Stadt im Bundesstaat Portuguesa, mitten in den Llanos, den großen Ebenen Venezuelas. Dort ist es warm, es gibt viel Landwirtschaft, und morgens gibt es Arepas."
+     "de": "Schön, dass du da bist!"
     },
     {
-     "de": "So funktioniert der Kurs: Du hörst einen deutschen Satz und sagst ihn laut auf Spanisch. Dann hörst du die Lösung. Fehler sind ausdrücklich erwünscht, genau so lernst du. Und: sprich wirklich laut, nicht nur im Kopf."
+     "de": "Darf ich vorstellen? Das ist Andrés."
+    },
+    {
+     "de": "Er ist 32. Er kommt aus Acarigua."
+    },
+    {
+     "de": "Das liegt in den Llanos, mitten in Venezuela. Dort ist es heiß. Und zum Frühstück? Gibt's Arepas!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "So läuft's: Du hörst einen deutschen Satz."
+    },
+    {
+     "de": "Du sagst ihn auf Spanisch. Laut!"
+    },
+    {
+     "de": "Dann hörst du die Lösung."
+    },
+    {
+     "de": "Fehler? Super! Genau so lernst du. Los geht's!"
     }
    ]
   },
@@ -29,13 +126,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Das einfachste Wort zuerst:"
+     "de": "Fangen wir ganz einfach an:"
     },
     {
      "es": "Hola."
     },
     {
-     "de": "Das H am Anfang sprichst du nicht. Also nur:"
+     "de": "Hörst du's? Das H ist stumm. Also nur:"
     },
     {
      "es": "Hola."
@@ -51,19 +148,25 @@
    "type": "explain",
    "segments": [
     {
-     "de": "In Venezuela hörst du unter Freunden ganz oft ein anderes Hallo:"
+     "de": "Jetzt wird's venezolanisch!"
+    },
+    {
+     "de": "Unter Freunden sagt man:"
     },
     {
      "es": "¡Epa!"
     },
     {
-     "de": "Das ist locker und herzlich. Und ein Freund, ein Kumpel, ist in Venezuela ein"
+     "de": "Locker und herzlich."
+    },
+    {
+     "de": "Und ein Kumpel? Das ist ein"
     },
     {
      "es": "pana."
     },
     {
-     "de": "Zusammen:"
+     "de": "Beides zusammen:"
     },
     {
      "es": "¡Epa, pana!"
@@ -89,19 +192,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Für jüngere Leute sagt man in Venezuela auch"
+     "de": "Noch zwei Lieblingswörter:"
     },
     {
      "es": "chamo"
     },
     {
-     "de": "für einen Jungen und"
+     "de": "ist ein Junge."
     },
     {
      "es": "chama"
     },
     {
-     "de": "für ein Mädchen. Ungefähr wie „Junge“ oder „Mädel“ unter Freunden."
+     "de": "ist ein Mädel. Unter Freunden hörst du das ständig."
     }
    ]
   },
@@ -128,22 +231,22 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Guten Morgen heißt"
+     "de": "Guten Morgen!"
     },
     {
-     "es": "Buenos días."
+     "es": "¡Buenos días!"
     },
     {
-     "de": "Ab Mittag sagt man"
+     "de": "Ab Mittag:"
     },
     {
-     "es": "Buenas tardes,"
+     "es": "¡Buenas tardes!"
     },
     {
-     "de": "und am Abend"
+     "de": "Und am Abend:"
     },
     {
-     "es": "Buenas noches."
+     "es": "¡Buenas noches!"
     }
    ]
   },
@@ -166,13 +269,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ganz typisch für Venezuela: Viele sagen einfach nur"
+     "de": "Zu kompliziert? Dann mach's wie die Venezolaner. Einfach:"
     },
     {
      "es": "¡Buenas!"
     },
     {
-     "de": "Das passt den ganzen Tag, zum Beispiel beim Betreten eines Ladens."
+     "de": "Passt immer. Morgens, mittags, abends. Perfekt für den Laden ums Eck!"
     }
    ]
   },
@@ -187,6 +290,31 @@
    "es": "¡Buenos días, pana!"
   },
   {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "hola",
+     "de": "hallo"
+    },
+    {
+     "es": "pana",
+     "de": "Kumpel"
+    },
+    {
+     "es": "buenos días",
+     "de": "guten Morgen"
+    },
+    {
+     "es": "buenas noches",
+     "de": "guten Abend"
+    },
+    {
+     "es": "¡buenas!",
+     "de": "Grüß dich!"
+    }
+   ]
+  },
+  {
    "type": "section",
    "title": "Wie geht's?"
   },
@@ -194,13 +322,16 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Wie geht's dir? heißt"
+     "de": "Wie geht's dir?"
     },
     {
      "es": "¿Cómo estás?"
     },
     {
-     "de": "Im Spanischen steht das Fragezeichen auch am Anfang, auf dem Kopf. Beim Sprechen hörst du das natürlich nicht, nur an der Stimme, die am Ende nach oben geht."
+     "de": "Schon gesehen? Das Fragezeichen steht auch vorne. Auf dem Kopf!"
+    },
+    {
+     "de": "Beim Sprechen geht einfach die Stimme am Ende hoch."
     }
    ]
   },
@@ -223,13 +354,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Die Antwort: Mir geht's gut heißt"
+     "de": "Und die Antwort? Mir geht's gut:"
     },
     {
      "es": "Estoy bien."
     },
     {
-     "de": "Oder kurz:"
+     "de": "Oder ganz kurz:"
     },
     {
      "es": "Bien."
@@ -250,19 +381,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Danke heißt"
+     "de": "Danke?"
     },
     {
-     "es": "gracias."
+     "es": "Gracias."
     },
     {
-     "de": "Und du? heißt"
+     "de": "Und du?"
     },
     {
      "es": "¿Y tú?"
     },
     {
-     "de": "Zusammen:"
+     "de": "Alles zusammen klingt so:"
     },
     {
      "es": "Bien, gracias, ¿y tú?"
@@ -295,22 +426,46 @@
    "es": "Estoy bien, gracias."
   },
   {
+   "type": "build",
+   "de": "Gut, danke. Und du?",
+   "es": "Bien, gracias, ¿y tú?",
+   "extra": [
+    "estoy"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "¡Epa, pana! ¿Cómo estás?",
+   "options": [
+    "Hey Kumpel, wie geht's dir?",
+    "Hey Kumpel, wie heißt du?",
+    "Guten Abend, Kumpel!"
+   ],
+   "answer": 0
+  },
+  {
    "type": "explain",
    "segments": [
     {
-     "de": "In Venezuela fragt man unter Freunden gern"
+     "de": "Jetzt kommt ein echter Klassiker:"
     },
     {
      "es": "¿Qué más?"
     },
     {
-     "de": "Wörtlich „Was noch?“, gemeint ist „Was geht?“ oder „Wie läuft's?“. Eine typische Antwort:"
+     "de": "Wörtlich: Was noch? Gemeint ist: Was geht?"
+    },
+    {
+     "de": "Die Antwort:"
     },
     {
      "es": "Todo bien."
     },
     {
-     "de": "Alles gut. Und wenn etwas super ist, ist es"
+     "de": "Alles gut!"
+    },
+    {
+     "de": "Und wenn etwas richtig super ist? Dann ist es"
     },
     {
      "es": "chévere."
@@ -350,19 +505,22 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ich heiße Andrés heißt"
+     "de": "Ich heiße Andrés:"
     },
     {
      "es": "Me llamo Andrés."
     },
     {
-     "de": "Das Doppel-L in"
+     "de": "Hör genau hin:"
     },
     {
-     "es": "llamo"
+     "es": "llamo."
     },
     {
-     "de": "klingt in Venezuela wie ein deutsches J in „ja“. Kürzer geht es mit"
+     "de": "Das Doppel-L klingt wie unser J. Wie in „ja“!"
+    },
+    {
+     "de": "Noch kürzer:"
     },
     {
      "es": "Soy Andrés."
@@ -396,19 +554,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Wie heißt du? heißt"
+     "de": "Und wie fragst du nach dem Namen?"
     },
     {
      "es": "¿Cómo te llamas?"
     },
     {
-     "de": "Achte auf das"
+     "de": "Das"
     },
     {
      "es": "cómo"
     },
     {
-     "de": "am Anfang, das kennst du schon von"
+     "de": "kennst du schon. Von"
     },
     {
      "es": "¿Cómo estás?"
@@ -434,13 +592,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Zum Schluss: Freut mich heißt"
+     "de": "Fast geschafft! Freut mich:"
     },
     {
      "es": "Mucho gusto."
     },
     {
-     "de": "Und die Antwort darauf, gleichfalls:"
+     "de": "Und die Antwort? Gleichfalls:"
     },
     {
      "es": "Igualmente."
@@ -469,6 +627,21 @@
    "type": "practice",
    "de": "Hey Kumpel! Ich heiße Andrés. Freut mich.",
    "es": "¡Epa, pana! Me llamo Andrés, mucho gusto."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen begrüßt dich vor der Arepera. Antworte ihr!",
+   "speaker": "Carmen",
+   "prompt": "¡Epa! ¿Qué más? ¿Cómo estás?",
+   "accepted": [
+    "todo bien",
+    "estoy bien",
+    "bien gracias",
+    "chévere",
+    "todo chévere"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Todo bien, ¿y tú?"
   },
   {
    "type": "vocab",
@@ -618,7 +791,16 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Chévere! Das war Lektion 1. Du kannst jetzt grüßen, fragen, wie es geht, und dich vorstellen. Die neuen Wörter sind jetzt in deinem Wiederholungsstapel. In Lektion 2 erzählt Andrés, woher er kommt."
+     "de": "¡Chévere! Lektion 1 ist geschafft!"
+    },
+    {
+     "de": "Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor."
+    },
+    {
+     "de": "Die neuen Wörter warten im Wiederholungsstapel."
+    },
+    {
+     "de": "Und in Lektion 2? Erzählt Andrés, woher er kommt."
     }
    ]
   }

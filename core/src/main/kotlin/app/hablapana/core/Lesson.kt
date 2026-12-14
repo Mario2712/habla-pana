@@ -12,6 +12,8 @@ data class Lesson(
     val subtitle: String = "",
     val minutes: Int = 15,
     val steps: List<Step>,
+    /** Zusätzliche, von Hand geschriebene Aufgaben für den Übungsmix */
+    val exercises: List<Step> = emptyList(),
 ) {
     val words: List<Word> get() = steps.filterIsInstance<Step.Vocab>().flatMap { it.words }
 }
@@ -60,6 +62,46 @@ sealed class Step {
         fun isFemale(speaker: String) = voices[speaker] == "f"
     }
 
+    /** Satzbau: Wortkärtchen in die richtige Reihenfolge tippen. [extra] = Ablenkwörter. */
+    @Serializable
+    @SerialName("build")
+    data class Build(val de: String, val es: String, val extra: List<String> = emptyList()) : Step()
+
+    /** Paare finden: spanische und deutsche Wörter einander zuordnen. */
+    @Serializable
+    @SerialName("match")
+    data class Match(val pairs: List<WordPair>) : Step()
+
+    /** Hören und wählen: nur hören, dann die richtige Bedeutung antippen. */
+    @Serializable
+    @SerialName("listen")
+    data class Listen(val es: String, val options: List<String>, val answer: Int) : Step()
+
+    /** Lückentext: [es] enthält „___“ für die Lücke. */
+    @Serializable
+    @SerialName("gap")
+    data class Gap(
+        val de: String,
+        val es: String,
+        val options: List<String>,
+        val answer: Int,
+        val explanation: String = "",
+    ) : Step() {
+        val solved: String get() = es.replace(GAP, options[answer])
+    }
+
+    /** Antworten: eine Figur spricht dich an, du antwortest frei. */
+    @Serializable
+    @SerialName("respond")
+    data class Respond(
+        val situation: String,
+        val speaker: String,
+        val prompt: String,
+        val accepted: List<String>,
+        val female: Boolean = false,
+        val tip: String = "",
+    ) : Step()
+
     /** Verständnisfrage. */
     @Serializable
     @SerialName("quiz")
@@ -77,6 +119,11 @@ data class Segment(val de: String? = null, val es: String? = null) {
     val lang: Lang get() = if (es != null) Lang.ES else Lang.DE
     val text: String get() = es ?: de ?: ""
 }
+
+const val GAP = "___"
+
+@Serializable
+data class WordPair(val es: String, val de: String)
 
 @Serializable
 data class Word(val es: String, val de: String, val note: String? = null)

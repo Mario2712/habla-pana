@@ -4,6 +4,81 @@
  "title": "Soy de Acarigua",
  "subtitle": "Herkunft, ja und nein",
  "minutes": 15,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich bin aus Acarigua.",
+   "es": "Soy ___ Acarigua.",
+   "options": [
+    "de",
+    "es",
+    "no"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Bist du aus Caracas?",
+   "es": "¿___ de Caracas?",
+   "options": [
+    "Soy",
+    "Eres",
+    "Es"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin Österreicherin.",
+   "es": "Soy ___.",
+   "options": [
+    "austriaco",
+    "austriaca"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du aus Caracas bist.",
+   "speaker": "Andrés",
+   "prompt": "¿Eres de Caracas?",
+   "accepted": [
+    "no soy de caracas",
+    "no",
+    "soy de austria",
+    "soy de alemania"
+   ],
+   "tip": "Zum Beispiel: No, no soy de Caracas. Soy de Austria."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach Andrés.",
+   "speaker": "Valentina",
+   "prompt": "¿De dónde es Andrés?",
+   "accepted": [
+    "es de acarigua",
+    "de acarigua",
+    "andrés es de acarigua"
+   ],
+   "female": true,
+   "tip": "Er ist aus Acarigua: Es de Acarigua."
+  },
+  {
+   "type": "respond",
+   "situation": "Jemand fragt, ob du Venezolaner bist.",
+   "speaker": "Carmen",
+   "prompt": "¿Eres venezolano?",
+   "accepted": [
+    "no soy venezolano",
+    "no",
+    "soy austriaco",
+    "soy austríaco",
+    "soy alemán"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: No, soy austriaco."
+  }
+ ],
  "steps": [
   {
    "type": "section",
@@ -38,25 +113,31 @@
    "type": "explain",
    "segments": [
     {
-     "de": "In Lektion 1 hast du"
+     "de": "Erinnerst du dich?"
     },
     {
-     "es": "Soy Andrés"
+     "es": "Soy Andrés."
     },
     {
-     "de": "gelernt, ich bin Andrés. Mit demselben"
+     "de": "Ich bin Andrés."
+    },
+    {
+     "de": "Mit"
     },
     {
      "es": "soy"
     },
     {
-     "de": "sagst du, woher du kommst. Dazu brauchst du nur"
+     "de": "sagst du auch, woher du kommst. Du brauchst nur ein kleines Wort:"
     },
     {
-     "es": "de,"
+     "es": "de."
     },
     {
-     "de": "das heißt hier „aus“. Andrés sagt:"
+     "de": "Das heißt: aus."
+    },
+    {
+     "de": "Andrés sagt stolz:"
     },
     {
      "es": "Soy de Acarigua."
@@ -97,19 +178,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Du bist heißt"
+     "de": "Und du bist?"
     },
     {
-     "es": "eres."
+     "es": "Eres."
     },
     {
-     "de": "Also: Du bist aus Caracas:"
+     "de": "Du bist aus Caracas:"
     },
     {
      "es": "Eres de Caracas."
     },
     {
-     "de": "Für eine Frage brauchst du nichts umzustellen. Die Stimme geht einfach am Ende nach oben:"
+     "de": "Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch:"
     },
     {
      "es": "¿Eres de Caracas?"
@@ -140,19 +221,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Woher bist du? heißt"
+     "de": "Woher bist du?"
     },
     {
      "es": "¿De dónde eres?"
     },
     {
-     "de": "Wörtlich: „Von wo bist du?“."
+     "de": "Wörtlich: Von wo bist du?"
     },
     {
      "es": "Dónde"
     },
     {
-     "de": "heißt wo."
+     "de": "heißt: wo."
     }
    ]
   },
@@ -172,6 +253,14 @@
    "es": "Soy de Acarigua, ¿y tú?"
   },
   {
+   "type": "build",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?",
+   "extra": [
+    "soy"
+   ]
+  },
+  {
    "type": "section",
    "title": "Er und sie"
   },
@@ -179,7 +268,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Er ist oder sie ist heißt einfach"
+     "de": "Er ist? Sie ist? Ganz einfach:"
     },
     {
      "es": "es."
@@ -191,13 +280,13 @@
      "es": "Andrés es de Acarigua."
     },
     {
-     "de": "Die Wörter für er und sie lässt man meistens weg, weil"
+     "de": "Er und sie lässt man meist weg."
     },
     {
-     "es": "es"
+     "es": "Es"
     },
     {
-     "de": "schon alles sagt."
+     "de": "sagt schon alles."
     }
    ]
   },
@@ -244,22 +333,28 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Verneinen ist ganz leicht: Du setzt"
+     "de": "Jetzt sagen wir mal nein!"
+    },
+    {
+     "de": "Ganz leicht:"
     },
     {
      "es": "no"
     },
     {
-     "de": "vor das Verb. Ich bin nicht aus Caracas:"
+     "de": "kommt einfach vors Verb."
     },
     {
      "es": "No soy de Caracas."
     },
     {
-     "de": "Als Antwort sagt man oft zweimal no, einmal für „nein“ und einmal für „nicht“:"
+     "de": "Und als Antwort? Gleich zweimal!"
     },
     {
      "es": "No, no soy de Caracas."
+    },
+    {
+     "de": "Einmal heißt's nein. Einmal nicht."
     }
    ]
   },
@@ -287,13 +382,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ja heißt"
+     "de": "Und ja?"
     },
     {
-     "es": "sí,"
+     "es": "Sí!"
     },
     {
-     "de": "mit Akzent. Ja, ich bin aus Acarigua:"
+     "de": "Mit Akzent auf dem i."
     },
     {
      "es": "Sí, soy de Acarigua."
@@ -316,6 +411,28 @@
    "es": "¿Eres de Caracas? No, soy de Acarigua."
   },
   {
+   "type": "listen",
+   "es": "No, no soy de Caracas.",
+   "options": [
+    "Ja, ich bin aus Caracas.",
+    "Nein, ich bin nicht aus Caracas.",
+    "Bist du aus Caracas?"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Er ist nicht aus Maracaibo.",
+   "es": "___ es de Maracaibo.",
+   "options": [
+    "Sí",
+    "No",
+    "De"
+   ],
+   "answer": 1,
+   "explanation": "Verneint wird mit „no“ vor dem Verb."
+  },
+  {
    "type": "section",
    "title": "Venezolaner und Venezolanerin"
   },
@@ -323,25 +440,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Statt"
-    },
-    {
-     "es": "Soy de Venezuela"
-    },
-    {
-     "de": "sagt Andrés auch"
+     "de": "Andrés sagt auch:"
     },
     {
      "es": "Soy venezolano."
     },
     {
-     "de": "Seine Schwester Daniela sagt"
+     "de": "Und seine Schwester Daniela?"
     },
     {
-     "es": "Soy venezolana,"
+     "es": "Soy venezolana."
     },
     {
-     "de": "mit A am Ende, weil sie eine Frau ist. Das gilt für viele Wörter: O für Männer, A für Frauen."
+     "de": "Merkst du's? O für Männer. A für Frauen. Das klappt bei vielen Wörtern!"
     }
    ]
   },
@@ -372,28 +483,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Für Österreich heißt es"
+     "de": "Und bei uns?"
     },
     {
-     "es": "austriaco"
+     "de": "Österreicher und Österreicherin:"
     },
     {
-     "de": "und"
+     "es": "austriaco, austriaca."
     },
     {
-     "es": "austriaca,"
+     "de": "Deutscher und Deutsche:"
     },
     {
-     "de": "für Deutschland"
-    },
-    {
-     "es": "alemán"
-    },
-    {
-     "de": "und"
-    },
-    {
-     "es": "alemana."
+     "es": "alemán, alemana."
     }
    ]
   },
@@ -417,6 +519,35 @@
    "alt": [
     "No es alemán, es austríaco."
    ]
+  },
+  {
+   "type": "gap",
+   "de": "Daniela ist Venezolanerin.",
+   "es": "Daniela es ___.",
+   "options": [
+    "venezolano",
+    "venezolana"
+   ],
+   "answer": 1,
+   "explanation": "Daniela ist eine Frau, also mit A am Ende."
+  },
+  {
+   "type": "respond",
+   "situation": "Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte!",
+   "speaker": "Valentina",
+   "prompt": "¡Buenas! ¿De dónde eres?",
+   "accepted": [
+    "soy de austria",
+    "soy austriaco",
+    "soy austríaco",
+    "soy austriaca",
+    "soy de alemania",
+    "soy alemán",
+    "soy alemana",
+    "soy de"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Soy de Austria. ¿Y tú?"
   },
   {
    "type": "vocab",
@@ -542,7 +673,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Chévere! Du kannst jetzt sagen, woher du kommst, danach fragen und verneinen. In Lektion 3 gehen wir mit Andrés in die Arepera und bestellen etwas."
+     "de": "¡Chévere! Lektion 2 sitzt!"
+    },
+    {
+     "de": "Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen."
+    },
+    {
+     "de": "Hunger? In Lektion 3 gehen wir mit Andrés in die Arepera!"
     }
    ]
   }

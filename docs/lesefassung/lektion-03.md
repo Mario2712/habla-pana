@@ -15,9 +15,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Ich möchte …
 
-> Heute gehen wir mit Andrés in die Arepera seiner Tante, der señora Carmen. Das wichtigste Wort zum Bestellen: **quiero,** ich möchte, wörtlich ich will. Das klingt auf Deutsch direkt, ist auf Spanisch aber völlig normal, vor allem mit **por favor,** bitte.
+> Hunger? Wir gehen mit Andrés frühstücken! Seine Tante Carmen hat eine Arepera. Das wichtigste Wort zum Bestellen: **quiero.** Ich möchte. Wörtlich: ich will. Klingt frech? Ist es nicht! Vor allem mit **por favor.** Bitte.
 
-> Eine Arepa ist **una arepa,** mit **una,** weil arepa weiblich ist. Ein Kaffee ist **un café,** mit **un,** weil café männlich ist. Ich möchte eine Arepa: **Quiero una arepa.**
+> Eine Arepa: **una arepa.** Ein Kaffee: **un café.** Warum mal **una,** mal **un?** Arepa ist weiblich. Café ist männlich. Fertig! Also: **Quiero una arepa.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 7 | Ich möchte eine Arepa, bitte. | **Quiero una arepa, por favor.** |  |  |
 | 8 | Ich möchte einen Kaffee, bitte. | **Quiero un café, por favor.** |  |  |
 
-> Noch zwei Dinge: Ein Saft heißt in Lateinamerika **un jugo,** und eine Empanada ist **una empanada.**
+> Noch zwei Sachen für den Tresen. Ein Saft: **un jugo.** Und eine Empanada: **una empanada.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Womit?
 
-> Die Füllung kommt mit **de** dazu. Eine Arepa mit Käse ist **una arepa de queso.** Mit Hähnchen: **de pollo.** Mit Rindfleisch: **de carne.**
+> Jetzt die wichtigste Frage: Was kommt rein? Die Füllung kommt mit **de.** Mit Käse: **una arepa de queso.** Mit Hähnchen: **de pollo.** Mit Rindfleisch: **de carne.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -45,14 +45,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 14 | Eine Empanada mit Hähnchen. | **Una empanada de pollo.** |  |  |
 | 15 | Ich möchte eine Empanada mit Fleisch, bitte. | **Quiero una empanada de carne, por favor.** |  |  |
 
-> Ein Klassiker in jeder Arepera ist die **reina pepiada,** mit Hähnchen und Avocado. Und die **arepa de carne mechada** ist mit gezupftem Rindfleisch gefüllt.
+> Und jetzt die Stars der Arepera! **La reina pepiada.** Hähnchen mit Avocado. Mmm! Und: **la arepa de carne mechada.** Mit gezupftem Rindfleisch.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 16 | Ich möchte eine Reina Pepiada. | **Quiero una reina pepiada.** | Quiero una arepa reina pepiada. |  |
 | 17 | Ich möchte eine Arepa mit gezupftem Rindfleisch. | **Quiero una arepa de carne mechada.** |  |  |
 
-> Und heißt **y.** Ich möchte eine Arepa mit Käse und einen Saft: **Quiero una arepa de queso y un jugo.**
+> Eine Arepa allein? Zu wenig! Und heißt einfach: **y.** **Quiero una arepa de queso y un jugo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -60,9 +60,13 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 19 | Ich möchte eine Arepa mit Käse und einen Saft. | **Quiero una arepa de queso y un jugo.** |  |  |
 | 20 | Ich möchte eine Empanada und einen Kaffee, bitte. | **Quiero una empanada y un café, por favor.** |  |  |
 
+✏️ **Lücke:** Ich möchte einen Saft. → **Quiero ___ jugo.**  (Auswahl: un / una; richtig: un)
+
+🧩 **Satzbau:** Ich möchte eine Arepa mit Käse. → **Quiero una arepa de queso.** (Ablenkwörter: un, pollo)
+
 ## Was möchtest du?
 
-> Du möchtest heißt **quieres.** Was möchtest du? heißt **¿Qué quieres?,** und Möchtest du einen Kaffee? **¿Quieres un café?**
+> Jetzt fragt Carmen dich! Du möchtest: **quieres.** Was möchtest du? **¿Qué quieres?** Möchtest du einen Kaffee? **¿Quieres un café?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -71,7 +75,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 23 | Möchtest du eine Arepa? | **¿Quieres una arepa?** |  |  |
 | 24 | Ja, ich möchte eine Arepa. | **Sí, quiero una arepa.** |  |  |
 
-> Ich möchte keinen Kaffee heißt **No quiero café.** Bei „kein“ fällt das **un** einfach weg.
+> Kein Kaffee? Kein Problem! **No quiero café.** Siehst du? Das **un** fällt einfach weg.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -80,7 +84,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Kaffee auf Venezolanisch
 
-> In Venezuela bestellt man Kaffee mit eigenen Namen. **Un negrito** ist ein kleiner schwarzer Kaffee. **Un marrón** ist Kaffee mit etwas Milch, und **un guayoyo** ist ein milder, verdünnter schwarzer Kaffee, wie man ihn zu Hause trinkt.
+> Achtung, jetzt wird's echt venezolanisch! Kaffee hat dort eigene Namen. **Un negrito:** klein und schwarz. **Un marrón:** mit etwas Milch. **Un guayoyo:** mild und schwarz. Wie bei Oma zu Hause.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -88,9 +92,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 28 | Ich möchte einen Kaffee mit Milch. (venezolanisch) | **Quiero un marrón.** |  |  |
 | 29 | Möchtest du einen Guayoyo? | **¿Quieres un guayoyo?** |  |  |
 
+👂 **Hören:** **Quiero un marrón, por favor.** → Ich möchte einen Kaffee mit Milch, bitte.  (Auswahl: Ich möchte einen kleinen schwarzen Kaffee, bitte. / Ich möchte einen Kaffee mit Milch, bitte. / Ich möchte einen Saft, bitte.)
+
 ## Bezahlen
 
-> Was macht das? heißt **¿Cuánto es?** Die Rechnung, bitte: **La cuenta, por favor.** Und wenn du dich bedankst, antworten Venezolaner oft **¡A la orden!,** gern geschehen, wörtlich „zu Diensten“.
+> Zahlen, bitte! Was macht das? **¿Cuánto es?** Die Rechnung, bitte: **La cuenta, por favor.** Und wenn du danke sagst? Hörst du oft: **¡A la orden!** Gern geschehen! Wörtlich: Zu Diensten.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -98,6 +104,12 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 31 | Die Rechnung, bitte. | **La cuenta, por favor.** |  |  |
 | 32 | Gern geschehen! (venezolanisch) | **¡A la orden!** |  |  |
 | 33 | Danke! Was macht das? | **¡Gracias! ¿Cuánto es?** |  |  |
+
+💬 **Antworten:** Du stehst am Tresen. Carmen fragt, was du möchtest. Bestell etwas! Carmen: **¡Buenos días! ¿Qué quieres?**  
+Gilt als richtig, wenn die Antwort enthält: quiero una arepa / quiero un café / quiero un jugo / quiero una empanada / quiero un marrón / quiero un negrito / quiero una reina pepiada / quiero. Zum Beispiel: Quiero una arepa de queso y un marrón, por favor.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
 | 34 | Guten Morgen! Ich möchte eine Arepa mit Käse und einen Kaffee mit Milch, bitte. | **¡Buenos días! Quiero una arepa de queso y un marrón, por favor.** | ¡Buenas! Quiero una arepa de queso y un marrón, por favor. |  |
 
 ### Vokabeln
@@ -147,4 +159,20 @@ Eine Arepa mit Käse und einen Saft · ✔ Eine Reina Pepiada und einen Kaffee m
 **Frage:** Warum muss Andrés nichts bezahlen?  
 Die Arepera ist geschlossen. · Lukas bezahlt. · ✔ Carmen ist seine Tante und lädt ihn ein.
 
-> ¡Chévere! Du kannst jetzt in einer Arepera bestellen, nachfragen und bezahlen. Das waren die ersten drei Lektionen. Sag mir gern, ob dir das Tempo passt: zu schnell, zu langsam oder genau richtig?
+> ¡Chévere! Du hast es geschafft! Du bestellst. Du fragst nach. Und du zahlst. Das waren die ersten drei Lektionen. ¡Qué bueno! Probier jetzt den Übungsmix aus. Und dann? ¡Buen provecho!
+
+## Zusatzaufgaben für den Übungsmix
+
+✏️ **Lücke:** Ich möchte eine Empanada. → **Quiero ___ empanada.**  (Auswahl: un / una; richtig: una)
+
+✏️ **Lücke:** Eine Arepa mit Käse. → **Una arepa ___ queso.**  (Auswahl: de / y / por; richtig: de)
+
+✏️ **Lücke:** Die Rechnung, bitte. → **La ___, por favor.**  (Auswahl: cuenta / quiero / orden; richtig: cuenta)
+
+✏️ **Lücke:** Ich möchte keinen Kaffee. → **No quiero ___.**  (Auswahl: un café / café; richtig: café)
+
+💬 **Antworten:** Andrés fragt, ob du einen Kaffee willst. Andrés: **¿Quieres un café?**  
+Gilt als richtig, wenn die Antwort enthält: sí quiero un café / no gracias / quiero un marrón / quiero un negrito / no quiero café / sí. Zum Beispiel: Sí, quiero un marrón, por favor.
+
+💬 **Antworten:** Du hast bezahlt und sagst danke. Carmen antwortet. Was sagst du zum Abschied? Carmen: **¡A la orden, mijo!**  
+Gilt als richtig, wenn die Antwort enthält: gracias / chao / hasta luego / adiós / muchas gracias. Zum Beispiel: ¡Gracias! ¡Chao!

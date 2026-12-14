@@ -18,8 +18,20 @@ object Content {
         val p = mutableListOf<String>()
         val where = "Lektion ${lesson.number} (${lesson.id})"
         if (lesson.steps.isEmpty()) p += "$where: keine Schritte"
-        lesson.steps.forEachIndexed { i, step ->
-            val at = "$where, Schritt ${i + 1}"
+        lesson.steps.forEachIndexed { i, step -> p += check(step, "$where, Schritt ${i + 1}") }
+        lesson.exercises.forEachIndexed { i, step -> p += check(step, "$where, Übung ${i + 1}") }
+        val explains = lesson.steps.count { it is Step.Explain }
+        val practices = lesson.steps.count { it is Step.Practice }
+        if (practices < 2 * explains) {
+            p += "$where: zu wenig Übung ($practices Übungen auf $explains Erklärungen, mindestens doppelt so viele nötig)"
+        }
+        val newWords = lesson.words.size
+        if (newWords > 30) p += "$where: zu viele neue Wörter ($newWords)"
+        return p
+    }
+
+    private fun check(step: Step, at: String): List<String> {
+        val p = mutableListOf<String>()
             when (step) {
                 is Step.Section -> if (step.title.isBlank()) p += "$at: Überschrift fehlt"
                 is Step.Explain -> {
@@ -45,15 +57,24 @@ object Content {
                     if (step.options.size < 2) p += "$at: Quiz braucht mindestens 2 Antworten"
                     if (step.answer !in step.options.indices) p += "$at: richtige Antwort außerhalb der Liste"
                 }
+                is Step.Build -> {
+                    val n = Exercises.tiles(step.es, emptySet()).size
+                    if (n < 2 || n > 10) p += "$at: Satzbau braucht 2 bis 10 Wörter (hat $n)"
+                }
+                is Step.Match -> if (step.pairs.size !in 3..6) p += "$at: Paare finden braucht 3 bis 6 Paare"
+                is Step.Listen -> {
+                    if (step.options.size < 2) p += "$at: Hören braucht mindestens 2 Antworten"
+                    if (step.answer !in step.options.indices) p += "$at: richtige Antwort außerhalb der Liste"
+                }
+                is Step.Gap -> {
+                    if (step.es.split(GAP).size != 2) p += "$at: Lückentext braucht genau eine Lücke ($GAP)"
+                    if (step.answer !in step.options.indices) p += "$at: richtige Antwort außerhalb der Liste"
+                }
+                is Step.Respond -> {
+                    if (step.accepted.isEmpty()) p += "$at: Antworten braucht mindestens eine richtige Antwort"
+                    if (step.prompt.isBlank()) p += "$at: Frage fehlt"
+                }
             }
-        }
-        val explains = lesson.steps.count { it is Step.Explain }
-        val practices = lesson.steps.count { it is Step.Practice }
-        if (practices < 2 * explains) {
-            p += "$where: zu wenig Übung ($practices Übungen auf $explains Erklärungen, mindestens doppelt so viele nötig)"
-        }
-        val newWords = lesson.words.size
-        if (newWords > 30) p += "$where: zu viele neue Wörter ($newWords)"
         return p
     }
 }

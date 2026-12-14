@@ -9,6 +9,22 @@ out.mkdir(parents=True, exist_ok=True)
 def cell(s):
     return (s or "").replace("|", "\\|")
 
+def special(st):
+    t = st["type"]
+    if t == "build":
+        x = f" (Ablenkwörter: {', '.join(st['extra'])})" if st.get("extra") else ""
+        return [f"🧩 **Satzbau:** {st['de']} → **{st['es']}**{x}", ""]
+    if t == "match":
+        return ["🔗 **Paare finden:** " + " · ".join(f"**{p['es']}** = {p['de']}" for p in st["pairs"]), ""]
+    if t == "listen":
+        return [f"👂 **Hören:** **{st['es']}** → {st['options'][st['answer']]}  (Auswahl: {' / '.join(st['options'])})", ""]
+    if t == "gap":
+        return [f"✏️ **Lücke:** {st['de']} → **{st['es']}**  (Auswahl: {' / '.join(st['options'])}; richtig: {st['options'][st['answer']]})", ""]
+    if t == "respond":
+        return [f"💬 **Antworten:** {st['situation']} {st['speaker']}: **{st['prompt']}**  ",
+                f"Gilt als richtig, wenn die Antwort enthält: {' / '.join(st['accepted'])}. {st.get('tip','')}", ""]
+    return None
+
 for f in sorted(src.glob("*.json")):
     L = json.loads(f.read_text(encoding="utf-8"))
     md = [f"# Lektion {L['number']}: {L['title']}", "", f"*{L.get('subtitle','')}*", "",
@@ -27,6 +43,10 @@ for f in sorted(src.glob("*.json")):
             table.append(f"| {n} | {cell(st['de'])} | **{cell(st['es'])}** | {cell(' / '.join(st.get('alt', [])))} | {cell(st.get('note') or st.get('hint'))} |")
             continue
         flush()
+        sp = special(st)
+        if sp:
+            md += sp
+            continue
         if t == "section":
             md += [f"## {st['title']}", ""]
         elif t == "explain":
@@ -41,5 +61,9 @@ for f in sorted(src.glob("*.json")):
             opts = " · ".join(("✔ " if i == st["answer"] else "") + o for i, o in enumerate(st["options"]))
             md += [f"**Frage:** {st['question']}  ", f"{opts}", ""]
     flush()
+    if L.get("exercises"):
+        md += ["## Zusatzaufgaben für den Übungsmix", ""]
+        for st in L["exercises"]:
+            md += special(st) or []
     (out / f"lektion-{L['number']:02d}.md").write_text("\n".join(md), encoding="utf-8")
     print("geschrieben:", out / f"lektion-{L['number']:02d}.md")

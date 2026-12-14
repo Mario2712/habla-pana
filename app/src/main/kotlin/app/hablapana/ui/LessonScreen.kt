@@ -54,6 +54,7 @@ import app.hablapana.audio.Heard
 import app.hablapana.audio.Listener
 import app.hablapana.audio.Speaker
 import app.hablapana.core.AnswerMatcher
+import app.hablapana.core.Exercises
 import app.hablapana.core.Lang
 import app.hablapana.core.Lesson
 import app.hablapana.core.Settings
@@ -66,7 +67,7 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
+fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
     val progress by app.progress.state.collectAsState()
     val settings = progress.settings
     val last = lesson.steps.lastIndex
@@ -76,6 +77,7 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
     var finished by remember(lesson.id) { mutableStateOf(false) }
     val context = LocalContext.current
     val listener = remember { Listener(context) }
+    val names = remember(lesson.id) { Exercises.names(lesson) }
 
     fun goTo(i: Int) {
         index = i
@@ -117,10 +119,10 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
     ) { padding ->
         Box(Modifier.fillMaxSize().padding(padding)) {
             if (finished) {
-                Finished(lesson, onExit)
+                Finished(lesson, onExit, onExercises)
             } else {
                 key(index) {
-                    StepView(lesson.steps[index], app.speaker, listener, settings, ::next)
+                    StepView(lesson.steps[index], app.speaker, listener, settings, names, onResult = {}, onNext = ::next)
                 }
             }
         }
@@ -128,8 +130,21 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
 }
 
 @Composable
-private fun StepView(step: Step, speaker: Speaker, listener: Listener, settings: Settings, onNext: () -> Unit) {
+internal fun StepView(
+    step: Step,
+    speaker: Speaker,
+    listener: Listener,
+    settings: Settings,
+    names: Set<String>,
+    onResult: (Boolean) -> Unit,
+    onNext: () -> Unit,
+) {
     when (step) {
+        is Step.Build -> BuildStep(step, names, speaker, onResult, onNext)
+        is Step.Match -> MatchStep(step, speaker, onResult, onNext)
+        is Step.Listen -> ListenStep(step, speaker, onResult, onNext)
+        is Step.Gap -> GapStep(step, speaker, onResult, onNext)
+        is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
         is Step.Section -> SectionStep(step, onNext)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
         is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext)
@@ -140,7 +155,7 @@ private fun StepView(step: Step, speaker: Speaker, listener: Listener, settings:
 }
 
 @Composable
-private fun StepLayout(buttons: @Composable ColumnScope.() -> Unit, content: @Composable ColumnScope.() -> Unit) {
+internal fun StepLayout(buttons: @Composable ColumnScope.() -> Unit, content: @Composable ColumnScope.() -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 12.dp)) {
         Column(
             Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
@@ -152,7 +167,7 @@ private fun StepLayout(buttons: @Composable ColumnScope.() -> Unit, content: @Co
 }
 
 @Composable
-private fun Label(text: String) {
+internal fun Label(text: String) {
     Text(text, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
 }
 
@@ -456,8 +471,11 @@ private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
 }
 
 @Composable
-private fun Finished(lesson: Lesson, onExit: () -> Unit) {
-    StepLayout(buttons = { BigButton("Zur Übersicht", onExit) }) {
+private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
+    StepLayout(buttons = {
+        BigButton("🎯 Übungsmix starten", onExercises)
+        SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
+    }) {
         Spacer(Modifier.height(60.dp))
         Text("¡Chévere!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())

@@ -15,6 +15,7 @@ import app.hablapana.data.ProgressRepository
 sealed interface Screen {
     data object Home : Screen
     data class Lesson(val id: String) : Screen
+    data class Exercises(val id: String) : Screen
     data object Review : Screen
     data object Settings : Screen
 }
@@ -31,6 +32,7 @@ fun AppRoot(app: HablaApp) {
         Screen.Home -> HomeScreen(
             app = app,
             openLesson = { screen = Screen.Lesson(it) },
+            openExercises = { screen = Screen.Exercises(it) },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
         )
@@ -38,7 +40,14 @@ fun AppRoot(app: HablaApp) {
             val lesson = app.lessons.byId(s.id)
             if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
                 StudyTimer(app)
-                LessonScreen(app, lesson, onExit = home)
+                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) })
+            }
+        }
+        is Screen.Exercises -> {
+            val lesson = app.lessons.byId(s.id)
+            if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
+                StudyTimer(app)
+                ExerciseScreen(app, lesson, onExit = home)
             }
         }
         Screen.Review -> {

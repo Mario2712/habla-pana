@@ -26,6 +26,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -41,7 +42,13 @@ import app.hablapana.data.ProgressRepository
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(app: HablaApp, openLesson: (String) -> Unit, openReview: () -> Unit, openSettings: () -> Unit) {
+fun HomeScreen(
+    app: HablaApp,
+    openLesson: (String) -> Unit,
+    openExercises: (String) -> Unit,
+    openReview: () -> Unit,
+    openSettings: () -> Unit,
+) {
     val progress by app.progress.state.collectAsState()
     val lessons = app.lessons.all
     val today = ProgressRepository.today()
@@ -105,6 +112,7 @@ fun HomeScreen(app: HablaApp, openLesson: (String) -> Unit, openReview: () -> Un
                     },
                     enabled = unlocked,
                     onClick = { openLesson(lesson.id) },
+                    onExercises = { openExercises(lesson.id) },
                 )
             }
         }
@@ -120,7 +128,7 @@ private fun Stat(value: String, label: String) {
 }
 
 @Composable
-private fun LessonRow(lesson: Lesson, status: String, enabled: Boolean, onClick: () -> Unit) {
+private fun LessonRow(lesson: Lesson, status: String, enabled: Boolean, onClick: () -> Unit, onExercises: () -> Unit) {
     Card(modifier = Modifier.fillMaxWidth().alpha(if (enabled) 1f else 0.5f).clickable(enabled = enabled, onClick = onClick)) {
         Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(
@@ -134,6 +142,9 @@ private fun LessonRow(lesson: Lesson, status: String, enabled: Boolean, onClick:
                 Text(lesson.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                 Text(lesson.subtitle, style = MaterialTheme.typography.bodyMedium)
                 Text(status, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+            }
+            if (enabled) {
+                TextButton(onClick = onExercises) { Text("🎯 Üben") }
             }
         }
     }
