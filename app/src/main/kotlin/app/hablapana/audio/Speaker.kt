@@ -86,7 +86,7 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             .flatMap { (_, list) ->
                 list.mapIndexed { i, v ->
                     val where = v.locale.getDisplayCountry(Locale.GERMAN).ifBlank { v.locale.country }
-                    val online = if (v.isNetworkConnectionRequired) " · online, oft natürlicher" else ""
+                    val online = if (v.isNetworkConnectionRequired) " (online)" else ""
                     VoiceOption(v.name, "$where · Stimme ${i + 1}$online")
                 }
             }

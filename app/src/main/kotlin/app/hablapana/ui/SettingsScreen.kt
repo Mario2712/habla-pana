@@ -35,6 +35,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.material3.Card
+import androidx.compose.material3.AlertDialog
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.layout.heightIn
 import app.hablapana.BuildConfig
 import app.hablapana.HablaApp
 import app.hablapana.audio.VoiceOption
@@ -67,13 +74,8 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
             Modifier.fillMaxSize().padding(padding).padding(20.dp).verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            Text("Deutsche Stimme", style = MaterialTheme.typography.titleLarge)
-            Text("Für Erklärungen und Übungssätze. Probier ein paar aus, die Unterschiede sind groß.",
-                style = MaterialTheme.typography.bodySmall)
-            RateSlider("Tempo Deutsch", rateDe, { rateDe = it; app.speaker.germanRate = it }) {
-                app.progress.update { p -> p.copy(settings = p.settings.copy(germanRate = rateDe)) }
-            }
-            VoicePicker(
+            VoiceCard(
+                title = "Deutsche Stimme",
                 options = voices[Lang.DE].orEmpty(),
                 selected = settings.germanVoice,
                 onSelect = { name ->
@@ -82,16 +84,16 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                     player.play { app.speaker.speak(SAMPLE_DE, Lang.DE) }
                 },
                 onPreview = { player.play { app.speaker.speak(SAMPLE_DE, Lang.DE) } },
+                rateTitle = "Tempo",
+                rate = rateDe,
+                onRate = { rateDe = it; app.speaker.germanRate = it },
+                onRateDone = { app.progress.update { p -> p.copy(settings = p.settings.copy(germanRate = rateDe)) } },
+                warning = if (voices[Lang.DE].orEmpty().none { it.label.startsWith("Österreich") }) {
+                    "Eine österreichische Stimme ist auf diesem Gerät nicht installiert."
+                } else null,
             )
-            HorizontalDivider()
-            Text("Spanische Stimme", style = MaterialTheme.typography.titleLarge)
-            if (voice == null) {
-                Text("Keine spanische Stimme gefunden. Installiere in den Android-Einstellungen unter „Sprachausgabe“ die Sprache Spanisch (USA oder Mexiko).")
-            }
-            RateSlider("Tempo Spanisch", rateEs, { rateEs = it; app.speaker.rate = it }) {
-                app.progress.update { p -> p.copy(settings = p.settings.copy(speechRate = rateEs)) }
-            }
-            VoicePicker(
+            VoiceCard(
+                title = "Spanische Stimme",
                 options = voices[Lang.ES].orEmpty(),
                 selected = settings.spanishVoice,
                 onSelect = { name ->
@@ -100,8 +102,13 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                     player.play { app.speaker.speak(SAMPLE_ES, Lang.ES) }
                 },
                 onPreview = { player.play { app.speaker.speak(SAMPLE_ES, Lang.ES) } },
+                rateTitle = "Tempo",
+                rate = rateEs,
+                onRate = { rateEs = it; app.speaker.rate = it },
+                onRateDone = { app.progress.update { p -> p.copy(settings = p.settings.copy(speechRate = rateEs)) } },
+                warning = if (voice == null) "Keine spanische Stimme gefunden. Installiere unter „Weitere Stimmen“ Spanisch (USA oder Mexiko)." else null,
             )
-            SmallButton("Weitere Stimmen installieren (Sprachausgabe)", {
+            SmallButton("Weitere Stimmen installieren", {
                 runCatching {
                     context.startActivity(Intent("com.android.settings.TTS_SETTINGS").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                 }
@@ -125,39 +132,65 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
 private const val SAMPLE_DE = "Hallo! Schön, dass du da bist. Heute gehen wir mit Andrés in die Arepera und bestellen Frühstück."
 private const val SAMPLE_ES = "¡Epa, pana! ¿Qué más? Quiero una arepa de queso y un marrón, por favor."
 
+/**
+ * Kompakte Stimmenauswahl: mit ‹ › durch die Stimmen blättern (jede wird sofort vorgelesen),
+ * oder auf den Namen tippen für die ganze Liste.
+ */
 @Composable
-private fun RateSlider(title: String, value: Float, onChange: (Float) -> Unit, onDone: () -> Unit) {
-    Column {
-        Text("$title: ${(value * 100).roundToInt()} %", style = MaterialTheme.typography.titleMedium)
-        Slider(value = value, onValueChange = onChange, onValueChangeFinished = onDone, valueRange = 0.5f..1.5f, steps = 9)
-    }
-}
-
-@Composable
-private fun VoicePicker(
+private fun VoiceCard(
+    title: String,
     options: List<VoiceOption>,
     selected: String?,
     onSelect: (String?) -> Unit,
     onPreview: () -> Unit,
+    rateTitle: String,
+    rate: Float,
+    onRate: (Float) -> Unit,
+    onRateDone: () -> Unit,
+    warning: String? = null,
 ) {
-    Column {
-        VoiceRow("Automatisch (Android-Standard)", selected == null, { onSelect(null) }, onPreview)
-        options.forEach { o ->
-            VoiceRow(o.label, selected == o.name, { onSelect(o.name) }, onPreview)
-        }
-        if (options.isEmpty()) Text("Keine Stimmen gefunden.", style = MaterialTheme.typography.bodySmall)
-    }
-}
+    val all = listOf<VoiceOption?>(null) + options
+    val index = all.indexOfFirst { it?.name == selected }.coerceAtLeast(0)
+    var showList by remember { mutableStateOf(false) }
+    fun label(o: VoiceOption?) = o?.label ?: "Automatisch (Android-Standard)"
 
-@Composable
-private fun VoiceRow(label: String, checked: Boolean, onClick: () -> Unit, onPreview: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 2.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        RadioButton(selected = checked, onClick = onClick)
-        Text(label, modifier = Modifier.weight(1f))
-        if (checked) TextButton(onClick = onPreview) { Text("▶ Probe") }
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            warning?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = { onSelect(all[index - 1]?.name) }, enabled = index > 0) { Text("‹", fontSize = 24.sp) }
+                Column(Modifier.weight(1f).clickable { showList = true }.padding(vertical = 4.dp)) {
+                    Text(label(all[index]), fontWeight = FontWeight.Medium)
+                    Text("${index + 1} von ${all.size} · Liste öffnen", style = MaterialTheme.typography.bodySmall)
+                }
+                TextButton(onClick = { onSelect(all[index + 1]?.name) }, enabled = index < all.lastIndex) { Text("›", fontSize = 24.sp) }
+                TextButton(onClick = onPreview) { Text("▶") }
+            }
+            Text("$rateTitle: ${(rate * 100).roundToInt()} %", style = MaterialTheme.typography.bodyMedium)
+            Slider(value = rate, onValueChange = onRate, onValueChangeFinished = onRateDone, valueRange = 0.5f..1.5f, steps = 9)
+        }
+    }
+
+    if (showList) {
+        AlertDialog(
+            onDismissRequest = { showList = false },
+            confirmButton = { TextButton(onClick = { showList = false }) { Text("Fertig") } },
+            title = { Text(title) },
+            text = {
+                LazyColumn(Modifier.heightIn(max = 420.dp)) {
+                    items(all) { o ->
+                        Row(
+                            Modifier.fillMaxWidth().clickable { onSelect(o?.name) },
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            RadioButton(selected = o?.name == selected, onClick = { onSelect(o?.name) })
+                            Text(label(o))
+                        }
+                    }
+                }
+            },
+        )
     }
 }
 
