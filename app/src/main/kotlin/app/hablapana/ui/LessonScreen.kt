@@ -212,9 +212,10 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
         }, Modifier.fillMaxWidth())
         BigButton("Weiter", onNext)
     }) {
-        if (step.badge != null) {
+        val badge = step.badge
+        if (badge != null) {
             Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
-                Text(step.badge, modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                Text(badge, modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
                     style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
             }
         } else {
