@@ -24,6 +24,15 @@ android {
     // Fester Signaturschlüssel, damit jede neue APK über die alte installiert werden kann.
     // Er liegt nicht im Repository: GitHub Actions legt ihn aus den Secrets SIGNING_KEYSTORE
     // und SIGNING_PASSWORD an. Fehlt er, wird mit dem Testschlüssel signiert.
+    // Debug-Builds: eigener, öffentlicher Testschlüssel (Standardpasswort "android"), damit
+    // jede Debug-APK über die vorige installiert werden kann. Nur für die Debug-App gedacht.
+    signingConfigs.getByName("debug") {
+        storeFile = file("debug.keystore")
+        storePassword = "android"
+        keyAlias = "androiddebugkey"
+        keyPassword = "android"
+    }
+
     val keystore = rootProject.file("keystore/habla-pana.jks")
     val signingPassword = System.getenv("SIGNING_PASSWORD")
     if (keystore.exists() && !signingPassword.isNullOrEmpty()) {
@@ -39,6 +48,12 @@ android {
         release {
             isMinifyEnabled = false
             signingConfig = signingConfigs.findByName("shared") ?: signingConfigs.getByName("debug")
+            resValue("string", "app_name", "Habla Pana")
+        }
+        debug {
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+            resValue("string", "app_name", "Habla Pana Debug")
         }
     }
 

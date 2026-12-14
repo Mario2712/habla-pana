@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -51,7 +55,7 @@ jobs:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
           set -o pipefail
-          ./gradlew --no-daemon :core:test :app:assembleRelease \
+          ./gradlew --no-daemon :core:test :app:assembleRelease :app:assembleDebug \
             -PversionName=${{ steps.ver.outputs.name }} \
             -PversionCode=${{ github.run_number }} 2>&1 | tee build.log
 
@@ -72,7 +76,20 @@ jobs:
           PY
 
       - name: APK umbenennen
-        run: cp app/build/outputs/apk/release/app-release.apk habla-pana-${{ steps.ver.outputs.name }}.apk
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk habla-pana-${{ steps.ver.outputs.name }}.apk
+          cp app/build/outputs/apk/debug/app-debug.apk habla-pana-debug.apk
+
+      - name: Debug-APK als Vorab-Release „debug“ bereitstellen
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete debug --cleanup-tag --yes --repo "$GITHUB_REPOSITORY" || true
+          gh release create debug habla-pana-debug.apk --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "Debug-Version (neuester Stand)" \
+            --notes "Automatisch gebaut aus ${GITHUB_REF_NAME} (${GITHUB_SHA::7}), Build ${GITHUB_RUN_NUMBER}. Lässt sich über jede frühere Debug-Version installieren."
 
       - uses: actions/upload-artifact@v4
         with:
