@@ -128,12 +128,12 @@ Abstimmung.
 | Plattform | Native Android-App, Kotlin + Jetpack Compose |
 | Mindestversion | Android 10 (API 29), Zielversion aktuellste API |
 | Inhalte | JSON-Dateien in der App (`assets/`), getrennt vom Code |
-| Speicherung | Room (Fortschritt, Wiederholungsdaten), DataStore (Einstellungen) |
+| Speicherung | Eine JSON-Datei auf dem Gerät (Fortschritt, Wiederholungsdaten, Einstellungen); einfach zu sichern und zu exportieren |
 | Sprachausgabe | Android TextToSpeech, Stimme `es-US` bzw. `es-MX`; Deutsch/Englisch für Erklärungen |
 | Spracherkennung | Android SpeechRecognizer, Sprache `es-US` bzw. `es-419` |
-| Wiederholungs-Algorithmus | FSRS (moderner Nachfolger von SM-2) |
+| Wiederholungs-Algorithmus | SM-2, angepasst für Sprachen (kürzere erste Abstände); FSRS als mögliche spätere Verbesserung |
 | Hintergrundbetrieb (V2) | Foreground Service mit MediaSession |
-| Build | GitHub Actions baut bei jedem Release die APK und hängt sie an das GitHub-Release |
+| Build | GitHub Actions baut bei jedem Push die APK und führt die Tests aus; ein Tag `v…` erzeugt ein Release |
 | Installation | APK vom GitHub-Release direkt auf dem Pixel herunterladen und installieren |
 
 ## 7. Arbeitsweise
@@ -153,7 +153,7 @@ Abstimmung.
 | Spracherkennung ist bei Anfängern unzuverlässig | Tolerante Prüfung und Selbstbewertung als Ausweg |
 | Künstliche Stimme ist bei langen Erklärungen anstrengend | Erklärungen kurz halten; Transkript immer sichtbar |
 | Umfang wächst ausufernd | Strikte Versionsplanung (MVP → V2 → später) |
-| Signaturschlüssel geht verloren, Updates nicht mehr möglich | Schlüssel als GitHub-Secret und zusätzlich vom Nutzer sicher verwahrt |
+| Signaturschlüssel geht verloren, Updates nicht mehr möglich | Schlüssel nur in den GitHub-Secrets, nicht im Repository; zusätzlich vom Nutzer sicher verwahrt |
 
 ## 9. Entscheidungen
 
