@@ -44,7 +44,9 @@ Lernende aber aktiv und bekommt Rückmeldung.
    - Sprechtempo ist einstellbar
    - Wiederholen-Taste
    - Eine Lektion lässt sich jederzeit unterbrechen und fortsetzen
-6. **Venezolanischer Alltag als Kontext:**
+6. **Eine durchgehende Figur:** Andrés, ein Pana aus Acarigua (Portuguesa, in den
+   Llanos), führt durch seinen Alltag: Familie, Arepera, Markt, Busbahnhof.
+7. **Venezolanischer Alltag als Kontext:**
    - *ustedes* statt *vosotros*
    - typischer Wortschatz (*chamo, pana, chévere, ¿qué más?, arepa, vaina*)
    - Situationen wie Arepera, Familie, Bus, Markt oder Telefonieren
@@ -66,7 +68,7 @@ Abstimmung.
   5. Zusammenfassung
 - Erklärungen werden vorgelesen und sind gleichzeitig als Transkript sichtbar,
   damit man sie auch ohne Kopfhörer nachlesen kann
-- Sprache der Erklärungen: Deutsch oder Englisch (siehe offene Fragen)
+- Sprache der Erklärungen: Deutsch
 - Lektionen werden der Reihe nach freigeschaltet; jede kann wiederholt werden
 
 **c) Hörverstehen**
@@ -153,12 +155,28 @@ Abstimmung.
 | Umfang wächst ausufernd | Strikte Versionsplanung (MVP → V2 → später) |
 | Signaturschlüssel geht verloren, Updates nicht mehr möglich | Schlüssel als GitHub-Secret und zusätzlich vom Nutzer sicher verwahrt |
 
-## 9. Offene Fragen
+## 9. Entscheidungen
 
-1. Erklärungen auf Deutsch **oder** Englisch? Beides verdoppelt den
-   Inhaltsaufwand. Vorschlag: Deutsch, mit Englisch als spätere Option.
-2. Soll eine durchgehende Figur bzw. Geschichte die Lektionen verbinden?
-   Beispiel: ein Pana aus Caracas, der dich durch seinen Alltag führt.
-3. Gibt es jemanden mit venezolanischem Spanisch, der Inhalte gegenlesen kann?
-4. Ist das Repository privat oder öffentlich? GitHub Actions funktioniert bei
-   beiden.
+| Frage | Entscheidung |
+|---|---|
+| Sprache der Erklärungen | Deutsch |
+| Durchgehende Figur | Ja: Andrés aus Acarigua |
+| Gegenlesen der Inhalte | Die Frau des Nutzers (gebürtige Venezolanerin) |
+| Repository | Öffentlich; die APK gibt es ohne Anmeldung unter GitHub-Releases |
+
+## 10. Arbeitspakete
+
+| Nr. | Paket | Ergebnis | Version |
+|---|---|---|---|
+| AP1 | Anforderungen und Planung | Dieses Dokument | erledigt |
+| AP2 | Projektgerüst und Build | Gradle-Projekt, GitHub Actions baut die APK, Releases, fester Signaturschlüssel; leere App installierbar | MVP |
+| AP3 | Lernlogik-Kern | Inhaltsformat, Antwortprüfung, Wiederholungsplan, Fortschritt, automatische Tests (auch der Inhaltsdateien) | MVP |
+| AP4 | Audio | Sprachausgabe Deutsch/Spanisch mit Tempo, Spracherkennung, Mikrofonberechtigung | MVP |
+| AP5 | Lektionsspieler (a, d) | Schritte Erklärung, Übung mit Sprechen, Vokabeln, Dialog, Quiz; Fortsetzen nach Unterbrechung | MVP |
+| AP6 | Inhalte Lektion 1–3 | Andrés aus Acarigua; Lesefassung zum Gegenlesen | MVP |
+| AP7 | Hörverstehen und Vokabeltrainer (c, b) | Dialog-Player mit langsamem Tempo, Wiederholungsstapel | MVP |
+| AP8 | Startseite, Fortschritt, Einstellungen, Logo (f) | Übersicht, Lernserie, Tempo-Einstellungen, App-Icon | MVP |
+| AP9 | Test und Feedback (Version 0.1) | Test auf dem Pixel 7, Tempo-Rückmeldung nach Lektion 3 | MVP |
+| AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen | MVP |
+| AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm | V2 |
+| AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
