@@ -50,7 +50,7 @@ for f in sorted(src.glob("*.json")):
         if t == "section":
             md += [f"## {st['title']}", ""]
         elif t == "explain":
-            md += ["> " + " ".join(f"**{s['es']}**" if "es" in s else s["de"] for s in st["segments"]), ""]
+            md += ["> " + (f"**{st['badge']}** " if st.get("badge") else "") + " ".join(f"**{s['es']}**" if "es" in s else s["de"] for s in st["segments"]), ""]
         elif t == "vocab":
             md += ["### Vokabeln", "", "| Spanisch | Deutsch | Hinweis |", "|---|---|---|"]
             md += [f"| **{cell(w['es'])}** | {cell(w['de'])} | {cell(w.get('note'))} |" for w in st["words"]] + [""]

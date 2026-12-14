@@ -212,7 +212,14 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
         }, Modifier.fillMaxWidth())
         BigButton("Weiter", onNext)
     }) {
-        Label("Erklärung")
+        if (step.badge != null) {
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)) {
+                Text(step.badge, modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+            }
+        } else {
+            Label("Erklärung")
+        }
         Text(
             transcript(
                 step.segments,
@@ -477,7 +484,7 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
     }) {
         Spacer(Modifier.height(60.dp))
-        Text("¡Chévere!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
+        Text("¡Muy bien!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         Text("Lektion ${lesson.number} geschafft.", style = MaterialTheme.typography.titleLarge,
             textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())

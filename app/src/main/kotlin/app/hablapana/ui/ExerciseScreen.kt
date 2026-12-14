@@ -78,7 +78,7 @@ fun ExerciseScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
                         when {
                             right == results.size -> "¡Perfecto!"
                             right >= results.size * 0.7 -> "¡Chévere!"
-                            else -> "¡Vamos, pana!"
+                            else -> "¡Vamos!"
                         },
                         style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),

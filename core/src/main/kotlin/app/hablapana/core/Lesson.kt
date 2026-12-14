@@ -30,7 +30,7 @@ sealed class Step {
     /** Erklärung: abwechselnd deutsche und spanische Abschnitte, die vorgelesen werden. */
     @Serializable
     @SerialName("explain")
-    data class Explain(val segments: List<Segment>) : Step()
+    data class Explain(val segments: List<Segment>, val badge: String? = null) : Step()
 
     /** Neue Wörter; sie landen danach im Wiederholungsstapel. */
     @Serializable

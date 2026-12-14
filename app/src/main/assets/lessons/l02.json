@@ -1,7 +1,7 @@
 {
  "id": "l02",
  "number": 2,
- "title": "Soy de Acarigua",
+ "title": "¿De dónde eres?",
  "subtitle": "Herkunft, ja und nein",
  "minutes": 15,
  "exercises": [
@@ -18,8 +18,8 @@
   },
   {
    "type": "gap",
-   "de": "Bist du aus Caracas?",
-   "es": "¿___ de Caracas?",
+   "de": "Bist du aus Lima?",
+   "es": "¿___ de Lima?",
    "options": [
     "Soy",
     "Eres",
@@ -39,16 +39,16 @@
   },
   {
    "type": "respond",
-   "situation": "Andrés fragt, ob du aus Caracas bist.",
+   "situation": "Andrés fragt, ob du aus Bogotá bist.",
    "speaker": "Andrés",
-   "prompt": "¿Eres de Caracas?",
+   "prompt": "¿Eres de Bogotá?",
    "accepted": [
-    "no soy de caracas",
+    "no soy de bogotá",
     "no",
     "soy de austria",
     "soy de alemania"
    ],
-   "tip": "Zum Beispiel: No, no soy de Caracas. Soy de Austria."
+   "tip": "Zum Beispiel: No, no soy de Bogotá. Soy de Austria."
   },
   {
    "type": "respond",
@@ -58,18 +58,19 @@
    "accepted": [
     "es de acarigua",
     "de acarigua",
-    "andrés es de acarigua"
+    "de venezuela",
+    "es venezolano"
    ],
    "female": true,
    "tip": "Er ist aus Acarigua: Es de Acarigua."
   },
   {
    "type": "respond",
-   "situation": "Jemand fragt, ob du Venezolaner bist.",
+   "situation": "Jemand fragt, ob du Mexikaner bist.",
    "speaker": "Carmen",
-   "prompt": "¿Eres venezolano?",
+   "prompt": "¿Eres mexicano?",
    "accepted": [
-    "no soy venezolano",
+    "no soy mexicano",
     "no",
     "soy austriaco",
     "soy austríaco",
@@ -87,13 +88,13 @@
   },
   {
    "type": "practice",
-   "de": "Hey Kumpel, was geht?",
-   "es": "¡Epa, pana! ¿Qué más?"
+   "de": "Hallo! Wie läuft's?",
+   "es": "¡Hola! ¿Qué tal?"
   },
   {
    "type": "practice",
-   "de": "Alles gut, und du?",
-   "es": "Todo bien, ¿y tú?"
+   "de": "Sehr gut, danke. Und du?",
+   "es": "Muy bien, gracias, ¿y tú?"
   },
   {
    "type": "practice",
@@ -140,24 +141,19 @@
      "de": "Andrés sagt stolz:"
     },
     {
-     "es": "Soy de Acarigua."
+     "es": "Soy de Venezuela."
     }
    ]
   },
   {
    "type": "practice",
-   "de": "Ich bin aus Acarigua.",
-   "es": "Soy de Acarigua."
-  },
-  {
-   "type": "practice",
-   "de": "Ich bin aus Caracas.",
-   "es": "Soy de Caracas."
-  },
-  {
-   "type": "practice",
    "de": "Ich bin aus Venezuela.",
    "es": "Soy de Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Mexiko.",
+   "es": "Soy de México."
   },
   {
    "type": "practice",
@@ -171,8 +167,8 @@
   },
   {
    "type": "practice",
-   "de": "Ich bin Andrés, ich bin aus Acarigua.",
-   "es": "Soy Andrés, soy de Acarigua."
+   "de": "Ich bin Andrés, ich bin aus Venezuela.",
+   "es": "Soy Andrés, soy de Venezuela."
   },
   {
    "type": "explain",
@@ -184,33 +180,33 @@
      "es": "Eres."
     },
     {
-     "de": "Du bist aus Caracas:"
+     "de": "Du bist aus Kolumbien:"
     },
     {
-     "es": "Eres de Caracas."
+     "es": "Eres de Colombia."
     },
     {
      "de": "Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch:"
     },
     {
-     "es": "¿Eres de Caracas?"
+     "es": "¿Eres de Colombia?"
     }
    ]
   },
   {
    "type": "practice",
-   "de": "Du bist aus Caracas.",
-   "es": "Eres de Caracas."
+   "de": "Du bist aus Kolumbien.",
+   "es": "Eres de Colombia."
   },
   {
    "type": "practice",
-   "de": "Bist du aus Caracas?",
-   "es": "¿Eres de Caracas?"
+   "de": "Bist du aus Kolumbien?",
+   "es": "¿Eres de Colombia?"
   },
   {
    "type": "practice",
-   "de": "Bist du aus Venezuela?",
-   "es": "¿Eres de Venezuela?"
+   "de": "Bist du aus Argentinien?",
+   "es": "¿Eres de Argentina?"
   },
   {
    "type": "practice",
@@ -244,13 +240,13 @@
   },
   {
    "type": "practice",
-   "de": "Hey Kumpel, woher bist du?",
-   "es": "¡Epa, pana! ¿De dónde eres?"
+   "de": "Hallo, woher bist du?",
+   "es": "Hola, ¿de dónde eres?"
   },
   {
    "type": "practice",
-   "de": "Ich bin aus Acarigua. Und du?",
-   "es": "Soy de Acarigua, ¿y tú?"
+   "de": "Ich bin aus Österreich. Und du?",
+   "es": "Soy de Austria, ¿y tú?"
   },
   {
    "type": "build",
@@ -274,10 +270,10 @@
      "es": "es."
     },
     {
-     "de": "Andrés ist aus Acarigua:"
+     "de": "Andrés ist aus Venezuela:"
     },
     {
-     "es": "Andrés es de Acarigua."
+     "es": "Andrés es de Venezuela."
     },
     {
      "de": "Er und sie lässt man meist weg."
@@ -292,8 +288,8 @@
   },
   {
    "type": "practice",
-   "de": "Andrés ist aus Acarigua.",
-   "es": "Andrés es de Acarigua."
+   "de": "Andrés ist aus Venezuela.",
+   "es": "Andrés es de Venezuela."
   },
   {
    "type": "practice",
@@ -301,21 +297,21 @@
    "es": "Es de Acarigua.",
    "alt": [
     "Él es de Acarigua."
+   ],
+   "note": "Acarigua ist die Heimatstadt von Andrés, in den Llanos von Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist aus Lima.",
+   "es": "Es de Lima.",
+   "alt": [
+    "Ella es de Lima."
    ]
   },
   {
    "type": "practice",
-   "de": "Sie ist aus Valencia.",
-   "es": "Es de Valencia.",
-   "alt": [
-    "Ella es de Valencia."
-   ],
-   "note": "Gemeint ist Valencia in Venezuela, die drittgrößte Stadt des Landes."
-  },
-  {
-   "type": "practice",
-   "de": "Carmen ist aus Barquisimeto.",
-   "es": "Carmen es de Barquisimeto."
+   "de": "Carmen ist aus Bogotá.",
+   "es": "Carmen es de Bogotá."
   },
   {
    "type": "practice",
@@ -345,13 +341,13 @@
      "de": "kommt einfach vors Verb."
     },
     {
-     "es": "No soy de Caracas."
+     "es": "No soy de Colombia."
     },
     {
      "de": "Und als Antwort? Gleich zweimal!"
     },
     {
-     "es": "No, no soy de Caracas."
+     "es": "No, no soy de Colombia."
     },
     {
      "de": "Einmal heißt's nein. Einmal nicht."
@@ -360,23 +356,23 @@
   },
   {
    "type": "practice",
-   "de": "Ich bin nicht aus Caracas.",
-   "es": "No soy de Caracas."
+   "de": "Ich bin nicht aus Kolumbien.",
+   "es": "No soy de Colombia."
   },
   {
    "type": "practice",
-   "de": "Nein, ich bin nicht aus Caracas.",
-   "es": "No, no soy de Caracas."
+   "de": "Nein, ich bin nicht aus Kolumbien.",
+   "es": "No, no soy de Colombia."
   },
   {
    "type": "practice",
-   "de": "Er ist nicht aus Maracaibo.",
-   "es": "No es de Maracaibo."
+   "de": "Er ist nicht aus Mexiko.",
+   "es": "No es de México."
   },
   {
    "type": "practice",
-   "de": "Du bist nicht aus Acarigua.",
-   "es": "No eres de Acarigua."
+   "de": "Du bist nicht aus Argentinien.",
+   "es": "No eres de Argentina."
   },
   {
    "type": "explain",
@@ -385,13 +381,13 @@
      "de": "Und ja?"
     },
     {
-     "es": "Sí!"
+     "es": "¡Sí!"
     },
     {
      "de": "Mit Akzent auf dem i."
     },
     {
-     "es": "Sí, soy de Acarigua."
+     "es": "Sí, soy de Austria."
     }
    ]
   },
@@ -402,28 +398,28 @@
   },
   {
    "type": "practice",
-   "de": "Ja, ich bin aus Acarigua.",
-   "es": "Sí, soy de Acarigua."
+   "de": "Ja, ich bin aus Österreich.",
+   "es": "Sí, soy de Austria."
   },
   {
    "type": "practice",
-   "de": "Bist du aus Caracas? Nein, ich bin aus Acarigua.",
-   "es": "¿Eres de Caracas? No, soy de Acarigua."
+   "de": "Bist du aus Mexiko? Nein, ich bin aus Venezuela.",
+   "es": "¿Eres de México? No, soy de Venezuela."
   },
   {
    "type": "listen",
-   "es": "No, no soy de Caracas.",
+   "es": "No, no soy de México.",
    "options": [
-    "Ja, ich bin aus Caracas.",
-    "Nein, ich bin nicht aus Caracas.",
-    "Bist du aus Caracas?"
+    "Ja, ich bin aus Mexiko.",
+    "Nein, ich bin nicht aus Mexiko.",
+    "Bist du aus Mexiko?"
    ],
    "answer": 1
   },
   {
    "type": "gap",
-   "de": "Er ist nicht aus Maracaibo.",
-   "es": "___ es de Maracaibo.",
+   "de": "Er ist nicht aus Lima.",
+   "es": "___ es de Lima.",
    "options": [
     "Sí",
     "No",
@@ -434,7 +430,7 @@
   },
   {
    "type": "section",
-   "title": "Venezolaner und Venezolanerin"
+   "title": "Mexikaner, Mexikanerin"
   },
   {
    "type": "explain",
@@ -463,20 +459,20 @@
   },
   {
    "type": "practice",
-   "de": "Ich bin Venezolanerin.",
-   "es": "Soy venezolana."
+   "de": "Ich bin Mexikanerin.",
+   "es": "Soy mexicana."
   },
   {
    "type": "practice",
-   "de": "Bist du Venezolaner?",
-   "es": "¿Eres venezolano?"
+   "de": "Bist du Kolumbianer?",
+   "es": "¿Eres colombiano?"
   },
   {
    "type": "practice",
-   "de": "Sie ist Venezolanerin.",
-   "es": "Es venezolana.",
+   "de": "Sie ist Argentinierin.",
+   "es": "Es argentina.",
    "alt": [
-    "Ella es venezolana."
+    "Ella es argentina."
    ]
   },
   {
@@ -530,6 +526,30 @@
    ],
    "answer": 1,
    "explanation": "Daniela ist eine Frau, also mit A am Ende."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Wort, das du in Venezuela hören könntest:"
+    },
+    {
+     "es": "musiú."
+    },
+    {
+     "de": "So nennt man dort liebevoll Ausländer, vor allem hellhäutige."
+    },
+    {
+     "de": "Es kommt vom französischen Monsieur."
+    },
+    {
+     "de": "Also nicht wundern, wenn Andrés' Tante sagt:"
+    },
+    {
+     "es": "¡Hola, musiú!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
   },
   {
    "type": "respond",
@@ -589,6 +609,10 @@
      "de": "Venezolaner / Venezolanerin"
     },
     {
+     "es": "mexicano / mexicana",
+     "de": "Mexikaner / Mexikanerin"
+    },
+    {
      "es": "austriaco / austriaca",
      "de": "Österreicher / Österreicherin"
     },
@@ -603,13 +627,18 @@
     {
      "es": "Alemania",
      "de": "Deutschland"
+    },
+    {
+     "es": "musiú",
+     "de": "Ausländer (liebevoll)",
+     "note": "Venezuela"
     }
    ]
   },
   {
    "type": "dialog",
    "title": "Am Busbahnhof",
-   "intro": "Andrés wartet am Busbahnhof von Acarigua. Eine junge Frau setzt sich neben ihn.",
+   "intro": "Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.",
    "voices": {
     "Andrés": "m",
     "Valentina": "f"
@@ -617,8 +646,8 @@
    "lines": [
     {
      "speaker": "Valentina",
-     "es": "¡Buenas! ¿Eres de Acarigua?",
-     "de": "Hallo! Bist du aus Acarigua?"
+     "es": "¡Buenas! ¿Eres de aquí?",
+     "de": "Hallo! Bist du von hier?"
     },
     {
      "speaker": "Andrés",
@@ -627,8 +656,8 @@
     },
     {
      "speaker": "Valentina",
-     "es": "Soy de Barquisimeto. Me llamo Valentina.",
-     "de": "Ich bin aus Barquisimeto. Ich heiße Valentina."
+     "es": "Soy de Bogotá. Me llamo Valentina.",
+     "de": "Ich bin aus Bogotá. Ich heiße Valentina."
     },
     {
      "speaker": "Andrés",
@@ -637,8 +666,8 @@
     },
     {
      "speaker": "Valentina",
-     "es": "Igualmente. ¿Y tu pana? ¿Es venezolano?",
-     "de": "Gleichfalls. Und dein Kumpel? Ist er Venezolaner?"
+     "es": "Igualmente. ¿Y tu amigo? ¿Es venezolano?",
+     "de": "Gleichfalls. Und dein Freund? Ist er Venezolaner?"
     },
     {
      "speaker": "Andrés",
@@ -652,15 +681,15 @@
    "question": "Woher kommt Valentina?",
    "options": [
     "Aus Acarigua",
-    "Aus Barquisimeto",
-    "Aus Caracas"
+    "Aus Bogotá",
+    "Aus Lima"
    ],
    "answer": 1,
-   "explanation": "„Soy de Barquisimeto“: Ich bin aus Barquisimeto."
+   "explanation": "„Soy de Bogotá“: Ich bin aus Bogotá."
   },
   {
    "type": "quiz",
-   "question": "Was sagt Andrés über seinen Kumpel?",
+   "question": "Was sagt Andrés über seinen Freund?",
    "options": [
     "Er ist Venezolaner.",
     "Er ist Deutscher.",
@@ -673,13 +702,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Chévere! Lektion 2 sitzt!"
+     "de": "¡Muy bien! Lektion 2 sitzt!"
     },
     {
      "de": "Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen."
     },
     {
-     "de": "Hunger? In Lektion 3 gehen wir mit Andrés in die Arepera!"
+     "de": "Hunger? In Lektion 3 gehen wir mit Andrés ins Café!"
     }
    ]
   }

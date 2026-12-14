@@ -1,4 +1,4 @@
-# Lektion 2: Soy de Acarigua
+# Lektion 2: ¿De dónde eres?
 
 *Herkunft, ja und nein*
 
@@ -8,98 +8,99 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 1 | Hey Kumpel, was geht? | **¡Epa, pana! ¿Qué más?** |  |  |
-| 2 | Alles gut, und du? | **Todo bien, ¿y tú?** |  |  |
+| 1 | Hallo! Wie läuft's? | **¡Hola! ¿Qué tal?** |  |  |
+| 2 | Sehr gut, danke. Und du? | **Muy bien, gracias, ¿y tú?** |  |  |
 | 3 | Ich heiße Ana. Freut mich. | **Me llamo Ana, mucho gusto.** |  |  |
 | 4 | Wie heißt du? | **¿Cómo te llamas?** |  |  |
 
 ## Woher kommst du?
 
-> Erinnerst du dich? **Soy Andrés.** Ich bin Andrés. Mit **soy** sagst du auch, woher du kommst. Du brauchst nur ein kleines Wort: **de.** Das heißt: aus. Andrés sagt stolz: **Soy de Acarigua.**
+> Erinnerst du dich? **Soy Andrés.** Ich bin Andrés. Mit **soy** sagst du auch, woher du kommst. Du brauchst nur ein kleines Wort: **de.** Das heißt: aus. Andrés sagt stolz: **Soy de Venezuela.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich bin aus Acarigua. | **Soy de Acarigua.** |  |  |
-| 6 | Ich bin aus Caracas. | **Soy de Caracas.** |  |  |
-| 7 | Ich bin aus Venezuela. | **Soy de Venezuela.** |  |  |
-| 8 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
-| 9 | Ich bin aus Deutschland. | **Soy de Alemania.** |  |  |
-| 10 | Ich bin Andrés, ich bin aus Acarigua. | **Soy Andrés, soy de Acarigua.** |  |  |
+| 5 | Ich bin aus Venezuela. | **Soy de Venezuela.** |  |  |
+| 6 | Ich bin aus Mexiko. | **Soy de México.** |  |  |
+| 7 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
+| 8 | Ich bin aus Deutschland. | **Soy de Alemania.** |  |  |
+| 9 | Ich bin Andrés, ich bin aus Venezuela. | **Soy Andrés, soy de Venezuela.** |  |  |
 
-> Und du bist? **Eres.** Du bist aus Caracas: **Eres de Caracas.** Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch: **¿Eres de Caracas?**
+> Und du bist? **Eres.** Du bist aus Kolumbien: **Eres de Colombia.** Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch: **¿Eres de Colombia?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Du bist aus Caracas. | **Eres de Caracas.** |  |  |
-| 12 | Bist du aus Caracas? | **¿Eres de Caracas?** |  |  |
-| 13 | Bist du aus Venezuela? | **¿Eres de Venezuela?** |  |  |
-| 14 | Bist du aus Österreich? | **¿Eres de Austria?** |  |  |
+| 10 | Du bist aus Kolumbien. | **Eres de Colombia.** |  |  |
+| 11 | Bist du aus Kolumbien? | **¿Eres de Colombia?** |  |  |
+| 12 | Bist du aus Argentinien? | **¿Eres de Argentina?** |  |  |
+| 13 | Bist du aus Österreich? | **¿Eres de Austria?** |  |  |
 
 > Woher bist du? **¿De dónde eres?** Wörtlich: Von wo bist du? **Dónde** heißt: wo.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Woher bist du? | **¿De dónde eres?** |  |  |
-| 16 | Hey Kumpel, woher bist du? | **¡Epa, pana! ¿De dónde eres?** |  |  |
-| 17 | Ich bin aus Acarigua. Und du? | **Soy de Acarigua, ¿y tú?** |  |  |
+| 14 | Woher bist du? | **¿De dónde eres?** |  |  |
+| 15 | Hallo, woher bist du? | **Hola, ¿de dónde eres?** |  |  |
+| 16 | Ich bin aus Österreich. Und du? | **Soy de Austria, ¿y tú?** |  |  |
 
 🧩 **Satzbau:** Woher bist du? → **¿De dónde eres?** (Ablenkwörter: soy)
 
 ## Er und sie
 
-> Er ist? Sie ist? Ganz einfach: **es.** Andrés ist aus Acarigua: **Andrés es de Acarigua.** Er und sie lässt man meist weg. **Es** sagt schon alles.
+> Er ist? Sie ist? Ganz einfach: **es.** Andrés ist aus Venezuela: **Andrés es de Venezuela.** Er und sie lässt man meist weg. **Es** sagt schon alles.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Andrés ist aus Acarigua. | **Andrés es de Acarigua.** |  |  |
-| 19 | Er ist aus Acarigua. | **Es de Acarigua.** | Él es de Acarigua. |  |
-| 20 | Sie ist aus Valencia. | **Es de Valencia.** | Ella es de Valencia. | Gemeint ist Valencia in Venezuela, die drittgrößte Stadt des Landes. |
-| 21 | Carmen ist aus Barquisimeto. | **Carmen es de Barquisimeto.** |  |  |
-| 22 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
+| 17 | Andrés ist aus Venezuela. | **Andrés es de Venezuela.** |  |  |
+| 18 | Er ist aus Acarigua. | **Es de Acarigua.** | Él es de Acarigua. | Acarigua ist die Heimatstadt von Andrés, in den Llanos von Venezuela. |
+| 19 | Sie ist aus Lima. | **Es de Lima.** | Ella es de Lima. |  |
+| 20 | Carmen ist aus Bogotá. | **Carmen es de Bogotá.** |  |  |
+| 21 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
 
 ## Nein und ja
 
-> Jetzt sagen wir mal nein! Ganz leicht: **no** kommt einfach vors Verb. **No soy de Caracas.** Und als Antwort? Gleich zweimal! **No, no soy de Caracas.** Einmal heißt's nein. Einmal nicht.
+> Jetzt sagen wir mal nein! Ganz leicht: **no** kommt einfach vors Verb. **No soy de Colombia.** Und als Antwort? Gleich zweimal! **No, no soy de Colombia.** Einmal heißt's nein. Einmal nicht.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Ich bin nicht aus Caracas. | **No soy de Caracas.** |  |  |
-| 24 | Nein, ich bin nicht aus Caracas. | **No, no soy de Caracas.** |  |  |
-| 25 | Er ist nicht aus Maracaibo. | **No es de Maracaibo.** |  |  |
-| 26 | Du bist nicht aus Acarigua. | **No eres de Acarigua.** |  |  |
+| 22 | Ich bin nicht aus Kolumbien. | **No soy de Colombia.** |  |  |
+| 23 | Nein, ich bin nicht aus Kolumbien. | **No, no soy de Colombia.** |  |  |
+| 24 | Er ist nicht aus Mexiko. | **No es de México.** |  |  |
+| 25 | Du bist nicht aus Argentinien. | **No eres de Argentina.** |  |  |
 
-> Und ja? **Sí!** Mit Akzent auf dem i. **Sí, soy de Acarigua.**
+> Und ja? **¡Sí!** Mit Akzent auf dem i. **Sí, soy de Austria.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Ja. | **Sí.** |  |  |
-| 28 | Ja, ich bin aus Acarigua. | **Sí, soy de Acarigua.** |  |  |
-| 29 | Bist du aus Caracas? Nein, ich bin aus Acarigua. | **¿Eres de Caracas? No, soy de Acarigua.** |  |  |
+| 26 | Ja. | **Sí.** |  |  |
+| 27 | Ja, ich bin aus Österreich. | **Sí, soy de Austria.** |  |  |
+| 28 | Bist du aus Mexiko? Nein, ich bin aus Venezuela. | **¿Eres de México? No, soy de Venezuela.** |  |  |
 
-👂 **Hören:** **No, no soy de Caracas.** → Nein, ich bin nicht aus Caracas.  (Auswahl: Ja, ich bin aus Caracas. / Nein, ich bin nicht aus Caracas. / Bist du aus Caracas?)
+👂 **Hören:** **No, no soy de México.** → Nein, ich bin nicht aus Mexiko.  (Auswahl: Ja, ich bin aus Mexiko. / Nein, ich bin nicht aus Mexiko. / Bist du aus Mexiko?)
 
-✏️ **Lücke:** Er ist nicht aus Maracaibo. → **___ es de Maracaibo.**  (Auswahl: Sí / No / De; richtig: No)
+✏️ **Lücke:** Er ist nicht aus Lima. → **___ es de Lima.**  (Auswahl: Sí / No / De; richtig: No)
 
-## Venezolaner und Venezolanerin
+## Mexikaner, Mexikanerin
 
 > Andrés sagt auch: **Soy venezolano.** Und seine Schwester Daniela? **Soy venezolana.** Merkst du's? O für Männer. A für Frauen. Das klappt bei vielen Wörtern!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 30 | Ich bin Venezolaner. | **Soy venezolano.** |  |  |
-| 31 | Ich bin Venezolanerin. | **Soy venezolana.** |  |  |
-| 32 | Bist du Venezolaner? | **¿Eres venezolano?** |  |  |
-| 33 | Sie ist Venezolanerin. | **Es venezolana.** | Ella es venezolana. |  |
+| 29 | Ich bin Venezolaner. | **Soy venezolano.** |  |  |
+| 30 | Ich bin Mexikanerin. | **Soy mexicana.** |  |  |
+| 31 | Bist du Kolumbianer? | **¿Eres colombiano?** |  |  |
+| 32 | Sie ist Argentinierin. | **Es argentina.** | Ella es argentina. |  |
 
 > Und bei uns? Österreicher und Österreicherin: **austriaco, austriaca.** Deutscher und Deutsche: **alemán, alemana.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 34 | Ich bin Österreicher. | **Soy austriaco.** | Soy austríaco. |  |
-| 35 | Ich bin Deutsche. | **Soy alemana.** |  |  |
-| 36 | Er ist nicht Deutscher, er ist Österreicher. | **No es alemán, es austriaco.** | No es alemán, es austríaco. |  |
+| 33 | Ich bin Österreicher. | **Soy austriaco.** | Soy austríaco. |  |
+| 34 | Ich bin Deutsche. | **Soy alemana.** |  |  |
+| 35 | Er ist nicht Deutscher, er ist Österreicher. | **No es alemán, es austriaco.** | No es alemán, es austríaco. |  |
 
 ✏️ **Lücke:** Daniela ist Venezolanerin. → **Daniela es ___.**  (Auswahl: venezolano / venezolana; richtig: venezolana)
+
+> **🇻🇪 Typisch Venezuela** Ein Wort, das du in Venezuela hören könntest: **musiú.** So nennt man dort liebevoll Ausländer, vor allem hellhäutige. Es kommt vom französischen Monsieur. Also nicht wundern, wenn Andrés' Tante sagt: **¡Hola, musiú!**
 
 💬 **Antworten:** Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte! Valentina: **¡Buenas! ¿De dónde eres?**  
 Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / soy austríaco / soy austriaca / soy de alemania / soy alemán / soy alemana / soy de. Zum Beispiel: Soy de Austria. ¿Y tú?
@@ -117,45 +118,47 @@ Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / so
 | **no** | nein; nicht |  |
 | **sí** | ja |  |
 | **venezolano / venezolana** | Venezolaner / Venezolanerin |  |
+| **mexicano / mexicana** | Mexikaner / Mexikanerin |  |
 | **austriaco / austriaca** | Österreicher / Österreicherin |  |
 | **alemán / alemana** | Deutscher / Deutsche |  |
 | **Austria** | Österreich |  |
 | **Alemania** | Deutschland |  |
+| **musiú** | Ausländer (liebevoll) | Venezuela |
 
 ### Dialog: Am Busbahnhof
 
-*Andrés wartet am Busbahnhof von Acarigua. Eine junge Frau setzt sich neben ihn.*
+*Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|
-| Valentina | **¡Buenas! ¿Eres de Acarigua?** | Hallo! Bist du aus Acarigua? |
+| Valentina | **¡Buenas! ¿Eres de aquí?** | Hallo! Bist du von hier? |
 | Andrés | **Sí, soy de Acarigua. ¿Y tú? ¿De dónde eres?** | Ja, ich bin aus Acarigua. Und du? Woher bist du? |
-| Valentina | **Soy de Barquisimeto. Me llamo Valentina.** | Ich bin aus Barquisimeto. Ich heiße Valentina. |
+| Valentina | **Soy de Bogotá. Me llamo Valentina.** | Ich bin aus Bogotá. Ich heiße Valentina. |
 | Andrés | **Mucho gusto, Valentina. Yo soy Andrés.** | Freut mich, Valentina. Ich bin Andrés. |
-| Valentina | **Igualmente. ¿Y tu pana? ¿Es venezolano?** | Gleichfalls. Und dein Kumpel? Ist er Venezolaner? |
+| Valentina | **Igualmente. ¿Y tu amigo? ¿Es venezolano?** | Gleichfalls. Und dein Freund? Ist er Venezolaner? |
 | Andrés | **No, no es venezolano. Es austriaco.** | Nein, er ist kein Venezolaner. Er ist Österreicher. |
 
 **Frage:** Woher kommt Valentina?  
-Aus Acarigua · ✔ Aus Barquisimeto · Aus Caracas
+Aus Acarigua · ✔ Aus Bogotá · Aus Lima
 
-**Frage:** Was sagt Andrés über seinen Kumpel?  
+**Frage:** Was sagt Andrés über seinen Freund?  
 Er ist Venezolaner. · Er ist Deutscher. · ✔ Er ist Österreicher.
 
-> ¡Chévere! Lektion 2 sitzt! Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen. Hunger? In Lektion 3 gehen wir mit Andrés in die Arepera!
+> ¡Muy bien! Lektion 2 sitzt! Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen. Hunger? In Lektion 3 gehen wir mit Andrés ins Café!
 
 ## Zusatzaufgaben für den Übungsmix
 
 ✏️ **Lücke:** Ich bin aus Acarigua. → **Soy ___ Acarigua.**  (Auswahl: de / es / no; richtig: de)
 
-✏️ **Lücke:** Bist du aus Caracas? → **¿___ de Caracas?**  (Auswahl: Soy / Eres / Es; richtig: Eres)
+✏️ **Lücke:** Bist du aus Lima? → **¿___ de Lima?**  (Auswahl: Soy / Eres / Es; richtig: Eres)
 
 ✏️ **Lücke:** Ich bin Österreicherin. → **Soy ___.**  (Auswahl: austriaco / austriaca; richtig: austriaca)
 
-💬 **Antworten:** Andrés fragt, ob du aus Caracas bist. Andrés: **¿Eres de Caracas?**  
-Gilt als richtig, wenn die Antwort enthält: no soy de caracas / no / soy de austria / soy de alemania. Zum Beispiel: No, no soy de Caracas. Soy de Austria.
+💬 **Antworten:** Andrés fragt, ob du aus Bogotá bist. Andrés: **¿Eres de Bogotá?**  
+Gilt als richtig, wenn die Antwort enthält: no soy de bogotá / no / soy de austria / soy de alemania. Zum Beispiel: No, no soy de Bogotá. Soy de Austria.
 
 💬 **Antworten:** Valentina fragt nach Andrés. Valentina: **¿De dónde es Andrés?**  
-Gilt als richtig, wenn die Antwort enthält: es de acarigua / de acarigua / andrés es de acarigua. Er ist aus Acarigua: Es de Acarigua.
+Gilt als richtig, wenn die Antwort enthält: es de acarigua / de acarigua / de venezuela / es venezolano. Er ist aus Acarigua: Es de Acarigua.
 
-💬 **Antworten:** Jemand fragt, ob du Venezolaner bist. Carmen: **¿Eres venezolano?**  
-Gilt als richtig, wenn die Antwort enthält: no soy venezolano / no / soy austriaco / soy austríaco / soy alemán. Zum Beispiel: No, soy austriaco.
+💬 **Antworten:** Jemand fragt, ob du Mexikaner bist. Carmen: **¿Eres mexicano?**  
+Gilt als richtig, wenn die Antwort enthält: no soy mexicano / no / soy austriaco / soy austríaco / soy alemán. Zum Beispiel: No, soy austriaco.

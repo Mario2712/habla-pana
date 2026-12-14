@@ -1,7 +1,7 @@
 {
  "id": "l01",
  "number": 1,
- "title": "¡Epa, pana!",
+ "title": "¡Hola! ¿Qué tal?",
  "subtitle": "Grüßen und sich vorstellen",
  "minutes": 15,
  "exercises": [
@@ -23,7 +23,7 @@
    "options": [
     "estás",
     "llamas",
-    "más"
+    "tal"
    ],
    "answer": 0
   },
@@ -40,17 +40,29 @@
    "explanation": "Ich heiße: me llamo. Du heißt: te llamas."
   },
   {
-   "type": "respond",
-   "situation": "Ein Freund grüßt dich auf der Straße.",
-   "speaker": "Andrés",
-   "prompt": "¡Epa, pana! ¿Qué más?",
-   "accepted": [
-    "todo bien",
-    "bien",
-    "chévere",
-    "estoy bien"
+   "type": "gap",
+   "de": "Sehr gut, danke.",
+   "es": "___ bien, gracias.",
+   "options": [
+    "Muy",
+    "Más",
+    "Mucho"
    ],
-   "tip": "Zum Beispiel: Todo bien, ¿y tú?"
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Eine Nachbarin grüßt dich am Morgen.",
+   "speaker": "Carmen",
+   "prompt": "¡Buenos días! ¿Cómo estás?",
+   "accepted": [
+    "bien",
+    "muy bien",
+    "estoy bien",
+    "buenos días"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Muy bien, gracias. ¿Y tú?"
   },
   {
    "type": "respond",
@@ -91,13 +103,27 @@
      "de": "Schön, dass du da bist!"
     },
     {
-     "de": "Darf ich vorstellen? Das ist Andrés."
+     "de": "Hier lernst du Spanisch, wie man es in Lateinamerika spricht."
     },
     {
-     "de": "Er ist 32. Er kommt aus Acarigua."
+     "de": "Damit verstehen dich alle. Von Mexiko bis Argentinien!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Begleitet wirst du von Andrés."
     },
     {
-     "de": "Das liegt in den Llanos, mitten in Venezuela. Dort ist es heiß. Und zum Frühstück? Gibt's Arepas!"
+     "de": "Er ist 32 und kommt aus Acarigua, in Venezuela."
+    },
+    {
+     "de": "Ab und zu verrät er dir, wie man's bei ihm zu Hause sagt."
+    },
+    {
+     "de": "Das erkennst du an der kleinen Flagge."
     }
    ]
   },
@@ -145,87 +171,9 @@
    "es": "¡Hola!"
   },
   {
-   "type": "explain",
-   "segments": [
-    {
-     "de": "Jetzt wird's venezolanisch!"
-    },
-    {
-     "de": "Unter Freunden sagt man:"
-    },
-    {
-     "es": "¡Epa!"
-    },
-    {
-     "de": "Locker und herzlich."
-    },
-    {
-     "de": "Und ein Kumpel? Das ist ein"
-    },
-    {
-     "es": "pana."
-    },
-    {
-     "de": "Beides zusammen:"
-    },
-    {
-     "es": "¡Epa, pana!"
-    }
-   ]
-  },
-  {
    "type": "practice",
-   "de": "Hey! (locker)",
-   "es": "¡Epa!"
-  },
-  {
-   "type": "practice",
-   "de": "Hey, Kumpel!",
-   "es": "¡Epa, pana!"
-  },
-  {
-   "type": "practice",
-   "de": "Hallo, Kumpel!",
-   "es": "¡Hola, pana!"
-  },
-  {
-   "type": "explain",
-   "segments": [
-    {
-     "de": "Noch zwei Lieblingswörter:"
-    },
-    {
-     "es": "chamo"
-    },
-    {
-     "de": "ist ein Junge."
-    },
-    {
-     "es": "chama"
-    },
-    {
-     "de": "ist ein Mädel. Unter Freunden hörst du das ständig."
-    }
-   ]
-  },
-  {
-   "type": "practice",
-   "de": "Hey, Junge! (locker)",
-   "es": "¡Epa, chamo!"
-  },
-  {
-   "type": "practice",
-   "de": "Hallo, Mädel! (locker)",
-   "es": "¡Hola, chama!"
-  },
-  {
-   "type": "practice",
-   "de": "Hey, Kumpel! (pana)",
-   "es": "¡Epa, pana!"
-  },
-  {
-   "type": "section",
-   "title": "Tageszeiten"
+   "de": "Hallo, Carmen!",
+   "es": "¡Hola, Carmen!"
   },
   {
    "type": "explain",
@@ -266,10 +214,15 @@
    "es": "¡Buenas noches!"
   },
   {
+   "type": "practice",
+   "de": "Guten Abend, Carmen!",
+   "es": "¡Buenas noches, Carmen!"
+  },
+  {
    "type": "explain",
    "segments": [
     {
-     "de": "Zu kompliziert? Dann mach's wie die Venezolaner. Einfach:"
+     "de": "Zu lang? In ganz Lateinamerika hörst du auch einfach:"
     },
     {
      "es": "¡Buenas!"
@@ -286,8 +239,8 @@
   },
   {
    "type": "practice",
-   "de": "Guten Morgen, Kumpel!",
-   "es": "¡Buenos días, pana!"
+   "de": "Guten Morgen, Andrés!",
+   "es": "¡Buenos días, Andrés!"
   },
   {
    "type": "match",
@@ -297,20 +250,16 @@
      "de": "hallo"
     },
     {
-     "es": "pana",
-     "de": "Kumpel"
-    },
-    {
      "es": "buenos días",
      "de": "guten Morgen"
     },
     {
-     "es": "buenas noches",
-     "de": "guten Abend"
+     "es": "buenas tardes",
+     "de": "guten Tag (nachmittags)"
     },
     {
-     "es": "¡buenas!",
-     "de": "Grüß dich!"
+     "es": "buenas noches",
+     "de": "guten Abend"
     }
    ]
   },
@@ -347,8 +296,32 @@
   },
   {
    "type": "practice",
-   "de": "Hey Kumpel, wie geht's dir?",
-   "es": "¡Epa, pana! ¿Cómo estás?"
+   "de": "Guten Morgen, Carmen! Wie geht's dir?",
+   "es": "¡Buenos días, Carmen! ¿Cómo estás?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch kürzer, und überall beliebt:"
+    },
+    {
+     "es": "¿Qué tal?"
+    },
+    {
+     "de": "Das heißt: Wie geht's? Wie läuft's?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie läuft's?",
+   "es": "¿Qué tal?"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo! Wie läuft's?",
+   "es": "¡Hola! ¿Qué tal?"
   },
   {
    "type": "explain",
@@ -360,10 +333,16 @@
      "es": "Estoy bien."
     },
     {
-     "de": "Oder ganz kurz:"
+     "de": "Oder kurz:"
     },
     {
      "es": "Bien."
+    },
+    {
+     "de": "Und wenn's richtig gut läuft:"
+    },
+    {
+     "es": "Muy bien!"
     }
    ]
   },
@@ -378,6 +357,11 @@
    "es": "Bien."
   },
   {
+   "type": "practice",
+   "de": "Sehr gut!",
+   "es": "¡Muy bien!"
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -387,16 +371,16 @@
      "es": "Gracias."
     },
     {
+     "de": "Hör genau hin! In Lateinamerika klingt das C wie ein S."
+    },
+    {
+     "de": "Gra-sias."
+    },
+    {
      "de": "Und du?"
     },
     {
      "es": "¿Y tú?"
-    },
-    {
-     "de": "Alles zusammen klingt so:"
-    },
-    {
-     "es": "Bien, gracias, ¿y tú?"
     }
    ]
   },
@@ -417,13 +401,8 @@
   },
   {
    "type": "practice",
-   "de": "Gut, danke. Und du?",
-   "es": "Bien, gracias, ¿y tú?"
-  },
-  {
-   "type": "practice",
-   "de": "Mir geht's gut, danke.",
-   "es": "Estoy bien, gracias."
+   "de": "Sehr gut, danke. Und du?",
+   "es": "Muy bien, gracias, ¿y tú?"
   },
   {
    "type": "build",
@@ -435,11 +414,11 @@
   },
   {
    "type": "listen",
-   "es": "¡Epa, pana! ¿Cómo estás?",
+   "es": "Hola, ¿qué tal?",
    "options": [
-    "Hey Kumpel, wie geht's dir?",
-    "Hey Kumpel, wie heißt du?",
-    "Guten Abend, Kumpel!"
+    "Hallo, wie läuft's?",
+    "Hallo, wie heißt du?",
+    "Guten Abend!"
    ],
    "answer": 0
   },
@@ -447,7 +426,39 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Jetzt kommt ein echter Klassiker:"
+     "de": "Jetzt wird's kurz venezolanisch!"
+    },
+    {
+     "de": "Unter Freunden sagt man dort oft:"
+    },
+    {
+     "es": "¡Epa!"
+    },
+    {
+     "de": "Locker und herzlich. Und ein Kumpel ist ein"
+    },
+    {
+     "es": "pana."
+    },
+    {
+     "de": "Zusammen:"
+    },
+    {
+     "es": "¡Epa, pana!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Hey, Kumpel! (Venezuela)",
+   "es": "¡Epa, pana!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und statt ¿qué tal? fragt Andrés gern:"
     },
     {
      "es": "¿Qué más?"
@@ -456,46 +467,23 @@
      "de": "Wörtlich: Was noch? Gemeint ist: Was geht?"
     },
     {
-     "de": "Die Antwort:"
-    },
-    {
-     "es": "Todo bien."
-    },
-    {
-     "de": "Alles gut!"
-    },
-    {
-     "de": "Und wenn etwas richtig super ist? Dann ist es"
+     "de": "Und wenn etwas super ist? Dann ist es"
     },
     {
      "es": "chévere."
     }
-   ]
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
   },
   {
    "type": "practice",
-   "de": "Was geht? (venezolanisch)",
+   "de": "Was geht? (Venezuela)",
    "es": "¿Qué más?"
   },
   {
    "type": "practice",
-   "de": "Alles gut.",
-   "es": "Todo bien."
-  },
-  {
-   "type": "practice",
-   "de": "Super!",
+   "de": "Super! (Venezuela)",
    "es": "¡Chévere!"
-  },
-  {
-   "type": "practice",
-   "de": "Hey! Was geht?",
-   "es": "¡Epa! ¿Qué más?"
-  },
-  {
-   "type": "practice",
-   "de": "Alles gut, danke.",
-   "es": "Todo bien, gracias."
   },
   {
    "type": "section",
@@ -517,16 +505,7 @@
      "es": "llamo."
     },
     {
-     "de": "Das Doppel-L klingt wie unser J. Wie in „ja“!"
-    },
-    {
-     "de": "Noch kürzer:"
-    },
-    {
-     "es": "Soy Andrés."
-    },
-    {
-     "de": "Ich bin Andrés."
+     "de": "Das Doppel-L klingt in den meisten Ländern wie unser J. Wie in „ja“!"
     }
    ]
   },
@@ -539,6 +518,20 @@
    "type": "practice",
    "de": "Ich heiße Ana.",
    "es": "Me llamo Ana."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch kürzer:"
+    },
+    {
+     "es": "Soy Andrés."
+    },
+    {
+     "de": "Ich bin Andrés."
+    }
+   ]
   },
   {
    "type": "practice",
@@ -625,23 +618,22 @@
   },
   {
    "type": "practice",
-   "de": "Hey Kumpel! Ich heiße Andrés. Freut mich.",
-   "es": "¡Epa, pana! Me llamo Andrés, mucho gusto."
+   "de": "Hallo! Ich heiße Andrés. Freut mich.",
+   "es": "¡Hola! Me llamo Andrés, mucho gusto."
   },
   {
    "type": "respond",
-   "situation": "Carmen begrüßt dich vor der Arepera. Antworte ihr!",
+   "situation": "Carmen begrüßt dich auf der Straße. Antworte ihr!",
    "speaker": "Carmen",
-   "prompt": "¡Epa! ¿Qué más? ¿Cómo estás?",
+   "prompt": "¡Hola! ¿Qué tal? ¿Cómo estás?",
    "accepted": [
-    "todo bien",
+    "bien",
+    "muy bien",
     "estoy bien",
-    "bien gracias",
-    "chévere",
-    "todo chévere"
+    "todo bien"
    ],
    "female": true,
-   "tip": "Zum Beispiel: Todo bien, ¿y tú?"
+   "tip": "Zum Beispiel: Muy bien, gracias. ¿Y tú?"
   },
   {
    "type": "vocab",
@@ -649,18 +641,6 @@
     {
      "es": "hola",
      "de": "hallo"
-    },
-    {
-     "es": "¡epa!",
-     "de": "hey! (venezolanisch, locker)"
-    },
-    {
-     "es": "pana",
-     "de": "Kumpel, Freund (venezolanisch)"
-    },
-    {
-     "es": "chamo / chama",
-     "de": "Junge / Mädel (venezolanisch)"
     },
     {
      "es": "buenos días",
@@ -683,8 +663,16 @@
      "de": "wie geht's dir?"
     },
     {
+     "es": "¿qué tal?",
+     "de": "wie geht's? wie läuft's?"
+    },
+    {
      "es": "estoy bien",
      "de": "mir geht's gut"
+    },
+    {
+     "es": "muy bien",
+     "de": "sehr gut"
     },
     {
      "es": "gracias",
@@ -693,18 +681,6 @@
     {
      "es": "¿y tú?",
      "de": "und du?"
-    },
-    {
-     "es": "¿qué más?",
-     "de": "was geht? (venezolanisch)"
-    },
-    {
-     "es": "todo bien",
-     "de": "alles gut"
-    },
-    {
-     "es": "chévere",
-     "de": "super, toll"
     },
     {
      "es": "me llamo …",
@@ -721,32 +697,53 @@
     {
      "es": "igualmente",
      "de": "gleichfalls"
+    },
+    {
+     "es": "¡epa!",
+     "de": "hey!",
+     "note": "Venezuela"
+    },
+    {
+     "es": "pana",
+     "de": "Kumpel, Freund",
+     "note": "Venezuela"
+    },
+    {
+     "es": "¿qué más?",
+     "de": "was geht?",
+     "note": "Venezuela"
+    },
+    {
+     "es": "chévere",
+     "de": "super, toll",
+     "note": "Venezuela"
     }
    ]
   },
   {
    "type": "dialog",
-   "title": "Vor der Arepera",
-   "intro": "Andrés trifft vor der Arepera seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.",
+   "title": "Vor dem Café",
+   "intro": "Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.",
    "voices": {
     "Andrés": "m",
-    "Carmen": "f"
+    "Carmen": "f",
+    "Lukas": "m"
    },
    "lines": [
     {
      "speaker": "Andrés",
-     "es": "¡Epa, Carmen! ¿Qué más?",
-     "de": "Hey, Carmen! Was geht?"
+     "es": "¡Hola, Carmen! ¿Cómo estás?",
+     "de": "Hallo, Carmen! Wie geht's dir?"
     },
     {
      "speaker": "Carmen",
-     "es": "¡Epa, Andrés! Todo bien, ¿y tú?",
-     "de": "Hey, Andrés! Alles gut, und du?"
+     "es": "¡Hola, Andrés! Muy bien, ¿y tú?",
+     "de": "Hallo, Andrés! Sehr gut, und dir?"
     },
     {
      "speaker": "Andrés",
-     "es": "Bien, gracias. Mira, él es mi pana Lukas.",
-     "de": "Gut, danke. Schau, das ist mein Kumpel Lukas."
+     "es": "Bien, gracias. Mira, él es Lukas.",
+     "de": "Gut, danke. Schau, das ist Lukas."
     },
     {
      "speaker": "Carmen",
@@ -760,21 +757,21 @@
     },
     {
      "speaker": "Carmen",
-     "es": "Me llamo Carmen. ¡Chévere!",
-     "de": "Ich heiße Carmen. Super!"
+     "es": "Me llamo Carmen. ¡Bienvenido!",
+     "de": "Ich heiße Carmen. Willkommen!"
     }
    ]
   },
   {
    "type": "quiz",
-   "question": "Wie fragt Andrés Carmen „Was geht?“",
+   "question": "Wie fragt Andrés Carmen, wie es ihr geht?",
    "options": [
     "¿Cómo te llamas?",
-    "¿Qué más?",
+    "¿Cómo estás?",
     "Mucho gusto."
    ],
    "answer": 1,
-   "explanation": "„¿Qué más?“ ist die typisch venezolanische Frage nach dem Befinden."
+   "explanation": "„¿Cómo estás?“ heißt: Wie geht's dir?"
   },
   {
    "type": "quiz",
@@ -791,7 +788,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Chévere! Lektion 1 ist geschafft!"
+     "de": "¡Muy bien! Lektion 1 ist geschafft!"
     },
     {
      "de": "Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor."

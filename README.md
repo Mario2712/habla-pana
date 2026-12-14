@@ -1,7 +1,7 @@
 # Habla Pana
 
-Eine Android-App zum Spanischlernen für Gespräche im Alltag, mit venezolanischem Spanisch.
-Andrés aus Acarigua begleitet durch die Lektionen. Die Methode: deutscher Satz → selbst laut auf
+Eine Android-App zum Spanischlernen für Gespräche im Alltag: lateinamerikanisches Spanisch,
+gewürzt mit venezolanischen Ausdrücken. Andrés aus Acarigua begleitet durch die Lektionen. Die Methode: deutscher Satz → selbst laut auf
 Spanisch sagen → Lösung hören. Kleine Schritte, viel Übung, keine laufenden Kosten.
 
 ## Installieren

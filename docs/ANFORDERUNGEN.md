@@ -4,8 +4,9 @@ Stand: 14.12.2026 · Status: Entwurf, zur Abstimmung
 
 ## 1. Vision
 
-Eine Android-App zum Spanischlernen für Gespräche im Alltag, mit Schwerpunkt auf
-lateinamerikanischem bzw. venezolanischem Spanisch. Vorbild ist die Methode von
+Eine Android-App zum Spanischlernen für Gespräche im Alltag. Gelernt wird allgemeines
+lateinamerikanisches Spanisch (Aussprache, Grammatik, Wortschatz); venezolanische Ausdrücke,
+Gewohnheiten und Redewendungen kommen gelegentlich als markierte Ergänzung dazu. Vorbild ist die Methode von
 „Russian Made Easy“: Sätze werden aus Bausteinen aufgebaut, ein Lehrer erklärt im
 Kontext, es gibt eine klare Reihenfolge. Anders als bei einem Podcast spricht der
 Lernende aber aktiv und bekommt Rückmeldung.
@@ -21,7 +22,7 @@ Lernende aber aktiv und bekommt Rückmeldung.
 |---|---|
 | Niveau | Versteht etwas Spanisch, hat es aber nie systematisch gelernt (A0/A1) |
 | Ziel | Gespräche, Alltag |
-| Varietät | Lateinamerika, bevorzugt Venezuela |
+| Varietät | Allgemeines lateinamerikanisches Spanisch; ab und zu Venezolanisches als Ergänzung |
 | Muttersprache | Deutsch; Englisch ist ebenfalls möglich |
 | Zeit | 15–30 Minuten pro Tag |
 | Situation | Mit Bildschirm; später auch beim Joggen (freihändig) |
@@ -46,10 +47,15 @@ Lernende aber aktiv und bekommt Rückmeldung.
    - Eine Lektion lässt sich jederzeit unterbrechen und fortsetzen
 6. **Eine durchgehende Figur:** Andrés, ein Pana aus Acarigua (Portuguesa, in den
    Llanos), führt durch seinen Alltag: Familie, Arepera, Markt, Busbahnhof.
-7. **Venezolanischer Alltag als Kontext:**
-   - *ustedes* statt *vosotros*
-   - typischer Wortschatz (*chamo, pana, chévere, ¿qué más?, arepa, vaina*)
-   - Situationen wie Arepera, Familie, Bus, Markt oder Telefonieren
+7. **Lateinamerikanisches Spanisch als Basis:**
+   - Aussprache: *c/z* wie *s* (seseo), *ll/y* wie deutsches *j*
+   - Grammatik: *ustedes* statt *vosotros*
+   - Wortschatz, der in ganz Lateinamerika verstanden wird (*jugo, carro, computadora*)
+8. **Venezuela als Würze, nicht als Hauptgericht:**
+   - Venezolanisches erscheint als eigener, markierter Tipp („🇻🇪 Typisch Venezuela“),
+     etwa *¡epa!, pana, chévere, ¿qué más?, un marrón, ¡a la orden!*
+   - Höchstens etwa ein Fünftel einer Lektion; geübt wird vor allem das allgemeine Spanisch
+   - Vokabeln mit regionaler Bedeutung tragen den Hinweis „Venezuela“
 
 ## 4. Funktionen
 
