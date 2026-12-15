@@ -1,6 +1,41 @@
 package app.hablapana.ui
 
 import android.Manifest
+import android.os.Build
+import android.view.HapticFeedbackConstants
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.slideInVertically
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalView
+import app.hablapana.ui.theme.Brand
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -240,6 +275,7 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
 
 private enum class Phase { ASK, LISTENING, REVEALED }
 
+/** Sprechübung: großer Mikrofon-Knopf mit Pegel-Ringen, Ergebnis fährt von unten herein. */
 @Composable
 internal fun PracticeStep(
     step: Step.Practice,
@@ -247,10 +283,11 @@ internal fun PracticeStep(
     listener: Listener,
     autoPlay: Boolean,
     onNext: () -> Unit,
-    label: String = "Sag auf Spanisch:",
+    label: String = "Sag auf Spanisch",
     onResult: (Boolean) -> Unit = {},
 ) {
     val context = LocalContext.current
+    val view = LocalView.current
     val player = rememberPlayer()
     val scope = rememberCoroutineScope()
     var phase by remember { mutableStateOf(Phase.ASK) }
@@ -258,15 +295,25 @@ internal fun PracticeStep(
     var error by remember { mutableStateOf<String?>(null) }
     var showHint by remember { mutableStateOf(false) }
     var micOpen by remember { mutableStateOf(false) }
+    var level by remember { mutableFloatStateOf(0f) }
     var listenJob by remember { mutableStateOf<Job?>(null) }
     val canListen = remember { listener.isAvailable() }
-
     var reported by remember { mutableStateOf(false) }
+
     fun report(ok: Boolean) {
         if (!reported) {
             reported = true
             onResult(ok)
         }
+    }
+
+    fun buzz(ok: Boolean) {
+        val type = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            if (ok) HapticFeedbackConstants.CONFIRM else HapticFeedbackConstants.REJECT
+        } else {
+            HapticFeedbackConstants.LONG_PRESS
+        }
+        view.performHapticFeedback(type)
     }
 
     fun reveal() {
@@ -280,13 +327,15 @@ internal fun PracticeStep(
         error = null
         result = null
         micOpen = false
+        level = 0f
         phase = Phase.LISTENING
         listenJob = scope.launch {
-            when (val heard = listener.listen(onReady = { micOpen = true })) {
+            when (val heard = listener.listen(onRms = { level = it }, onReady = { micOpen = true })) {
                 is Heard.Text -> {
                     val r = AnswerMatcher.check(heard.alternatives, step.accepted)
                     result = r
                     report(r.verdict == AnswerMatcher.Verdict.CORRECT)
+                    buzz(r.verdict != AnswerMatcher.Verdict.WRONG)
                     reveal()
                 }
                 is Heard.Failed -> {
@@ -309,71 +358,156 @@ internal fun PracticeStep(
 
     LaunchedEffect(Unit) { if (autoPlay) player.play { speaker.speak(step.de, Lang.DE) } }
 
-    StepLayout(buttons = {
-        when (phase) {
-            Phase.ASK -> {
-                if (canListen) BigButton("🎤 Sprechen", { onMic() })
-                ButtonRow {
-                    if (step.hint != null) SmallButton("💡 Tipp", { showHint = true }, Modifier.weight(1f))
-                    SmallButton("Lösung zeigen", { reveal() }, Modifier.weight(1f))
+    Column(Modifier.fillMaxSize()) {
+        Column(
+            Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            Text(label.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+            Text(
+                step.de,
+                style = MaterialTheme.typography.headlineMedium,
+                fontWeight = FontWeight.ExtraBold,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.clickable { player.play { speaker.speak(step.de, Lang.DE) } },
+            )
+            if (showHint && step.hint != null) Text("💡 ${step.hint}", textAlign = TextAlign.Center)
+            error?.let { Text(it, color = Feedback.wrong, textAlign = TextAlign.Center) }
+        }
+        Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
+            if (phase != Phase.REVEALED) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    MicButton(
+                        listening = phase == Phase.LISTENING,
+                        level = level,
+                        enabled = canListen,
+                        onClick = {
+                            if (phase == Phase.LISTENING) {
+                                listenJob?.cancel()
+                                phase = Phase.ASK
+                            } else {
+                                onMic()
+                            }
+                        },
+                    )
+                    Text(
+                        when {
+                            !canListen -> "Spracherkennung ist nicht verfügbar"
+                            phase == Phase.LISTENING && micOpen -> "Ich höre zu …"
+                            phase == Phase.LISTENING -> "Mikrofon startet …"
+                            else -> "Tippen und sprechen"
+                        },
+                        color = Brand.sun,
+                        fontWeight = FontWeight.Bold,
+                    )
                 }
-            }
-            Phase.LISTENING -> BigButton("Abbrechen", {
-                listenJob?.cancel()
-                phase = Phase.ASK
-            })
-            Phase.REVEALED -> {
-                ButtonRow {
-                    SmallButton("🔊 Nochmal", { player.play { speaker.speak(step.es, Lang.ES) } }, Modifier.weight(1f))
-                    SmallButton("🐢 Langsam", { player.play { speaker.speak(step.es, Lang.ES, slow = true) } }, Modifier.weight(1f))
-                    if (canListen) SmallButton("🎤", { onMic() })
-                }
-                BigButton("Weiter", onNext)
             }
         }
-    }) {
-        Label(label)
-        Text(
-            step.de,
-            style = MaterialTheme.typography.headlineSmall,
-            modifier = Modifier.clickable { player.play { speaker.speak(step.de, Lang.DE) } },
-        )
-        if (showHint && step.hint != null) Text("💡 ${step.hint}")
-        if (phase == Phase.LISTENING) {
-            Text(
-                if (micOpen) "🎤 Ich höre zu …" else "Mikrofon startet …",
-                color = MaterialTheme.colorScheme.primary,
-                style = MaterialTheme.typography.titleMedium,
+        if (phase != Phase.REVEALED) {
+            Row(Modifier.fillMaxWidth().padding(bottom = 12.dp), horizontalArrangement = Arrangement.Center) {
+                if (step.hint != null) TextButton(onClick = { showHint = true }) { Text("💡 Tipp") }
+                TextButton(onClick = { listenJob?.cancel(); reveal() }) { Text("Lösung zeigen") }
+            }
+        }
+        AnimatedVisibility(
+            visible = phase == Phase.REVEALED,
+            enter = slideInVertically(initialOffsetY = { it }) + fadeIn(),
+        ) {
+            ResultSheet(
+                result = result,
+                es = step.es,
+                note = step.note,
+                onReplay = { player.play { speaker.speak(step.es, Lang.ES) } },
+                onSlow = { player.play { speaker.speak(step.es, Lang.ES, slow = true) } },
+                onRetry = if (canListen) ({ onMic() }) else null,
+                onNext = onNext,
             )
         }
-        error?.let { Text(it, color = Feedback.wrong) }
-        result?.let { Verdict(it) }
-        if (phase == Phase.REVEALED) {
-            Card(
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-                modifier = Modifier.fillMaxWidth(),
-            ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Label("Lösung")
-                    Text(step.es, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-                    step.note?.let { Text(it, style = MaterialTheme.typography.bodyMedium) }
-                }
-            }
+    }
+}
+
+/** Runder Mikrofon-Knopf; die Ringe folgen der Lautstärke oder pulsieren einladend. */
+@Composable
+private fun MicButton(listening: Boolean, level: Float, enabled: Boolean, onClick: () -> Unit) {
+    val transition = rememberInfiniteTransition(label = "mic")
+    val pulse by transition.animateFloat(
+        initialValue = 1f,
+        targetValue = 1.1f,
+        animationSpec = infiniteRepeatable(tween(1100), RepeatMode.Reverse),
+        label = "pulse",
+    )
+    val loud = ((level + 2f) / 12f).coerceIn(0f, 1f)
+    val scale by animateFloatAsState(if (listening) 1f + loud * 0.4f else pulse, label = "level")
+    val core = if (enabled) Brush.radialGradient(listOf(Brand.sunLight, Brand.sun)) else Brush.radialGradient(listOf(Color.LightGray, Color.Gray))
+    Box(Modifier.size(210.dp), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(170.dp).scale(scale).clip(CircleShape).background(Brand.sun.copy(alpha = 0.10f)))
+        Box(Modifier.size(140.dp).scale(scale).clip(CircleShape).background(Brand.sun.copy(alpha = 0.20f)))
+        Box(
+            Modifier.size(112.dp).clip(CircleShape).background(core).clickable(enabled = enabled, onClick = onClick),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(if (listening) "■" else "🎤", fontSize = 42.sp, color = Color.White)
+        }
+    }
+}
+
+/** Farbiges Ergebnisfeld am unteren Rand. */
+@Composable
+private fun ResultSheet(
+    result: AnswerMatcher.Result?,
+    es: String,
+    note: String?,
+    onReplay: () -> Unit,
+    onSlow: () -> Unit,
+    onRetry: (() -> Unit)?,
+    onNext: () -> Unit,
+) {
+    val (bg, title) = when (result?.verdict) {
+        AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ¡Muy bien!"
+        AnswerMatcher.Verdict.ALMOST -> Feedback.almost to "🟡 ¡Casi! Fast richtig."
+        AnswerMatcher.Verdict.WRONG -> Feedback.wrong to "❌ Noch nicht ganz."
+        null -> Brand.navyLight to "Die Lösung"
+    }
+    Column(
+        Modifier.fillMaxWidth()
+            .clip(RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp))
+            .background(bg)
+            .padding(18.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Text(title, color = Color.White, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)
+        result?.let {
+            Text("Gehört: „${it.heard}“", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
+        }
+        Box(
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White.copy(alpha = 0.14f))
+                .clickable(onClick = onReplay).padding(12.dp),
+        ) {
+            Text(es, color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+        }
+        note?.let { Text(it, color = Color.White, style = MaterialTheme.typography.bodyMedium) }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 4.dp)) {
+            SheetButton("🔊", Modifier.weight(1f), onClick = onReplay)
+            SheetButton("🐢", Modifier.weight(1f), onClick = onSlow)
+            if (onRetry != null) SheetButton("🎤", Modifier.weight(1f), onClick = onRetry)
+            Button(
+                onClick = onNext,
+                modifier = Modifier.weight(1.6f).height(50.dp),
+                shape = RoundedCornerShape(14.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = bg),
+            ) { Text("Weiter →", fontWeight = FontWeight.ExtraBold) }
         }
     }
 }
 
 @Composable
-private fun Verdict(r: AnswerMatcher.Result) {
-    val (text, color) = when (r.verdict) {
-        AnswerMatcher.Verdict.CORRECT -> "✅ ¡Muy bien! Richtig." to Feedback.good
-        AnswerMatcher.Verdict.ALMOST -> "🟡 Fast! Vergleiche mit der Lösung." to Feedback.almost
-        AnswerMatcher.Verdict.WRONG -> "❌ Noch nicht ganz. Hör dir die Lösung an und versuch es nochmal." to Feedback.wrong
-    }
-    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text(text, color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-        Text("Gehört: „${r.heard}“", fontStyle = FontStyle.Italic)
-    }
+private fun SheetButton(text: String, modifier: Modifier, onClick: () -> Unit) {
+    Box(
+        modifier.height(50.dp).clip(RoundedCornerShape(14.dp)).background(Color.White.copy(alpha = 0.18f)).clickable(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) { Text(text, fontSize = 20.sp) }
 }
 
 @Composable
@@ -409,12 +543,15 @@ private fun VocabStep(step: Step.Vocab, speaker: Speaker, onNext: () -> Unit) {
     }
 }
 
+/** Hörverstehen als Chat: Figuren mit Avatar, die aktuelle Zeile leuchtet. */
 @Composable
 private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, onNext: () -> Unit) {
     val player = rememberPlayer()
     var showDe by remember { mutableStateOf(settings.showTranslations) }
     var slow by remember { mutableStateOf(false) }
     var current by remember { mutableIntStateOf(-1) }
+    val me = if (step.lines.any { it.speaker == "Andrés" }) "Andrés" else step.lines.first().speaker
+    val listState = rememberLazyListState()
 
     fun play(from: Int, single: Boolean) {
         val range = if (single) from..from else from..step.lines.lastIndex
@@ -432,35 +569,97 @@ private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, 
         }
     }
     LaunchedEffect(Unit) { if (settings.autoPlay) play(0, single = false) }
+    LaunchedEffect(current) { if (current >= 0) listState.animateScrollToItem(current + 1) }
 
-    StepLayout(buttons = {
-        ButtonRow {
-            SmallButton(if (player.isPlaying) "■ Stopp" else "▶ Abspielen", {
-                if (player.isPlaying) player.stop() else play(0, single = false)
-            }, Modifier.weight(1f))
-            SmallButton(if (slow) "🐢 Langsam ✓" else "🐢 Langsam", { slow = !slow }, Modifier.weight(1f))
+    Column(Modifier.fillMaxSize()) {
+        Column(Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) {
+            Text("👂 HÖRVERSTEHEN", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold, color = Brand.sun)
+            Text(step.title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
         }
-        SmallButton(if (showDe) "Übersetzung ausblenden" else "Übersetzung zeigen", { showDe = !showDe }, Modifier.fillMaxWidth())
-        BigButton("Weiter", onNext)
-    }) {
-        Label("Hörverstehen")
-        Text(step.title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-        if (step.intro.isNotBlank()) Text(step.intro)
-        step.lines.forEachIndexed { i, line ->
-            val active = i == current
-            Card(
-                colors = CardDefaults.cardColors(
-                    containerColor = if (active) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceVariant,
-                ),
-                modifier = Modifier.fillMaxWidth().clickable { play(i, single = true) },
-            ) {
-                Column(Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
-                    Text(line.speaker, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
-                    Text(line.es, style = MaterialTheme.typography.titleMedium)
-                    if (showDe) Text(line.de, fontStyle = FontStyle.Italic, style = MaterialTheme.typography.bodyMedium)
+        HorizontalDivider()
+        LazyColumn(
+            Modifier.weight(1f).fillMaxWidth(),
+            state = listState,
+            contentPadding = PaddingValues(12.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            item {
+                if (step.intro.isNotBlank()) {
+                    Text(step.intro, style = MaterialTheme.typography.bodyMedium, fontStyle = FontStyle.Italic,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().padding(bottom = 4.dp))
                 }
             }
+            itemsIndexed(step.lines) { i, line ->
+                ChatBubble(
+                    speakerName = line.speaker,
+                    es = line.es,
+                    de = if (showDe) line.de else null,
+                    mine = line.speaker == me,
+                    active = i == current,
+                    dim = player.isPlaying && current >= 0 && i > current,
+                    onClick = { play(i, single = true) },
+                )
+            }
         }
+        Surface(tonalElevation = 3.dp) {
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Box(
+                        Modifier.size(52.dp).clip(CircleShape).background(Brand.navy).clickable {
+                            if (player.isPlaying) player.stop() else play(0, single = false)
+                        },
+                        contentAlignment = Alignment.Center,
+                    ) { Text(if (player.isPlaying) "❚❚" else "▶", color = Color.White, fontSize = 20.sp) }
+                    ToggleChip("🐢 Langsam", slow) { slow = !slow }
+                    ToggleChip("DE", showDe) { showDe = !showDe }
+                }
+                BigButton("Weiter", onNext)
+            }
+        }
+    }
+}
+
+@Composable
+private fun ChatBubble(speakerName: String, es: String, de: String?, mine: Boolean, active: Boolean, dim: Boolean, onClick: () -> Unit) {
+    val shape = if (mine) RoundedCornerShape(18.dp, 18.dp, 6.dp, 18.dp) else RoundedCornerShape(18.dp, 18.dp, 18.dp, 6.dp)
+    val bg = if (mine) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface
+    Row(
+        Modifier.fillMaxWidth(),
+        horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start,
+        verticalAlignment = Alignment.Bottom,
+    ) {
+        if (!mine) {
+            Avatar(speakerName)
+            Spacer(Modifier.width(8.dp))
+        }
+        val base = Modifier.widthIn(max = 270.dp).alpha(if (dim) 0.5f else 1f).clip(shape).background(bg)
+        Column(
+            (if (active) base.border(2.dp, Brand.gold, shape) else base).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 9.dp),
+        ) {
+            if (!mine) Text(speakerName, style = MaterialTheme.typography.labelSmall, color = Brand.person(speakerName), fontWeight = FontWeight.Bold)
+            Text(es + if (active) "  🔊" else "", style = MaterialTheme.typography.bodyLarge)
+            de?.let { Text(it, style = MaterialTheme.typography.bodySmall, fontStyle = FontStyle.Italic, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        }
+        if (mine) {
+            Spacer(Modifier.width(8.dp))
+            Avatar(speakerName)
+        }
+    }
+}
+
+@Composable
+private fun ToggleChip(text: String, on: Boolean, onClick: () -> Unit) {
+    val shape = RoundedCornerShape(20.dp)
+    Box(
+        Modifier.clip(shape)
+            .background(if (on) Brand.navy else Color.Transparent)
+            .border(1.5.dp, if (on) Brand.navy else MaterialTheme.colorScheme.outlineVariant, shape)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 14.dp, vertical = 9.dp),
+    ) {
+        Text(text, color = if (on) Color.White else MaterialTheme.colorScheme.onSurface, fontWeight = FontWeight.Bold,
+            style = MaterialTheme.typography.labelLarge)
     }
 }
 

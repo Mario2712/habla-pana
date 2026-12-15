@@ -20,7 +20,7 @@ sealed interface Heard {
 class Listener(private val context: Context) {
     fun isAvailable(): Boolean = SpeechRecognizer.isRecognitionAvailable(context)
 
-    suspend fun listen(longForm: Boolean = false, onReady: () -> Unit = {}): Heard = suspendCancellableCoroutine { cont ->
+    suspend fun listen(longForm: Boolean = false, onRms: (Float) -> Unit = {}, onReady: () -> Unit = {}): Heard = suspendCancellableCoroutine { cont ->
         val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
         val main = Handler(Looper.getMainLooper())
         var destroyed = false
@@ -38,7 +38,7 @@ class Listener(private val context: Context) {
         recognizer.setRecognitionListener(object : RecognitionListener {
             override fun onReadyForSpeech(params: Bundle?) = onReady()
             override fun onBeginningOfSpeech() {}
-            override fun onRmsChanged(rmsdB: Float) {}
+            override fun onRmsChanged(rmsdB: Float) = onRms(rmsdB)
             override fun onBufferReceived(buffer: ByteArray?) {}
             override fun onEndOfSpeech() {}
             override fun onPartialResults(partialResults: Bundle?) {}

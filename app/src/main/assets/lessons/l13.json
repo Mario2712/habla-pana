@@ -4,6 +4,8 @@
  "title": "¿Qué hiciste ayer?",
  "subtitle": "Von gestern erzählen",
  "minutes": 20,
+ "cover": "📖",
+ "chapter": "Kapitel 3 · Pläne und Geschichten",
  "exercises": [
   {
    "type": "gap",

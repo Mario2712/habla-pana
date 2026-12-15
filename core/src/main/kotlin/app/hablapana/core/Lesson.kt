@@ -11,6 +11,9 @@ data class Lesson(
     val title: String,
     val subtitle: String = "",
     val minutes: Int = 15,
+    /** Titelbild (Emoji) und Kapitel für die Startseite */
+    val cover: String = "📘",
+    val chapter: String = "",
     val steps: List<Step>,
     /** Zusätzliche, von Hand geschriebene Aufgaben für den Übungsmix */
     val exercises: List<Step> = emptyList(),

@@ -1,7 +1,7 @@
 package app.hablapana.ui
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -10,19 +10,25 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -34,11 +40,22 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
 import app.hablapana.core.Lesson
+import app.hablapana.core.Progress
 import app.hablapana.data.ProgressRepository
+import app.hablapana.ui.theme.Brand
+import app.hablapana.ui.theme.Feedback
+import java.time.LocalDate
+import java.time.LocalTime
+import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -55,13 +72,13 @@ fun HomeScreen(
     val lessons = app.lessons.all
     val today = ProgressRepository.today()
     val stats = progress.cardStats(today)
+    val current = lessons.firstOrNull { !progress.isCompleted(it.id) }
 
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text("Habla Pana", fontWeight = FontWeight.Bold) },
                 actions = {
-                    TextButton(onClick = openBook) { Text("📐 Musterbuch") }
                     IconButton(onClick = openSettings) { Icon(Icons.Filled.Settings, contentDescription = "Einstellungen") }
                 },
             )
@@ -69,102 +86,215 @@ fun HomeScreen(
     ) { padding ->
         LazyColumn(
             modifier = Modifier.fillMaxSize().padding(padding),
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
+            item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
+            item { WeekStrip(progress, today) }
             item {
-                Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
-                    Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceAround) {
-                        Stat("${progress.streak(today)}", "Tage in Folge")
-                        Stat("${progress.minutesOn(today)}", "Min. heute")
-                        Stat("${progress.completed.size}/${lessons.size}", "Lektionen")
-                        Stat("${stats.total / 2}", "Vokabeln")
-                    }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Tile(if (stats.due > 0) "${stats.due}" else "✓", "🔁 Wiederholen", Modifier.weight(1f), enabled = stats.due > 0, onClick = openReview)
+                    Tile("🧱", "Satzbaukasten", Modifier.weight(1f), enabled = progress.completed.isNotEmpty(), onClick = openPatterns)
+                    Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
                 }
             }
-            item {
-                Card(
-                    onClick = openReview,
-                    enabled = stats.due > 0,
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
-                ) {
-                    Column(Modifier.fillMaxWidth().padding(16.dp)) {
-                        Text("Wiederholen", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                        Text(
-                            when {
-                                stats.total == 0 -> "Nach der ersten Lektion findest du hier deine Vokabeln."
-                                stats.due == 0 -> "Alles wiederholt. ¡Chévere!"
-                                else -> "${stats.due} Karten sind heute fällig."
-                            },
-                        )
+            lessons.groupBy { it.chapter }.forEach { (chapter, list) ->
+                if (chapter.isNotBlank()) {
+                    item {
+                        Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp, start = 4.dp))
                     }
                 }
-            }
-            item {
-                val done = progress.completed.size
-                Card(
-                    onClick = openPatterns,
-                    enabled = done > 0,
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-                ) {
-                    Column(Modifier.fillMaxWidth().padding(16.dp)) {
-                        Text("🧱 Satzbaukasten", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                        Text(
-                            if (done == 0) "Nach der ersten Lektion baust du hier eigene Sätze aus allen Mustern."
-                            else "Neue Sätze aus den Mustern von $done ${if (done == 1) "Lektion" else "Lektionen"}. Jedes Mal anders.",
-                        )
-                    }
+                items(list, key = { it.id }) { lesson ->
+                    val index = lessons.indexOf(lesson)
+                    LessonRow(
+                        lesson = lesson,
+                        index = index,
+                        progress = progress,
+                        unlocked = progress.isUnlocked(lessons, index),
+                        onClick = { openLesson(lesson.id) },
+                        onExercises = { openExercises(lesson.id) },
+                    )
                 }
-            }
-            item {
-                Text("Lektionen", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 8.dp))
-            }
-            itemsIndexed(lessons) { index, lesson ->
-                val unlocked = progress.isUnlocked(lessons, index)
-                LessonRow(
-                    lesson = lesson,
-                    status = when {
-                        progress.isCompleted(lesson.id) -> "✓ geschafft · nochmal üben"
-                        (progress.position[lesson.id] ?: 0) > 0 -> "▶ fortsetzen"
-                        unlocked -> "${lesson.minutes} Min."
-                        else -> "🔒 nach Lektion ${lesson.number - 1}"
-                    },
-                    enabled = unlocked,
-                    onClick = { openLesson(lesson.id) },
-                    onExercises = { openExercises(lesson.id) },
-                )
             }
         }
     }
 }
 
-@Composable
-private fun Stat(value: String, label: String) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-        Text(label, style = MaterialTheme.typography.labelMedium)
-    }
+private fun greeting(): String = when (LocalTime.now().hour) {
+    in 5..11 -> "¡Buenos días!"
+    in 12..18 -> "¡Buenas tardes!"
+    else -> "¡Buenas noches!"
+}
+
+private fun fraction(lesson: Lesson, progress: Progress): Float = when {
+    progress.isCompleted(lesson.id) -> 1f
+    else -> (progress.position[lesson.id] ?: 0).toFloat() / lesson.steps.size
 }
 
 @Composable
-private fun LessonRow(lesson: Lesson, status: String, enabled: Boolean, onClick: () -> Unit, onExercises: () -> Unit) {
-    Card(modifier = Modifier.fillMaxWidth().alpha(if (enabled) 1f else 0.5f).clickable(enabled = enabled, onClick = onClick)) {
-        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
+    val shape = RoundedCornerShape(24.dp)
+    Box(
+        Modifier.fillMaxWidth().clip(shape)
+            .background(Brush.linearGradient(listOf(Brand.navy, Brand.indigo, Brand.sun.copy(alpha = 0.85f))))
+            .padding(18.dp),
+    ) {
+        Text("★★★★★★★★", color = Color.White.copy(alpha = 0.85f), fontSize = 9.sp, letterSpacing = 3.sp,
+            modifier = Modifier.align(Alignment.TopEnd))
+        Column {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Avatar("Andrés", size = 42, color = Brand.gold, textColor = Brand.goldInk)
+                Spacer(Modifier.width(10.dp))
+                Column {
+                    Text(greeting(), color = Color.White, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                    Text(if (current != null) "Andrés wartet schon auf dich" else "Du hast alle Lektionen geschafft!",
+                        color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.bodySmall)
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(if (current != null) "Heute dran · Lektion ${current.number}" else "Weiter üben",
+                        color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodyMedium)
+                    Text(current?.title ?: "Satzbaukasten", color = Color.White,
+                        style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+                }
+                if (current != null) {
+                    val f = fraction(current, progress)
+                    Box(contentAlignment = Alignment.Center, modifier = Modifier.size(56.dp)) {
+                        CircularProgressIndicator(
+                            progress = { f },
+                            modifier = Modifier.size(56.dp),
+                            color = Brand.gold,
+                            trackColor = Color.White.copy(alpha = 0.25f),
+                            strokeWidth = 5.dp,
+                        )
+                        Text("${(f * 100).roundToInt()} %", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            val label = when {
+                current == null -> "🧱 Neue Sätze bauen"
+                (progress.position[current.id] ?: 0) > 0 -> {
+                    val left = (current.minutes * (1 - fraction(current, progress))).roundToInt().coerceAtLeast(1)
+                    "▶ Weiterlernen · noch $left Min"
+                }
+                else -> "▶ Los geht's · ${current.minutes} Min"
+            }
+            Button(
+                onClick = onStart,
+                modifier = Modifier.fillMaxWidth().height(52.dp),
+                shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Brand.gold, contentColor = Brand.goldInk),
+            ) { Text(label, fontWeight = FontWeight.ExtraBold, style = MaterialTheme.typography.titleMedium) }
+        }
+    }
+}
+
+private val dayNames = listOf("Mo", "Di", "Mi", "Do", "Fr", "Sa", "So")
+
+@Composable
+private fun WeekStrip(progress: Progress, today: Long) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
+            Text("Diese Woche", style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+            val streak = progress.streak(today)
+            if (streak > 0) Text("🔥 $streak ${if (streak == 1) "Tag" else "Tage"} in Folge", style = MaterialTheme.typography.labelLarge)
+        }
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            for (day in today - 6..today) {
+                val minutes = progress.minutesOn(day)
+                val name = dayNames[LocalDate.ofEpochDay(day).dayOfWeek.value - 1]
+                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    val base = Modifier.size(34.dp).clip(CircleShape).background(if (minutes > 0) Brand.gold else Brand.sand)
+                    Box(
+                        if (day == today) base.border(2.dp, Brand.navy, CircleShape) else base,
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(if (minutes > 0) "$minutes" else "·", fontSize = 11.sp, fontWeight = FontWeight.Bold,
+                            color = if (minutes > 0) Brand.goldInk else Color(0xFF8A8070))
+                    }
+                    Text(name, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun Tile(big: String, label: String, modifier: Modifier, enabled: Boolean = true, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        enabled = enabled,
+        modifier = modifier,
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+    ) {
+        Column(Modifier.padding(12.dp)) {
+            Text(big, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
+            Text(label, style = MaterialTheme.typography.labelMedium)
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun LessonRow(
+    lesson: Lesson,
+    index: Int,
+    progress: Progress,
+    unlocked: Boolean,
+    onClick: () -> Unit,
+    onExercises: () -> Unit,
+) {
+    val done = progress.isCompleted(lesson.id)
+    val f = fraction(lesson, progress)
+    Card(
+        onClick = onClick,
+        enabled = unlocked,
+        modifier = Modifier.fillMaxWidth().alpha(if (unlocked) 1f else 0.55f),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface, disabledContainerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+    ) {
+        Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(
-                Modifier.size(44.dp).background(MaterialTheme.colorScheme.primary, CircleShape),
+                Modifier.size(56.dp).clip(RoundedCornerShape(14.dp)).background(Brand.covers[index % Brand.covers.size]),
                 contentAlignment = Alignment.Center,
-            ) {
-                Text("${lesson.number}", color = MaterialTheme.colorScheme.onPrimary, fontWeight = FontWeight.Bold)
-            }
-            Spacer(Modifier.width(16.dp))
+            ) { Text(if (unlocked) lesson.cover else "🔒", fontSize = 28.sp) }
+            Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Text(lesson.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                Text(lesson.subtitle, style = MaterialTheme.typography.bodyMedium)
-                Text(status, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+                Text("${lesson.number} · ${lesson.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold)
+                Text(lesson.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (unlocked) {
+                    LinearProgressIndicator(
+                        progress = { f },
+                        modifier = Modifier.padding(top = 6.dp).fillMaxWidth().height(5.dp).clip(RoundedCornerShape(3.dp)),
+                        color = if (done) Feedback.good else Brand.gold,
+                        trackColor = Brand.sand,
+                        drawStopIndicator = {},
+                    )
+                } else {
+                    Text("nach Lektion ${lesson.number - 1}", style = MaterialTheme.typography.labelSmall)
+                }
             }
-            if (enabled) {
-                TextButton(onClick = onExercises) { Text("🎯 Üben") }
+            if (unlocked) {
+                TextButton(onClick = onExercises) {
+                    Text("🎯\nÜben", textAlign = TextAlign.Center, style = MaterialTheme.typography.labelSmall)
+                }
             }
         }
+    }
+}
+
+/** Runder Avatar mit Anfangsbuchstaben. */
+@Composable
+fun Avatar(name: String, size: Int = 32, color: Color = Brand.person(name), textColor: Color = Color.White) {
+    Box(Modifier.size(size.dp).clip(CircleShape).background(color), contentAlignment = Alignment.Center) {
+        Text(name.take(1), color = textColor, fontWeight = FontWeight.ExtraBold, fontSize = (size * 0.42f).sp)
     }
 }

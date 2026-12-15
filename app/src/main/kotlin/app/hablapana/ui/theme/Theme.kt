@@ -53,3 +53,25 @@ object Feedback {
     val almost = Color(0xFFB7791F)
     val wrong = Color(0xFFC0392B)
 }
+
+/** Markenfarben aus dem Logo, für Akzente auf Startseite, Chat und Mikrofon */
+object Brand {
+    val navy = Color(0xFF1E2D5E)
+    val navyLight = Color(0xFF2B3F7E)
+    val indigo = Color(0xFF3B3F8F)
+    val gold = Color(0xFFE5A23E)
+    val goldInk = Color(0xFF2A1A00)
+    val sun = Color(0xFFF06A3B)
+    val sunLight = Color(0xFFFF8A5B)
+    val cream = Color(0xFFFBF6EC)
+    val sand = Color(0xFFE5DED0)
+    val covers = listOf(Color(0xFFFFE2B5), Color(0xFFDCE4FF), Color(0xFFFFD9CC), Color(0xFFD7F0E1))
+
+    private val people = mapOf(
+        "Andrés" to navyLight, "Carmen" to sun, "Valentina" to Color(0xFF1F8A70),
+        "Lukas" to Color(0xFFB7791F), "Señora" to Color(0xFFC0392B),
+    )
+    private val fallback = listOf(Color(0xFF6C5CE7), Color(0xFF00897B), Color(0xFF8E24AA), Color(0xFF5D6D7E))
+
+    fun person(name: String): Color = people[name] ?: fallback[(name.hashCode() and 0x7fffffff) % fallback.size]
+}
