@@ -34,6 +34,8 @@ def special(st):
             lines += ["| " + " | ".join([""] * len(st["rows"][0])) + " |", "|" + "---|" * len(st["rows"][0])]
         lines += ["| " + " | ".join(cell(c) for c in r) + " |" for r in st["rows"]]
         return lines + ([f"", f"💡 {st['note']}"] if st.get("note") else []) + [""]
+    if t == "goals":
+        return [f"🎯 **{st['title']}**", ""] + [f"- {g}" for g in st["items"]] + [""]
     if t == "speak":
         checks = "; ".join(f"{c['label']} ({', '.join(c['keywords'])})" for c in st["checks"])
         return [f"🗣️ **Erzähl mal:** {st['situation']}  ", f"Checkliste: {checks}  ", f"Beispiel: **{st['example']}**", ""]
@@ -47,6 +49,12 @@ for f in sorted(src.glob("*.json")):
     md = [f"# Lektion {L['number']}: {L['title']}", "", f"*{L.get('subtitle','')}*", "",
           "Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? "
           "Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.", ""]
+    if L.get("goals"):
+        md += ["**🎯 Ziele:** " + " · ".join(L["goals"]), ""]
+    if L.get("homework"):
+        md += [f"**💬 Aufgabe für den Alltag:** {L['homework']}", ""]
+    if L.get("travel"):
+        md += ["**🧳 Spickzettel:** " + " · ".join(f"**{p['es']}** ({p['de']})" for p in L["travel"]), ""]
     table = []
     def flush():
         if table:

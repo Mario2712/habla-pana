@@ -6,6 +6,25 @@
  "minutes": 18,
  "cover": "💃",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
+ "goals": [
+  "Ich kann sagen, was ich mag und was nicht.",
+  "Ich kann fragen, was jemand gern macht."
+ ],
+ "homework": "Frag deine Frau auf Spanisch, was sie gern macht. Erzähl ihr dann, was du magst.",
+ "travel": [
+  {
+   "es": "Me gusta mucho.",
+   "de": "Das gefällt mir sehr."
+  },
+  {
+   "es": "Me encanta la comida.",
+   "de": "Ich liebe das Essen."
+  },
+  {
+   "es": "No me gusta el picante.",
+   "de": "Ich mag kein scharfes Essen."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

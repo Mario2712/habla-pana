@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann erzählen, was ich gestern gemacht habe. · Ich kann fragen, was jemand gemacht hat. · Ich kann von gestern, heute und morgen erzählen.
+
+**💬 Aufgabe für den Alltag:** Erzähl deiner Frau heute Abend auf Spanisch drei Dinge, die du heute gemacht hast: Hoy trabajé …
+
+**🧳 Spickzettel:** **Ayer fui a la playa.** (Gestern war ich am Strand.) · **¡Qué fino! / ¡Qué bien!** (Wie toll!)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

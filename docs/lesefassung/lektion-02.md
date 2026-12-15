@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann sagen, woher ich komme. · Ich kann nach der Herkunft fragen. · Ich kann verneinen: No, no soy de …
+
+**💬 Aufgabe für den Alltag:** Frag deine Frau auf Spanisch, woher ihre Eltern sind. Erzähl ihr, woher deine kommen.
+
+**🧳 Spickzettel:** **Soy de Austria.** (Ich bin aus Österreich.) · **¿De dónde eres?** (Woher bist du?) · **Soy austriaco / austriaca.** (Ich bin Österreicher / Österreicherin.)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

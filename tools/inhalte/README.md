@@ -14,5 +14,7 @@ python3 tools/inhalte/lessons3.py $L    # Lektion 4–8
 python3 tools/inhalte/didactics.py $L   # Lektion 1–8: Entdecken, Grammatik, Satzbaukasten, Erzähl mal, Vorschau-Dialog
 python3 tools/inhalte/lessons4.py $L    # Lektion 9–13
 python3 tools/inhalte/kapitel.py $L     # Titelbilder und Kapitel
+python3 tools/inhalte/ziele.py $L       # Ziele, Alltagsaufgabe, Spickzettel (Lektion 1–13)
+python3 tools/inhalte/lessons5.py $L    # Lektion 14 (Rückblick) bis 19
 python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen
 ```

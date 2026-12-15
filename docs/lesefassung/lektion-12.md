@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann jemanden einladen. · Ich kann höflich absagen und einen anderen Tag vorschlagen. · Ich kann sagen, was ich muss, kann und will.
+
+**💬 Aufgabe für den Alltag:** Lade deine Frau auf Spanisch zu etwas ein: ¿Quieres ir al cine el sábado? ¡Te invito!
+
+**🧳 Spickzettel:** **¿Puede hablar más despacio, por favor?** (Können Sie bitte langsamer sprechen?) · **Lo siento, no puedo.** (Tut mir leid, ich kann nicht.) · **¡Claro!** (Klar!)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

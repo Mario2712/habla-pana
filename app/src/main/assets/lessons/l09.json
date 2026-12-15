@@ -6,6 +6,25 @@
  "minutes": 20,
  "cover": "⏰",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
+ "goals": [
+  "Ich kann die Uhrzeit sagen und fragen.",
+  "Ich kann Termine mit Wochentag und Uhrzeit ausmachen."
+ ],
+ "homework": "Sag heute jedes Mal, wenn du auf die Uhr schaust, die Uhrzeit leise auf Spanisch.",
+ "travel": [
+  {
+   "es": "¿Qué hora es?",
+   "de": "Wie spät ist es?"
+  },
+  {
+   "es": "¿A qué hora?",
+   "de": "Um wie viel Uhr?"
+  },
+  {
+   "es": "A las ocho de la mañana.",
+   "de": "Um acht Uhr morgens."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

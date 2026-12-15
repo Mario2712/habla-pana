@@ -1,0 +1,883 @@
+{
+ "id": "l18",
+ "number": 18,
+ "title": "¡Buen provecho!",
+ "subtitle": "Im Restaurant",
+ "minutes": 20,
+ "cover": "🍽️",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann im Restaurant bestellen und nach Empfehlungen fragen.",
+  "Ich kann sagen, was ich nicht esse oder vertrage.",
+  "Ich kann Essen loben und die Rechnung verlangen."
+ ],
+ "homework": "Bestell beim nächsten gemeinsamen Essen auf Spanisch, als wäre deine Frau die Kellnerin. Und lob das Essen: ¡Está muy rico!",
+ "travel": [
+  {
+   "es": "¿Me trae la carta, por favor?",
+   "de": "Bringen Sie mir bitte die Speisekarte?"
+  },
+  {
+   "es": "¿Qué me recomienda?",
+   "de": "Was empfehlen Sie mir?"
+  },
+  {
+   "es": "Para mí, el pollo.",
+   "de": "Für mich das Hähnchen."
+  },
+  {
+   "es": "Soy vegetariano / vegetariana.",
+   "de": "Ich bin Vegetarier / Vegetarierin."
+  },
+  {
+   "es": "Sin picante, por favor.",
+   "de": "Nicht scharf, bitte."
+  },
+  {
+   "es": "¡Está muy rico!",
+   "de": "Es schmeckt sehr gut!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Bringen Sie mir die Speisekarte?",
+   "es": "¿___ trae la carta?",
+   "options": [
+    "Me",
+    "Te",
+    "Le"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Für mich das Fleisch.",
+   "es": "___ mí, la carne.",
+   "options": [
+    "Para",
+    "Por",
+    "Con"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das Essen schmeckt sehr gut.",
+   "es": "La comida está muy ___.",
+   "options": [
+    "rica",
+    "rico"
+   ],
+   "answer": 0,
+   "explanation": "La comida ist weiblich: rica."
+  },
+  {
+   "type": "gap",
+   "de": "Was empfehlen Sie mir?",
+   "es": "¿Qué me ___?",
+   "options": [
+    "recomienda",
+    "recomiendo",
+    "recomiendas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Der Kellner kommt an deinen Tisch.",
+   "speaker": "Mesonero",
+   "prompt": "Buenas noches. ¿Qué van a tomar?",
+   "accepted": [
+    "para mi",
+    "una limonada",
+    "un jugo",
+    "una cerveza",
+    "agua"
+   ],
+   "tip": "Zum Beispiel: Para mí, una limonada, por favor."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Kellnerin fragt, ob es geschmeckt hat.",
+   "speaker": "Mesonera",
+   "prompt": "¿Todo bien? ¿Les gustó?",
+   "accepted": [
+    "muy rico",
+    "rico",
+    "delicioso",
+    "si",
+    "gracias"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Sí, estuvo muy rico! Gracias."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee mit Milch.",
+   "es": "Quiero un café con leche."
+  },
+  {
+   "type": "practice",
+   "de": "Bekomme ich die Rechnung, bitte?",
+   "es": "¿Me da la cuenta, por favor?"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie mir helfen?",
+   "es": "¿Me puede ayudar?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag kein scharfes Essen.",
+   "es": "No me gusta el picante."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Im Restaurant",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Mesonero": "m",
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Mesonero",
+     "es": "Buenas noches. Aquí tienen la carta. ¿Qué van a tomar?",
+     "de": "Guten Abend. Hier ist die Karte. Was möchten Sie trinken?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Para mí, una cerveza. ¿Y tú, Lukas?",
+     "de": "Für mich ein Bier. Und du, Lukas?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un jugo de mango, por favor. ¿Qué me recomienda?",
+     "de": "Einen Mangosaft, bitte. Was empfehlen Sie mir?"
+    },
+    {
+     "speaker": "Mesonero",
+     "es": "El pabellón criollo. Es el plato típico.",
+     "de": "Den Pabellón criollo. Das ist das typische Gericht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Bueno, para mí un pabellón. Pero sin picante, por favor.",
+     "de": "Gut, für mich einen Pabellón. Aber nicht scharf, bitte."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "El pabellón no es picante, ¡tranquilo!",
+     "de": "Pabellón ist nicht scharf, keine Sorge!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Mmm, está muy rico! ¿Nos trae la cuenta?",
+     "de": "Mmm, das schmeckt sehr gut! Bringen Sie uns die Rechnung?"
+    },
+    {
+     "speaker": "Mesonero",
+     "es": "¡Con gusto! ¡Buen provecho!",
+     "de": "Gern! Guten Appetit!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Bestellen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿Me da la cuenta?",
+     "de": "Geben Sie mir die Rechnung?"
+    },
+    {
+     "es": "¿Me trae la carta?",
+     "de": "Bringen Sie mir die Karte?"
+    },
+    {
+     "es": "¿Me recomienda algo?",
+     "de": "Empfehlen Sie mir etwas?"
+    },
+    {
+     "es": "Me gusta el pescado.",
+     "de": "Mir gefällt der Fisch."
+    }
+   ],
+   "question": "Was bedeutet das me in allen Sätzen?",
+   "options": [
+    "mir",
+    "ich",
+    "mein"
+   ],
+   "answer": 0,
+   "explanation": "Me steht für mir und kommt vor das Verb: me da, me trae, me gusta. Das Muster kennst du schon!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Erst mal die Karte:"
+    },
+    {
+     "es": "¿Me trae la carta, por favor?"
+    },
+    {
+     "de": "Bringen Sie mir die Karte?"
+    },
+    {
+     "de": "Und dann die Frage aller Fragen:"
+    },
+    {
+     "es": "¿Qué me recomienda?"
+    },
+    {
+     "de": "Was empfehlen Sie mir?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mir die Speisekarte, bitte?",
+   "es": "¿Me trae la carta, por favor?"
+  },
+  {
+   "type": "practice",
+   "de": "Was empfehlen Sie mir?",
+   "es": "¿Qué me recomienda?"
+  },
+  {
+   "type": "practice",
+   "de": "Was ist das?",
+   "es": "¿Qué es esto?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bestellen geht ganz entspannt mit:"
+    },
+    {
+     "es": "Para mí …"
+    },
+    {
+     "de": "Für mich …"
+    },
+    {
+     "es": "Para mí, el pollo."
+    },
+    {
+     "de": "Und zu trinken?"
+    },
+    {
+     "es": "Para tomar, una limonada."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Für mich das Hähnchen.",
+   "es": "Para mí, el pollo."
+  },
+  {
+   "type": "practice",
+   "de": "Für mich den Fisch, bitte.",
+   "es": "Para mí, el pescado, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Zu trinken eine Limonade.",
+   "es": "Para tomar, una limonada."
+  },
+  {
+   "type": "practice",
+   "de": "Für meine Frau das Fleisch.",
+   "es": "Para mi esposa, la carne."
+  },
+  {
+   "type": "grammar",
+   "title": "Mir, dir, ihm",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "me trae",
+     "bringen Sie mir"
+    ],
+    [
+     "te trae",
+     "bringt dir"
+    ],
+    [
+     "le trae",
+     "bringt ihm, ihr, Ihnen"
+    ],
+    [
+     "nos trae",
+     "bringt uns"
+    ],
+    [
+     "les trae",
+     "bringt ihnen"
+    ]
+   ],
+   "note": "Wie bei gustar: me gusta (mir gefällt), le gusta (ihm gefällt). Das kleine Wort steht vor dem Verb."
+  },
+  {
+   "type": "pattern",
+   "title": "Bestellen",
+   "formula": "Para + Person + Gericht",
+   "es": "Para {who}, {food}, por favor.",
+   "de": "Für {who} {food}, bitte.",
+   "slots": {
+    "who": [
+     {
+      "es": "mí",
+      "de": "mich"
+     },
+     {
+      "es": "mi esposa",
+      "de": "meine Frau"
+     },
+     {
+      "es": "mi amigo",
+      "de": "meinen Freund"
+     },
+     {
+      "es": "la niña",
+      "de": "das Mädchen"
+     }
+    ],
+    "food": [
+     {
+      "es": "el pollo",
+      "de": "das Hähnchen"
+     },
+     {
+      "es": "el pescado",
+      "de": "den Fisch"
+     },
+     {
+      "es": "la carne",
+      "de": "das Fleisch"
+     },
+     {
+      "es": "una ensalada",
+      "de": "einen Salat"
+     },
+     {
+      "es": "una sopa",
+      "de": "eine Suppe"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Was ich nicht esse"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Kein Fleisch?"
+    },
+    {
+     "es": "Soy vegetariano."
+    },
+    {
+     "de": "Als Frau:"
+    },
+    {
+     "es": "Soy vegetariana."
+    },
+    {
+     "de": "Nicht scharf:"
+    },
+    {
+     "es": "sin picante."
+    },
+    {
+     "de": "Und bei Allergien:"
+    },
+    {
+     "es": "Soy alérgico al maní."
+    },
+    {
+     "de": "Ich bin allergisch gegen Erdnüsse."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Vegetarier.",
+   "es": "Soy vegetariano.",
+   "alt": [
+    "Soy vegetariana."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Nicht scharf, bitte.",
+   "es": "Sin picante, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse kein Fleisch.",
+   "es": "No como carne."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin allergisch gegen Erdnüsse.",
+   "es": "Soy alérgico al maní.",
+   "alt": [
+    "Soy alérgica al maní."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hat das Fleisch?",
+   "es": "¿Tiene carne?"
+  },
+  {
+   "type": "section",
+   "title": "Wie schmeckt's?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Lecker!"
+    },
+    {
+     "es": "¡Está muy rico!"
+    },
+    {
+     "de": "Oder:"
+    },
+    {
+     "es": "¡Delicioso!"
+    },
+    {
+     "de": "Und am Ende:"
+    },
+    {
+     "es": "¿Me trae la cuenta, por favor?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es schmeckt sehr gut!",
+   "es": "¡Está muy rico!"
+  },
+  {
+   "type": "practice",
+   "de": "Köstlich!",
+   "es": "¡Delicioso!"
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mir die Rechnung, bitte?",
+   "es": "¿Me trae la cuenta, por favor?"
+  },
+  {
+   "type": "build",
+   "de": "Für mich das Hähnchen, bitte.",
+   "es": "Para mí, el pollo, por favor.",
+   "extra": [
+    "por"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Para mí, una sopa y para tomar, un jugo de mango.",
+   "options": [
+    "Für mich eine Suppe und zu trinken einen Mangosaft.",
+    "Ich möchte Mangosuppe.",
+    "Für mich Hähnchen und Saft."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la carta",
+     "de": "die Speisekarte"
+    },
+    {
+     "es": "el pollo",
+     "de": "das Hähnchen"
+    },
+    {
+     "es": "el pescado",
+     "de": "der Fisch"
+    },
+    {
+     "es": "sin picante",
+     "de": "nicht scharf"
+    },
+    {
+     "es": "¡está rico!",
+     "de": "es schmeckt!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Nationalgericht Venezuelas:"
+    },
+    {
+     "es": "el pabellón criollo."
+    },
+    {
+     "de": "Reis, schwarze Bohnen, gezupftes Rindfleisch und gebratene Kochbananen."
+    },
+    {
+     "de": "Mit Spiegelei obendrauf heißt es:"
+    },
+    {
+     "es": "pabellón a caballo."
+    },
+    {
+     "de": "Pabellón zu Pferd!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Für mich einen Pabellón, bitte. (Venezuela)",
+   "es": "Para mí, un pabellón, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Kellner heißt in Venezuela"
+    },
+    {
+     "es": "el mesonero."
+    },
+    {
+     "de": "In Mexiko"
+    },
+    {
+     "es": "el mesero,"
+    },
+    {
+     "de": "in Argentinien"
+    },
+    {
+     "es": "el mozo."
+    },
+    {
+     "de": "Und anderswo oft"
+    },
+    {
+     "es": "el camarero."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt der Kellner in Venezuela?",
+   "options": [
+    "El mozo",
+    "El mesonero",
+    "El camarero"
+   ],
+   "answer": 1,
+   "explanation": "In Venezuela „mesonero“, in Mexiko „mesero“, in Argentinien „mozo“."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mittags gibt's in vielen Ländern ein günstiges Tagesmenü."
+    },
+    {
+     "de": "In Mexiko heißt es"
+    },
+    {
+     "es": "comida corrida,"
+    },
+    {
+     "de": "in Kolumbien"
+    },
+    {
+     "es": "el corrientazo."
+    },
+    {
+     "de": "Suppe, Hauptgericht, Saft: satt für wenig Geld."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt das günstige Mittagsmenü in Mexiko?",
+   "options": [
+    "Comida corrida",
+    "Pabellón",
+    "Tapas"
+   ],
+   "answer": 0,
+   "explanation": "In Mexiko „comida corrida“, in Kolumbien „corrientazo“."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Kellner empfiehlt dir etwas.",
+   "speaker": "Mesonero",
+   "prompt": "Le recomiendo el pescado. ¿Le gusta?",
+   "accepted": [
+    "si",
+    "no",
+    "me gusta",
+    "para mi",
+    "prefiero"
+   ],
+   "tip": "Zum Beispiel: Sí, me gusta. Para mí, el pescado."
+  },
+  {
+   "type": "speak",
+   "situation": "Du bist mit deiner Frau im Restaurant. Hol die Karte, frag nach einer Empfehlung, bestell Essen und Getränke für beide, lob das Essen und verlange die Rechnung.",
+   "checks": [
+    {
+     "label": "Karte",
+     "keywords": [
+      "la carta",
+      "me trae"
+     ]
+    },
+    {
+     "label": "Empfehlung",
+     "keywords": [
+      "recomienda"
+     ]
+    },
+    {
+     "label": "Bestellung",
+     "keywords": [
+      "para mi",
+      "para mi esposa",
+      "quiero"
+     ]
+    },
+    {
+     "label": "Getränk",
+     "keywords": [
+      "para tomar",
+      "jugo",
+      "limonada",
+      "agua",
+      "cerveza"
+     ]
+    },
+    {
+     "label": "Lob",
+     "keywords": [
+      "rico",
+      "delicioso"
+     ]
+    },
+    {
+     "label": "Rechnung",
+     "keywords": [
+      "la cuenta"
+     ]
+    }
+   ],
+   "example": "¿Me trae la carta, por favor? ¿Qué me recomienda? Para mí, el pescado, y para mi esposa, el pollo. Para tomar, dos limonadas. ¡Está muy rico! ¿Me trae la cuenta, por favor?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿me trae …?",
+     "de": "bringen Sie mir …?"
+    },
+    {
+     "es": "la carta",
+     "de": "die Speisekarte"
+    },
+    {
+     "es": "¿qué me recomienda?",
+     "de": "was empfehlen Sie mir?"
+    },
+    {
+     "es": "para mí …",
+     "de": "für mich …"
+    },
+    {
+     "es": "para tomar",
+     "de": "zu trinken"
+    },
+    {
+     "es": "el pollo",
+     "de": "das Hähnchen"
+    },
+    {
+     "es": "el pescado",
+     "de": "der Fisch"
+    },
+    {
+     "es": "la carne",
+     "de": "das Fleisch"
+    },
+    {
+     "es": "la ensalada",
+     "de": "der Salat"
+    },
+    {
+     "es": "la sopa",
+     "de": "die Suppe"
+    },
+    {
+     "es": "soy vegetariano / vegetariana",
+     "de": "ich bin Vegetarier / Vegetarierin"
+    },
+    {
+     "es": "sin picante",
+     "de": "nicht scharf"
+    },
+    {
+     "es": "el maní",
+     "de": "die Erdnuss"
+    },
+    {
+     "es": "¡está muy rico!",
+     "de": "es schmeckt sehr gut!"
+    },
+    {
+     "es": "¡delicioso!",
+     "de": "köstlich!"
+    },
+    {
+     "es": "¡buen provecho!",
+     "de": "guten Appetit!"
+    },
+    {
+     "es": "el mesonero",
+     "de": "der Kellner",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el pabellón criollo",
+     "de": "Nationalgericht",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Im Restaurant",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas essen in Acarigua zu Abend.",
+   "voices": {
+    "Mesonero": "m",
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Mesonero",
+     "es": "Buenas noches. Aquí tienen la carta. ¿Qué van a tomar?",
+     "de": "Guten Abend. Hier ist die Karte. Was möchten Sie trinken?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Para mí, una cerveza. ¿Y tú, Lukas?",
+     "de": "Für mich ein Bier. Und du, Lukas?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un jugo de mango, por favor. ¿Qué me recomienda?",
+     "de": "Einen Mangosaft, bitte. Was empfehlen Sie mir?"
+    },
+    {
+     "speaker": "Mesonero",
+     "es": "El pabellón criollo. Es el plato típico.",
+     "de": "Den Pabellón criollo. Das ist das typische Gericht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Bueno, para mí un pabellón. Pero sin picante, por favor.",
+     "de": "Gut, für mich einen Pabellón. Aber nicht scharf, bitte."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "El pabellón no es picante, ¡tranquilo!",
+     "de": "Pabellón ist nicht scharf, keine Sorge!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Mmm, está muy rico! ¿Nos trae la cuenta?",
+     "de": "Mmm, das schmeckt sehr gut! Bringen Sie uns die Rechnung?"
+    },
+    {
+     "speaker": "Mesonero",
+     "es": "¡Con gusto! ¡Buen provecho!",
+     "de": "Gern! Guten Appetit!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was trinkt Lukas?",
+   "options": [
+    "Ein Bier",
+    "Einen Mangosaft",
+    "Eine Limonade"
+   ],
+   "answer": 1,
+   "explanation": "„Un jugo de mango, por favor.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum sagt Andrés „¡tranquilo!“?",
+   "options": [
+    "Lukas ist zu laut",
+    "Pabellón ist nicht scharf",
+    "Die Rechnung ist billig"
+   ],
+   "answer": 1,
+   "explanation": "„El pabellón no es picante, ¡tranquilo!“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Buen provecho! Lektion 18 ist geschafft."
+    },
+    {
+     "de": "Du bestellst, fragst nach Empfehlungen und lobst den Koch."
+    },
+    {
+     "de": "In Lektion 19 gehen wir einkaufen!"
+    }
+   ]
+  }
+ ]
+}

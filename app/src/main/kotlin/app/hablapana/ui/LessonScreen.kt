@@ -71,6 +71,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -157,7 +158,11 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                 Finished(lesson, onExit, onExercises)
             } else {
                 key(index) {
-                    StepView(lesson.steps[index], app.speaker, listener, settings, names, onResult = {}, onNext = ::next)
+                    StepView(
+                        lesson.steps[index], app.speaker, listener, settings, names,
+                        onResult = {}, onNext = ::next,
+                        goals = if (index == 0) lesson.goals else emptyList(),
+                    )
                 }
             }
         }
@@ -173,14 +178,16 @@ internal fun StepView(
     names: Set<String>,
     onResult: (Boolean) -> Unit,
     onNext: () -> Unit,
+    goals: List<String> = emptyList(),
 ) {
     when (step) {
+        is Step.Goals -> GoalsStep(step, onNext)
         is Step.Build -> BuildStep(step, names, speaker, onResult, onNext)
         is Step.Match -> MatchStep(step, speaker, onResult, onNext)
         is Step.Listen -> ListenStep(step, speaker, onResult, onNext)
         is Step.Gap -> GapStep(step, speaker, onResult, onNext)
         is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
-        is Step.Section -> SectionStep(step, onNext)
+        is Step.Section -> SectionStep(step, onNext, goals)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
         is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult)
         is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
@@ -211,9 +218,9 @@ internal fun Label(text: String) {
 }
 
 @Composable
-private fun SectionStep(step: Step.Section, onNext: () -> Unit) {
+private fun SectionStep(step: Step.Section, onNext: () -> Unit, goals: List<String> = emptyList()) {
     StepLayout(buttons = { BigButton("Los geht's", onNext) }) {
-        Spacer(Modifier.height(80.dp))
+        Spacer(Modifier.height(if (goals.isEmpty()) 80.dp else 24.dp))
         Text(
             step.title,
             style = MaterialTheme.typography.headlineMedium,
@@ -224,6 +231,45 @@ private fun SectionStep(step: Step.Section, onNext: () -> Unit) {
         if (step.text.isNotBlank()) {
             Text(step.text, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         }
+        if (goals.isNotEmpty()) {
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer), modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("🎯 Nach dieser Lektion kannst du:", fontWeight = FontWeight.Bold)
+                    goals.forEach { Text("• $it") }
+                }
+            }
+        }
+    }
+}
+
+/** Kannst du das? Ziele antippen, die man schon beherrscht. */
+@Composable
+private fun GoalsStep(step: Step.Goals, onNext: () -> Unit) {
+    val done = remember { mutableStateListOf<Int>() }
+    StepLayout(buttons = { BigButton("Weiter", onNext) }) {
+        Label("🎯 Kannst du das?")
+        Text(step.title, style = MaterialTheme.typography.titleMedium)
+        step.items.forEachIndexed { i, item ->
+            val on = i in done
+            Card(
+                colors = CardDefaults.cardColors(containerColor = if (on) Feedback.good.copy(alpha = 0.15f) else MaterialTheme.colorScheme.surfaceVariant),
+                modifier = Modifier.fillMaxWidth().clickable { if (on) done.remove(i) else done.add(i) },
+            ) {
+                Row(Modifier.padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(if (on) "✅" else "⬜")
+                    Spacer(Modifier.width(10.dp))
+                    Text(item)
+                }
+            }
+        }
+        Text(
+            when {
+                done.size == step.items.size -> "¡Excelente! Alles sitzt."
+                done.size >= step.items.size / 2 -> "${done.size} von ${step.items.size}. Den Rest holt der Rückblick nach!"
+                else -> "${done.size} von ${step.items.size}. Kein Problem: Wiederhole die Lektionen, bei denen du unsicher bist."
+            },
+            color = MaterialTheme.colorScheme.secondary, fontWeight = FontWeight.Bold,
+        )
     }
 }
 
@@ -707,15 +753,33 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         BigButton("🎯 Übungsmix starten", onExercises)
         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
     }) {
-        Spacer(Modifier.height(60.dp))
+        Spacer(Modifier.height(24.dp))
         Text("¡Muy bien!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         Text("Lektion ${lesson.number} geschafft.", style = MaterialTheme.typography.titleLarge,
             textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
-        Text(
-            "${lesson.words.size} Wörter sind jetzt in deinem Wiederholungsstapel. Du kannst sie ab sofort unter „Wiederholen“ üben.",
-            textAlign = TextAlign.Center,
-            modifier = Modifier.fillMaxWidth().align(Alignment.CenterHorizontally),
-        )
+        if (lesson.goals.isNotEmpty()) {
+            Card(colors = CardDefaults.cardColors(containerColor = Feedback.good.copy(alpha = 0.12f)), modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("Das kannst du jetzt:", fontWeight = FontWeight.Bold)
+                    lesson.goals.forEach { Text("✅ $it") }
+                }
+            }
+        }
+        if (lesson.homework.isNotBlank()) {
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer), modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("💬 Aufgabe für den Alltag", fontWeight = FontWeight.Bold)
+                    Text(lesson.homework)
+                }
+            }
+        }
+        if (lesson.words.isNotEmpty()) {
+            Text(
+                "${lesson.words.size} Wörter sind jetzt in deinem Wiederholungsstapel.",
+                textAlign = TextAlign.Center, style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
     }
 }

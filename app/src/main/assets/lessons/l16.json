@@ -1,0 +1,818 @@
+{
+ "id": "l16",
+ "number": 16,
+ "title": "La posada",
+ "subtitle": "Unterkunft",
+ "minutes": 20,
+ "cover": "🏨",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann in einer Unterkunft einchecken.",
+  "Ich kann höflich mit usted fragen.",
+  "Ich kann sagen, wenn etwas nicht funktioniert."
+ ],
+ "homework": "Sprich deine Frau heute einmal höflich mit usted an, wie eine Rezeptionistin: ¿Me puede ayudar, por favor?",
+ "travel": [
+  {
+   "es": "Tengo una reserva.",
+   "de": "Ich habe eine Reservierung."
+  },
+  {
+   "es": "¿A qué hora es el desayuno?",
+   "de": "Um wie viel Uhr ist das Frühstück?"
+  },
+  {
+   "es": "¿Cuál es la clave del wifi?",
+   "de": "Wie ist das WLAN-Passwort?"
+  },
+  {
+   "es": "El aire acondicionado no funciona.",
+   "de": "Die Klimaanlage funktioniert nicht."
+  },
+  {
+   "es": "¿Me puede ayudar?",
+   "de": "Können Sie mir helfen?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Können Sie mir helfen?",
+   "es": "¿Me ___ ayudar?",
+   "options": [
+    "puede",
+    "puedes",
+    "puedo"
+   ],
+   "answer": 0,
+   "explanation": "Höflich mit usted: puede."
+  },
+  {
+   "type": "gap",
+   "de": "Haben Sie ein Zimmer?",
+   "es": "¿___ una habitación?",
+   "options": [
+    "Tiene",
+    "Tienes",
+    "Tengo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Die Dusche funktioniert nicht.",
+   "es": "La ducha no ___.",
+   "options": [
+    "funciona",
+    "funcionan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Für drei Nächte.",
+   "es": "Para tres ___.",
+   "options": [
+    "noches",
+    "días",
+    "semanas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Die Rezeptionistin begrüßt dich.",
+   "speaker": "Recepcionista",
+   "prompt": "Buenas noches. ¿En qué le puedo ayudar?",
+   "accepted": [
+    "tengo una reserva",
+    "una habitacion",
+    "quiero",
+    "tiene"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Buenas noches. Tengo una reserva a nombre de Lukas."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Rezeptionistin fragt nach deinen Wünschen.",
+   "speaker": "Recepcionista",
+   "prompt": "¿Habitación sencilla o doble?",
+   "accepted": [
+    "doble",
+    "sencilla"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Doble, por favor."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich komme aus Wien.",
+   "es": "Vengo de Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe zwei Wochen.",
+   "es": "Me quedo dos semanas."
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist der Ausgang?",
+   "es": "¿Dónde está la salida?"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du langsamer sprechen?",
+   "es": "¿Puedes hablar más despacio?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: In der Posada",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Recepcionista": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Recepcionista",
+     "es": "Buenas noches. ¡Bienvenido! ¿En qué le puedo ayudar?",
+     "de": "Guten Abend. Willkommen! Wie kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas noches. Tengo una reserva a nombre de Lukas.",
+     "de": "Guten Abend. Ich habe eine Reservierung auf den Namen Lukas."
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "Sí, una habitación doble para tres noches. Aquí tiene la llave.",
+     "de": "Ja, ein Doppelzimmer für drei Nächte. Hier ist der Schlüssel."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Gracias. ¿A qué hora es el desayuno?",
+     "de": "Danke. Um wie viel Uhr ist das Frühstück?"
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "De siete a diez. Hay arepas y café de Mérida.",
+     "de": "Von sieben bis zehn. Es gibt Arepas und Kaffee aus Mérida."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué bien! ¿Y cuál es la clave del wifi?",
+     "de": "Wie schön! Und wie ist das WLAN-Passwort?"
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "Está en la llave. ¡Que descanse!",
+     "de": "Es steht am Schlüssel. Ruhen Sie sich gut aus!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Einchecken"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Endlich ankommen! Das Zimmer:"
+    },
+    {
+     "es": "la habitación."
+    },
+    {
+     "de": "Ich habe eine Reservierung:"
+    },
+    {
+     "es": "Tengo una reserva."
+    },
+    {
+     "de": "Für drei Nächte:"
+    },
+    {
+     "es": "para tres noches."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe eine Reservierung.",
+   "es": "Tengo una reserva."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe eine Reservierung für drei Nächte.",
+   "es": "Tengo una reserva para tres noches."
+  },
+  {
+   "type": "practice",
+   "de": "Eine Reservierung auf den Namen Lukas.",
+   "es": "Una reserva a nombre de Lukas."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Einzelzimmer:"
+    },
+    {
+     "es": "una habitación sencilla."
+    },
+    {
+     "de": "Doppelzimmer:"
+    },
+    {
+     "es": "una habitación doble."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ein Doppelzimmer, bitte.",
+   "es": "Una habitación doble, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte ein Einzelzimmer.",
+   "es": "Quiero una habitación sencilla."
+  },
+  {
+   "type": "section",
+   "title": "Höflich fragen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿Puedes ayudarme?",
+     "de": "Kannst du mir helfen? (Freund)"
+    },
+    {
+     "es": "¿Puede ayudarme?",
+     "de": "Können Sie mir helfen? (höflich)"
+    },
+    {
+     "es": "¿Tienes wifi?",
+     "de": "Hast du WLAN?"
+    },
+    {
+     "es": "¿Tiene wifi?",
+     "de": "Haben Sie WLAN?"
+    }
+   ],
+   "question": "Wie fragt man höflich mit Sie?",
+   "options": [
+    "Mit der Verbform von er/sie: puede, tiene",
+    "Mit der du-Form: puedes, tienes",
+    "Mit der ich-Form"
+   ],
+   "answer": 0,
+   "explanation": "Usted (Sie) benutzt die Form von er und sie: usted puede, usted tiene. Das kennst du alles schon!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Im Hotel, beim Arzt, mit Älteren sagt man"
+    },
+    {
+     "es": "usted."
+    },
+    {
+     "de": "Das ist das Sie. Und das Tolle: Die Verbform kennst du schon! Es ist die von er und sie."
+    },
+    {
+     "es": "¿Tiene una habitación? ¿Me puede ayudar?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie ein Zimmer?",
+   "es": "¿Tiene una habitación?"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie mir helfen?",
+   "es": "¿Me puede ayudar?",
+   "alt": [
+    "¿Puede ayudarme?"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie WLAN?",
+   "es": "¿Tiene wifi?"
+  },
+  {
+   "type": "practice",
+   "de": "Woher kommen Sie?",
+   "es": "¿De dónde viene?",
+   "alt": [
+    "¿De dónde es?"
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Du oder Sie?",
+   "header": [
+    "tú (du)",
+    "usted (Sie)",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "tienes",
+     "tiene",
+     "haben"
+    ],
+    [
+     "puedes",
+     "puede",
+     "können"
+    ],
+    [
+     "quieres",
+     "quiere",
+     "wollen"
+    ],
+    [
+     "eres",
+     "es",
+     "sein"
+    ],
+    [
+     "vienes",
+     "viene",
+     "kommen"
+    ]
+   ],
+   "note": "In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Vosotros brauchst du hier nicht.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Höflich fragen",
+   "formula": "¿Me puede + Verb …, por favor?",
+   "es": "¿Me puede {act}, por favor?",
+   "de": "Können Sie {act}, bitte?",
+   "slots": {
+    "act": [
+     {
+      "es": "ayudar",
+      "de": "mir helfen"
+     },
+     {
+      "es": "llamar un taxi",
+      "de": "mir ein Taxi rufen"
+     },
+     {
+      "es": "dar la clave del wifi",
+      "de": "mir das WLAN-Passwort geben"
+     },
+     {
+      "es": "despertar a las siete",
+      "de": "mich um sieben wecken"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "section",
+   "title": "Fragen zum Aufenthalt"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Um wie viel Uhr ist das Frühstück?"
+    },
+    {
+     "es": "¿A qué hora es el desayuno?"
+    },
+    {
+     "de": "Und das wichtigste Wort im Hotel:"
+    },
+    {
+     "es": "la clave del wifi."
+    },
+    {
+     "de": "Das WLAN-Passwort!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr ist das Frühstück?",
+   "es": "¿A qué hora es el desayuno?"
+  },
+  {
+   "type": "practice",
+   "de": "Wie ist das WLAN-Passwort?",
+   "es": "¿Cuál es la clave del wifi?"
+  },
+  {
+   "type": "practice",
+   "de": "Der Schlüssel, bitte.",
+   "es": "La llave, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn etwas nicht geht?"
+    },
+    {
+     "es": "No funciona."
+    },
+    {
+     "es": "El aire acondicionado no funciona."
+    },
+    {
+     "de": "Die Klimaanlage funktioniert nicht. In der Hitze ein echter Notfall!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Die Klimaanlage funktioniert nicht.",
+   "es": "El aire acondicionado no funciona."
+  },
+  {
+   "type": "practice",
+   "de": "Die Dusche funktioniert nicht.",
+   "es": "La ducha no funciona."
+  },
+  {
+   "type": "practice",
+   "de": "Es gibt kein warmes Wasser.",
+   "es": "No hay agua caliente."
+  },
+  {
+   "type": "build",
+   "de": "Können Sie mir helfen, bitte?",
+   "es": "¿Me puede ayudar, por favor?",
+   "extra": [
+    "puedes"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "El desayuno es de siete a diez.",
+   "options": [
+    "Das Frühstück ist von sieben bis zehn.",
+    "Das Frühstück kostet zehn.",
+    "Das Abendessen ist um sieben."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la habitación",
+     "de": "das Zimmer"
+    },
+    {
+     "es": "la reserva",
+     "de": "die Reservierung"
+    },
+    {
+     "es": "la llave",
+     "de": "der Schlüssel"
+    },
+    {
+     "es": "la clave",
+     "de": "das Passwort"
+    },
+    {
+     "es": "no funciona",
+     "de": "funktioniert nicht"
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Problem melden",
+   "formula": "Ding + no funciona",
+   "es": "{thing} no funciona.",
+   "de": "{thing} funktioniert nicht.",
+   "slots": {
+    "thing": [
+     {
+      "es": "el aire acondicionado",
+      "de": "die Klimaanlage"
+     },
+     {
+      "es": "la ducha",
+      "de": "die Dusche"
+     },
+     {
+      "es": "el wifi",
+      "de": "das WLAN"
+     },
+     {
+      "es": "la llave",
+      "de": "der Schlüssel"
+     },
+     {
+      "es": "la televisión",
+      "de": "der Fernseher"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela übernachtest du oft nicht im Hotel, sondern in einer"
+    },
+    {
+     "es": "posada."
+    },
+    {
+     "de": "Ein kleines, familiäres Gästehaus. Typisch in Los Roques oder in den Anden bei Mérida."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Steckdosen! In Venezuela, Kolumbien und Mexiko gibt es 110 bis 120 Volt."
+    },
+    {
+     "de": "Und flache Stecker wie in den USA."
+    },
+    {
+     "de": "Also: Adapter nicht vergessen!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was brauchst du in Venezuela für deine Steckdose?",
+   "options": [
+    "Nichts",
+    "Einen Adapter",
+    "Ein Verlängerungskabel"
+   ],
+   "answer": 1,
+   "explanation": "Die Stecker sind flach wie in den USA."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mit usted bist du immer auf der sicheren Seite."
+    },
+    {
+     "de": "Bei Älteren, im Amt, im Hotel."
+    },
+    {
+     "de": "Und wenn jemand sagt: ¡Tutéame!, heißt das: Sag du zu mir!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "respond",
+   "situation": "Du rufst bei der Rezeption an.",
+   "speaker": "Recepcionista",
+   "prompt": "Recepción, buenas noches.",
+   "accepted": [
+    "no funciona",
+    "no hay",
+    "me puede",
+    "tengo un problema"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Buenas noches. El aire acondicionado no funciona. ¿Me puede ayudar?"
+  },
+  {
+   "type": "speak",
+   "situation": "Du checkst in einer Posada ein. Begrüße die Rezeptionistin, nenn deine Reservierung, frag nach Frühstück und WLAN. Und melde, dass die Dusche nicht funktioniert.",
+   "checks": [
+    {
+     "label": "Reservierung",
+     "keywords": [
+      "reserva"
+     ]
+    },
+    {
+     "label": "Zimmer",
+     "keywords": [
+      "habitacion",
+      "doble",
+      "sencilla",
+      "noches"
+     ]
+    },
+    {
+     "label": "Frühstück",
+     "keywords": [
+      "desayuno"
+     ]
+    },
+    {
+     "label": "WLAN",
+     "keywords": [
+      "wifi",
+      "clave"
+     ]
+    },
+    {
+     "label": "Problem",
+     "keywords": [
+      "no funciona",
+      "no hay"
+     ]
+    },
+    {
+     "label": "Höflich",
+     "keywords": [
+      "me puede",
+      "por favor",
+      "tiene"
+     ]
+    }
+   ],
+   "example": "Buenas noches. Tengo una reserva para tres noches. ¿A qué hora es el desayuno? ¿Cuál es la clave del wifi? Y la ducha no funciona. ¿Me puede ayudar?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "la habitación",
+     "de": "das Zimmer"
+    },
+    {
+     "es": "sencilla / doble",
+     "de": "Einzel- / Doppel-"
+    },
+    {
+     "es": "la reserva",
+     "de": "die Reservierung"
+    },
+    {
+     "es": "a nombre de …",
+     "de": "auf den Namen …"
+    },
+    {
+     "es": "la noche",
+     "de": "die Nacht"
+    },
+    {
+     "es": "usted",
+     "de": "Sie (höflich)"
+    },
+    {
+     "es": "¿me puede ayudar?",
+     "de": "können Sie mir helfen?"
+    },
+    {
+     "es": "¿tiene …?",
+     "de": "haben Sie …?"
+    },
+    {
+     "es": "el desayuno",
+     "de": "das Frühstück"
+    },
+    {
+     "es": "la llave",
+     "de": "der Schlüssel"
+    },
+    {
+     "es": "la clave del wifi",
+     "de": "das WLAN-Passwort"
+    },
+    {
+     "es": "no funciona",
+     "de": "funktioniert nicht"
+    },
+    {
+     "es": "el aire acondicionado",
+     "de": "die Klimaanlage"
+    },
+    {
+     "es": "la ducha",
+     "de": "die Dusche"
+    },
+    {
+     "es": "el agua caliente",
+     "de": "warmes Wasser"
+    },
+    {
+     "es": "la posada",
+     "de": "kleines Gästehaus",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "In der Posada",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas kommt abends in einer Posada in Mérida an.",
+   "voices": {
+    "Recepcionista": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Recepcionista",
+     "es": "Buenas noches. ¡Bienvenido! ¿En qué le puedo ayudar?",
+     "de": "Guten Abend. Willkommen! Wie kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas noches. Tengo una reserva a nombre de Lukas.",
+     "de": "Guten Abend. Ich habe eine Reservierung auf den Namen Lukas."
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "Sí, una habitación doble para tres noches. Aquí tiene la llave.",
+     "de": "Ja, ein Doppelzimmer für drei Nächte. Hier ist der Schlüssel."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Gracias. ¿A qué hora es el desayuno?",
+     "de": "Danke. Um wie viel Uhr ist das Frühstück?"
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "De siete a diez. Hay arepas y café de Mérida.",
+     "de": "Von sieben bis zehn. Es gibt Arepas und Kaffee aus Mérida."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué bien! ¿Y cuál es la clave del wifi?",
+     "de": "Wie schön! Und wie ist das WLAN-Passwort?"
+    },
+    {
+     "speaker": "Recepcionista",
+     "es": "Está en la llave. ¡Que descanse!",
+     "de": "Es steht am Schlüssel. Ruhen Sie sich gut aus!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie lange bleibt Lukas in der Posada?",
+   "options": [
+    "Eine Nacht",
+    "Drei Nächte",
+    "Eine Woche"
+   ],
+   "answer": 1,
+   "explanation": "„Una habitación doble para tres noches.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo steht das WLAN-Passwort?",
+   "options": [
+    "An der Rezeption",
+    "Am Schlüssel",
+    "Im Zimmer"
+   ],
+   "answer": 1,
+   "explanation": "„Está en la llave.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 16 ist geschafft."
+    },
+    {
+     "de": "Du checkst ein, fragst höflich nach und meldest Probleme."
+    },
+    {
+     "de": "In Lektion 17 geht's mit Taxi und Bus weiter."
+    }
+   ]
+  }
+ ]
+}

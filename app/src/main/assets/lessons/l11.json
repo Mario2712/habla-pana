@@ -6,6 +6,21 @@
  "minutes": 20,
  "cover": "🌅",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann meinen Tagesablauf beschreiben.",
+  "Ich kann sagen, wann ich aufstehe, esse und schlafen gehe."
+ ],
+ "homework": "Beschreib morgen früh beim Aufstehen leise auf Spanisch, was du gerade machst: Me levanto, me ducho …",
+ "travel": [
+  {
+   "es": "Me levanto temprano.",
+   "de": "Ich stehe früh auf."
+  },
+  {
+   "es": "¿A qué hora es el desayuno?",
+   "de": "Um wie viel Uhr ist das Frühstück?"
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

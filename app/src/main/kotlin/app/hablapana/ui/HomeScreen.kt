@@ -67,6 +67,7 @@ fun HomeScreen(
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
+    openPhrasebook: () -> Unit,
 ) {
     val progress by app.progress.state.collectAsState()
     val lessons = app.lessons.all
@@ -92,10 +93,15 @@ fun HomeScreen(
             item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
             item { WeekStrip(progress, today) }
             item {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Tile(if (stats.due > 0) "${stats.due}" else "✓", "🔁 Wiederholen", Modifier.weight(1f), enabled = stats.due > 0, onClick = openReview)
-                    Tile("🧱", "Satzbaukasten", Modifier.weight(1f), enabled = progress.completed.isNotEmpty(), onClick = openPatterns)
-                    Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Tile(if (stats.due > 0) "${stats.due}" else "✓", "🔁 Wiederholen", Modifier.weight(1f), enabled = stats.due > 0, onClick = openReview)
+                        Tile("🧱", "Satzbaukasten", Modifier.weight(1f), enabled = progress.completed.isNotEmpty(), onClick = openPatterns)
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
+                        Tile("🧳", "Spickzettel", Modifier.weight(1f), onClick = openPhrasebook)
+                    }
                 }
             }
             lessons.groupBy { it.chapter }.forEach { (chapter, list) ->

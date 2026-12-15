@@ -6,6 +6,26 @@
  "minutes": 20,
  "cover": "🎬",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann jemanden einladen.",
+  "Ich kann höflich absagen und einen anderen Tag vorschlagen.",
+  "Ich kann sagen, was ich muss, kann und will."
+ ],
+ "homework": "Lade deine Frau auf Spanisch zu etwas ein: ¿Quieres ir al cine el sábado? ¡Te invito!",
+ "travel": [
+  {
+   "es": "¿Puede hablar más despacio, por favor?",
+   "de": "Können Sie bitte langsamer sprechen?"
+  },
+  {
+   "es": "Lo siento, no puedo.",
+   "de": "Tut mir leid, ich kann nicht."
+  },
+  {
+   "es": "¡Claro!",
+   "de": "Klar!"
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

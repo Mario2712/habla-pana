@@ -6,6 +6,22 @@
  "minutes": 20,
  "cover": "📖",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann erzählen, was ich gestern gemacht habe.",
+  "Ich kann fragen, was jemand gemacht hat.",
+  "Ich kann von gestern, heute und morgen erzählen."
+ ],
+ "homework": "Erzähl deiner Frau heute Abend auf Spanisch drei Dinge, die du heute gemacht hast: Hoy trabajé …",
+ "travel": [
+  {
+   "es": "Ayer fui a la playa.",
+   "de": "Gestern war ich am Strand."
+  },
+  {
+   "es": "¡Qué fino! / ¡Qué bien!",
+   "de": "Wie toll!"
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

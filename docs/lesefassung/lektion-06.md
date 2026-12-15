@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann nach dem Weg fragen. · Ich kann einen Weg beschreiben: rechts, links, geradeaus. · Ich kann fragen, ob es etwas in der Nähe gibt.
+
+**💬 Aufgabe für den Alltag:** Erklär deiner Frau auf Spanisch den Weg von eurer Wohnung zum nächsten Supermarkt.
+
+**🧳 Spickzettel:** **Disculpe, ¿dónde está el baño?** (Entschuldigung, wo ist die Toilette?) · **¿Hay una farmacia por aquí?** (Gibt es hier in der Nähe eine Apotheke?) · **A la derecha. A la izquierda. Derecho.** (Rechts. Links. Geradeaus.) · **¿Está lejos?** (Ist es weit?)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

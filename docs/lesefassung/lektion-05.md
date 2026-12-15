@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann bis hundert zählen. · Ich kann mein Alter sagen und nach dem Alter fragen. · Ich kann nach Preisen fragen und darauf reagieren.
+
+**💬 Aufgabe für den Alltag:** Lies beim Einkaufen die Preise leise auf Spanisch mit. Und frag deine Frau: ¿Cuánto cuesta?
+
+**🧳 Spickzettel:** **¿Cuánto cuesta?** (Was kostet das?) · **¡Qué caro!** (Wie teuer!) · **¿Me hace un descuento?** (Machen Sie mir einen Rabatt?)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

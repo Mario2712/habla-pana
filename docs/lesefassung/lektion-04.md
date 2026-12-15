@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann von meiner Familie erzählen. · Ich kann nach Geschwistern, Kindern und Namen fragen.
+
+**💬 Aufgabe für den Alltag:** Zeig deiner Frau ein Familienfoto und erzähl auf Spanisch, wer darauf ist: Mi hermano se llama …
+
+**🧳 Spickzettel:** **Estoy casado / casada.** (Ich bin verheiratet.) · **Tengo un hijo / una hija.** (Ich habe einen Sohn / eine Tochter.) · **Mi esposa es de Venezuela.** (Meine Frau ist aus Venezuela.)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

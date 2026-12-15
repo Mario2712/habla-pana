@@ -14,6 +14,12 @@ data class Lesson(
     /** Titelbild (Emoji) und Kapitel für die Startseite */
     val cover: String = "📘",
     val chapter: String = "",
+    /** „Kannst du das?“: was man nach der Lektion kann */
+    val goals: List<String> = emptyList(),
+    /** 💬 Aufgabe für den Alltag: ein echtes Gespräch nach der Lektion */
+    val homework: String = "",
+    /** 🧳 wichtige Sätze für den Urlaubs-Spickzettel */
+    val travel: List<WordPair> = emptyList(),
     val steps: List<Step>,
     /** Zusätzliche, von Hand geschriebene Aufgaben für den Übungsmix */
     val exercises: List<Step> = emptyList(),
@@ -163,6 +169,11 @@ sealed class Step {
     ) : Step() {
         fun spoken(row: List<String>): String = speak.mapNotNull { row.getOrNull(it) }.joinToString(", ")
     }
+
+    /** Kannst du das? Selbsteinschätzung zu den Zielen, z. B. im Rückblick. */
+    @Serializable
+    @SerialName("goals")
+    data class Goals(val title: String, val items: List<String>) : Step()
 
     /** Verständnisfrage. */
     @Serializable

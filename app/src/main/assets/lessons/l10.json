@@ -6,6 +6,25 @@
  "minutes": 20,
  "cover": "🏖️",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann sagen, wohin ich gehe.",
+  "Ich kann von meinen Plänen erzählen: voy a + Verb."
+ ],
+ "homework": "Erzähl deiner Frau auf Spanisch, was du am Wochenende vorhast: El sábado voy a …",
+ "travel": [
+  {
+   "es": "Voy al centro.",
+   "de": "Ich gehe ins Zentrum."
+  },
+  {
+   "es": "¿Qué vas a hacer?",
+   "de": "Was wirst du machen?"
+  },
+  {
+   "es": "¡Vamos!",
+   "de": "Los geht's!"
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

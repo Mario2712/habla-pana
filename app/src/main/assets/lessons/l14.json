@@ -1,0 +1,699 @@
+{
+ "id": "l14",
+ "number": 14,
+ "title": "Rückblick: Teil 1",
+ "subtitle": "Alles aus Lektion 1–13 zusammen",
+ "minutes": 20,
+ "cover": "🔁",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann mich ausführlich vorstellen.",
+  "Ich kann von gestern, heute und morgen erzählen.",
+  "Ich kann Muster aus verschiedenen Lektionen verbinden."
+ ],
+ "homework": "Führ heute ein Gespräch mit deiner Frau, nur auf Spanisch, mindestens fünf Minuten lang. Über deinen Tag, deine Familie, deine Pläne. Fehler sind erlaubt!",
+ "travel": [],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Gestern war ich am Strand.",
+   "es": "Ayer ___ a la playa.",
+   "options": [
+    "fui",
+    "voy",
+    "va"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin in Wien (gerade).",
+   "es": "___ en Viena.",
+   "options": [
+    "Estoy",
+    "Soy"
+   ],
+   "answer": 0,
+   "explanation": "Wo man gerade ist: estar."
+  },
+  {
+   "type": "gap",
+   "de": "Ich mag Empanadas.",
+   "es": "Me ___ las empanadas.",
+   "options": [
+    "gusta",
+    "gustan"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Morgen werde ich arbeiten.",
+   "es": "Mañana ___ a trabajar.",
+   "options": [
+    "voy",
+    "fui",
+    "tengo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will alles über dich wissen.",
+   "speaker": "Andrés",
+   "prompt": "¡Cuéntame! ¿Quién eres?",
+   "accepted": [
+    "me llamo",
+    "soy",
+    "vivo",
+    "tengo",
+    "trabajo"
+   ],
+   "tip": "Zum Beispiel: Me llamo Lukas, soy de Austria y vivo en Viena."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt nach deinem Wochenende.",
+   "speaker": "Carmen",
+   "prompt": "¿Qué hiciste el fin de semana?",
+   "accepted": [
+    "fui",
+    "trabaje",
+    "baile",
+    "estudie",
+    "hable"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: El sábado fui al mercado y el domingo trabajé."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Rückblick",
+   "text": "Teil 1 geschafft. Zeit, alles zusammenzubringen!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Du hast Teil 1 geschafft."
+    },
+    {
+     "de": "Dreizehn Lektionen! Jetzt bringen wir alles zusammen."
+    },
+    {
+     "de": "Erst ein ehrlicher Blick: Was kannst du schon?"
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Kannst du das? Tipp an, was du schon kannst.",
+   "items": [
+    "Ich kann jemanden zu jeder Tageszeit begrüßen.",
+    "Ich kann fragen, wie es jemandem geht, und antworten.",
+    "Ich kann mich vorstellen und nach dem Namen fragen.",
+    "Ich kann sagen, woher ich komme.",
+    "Ich kann nach der Herkunft fragen.",
+    "Ich kann verneinen: No, no soy de …",
+    "Ich kann im Café etwas bestellen.",
+    "Ich kann sagen: mit oder ohne Milch, Zucker, Käse.",
+    "Ich kann nach dem Preis und der Rechnung fragen.",
+    "Ich kann von meiner Familie erzählen.",
+    "Ich kann nach Geschwistern, Kindern und Namen fragen.",
+    "Ich kann bis hundert zählen.",
+    "Ich kann mein Alter sagen und nach dem Alter fragen.",
+    "Ich kann nach Preisen fragen und darauf reagieren.",
+    "Ich kann nach dem Weg fragen.",
+    "Ich kann einen Weg beschreiben: rechts, links, geradeaus.",
+    "Ich kann fragen, ob es etwas in der Nähe gibt.",
+    "Ich kann erzählen, was ich beruflich mache.",
+    "Ich kann sagen, wo ich wohne und welche Sprachen ich spreche.",
+    "Ich kann sagen, was ich mag und was nicht.",
+    "Ich kann fragen, was jemand gern macht.",
+    "Ich kann die Uhrzeit sagen und fragen.",
+    "Ich kann Termine mit Wochentag und Uhrzeit ausmachen.",
+    "Ich kann sagen, wohin ich gehe.",
+    "Ich kann von meinen Plänen erzählen: voy a + Verb.",
+    "Ich kann meinen Tagesablauf beschreiben.",
+    "Ich kann sagen, wann ich aufstehe, esse und schlafen gehe.",
+    "Ich kann jemanden einladen.",
+    "Ich kann höflich absagen und einen anderen Tag vorschlagen.",
+    "Ich kann sagen, was ich muss, kann und will.",
+    "Ich kann erzählen, was ich gestern gemacht habe.",
+    "Ich kann fragen, was jemand gemacht hat.",
+    "Ich kann von gestern, heute und morgen erzählen."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Alles gemischt"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt kommen Sätze, die Muster aus vielen Lektionen verbinden."
+    },
+    {
+     "de": "Lass dir Zeit. Bau sie Stück für Stück."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Lukas, bin aus Österreich und wohne in Wien.",
+   "es": "Me llamo Lukas, soy de Austria y vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist Venezolanerin und spricht Deutsch.",
+   "es": "Mi esposa es venezolana y habla alemán."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder ist fünfunddreißig und arbeitet in einer Bank.",
+   "es": "Mi hermano tiene treinta y cinco años y trabaja en un banco."
+  },
+  {
+   "type": "practice",
+   "de": "Wie viel kosten zwei Kaffee mit Milch?",
+   "es": "¿Cuánto cuestan dos cafés con leche?"
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier eine Apotheke? Ja, zwei Blocks entfernt, rechts.",
+   "es": "¿Hay una farmacia por aquí? Sí, a dos cuadras, a la derecha."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Arepas, aber ich liebe Empanadas.",
+   "es": "Me gustan las arepas, pero me encantan las empanadas."
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr stehst du am Samstag auf?",
+   "es": "¿A qué hora te levantas el sábado?"
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag werde ich mit meiner Familie zu Mittag essen.",
+   "es": "El domingo voy a almorzar con mi familia."
+  },
+  {
+   "type": "practice",
+   "de": "Tut mir leid, ich kann nicht. Ich muss zur Bank gehen.",
+   "es": "Lo siento, no puedo. Tengo que ir al banco."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du gestern Abend getanzt?",
+   "es": "¿Bailaste anoche?"
+  },
+  {
+   "type": "listen",
+   "es": "Me levanto a las seis, pero el domingo me levanto tarde.",
+   "options": [
+    "Ich stehe um sechs auf, aber sonntags stehe ich spät auf.",
+    "Ich gehe um sechs ins Bett, aber am Sonntag früh.",
+    "Am Sonntag stehe ich um sechs auf."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Am Samstag werde ich an den Strand gehen.",
+   "es": "El sábado voy a ir a la playa.",
+   "extra": [
+    "fui",
+    "al"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Drei Zeiten"
+  },
+  {
+   "type": "grammar",
+   "title": "Gestern, heute, morgen",
+   "header": [
+    "gestern",
+    "heute",
+    "morgen"
+   ],
+   "rows": [
+    [
+     "trabajé",
+     "trabajo",
+     "voy a trabajar"
+    ],
+    [
+     "bailé",
+     "bailo",
+     "voy a bailar"
+    ],
+    [
+     "hablé",
+     "hablo",
+     "voy a hablar"
+    ],
+    [
+     "fui",
+     "voy",
+     "voy a ir"
+    ]
+   ],
+   "note": "Damit kannst du schon jede Geschichte erzählen: Was war? Was ist? Was kommt?",
+   "speak": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich gearbeitet, heute lerne ich Spanisch.",
+   "es": "Ayer trabajé, hoy estudio español."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich an den Strand gehen.",
+   "es": "Mañana voy a ir a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Letzte Woche war ich in Caracas, heute bin ich in Acarigua.",
+   "es": "La semana pasada fui a Caracas, hoy estoy en Acarigua."
+  },
+  {
+   "type": "pattern",
+   "title": "Drei Zeiten",
+   "formula": "gestern … + heute … + morgen …",
+   "es": "{past}, {now} y {future}.",
+   "de": "{past}, {now} und {future}.",
+   "slots": {
+    "past": [
+     {
+      "es": "ayer trabajé",
+      "de": "gestern habe ich gearbeitet"
+     },
+     {
+      "es": "anoche bailé salsa",
+      "de": "gestern Abend habe ich Salsa getanzt"
+     },
+     {
+      "es": "el sábado fui a la playa",
+      "de": "am Samstag war ich am Strand"
+     }
+    ],
+    "now": [
+     {
+      "es": "hoy estudio español",
+      "de": "heute lerne ich Spanisch"
+     },
+     {
+      "es": "hoy me levanto temprano",
+      "de": "heute stehe ich früh auf"
+     },
+     {
+      "es": "ahora tomo un café",
+      "de": "jetzt trinke ich einen Kaffee"
+     }
+    ],
+    "future": [
+     {
+      "es": "mañana voy a trabajar",
+      "de": "morgen werde ich arbeiten"
+     },
+     {
+      "es": "el domingo voy a bailar",
+      "de": "am Sonntag werde ich tanzen"
+     },
+     {
+      "es": "esta noche voy a bailar",
+      "de": "heute Abend werde ich tanzen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "trabajé",
+     "de": "ich habe gearbeitet"
+    },
+    {
+     "es": "trabajo",
+     "de": "ich arbeite"
+    },
+    {
+     "es": "voy a trabajar",
+     "de": "ich werde arbeiten"
+    },
+    {
+     "es": "fui",
+     "de": "ich war"
+    },
+    {
+     "es": "estoy",
+     "de": "ich bin (gerade)"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Muster aus Teil 1"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und jetzt ein paar Satzbaukästen von früher. Mal sehen, ob sie noch sitzen!"
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Familie und Herkunft",
+   "formula": "Familie + es de + Ort (aus Lektion 2)",
+   "es": "{fam} es de {place}.",
+   "de": "{fam} ist aus {place}.",
+   "slots": {
+    "fam": [
+     {
+      "es": "mi esposa",
+      "de": "meine Frau"
+     },
+     {
+      "es": "mi hermano",
+      "de": "mein Bruder"
+     },
+     {
+      "es": "mi mamá",
+      "de": "meine Mutter"
+     },
+     {
+      "es": "mi papá",
+      "de": "mein Vater"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "pattern",
+   "title": "Gern mit der Familie",
+   "formula": "Me gusta + Tätigkeit + con + Familie (Lektion 4 und 7)",
+   "es": "Me gusta {act} con {fam}.",
+   "de": "Ich {act} gern mit {fam}.",
+   "slots": {
+    "act": [
+     {
+      "es": "bailar",
+      "de": "tanze"
+     },
+     {
+      "es": "hablar español",
+      "de": "spreche Spanisch"
+     },
+     {
+      "es": "estudiar",
+      "de": "lerne"
+     },
+     {
+      "es": "jugar fútbol",
+      "de": "spiele Fußball"
+     }
+    ],
+    "fam": [
+     {
+      "es": "mi hermano",
+      "de": "meinem Bruder"
+     },
+     {
+      "es": "mi esposa",
+      "de": "meiner Frau"
+     },
+     {
+      "es": "mis amigos",
+      "de": "meinen Freunden"
+     },
+     {
+      "es": "mi hija",
+      "de": "meiner Tochter"
+     },
+     {
+      "es": "mis padres",
+      "de": "meinen Eltern"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "pattern",
+   "title": "Einladen",
+   "formula": "¿Quieres + Verb + Zeit?",
+   "es": "¿Quieres {act} {when}?",
+   "de": "Willst du {when} {act}?",
+   "slots": {
+    "act": [
+     {
+      "es": "ir al cine",
+      "de": "ins Kino gehen"
+     },
+     {
+      "es": "bailar",
+      "de": "tanzen"
+     },
+     {
+      "es": "ir a la playa",
+      "de": "an den Strand gehen"
+     },
+     {
+      "es": "tomar un café",
+      "de": "einen Kaffee trinken"
+     },
+     {
+      "es": "estudiar español",
+      "de": "Spanisch lernen"
+     }
+    ],
+    "when": [
+     {
+      "es": "mañana",
+      "de": "morgen"
+     },
+     {
+      "es": "esta noche",
+      "de": "heute Abend"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "el domingo",
+      "de": "am Sonntag"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "gap",
+   "de": "Wo ist die Toilette?",
+   "es": "¿Dónde ___ el baño?",
+   "options": [
+    "es",
+    "está"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin Österreicher.",
+   "es": "___ austriaco.",
+   "options": [
+    "Soy",
+    "Estoy"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "dialog",
+   "title": "Der große Abend",
+   "intro": "Bei Andrés' Familie in Acarigua gibt es ein Fest. Lukas ist eingeladen.",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m",
+    "Rosa": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Mamá! Él es Lukas, mi amigo de Austria.",
+     "de": "Mama! Das ist Lukas, mein Freund aus Österreich."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Bienvenido, mijo! ¿Qué tal el viaje?",
+     "de": "Willkommen, mein Junge! Wie war die Reise?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Muy bien, gracias. Llegué ayer a Caracas.",
+     "de": "Sehr gut, danke. Ich bin gestern in Caracas angekommen."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y cuánto tiempo vas a estar en Venezuela?",
+     "de": "Und wie lange wirst du in Venezuela sein?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Dos semanas. Mañana voy a ir a Mérida.",
+     "de": "Zwei Wochen. Morgen fahre ich nach Mérida."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¿Te gustan las arepas? ¡Hay arepas y pabellón!",
+     "de": "Magst du Arepas? Es gibt Arepas und Pabellón!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Me encantan! Pero no puedo comer mucho, ¡tengo que bailar!",
+     "de": "Ich liebe sie! Aber ich kann nicht viel essen, ich muss tanzen!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Así es, pana! ¡Vamos a bailar!",
+     "de": "Genau so, Kumpel! Lass uns tanzen!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wann ist Lukas in Caracas angekommen?",
+   "options": [
+    "Gestern",
+    "Heute",
+    "Vor zwei Wochen"
+   ],
+   "answer": 0,
+   "explanation": "„Llegué ayer a Caracas.“ (llegué = ich bin angekommen)"
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht Lukas morgen?",
+   "options": [
+    "Er fliegt nach Hause",
+    "Er fährt nach Mérida",
+    "Er tanzt"
+   ],
+   "answer": 1,
+   "explanation": "„Mañana voy a ir a Mérida.“"
+  },
+  {
+   "type": "speak",
+   "situation": "Großes Finale von Teil 1! Andrés' Mutter Rosa will alles über dich wissen. Erzähl von dir, deiner Familie, deiner Woche und deinen Plänen.",
+   "checks": [
+    {
+     "label": "Wer du bist",
+     "keywords": [
+      "me llamo",
+      "soy de",
+      "vivo"
+     ]
+    },
+    {
+     "label": "Familie",
+     "keywords": [
+      "tengo",
+      "mi esposa",
+      "mi esposo",
+      "hijo",
+      "hija",
+      "hermano",
+      "hermana"
+     ]
+    },
+    {
+     "label": "Arbeit",
+     "keywords": [
+      "trabajo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Was du magst",
+     "keywords": [
+      "me gusta",
+      "me encanta"
+     ]
+    },
+    {
+     "label": "Gestern",
+     "keywords": [
+      "ayer",
+      "fui",
+      "trabaje",
+      "baile"
+     ]
+    },
+    {
+     "label": "Morgen",
+     "keywords": [
+      "voy a",
+      "manana"
+     ]
+    }
+   ],
+   "example": "Me llamo Lukas, soy de Austria y vivo en Viena. Estoy casado y tengo una hija. Trabajo en un banco. Me encanta la salsa. Ayer fui al mercado. Mañana voy a ir a Mérida."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Teil 1 ist rund."
+    },
+    {
+     "de": "Ab jetzt geht's auf Reisen: Ankunft, Unterkunft, Taxi, Restaurant, Einkaufen."
+    },
+    {
+     "de": "¡Buen viaje!"
+    }
+   ]
+  }
+ ]
+}

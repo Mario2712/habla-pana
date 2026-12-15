@@ -6,6 +6,26 @@
  "minutes": 15,
  "cover": "🌎",
  "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann sagen, woher ich komme.",
+  "Ich kann nach der Herkunft fragen.",
+  "Ich kann verneinen: No, no soy de …"
+ ],
+ "homework": "Frag deine Frau auf Spanisch, woher ihre Eltern sind. Erzähl ihr, woher deine kommen.",
+ "travel": [
+  {
+   "es": "Soy de Austria.",
+   "de": "Ich bin aus Österreich."
+  },
+  {
+   "es": "¿De dónde eres?",
+   "de": "Woher bist du?"
+  },
+  {
+   "es": "Soy austriaco / austriaca.",
+   "de": "Ich bin Österreicher / Österreicherin."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

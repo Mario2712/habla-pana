@@ -25,6 +25,9 @@ object Content {
         if (practices < 2 * explains) {
             p += "$where: zu wenig Übung ($practices Übungen auf $explains Erklärungen, mindestens doppelt so viele nötig)"
         }
+        if (lesson.goals.isEmpty()) p += "$where: keine Ziele (Kannst du das?)"
+        if (lesson.homework.isBlank()) p += "$where: keine Aufgabe für den Alltag"
+        lesson.travel.forEach { if (it.es.isBlank() || it.de.isBlank()) p += "$where: Spickzettel-Satz unvollständig" }
         val newWords = lesson.words.size
         if (newWords > 30) p += "$where: zu viele neue Wörter ($newWords)"
         return p
@@ -84,6 +87,7 @@ object Content {
                         }
                     }
                 }
+                is Step.Goals -> if (step.items.isEmpty()) p += "$at: Ziele-Liste leer"
                 is Step.Grammar -> {
                     if (step.rows.isEmpty()) p += "$at: Grammatik-Tabelle ohne Zeilen"
                     val width = if (step.header.isNotEmpty()) step.header.size else step.rows.firstOrNull()?.size ?: 0

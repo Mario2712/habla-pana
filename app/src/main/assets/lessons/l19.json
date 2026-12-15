@@ -1,0 +1,903 @@
+{
+ "id": "l19",
+ "number": 19,
+ "title": "De compras",
+ "subtitle": "Einkaufen: Farben, Größen, bezahlen",
+ "minutes": 20,
+ "cover": "🛍️",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann nach Farben und Größen fragen.",
+  "Ich kann sagen, ob etwas passt, und anprobieren.",
+  "Ich kann fragen, wie ich bezahlen kann."
+ ],
+ "homework": "Beschreib deiner Frau auf Spanisch, was du heute anhast, mit Farben: Tengo una camisa azul …",
+ "travel": [
+  {
+   "es": "¿Tiene esto en azul?",
+   "de": "Haben Sie das in Blau?"
+  },
+  {
+   "es": "¿Me lo puedo probar?",
+   "de": "Kann ich das anprobieren?"
+  },
+  {
+   "es": "Me queda grande.",
+   "de": "Es ist mir zu groß."
+  },
+  {
+   "es": "¿Puedo pagar con tarjeta?",
+   "de": "Kann ich mit Karte zahlen?"
+  },
+  {
+   "es": "En efectivo.",
+   "de": "In bar."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ein rotes Hemd.",
+   "es": "Una camisa ___.",
+   "options": [
+    "roja",
+    "rojo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Dieses Hemd.",
+   "es": "___ camisa.",
+   "options": [
+    "Esta",
+    "Este"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Die Hose ist mir zu groß.",
+   "es": "El pantalón me ___ grande.",
+   "options": [
+    "queda",
+    "quedo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Kann ich mit Karte zahlen?",
+   "es": "¿Puedo pagar ___ tarjeta?",
+   "options": [
+    "con",
+    "en",
+    "de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Die Verkäuferin spricht dich an.",
+   "speaker": "Vendedora",
+   "prompt": "¿Le puedo ayudar en algo?",
+   "accepted": [
+    "busco",
+    "quiero",
+    "tiene",
+    "solo estoy mirando",
+    "gracias"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, busco una camisa azul."
+  },
+  {
+   "type": "respond",
+   "situation": "An der Kasse.",
+   "speaker": "Cajero",
+   "prompt": "¿Efectivo o tarjeta?",
+   "accepted": [
+    "efectivo",
+    "tarjeta",
+    "con tarjeta",
+    "en efectivo"
+   ],
+   "tip": "Zum Beispiel: Con tarjeta, por favor."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was kostet das?",
+   "es": "¿Cuánto cuesta?"
+  },
+  {
+   "type": "practice",
+   "de": "Wie teuer!",
+   "es": "¡Qué caro!"
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie WLAN?",
+   "es": "¿Tiene wifi?"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie mir helfen?",
+   "es": "¿Me puede ayudar?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Ein Geschenk",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Vendedora": "f",
+    "Lukas": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Vendedora",
+     "es": "Buenas. ¿Le puedo ayudar?",
+     "de": "Hallo. Kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, busco un vestido para mi esposa.",
+     "de": "Ja, ich suche ein Kleid für meine Frau."
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "Tenemos este, en rojo y en azul.",
+     "de": "Wir haben dieses, in Rot und in Blau."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡El azul es muy bonito!",
+     "de": "Das blaue ist sehr hübsch!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Tiene el azul en talla M?",
+     "de": "Haben Sie das blaue in Größe M?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "Sí, aquí está. Cuesta treinta dólares.",
+     "de": "Ja, hier ist es. Es kostet dreißig Dollar."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perfecto, me lo llevo. ¿Puedo pagar con tarjeta?",
+     "de": "Perfekt, ich nehme es. Kann ich mit Karte zahlen?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "¡Claro que sí!",
+     "de": "Aber sicher!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Farben"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Shopping! Erst die Farben:"
+    },
+    {
+     "es": "rojo, azul, verde, amarillo, negro, blanco."
+    },
+    {
+     "de": "Rot, blau, grün, gelb, schwarz, weiß."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "rot, blau, grün",
+   "es": "rojo, azul, verde"
+  },
+  {
+   "type": "practice",
+   "de": "gelb, schwarz, weiß",
+   "es": "amarillo, negro, blanco"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "un sombrero rojo",
+     "de": "ein roter Hut"
+    },
+    {
+     "es": "una camisa roja",
+     "de": "ein rotes Hemd"
+    },
+    {
+     "es": "un pantalón azul",
+     "de": "eine blaue Hose"
+    },
+    {
+     "es": "una falda azul",
+     "de": "ein blauer Rock"
+    }
+   ],
+   "question": "Was passiert mit der Farbe?",
+   "options": [
+    "Farben auf -o passen sich an: rojo, roja. Andere wie azul bleiben gleich",
+    "Die Farbe ändert sich nie",
+    "Die Farbe steht immer vorne"
+   ],
+   "answer": 0,
+   "explanation": "Wie bei venezolano und venezolana. Und anders als im Deutschen steht die Farbe hinter dem Ding."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Farbe kommt hinter das Ding. Und sie passt sich an:"
+    },
+    {
+     "es": "un sombrero rojo, una camisa roja."
+    },
+    {
+     "de": "Farben wie"
+    },
+    {
+     "es": "azul"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "verde"
+    },
+    {
+     "de": "bleiben gleich."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ein rotes Hemd.",
+   "es": "Una camisa roja."
+  },
+  {
+   "type": "practice",
+   "de": "Eine schwarze Hose.",
+   "es": "Un pantalón negro."
+  },
+  {
+   "type": "practice",
+   "de": "Ein weißes Kleid.",
+   "es": "Un vestido blanco."
+  },
+  {
+   "type": "practice",
+   "de": "Eine grüne Tasche.",
+   "es": "Una bolsa verde."
+  },
+  {
+   "type": "grammar",
+   "title": "Farben passen sich an",
+   "header": [
+    "männlich",
+    "weiblich",
+    "mehrere"
+   ],
+   "rows": [
+    [
+     "rojo",
+     "roja",
+     "rojos / rojas"
+    ],
+    [
+     "negro",
+     "negra",
+     "negros / negras"
+    ],
+    [
+     "blanco",
+     "blanca",
+     "blancos / blancas"
+    ],
+    [
+     "azul",
+     "azul",
+     "azules"
+    ],
+    [
+     "verde",
+     "verde",
+     "verdes"
+    ]
+   ],
+   "note": "Farben auf -o haben vier Formen. Farben auf -e oder Konsonant nur zwei.",
+   "speak": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Kleidung und Farben",
+   "formula": "Ding + Farbe",
+   "es": "Busco {thing} {color}.",
+   "de": "Ich suche {thing} {color}.",
+   "slots": {
+    "thing": [
+     {
+      "es": "una camisa",
+      "de": "ein Hemd"
+     },
+     {
+      "es": "un pantalón",
+      "de": "eine Hose"
+     },
+     {
+      "es": "un vestido",
+      "de": "ein Kleid"
+     },
+     {
+      "es": "una bolsa",
+      "de": "eine Tasche"
+     }
+    ],
+    "color": [
+     {
+      "es": "azul",
+      "de": "in Blau"
+     },
+     {
+      "es": "verde",
+      "de": "in Grün"
+     },
+     {
+      "es": "de color negro",
+      "de": "in Schwarz"
+     },
+     {
+      "es": "de color blanco",
+      "de": "in Weiß"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Im Laden"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Verkäuferin fragt:"
+    },
+    {
+     "es": "¿Le puedo ayudar?"
+    },
+    {
+     "de": "Du sagst:"
+    },
+    {
+     "es": "Busco una camisa."
+    },
+    {
+     "de": "Ich suche ein Hemd."
+    },
+    {
+     "de": "Oder nur schauen?"
+    },
+    {
+     "es": "Solo estoy mirando, gracias."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich suche ein Hemd.",
+   "es": "Busco una camisa."
+  },
+  {
+   "type": "practice",
+   "de": "Ich schaue nur, danke.",
+   "es": "Solo estoy mirando, gracias."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Dieses hier:"
+    },
+    {
+     "es": "este"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "esta."
+    },
+    {
+     "es": "Esta camisa. Este pantalón."
+    },
+    {
+     "de": "Haben Sie das in Blau?"
+    },
+    {
+     "es": "¿Tiene esto en azul?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Dieses Hemd, bitte.",
+   "es": "Esta camisa, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie das in Blau?",
+   "es": "¿Tiene esto en azul?"
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie das in Größe M?",
+   "es": "¿Tiene esto en talla M?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Anprobieren?"
+    },
+    {
+     "es": "¿Me lo puedo probar?"
+    },
+    {
+     "de": "Und passt es?"
+    },
+    {
+     "es": "Me queda bien."
+    },
+    {
+     "de": "Es passt mir gut."
+    },
+    {
+     "es": "Me queda grande."
+    },
+    {
+     "de": "Es ist mir zu groß."
+    },
+    {
+     "es": "Me queda pequeño."
+    },
+    {
+     "de": "Zu klein."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich das anprobieren?",
+   "es": "¿Me lo puedo probar?"
+  },
+  {
+   "type": "practice",
+   "de": "Es passt mir gut.",
+   "es": "Me queda bien."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist mir zu groß.",
+   "es": "Me queda grande."
+  },
+  {
+   "type": "practice",
+   "de": "Die Hose ist mir zu klein.",
+   "es": "El pantalón me queda pequeño."
+  },
+  {
+   "type": "build",
+   "de": "Haben Sie das in Blau?",
+   "es": "¿Tiene esto en azul?",
+   "extra": [
+    "verde"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Bezahlen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mit Karte?"
+    },
+    {
+     "es": "¿Puedo pagar con tarjeta?"
+    },
+    {
+     "de": "Oder bar:"
+    },
+    {
+     "es": "en efectivo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich mit Karte zahlen?",
+   "es": "¿Puedo pagar con tarjeta?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich zahle bar.",
+   "es": "Pago en efectivo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich nehme es.",
+   "es": "Me lo llevo."
+  },
+  {
+   "type": "listen",
+   "es": "Me queda pequeño. ¿Tiene una talla más grande?",
+   "options": [
+    "Es ist mir zu klein. Haben Sie eine größere Größe?",
+    "Es ist mir zu groß.",
+    "Das ist zu teuer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "rojo",
+     "de": "rot"
+    },
+    {
+     "es": "azul",
+     "de": "blau"
+    },
+    {
+     "es": "la talla",
+     "de": "die Größe"
+    },
+    {
+     "es": "me queda bien",
+     "de": "es passt mir"
+    },
+    {
+     "es": "en efectivo",
+     "de": "bar"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela probiert man nicht an, man misst:"
+    },
+    {
+     "es": "¿Me lo puedo medir?"
+    },
+    {
+     "de": "Wörtlich: Kann ich es mir messen? Auch in Kolumbien hörst du das."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und bezahlt wird in Venezuela oft per"
+    },
+    {
+     "es": "pago móvil."
+    },
+    {
+     "de": "Eine schnelle Überweisung mit dem Handy. Du brauchst dafür aber ein Konto dort."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein typisches Mitbringsel aus Venezuela:"
+    },
+    {
+     "es": "un chinchorro."
+    },
+    {
+     "de": "Eine geknüpfte Hängematte, oft von den Wayuu im Westen des Landes."
+    },
+    {
+     "de": "In den Llanos schläft man gern darin."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist ein „chinchorro“?",
+   "options": [
+    "Ein Hut",
+    "Eine geknüpfte Hängematte",
+    "Ein Getränk"
+   ],
+   "answer": 1,
+   "explanation": "Eine geknüpfte Hängematte, oft von den Wayuu."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Verkäuferin fragt, ob es passt.",
+   "speaker": "Vendedora",
+   "prompt": "¿Cómo le queda?",
+   "accepted": [
+    "me queda",
+    "bien",
+    "grande",
+    "pequeno"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me queda un poco grande. ¿Tiene una talla más pequeña?"
+  },
+  {
+   "type": "speak",
+   "situation": "Du kaufst ein Geschenk für deine Frau. Sag, was du suchst, in welcher Farbe und Größe, frag nach dem Preis und wie du zahlen kannst.",
+   "checks": [
+    {
+     "label": "Was du suchst",
+     "keywords": [
+      "busco",
+      "quiero"
+     ]
+    },
+    {
+     "label": "Farbe",
+     "keywords": [
+      "rojo",
+      "roja",
+      "azul",
+      "verde",
+      "negro",
+      "negra",
+      "blanco",
+      "blanca",
+      "amarillo",
+      "amarilla"
+     ]
+    },
+    {
+     "label": "Größe",
+     "keywords": [
+      "talla",
+      "grande",
+      "pequeno"
+     ]
+    },
+    {
+     "label": "Preis",
+     "keywords": [
+      "cuanto cuesta",
+      "cuanto es"
+     ]
+    },
+    {
+     "label": "Bezahlen",
+     "keywords": [
+      "tarjeta",
+      "efectivo",
+      "pagar"
+     ]
+    }
+   ],
+   "example": "Busco un vestido para mi esposa. ¿Tiene esto en azul? Talla M, por favor. ¿Cuánto cuesta? ¿Puedo pagar con tarjeta?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "rojo / roja",
+     "de": "rot"
+    },
+    {
+     "es": "azul",
+     "de": "blau"
+    },
+    {
+     "es": "verde",
+     "de": "grün"
+    },
+    {
+     "es": "amarillo / amarilla",
+     "de": "gelb"
+    },
+    {
+     "es": "negro / negra",
+     "de": "schwarz"
+    },
+    {
+     "es": "blanco / blanca",
+     "de": "weiß"
+    },
+    {
+     "es": "la camisa",
+     "de": "das Hemd"
+    },
+    {
+     "es": "el pantalón",
+     "de": "die Hose"
+    },
+    {
+     "es": "el vestido",
+     "de": "das Kleid"
+    },
+    {
+     "es": "los zapatos",
+     "de": "die Schuhe"
+    },
+    {
+     "es": "busco …",
+     "de": "ich suche …"
+    },
+    {
+     "es": "este / esta",
+     "de": "dieser / diese"
+    },
+    {
+     "es": "la talla",
+     "de": "die Größe"
+    },
+    {
+     "es": "me queda bien",
+     "de": "es passt mir"
+    },
+    {
+     "es": "me queda grande / pequeño",
+     "de": "zu groß / zu klein"
+    },
+    {
+     "es": "¿me lo puedo probar?",
+     "de": "kann ich das anprobieren?"
+    },
+    {
+     "es": "con tarjeta",
+     "de": "mit Karte"
+    },
+    {
+     "es": "en efectivo",
+     "de": "bar"
+    },
+    {
+     "es": "me lo llevo",
+     "de": "ich nehme es"
+    },
+    {
+     "es": "medirse",
+     "de": "anprobieren",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el pago móvil",
+     "de": "Handy-Überweisung",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el chinchorro",
+     "de": "geknüpfte Hängematte",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Ein Geschenk",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas sucht in Acarigua ein Geschenk für seine Frau. Valentina hilft ihm.",
+   "voices": {
+    "Vendedora": "f",
+    "Lukas": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Vendedora",
+     "es": "Buenas. ¿Le puedo ayudar?",
+     "de": "Hallo. Kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, busco un vestido para mi esposa.",
+     "de": "Ja, ich suche ein Kleid für meine Frau."
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "Tenemos este, en rojo y en azul.",
+     "de": "Wir haben dieses, in Rot und in Blau."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡El azul es muy bonito!",
+     "de": "Das blaue ist sehr hübsch!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Tiene el azul en talla M?",
+     "de": "Haben Sie das blaue in Größe M?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "Sí, aquí está. Cuesta treinta dólares.",
+     "de": "Ja, hier ist es. Es kostet dreißig Dollar."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perfecto, me lo llevo. ¿Puedo pagar con tarjeta?",
+     "de": "Perfekt, ich nehme es. Kann ich mit Karte zahlen?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "¡Claro que sí!",
+     "de": "Aber sicher!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Welche Farbe kauft Lukas?",
+   "options": [
+    "Rot",
+    "Blau",
+    "Schwarz"
+   ],
+   "answer": 1,
+   "explanation": "Valentina findet das blaue hübsch, und Lukas nimmt es."
+  },
+  {
+   "type": "quiz",
+   "question": "Was kostet das Kleid?",
+   "options": [
+    "Dreizehn Dollar",
+    "Dreißig Dollar",
+    "Dreihundert Dollar"
+   ],
+   "answer": 1,
+   "explanation": "„Cuesta treinta dólares.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 19 ist geschafft."
+    },
+    {
+     "de": "Du findest Farben, Größen, probierst an und bezahlst."
+    },
+    {
+     "de": "In Lektion 20 schauen wir zurück, bevor es mit Wetter, Arzt und Notfällen weitergeht."
+    }
+   ]
+  }
+ ]
+}

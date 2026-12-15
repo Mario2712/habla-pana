@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann erzählen, was ich beruflich mache. · Ich kann sagen, wo ich wohne und welche Sprachen ich spreche.
+
+**💬 Aufgabe für den Alltag:** Erzähl deiner Frau beim Abendessen auf Spanisch, was du heute gearbeitet hast. Ein, zwei Sätze reichen!
+
+**🧳 Spickzettel:** **Hablo un poco de español.** (Ich spreche ein bisschen Spanisch.) · **Vivo en Viena.** (Ich wohne in Wien.) · **Soy ingeniero.** (Ich bin Ingenieur.)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

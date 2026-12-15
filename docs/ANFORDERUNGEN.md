@@ -196,5 +196,33 @@ Abstimmung.
 | AP8 | Startseite, Fortschritt, Einstellungen, Logo (f) | Übersicht, Lernserie, Tempo-Einstellungen, App-Icon | MVP |
 | AP9 | Test und Feedback (Version 0.1) | Test auf dem Pixel 7, Tempo-Rückmeldung nach Lektion 3 | MVP |
 | AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–13 erstellt, Gegenlesen offen | MVP |
+| AP13 | Teil 2 „Unterwegs“ (Lektion 14–25) | Siehe Roadmap (Abschnitt 11); Ziele, Alltagsaufgaben, Spickzettel, Rückblicke | MVP+ |
+| AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11) | später |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm | V2 |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
+
+## 11. Roadmap: monatelang lernen, im Urlaub sprechen
+
+**Ziel:** Nach einigen Monaten im Urlaub selbständig Spanisch sprechen, etwa auf Niveau A2:
+einfache Gespräche über Alltag, Reisen, Erlebnisse und Wünsche. Ein konkreter Urlaub ist noch
+nicht geplant; deshalb allgemeines lateinamerikanisches Spanisch mit Venezuela als Würze.
+
+| Teil | Lektionen | Inhalt | Dauer (15–30 Min/Tag) |
+|---|---|---|---|
+| 1 · Grundlagen | 1–13 | Vorstellen, bestellen, Wege, Alltag, Vorlieben, Uhrzeit, Pläne, gestern | ca. 6 Wochen |
+| 2 · Unterwegs | 14–25 | 14 Rückblick · 15 Ankunft · 16 Unterkunft · 17 Taxi und Bus · 18 Restaurant · 19 Einkaufen · 20 Rückblick · 21 Wetter und Kleidung · 22 Apotheke und Arzt · 23 Notfälle und Hilfe · 24 Telefonieren und Nachrichten · 25 Zu Gast bei der Familie | ca. 2–3 Monate |
+| 3 · Erzählen | 26–40 | Erlebnisse ausführlich erzählen, beschreiben wie es früher war (*era, había*), Meinungen, Ratschläge, Vergleiche, Wünsche, Feste und Traditionen; Rückblicke bei 30, 35, 40 | ca. 3 Monate |
+
+**Grammatik in Teil 2** (immer entdecken → kompakt → anwenden): *venir*, höfliche *usted*-Formen,
+höfliche Aufforderungen (*pare, siga*), *me/te/le* (mir, dir, ihm), *este/ese*, Farben mit
+Endungen, unregelmäßige Vergangenheit (*tuve, hice, estuve*), *estoy* + *-ando/-iendo*, *me gustaría*.
+
+**Funktionen, damit es über Monate trägt:**
+- **Kannst du das?** Jede Lektion nennt 2–3 Ziele („Ich kann ein Taxi rufen“). Sie stehen am
+  Anfang und werden am Ende abgehakt; Rückblick-Lektionen fragen alle Ziele eines Teils ab.
+- **Rückblick alle 5–6 Lektionen:** mischt Sätze, Muster und Zeiten aus allen bisherigen Lektionen.
+- **💬 Aufgabe für den Alltag:** nach jeder Lektion ein kleiner Auftrag für ein echtes Gespräch,
+  z. B. mit der Ehefrau. Das ist der größte Hebel Richtung freies Sprechen.
+- **🧳 Urlaubs-Spickzettel:** die wichtigsten Reisesätze aller Lektionen auf einer Seite, offline,
+  mit Vorlesen.
+- **🏃 Lauf-Modus** (AP11): Lektionen und Satzbaukasten freihändig, für zusätzliche Lernzeit.

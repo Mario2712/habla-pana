@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann jemanden zu jeder Tageszeit begrüßen. · Ich kann fragen, wie es jemandem geht, und antworten. · Ich kann mich vorstellen und nach dem Namen fragen.
+
+**💬 Aufgabe für den Alltag:** Begrüß deine Frau heute auf Spanisch und frag sie, wie es ihr geht. Antworte auch auf ihre Frage!
+
+**🧳 Spickzettel:** **Hola, ¿qué tal?** (Hallo, wie geht's?) · **Me llamo …** (Ich heiße …) · **Mucho gusto.** (Freut mich.) · **Gracias.** (Danke.)
+
 ## Willkommen
 
 > Schön, dass du da bist! Hier lernst du Spanisch, wie man es in Lateinamerika spricht. Damit verstehen dich alle. Von Mexiko bis Argentinien!

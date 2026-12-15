@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann meinen Tagesablauf beschreiben. · Ich kann sagen, wann ich aufstehe, esse und schlafen gehe.
+
+**💬 Aufgabe für den Alltag:** Beschreib morgen früh beim Aufstehen leise auf Spanisch, was du gerade machst: Me levanto, me ducho …
+
+**🧳 Spickzettel:** **Me levanto temprano.** (Ich stehe früh auf.) · **¿A qué hora es el desayuno?** (Um wie viel Uhr ist das Frühstück?)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

@@ -6,6 +6,25 @@
  "minutes": 18,
  "cover": "🔧",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
+ "goals": [
+  "Ich kann erzählen, was ich beruflich mache.",
+  "Ich kann sagen, wo ich wohne und welche Sprachen ich spreche."
+ ],
+ "homework": "Erzähl deiner Frau beim Abendessen auf Spanisch, was du heute gearbeitet hast. Ein, zwei Sätze reichen!",
+ "travel": [
+  {
+   "es": "Hablo un poco de español.",
+   "de": "Ich spreche ein bisschen Spanisch."
+  },
+  {
+   "es": "Vivo en Viena.",
+   "de": "Ich wohne in Wien."
+  },
+  {
+   "es": "Soy ingeniero.",
+   "de": "Ich bin Ingenieur."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

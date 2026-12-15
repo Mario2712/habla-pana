@@ -6,6 +6,25 @@
  "minutes": 18,
  "cover": "👨‍👩‍👧",
  "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann von meiner Familie erzählen.",
+  "Ich kann nach Geschwistern, Kindern und Namen fragen."
+ ],
+ "homework": "Zeig deiner Frau ein Familienfoto und erzähl auf Spanisch, wer darauf ist: Mi hermano se llama …",
+ "travel": [
+  {
+   "es": "Estoy casado / casada.",
+   "de": "Ich bin verheiratet."
+  },
+  {
+   "es": "Tengo un hijo / una hija.",
+   "de": "Ich habe einen Sohn / eine Tochter."
+  },
+  {
+   "es": "Mi esposa es de Venezuela.",
+   "de": "Meine Frau ist aus Venezuela."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

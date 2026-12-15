@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann die Uhrzeit sagen und fragen. · Ich kann Termine mit Wochentag und Uhrzeit ausmachen.
+
+**💬 Aufgabe für den Alltag:** Sag heute jedes Mal, wenn du auf die Uhr schaust, die Uhrzeit leise auf Spanisch.
+
+**🧳 Spickzettel:** **¿Qué hora es?** (Wie spät ist es?) · **¿A qué hora?** (Um wie viel Uhr?) · **A las ocho de la mañana.** (Um acht Uhr morgens.)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

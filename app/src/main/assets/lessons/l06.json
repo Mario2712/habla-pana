@@ -6,6 +6,30 @@
  "minutes": 18,
  "cover": "🗺️",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
+ "goals": [
+  "Ich kann nach dem Weg fragen.",
+  "Ich kann einen Weg beschreiben: rechts, links, geradeaus.",
+  "Ich kann fragen, ob es etwas in der Nähe gibt."
+ ],
+ "homework": "Erklär deiner Frau auf Spanisch den Weg von eurer Wohnung zum nächsten Supermarkt.",
+ "travel": [
+  {
+   "es": "Disculpe, ¿dónde está el baño?",
+   "de": "Entschuldigung, wo ist die Toilette?"
+  },
+  {
+   "es": "¿Hay una farmacia por aquí?",
+   "de": "Gibt es hier in der Nähe eine Apotheke?"
+  },
+  {
+   "es": "A la derecha. A la izquierda. Derecho.",
+   "de": "Rechts. Links. Geradeaus."
+  },
+  {
+   "es": "¿Está lejos?",
+   "de": "Ist es weit?"
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

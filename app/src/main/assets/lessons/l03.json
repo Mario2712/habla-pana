@@ -6,6 +6,30 @@
  "minutes": 18,
  "cover": "☕",
  "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann im Café etwas bestellen.",
+  "Ich kann sagen: mit oder ohne Milch, Zucker, Käse.",
+  "Ich kann nach dem Preis und der Rechnung fragen."
+ ],
+ "homework": "Bestell beim nächsten Kaffee zu Hause auf Spanisch: Quiero un café con leche, por favor.",
+ "travel": [
+  {
+   "es": "¿Me da un café, por favor?",
+   "de": "Bekomme ich einen Kaffee, bitte?"
+  },
+  {
+   "es": "Con leche, sin azúcar.",
+   "de": "Mit Milch, ohne Zucker."
+  },
+  {
+   "es": "¿Cuánto es?",
+   "de": "Was macht das?"
+  },
+  {
+   "es": "La cuenta, por favor.",
+   "de": "Die Rechnung, bitte."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

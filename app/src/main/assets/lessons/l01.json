@@ -6,6 +6,30 @@
  "minutes": 15,
  "cover": "👋",
  "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann jemanden zu jeder Tageszeit begrüßen.",
+  "Ich kann fragen, wie es jemandem geht, und antworten.",
+  "Ich kann mich vorstellen und nach dem Namen fragen."
+ ],
+ "homework": "Begrüß deine Frau heute auf Spanisch und frag sie, wie es ihr geht. Antworte auch auf ihre Frage!",
+ "travel": [
+  {
+   "es": "Hola, ¿qué tal?",
+   "de": "Hallo, wie geht's?"
+  },
+  {
+   "es": "Me llamo …",
+   "de": "Ich heiße …"
+  },
+  {
+   "es": "Mucho gusto.",
+   "de": "Freut mich."
+  },
+  {
+   "es": "Gracias.",
+   "de": "Danke."
+  }
+ ],
  "exercises": [
   {
    "type": "gap",

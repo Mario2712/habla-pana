@@ -4,6 +4,12 @@
 
 Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
 
+**🎯 Ziele:** Ich kann im Café etwas bestellen. · Ich kann sagen: mit oder ohne Milch, Zucker, Käse. · Ich kann nach dem Preis und der Rechnung fragen.
+
+**💬 Aufgabe für den Alltag:** Bestell beim nächsten Kaffee zu Hause auf Spanisch: Quiero un café con leche, por favor.
+
+**🧳 Spickzettel:** **¿Me da un café, por favor?** (Bekomme ich einen Kaffee, bitte?) · **Con leche, sin azúcar.** (Mit Milch, ohne Zucker.) · **¿Cuánto es?** (Was macht das?) · **La cuenta, por favor.** (Die Rechnung, bitte.)
+
 ## Kurze Wiederholung
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
