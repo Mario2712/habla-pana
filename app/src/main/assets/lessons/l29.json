@@ -1,0 +1,817 @@
+{
+ "id": "l29",
+ "number": 29,
+ "title": "Había una vez",
+ "subtitle": "Geschichten erzählen",
+ "minutes": 20,
+ "cover": "📜",
+ "chapter": "Kapitel 6 · Erzählen",
+ "goals": [
+  "Ich kann eine Geschichte mit Hintergrund und Handlung erzählen.",
+  "Ich weiß, wann Imperfekt und wann Indefinido.",
+  "Ich kann Ereignisse verbinden: primero, luego, de repente, al final."
+ ],
+ "homework": "Erzähl deiner Frau auf Spanisch, was dir heute passiert ist, als kleine Geschichte: Estaba … cuando …",
+ "travel": [
+  {
+   "es": "¿Qué pasó?",
+   "de": "Was ist passiert?"
+  },
+  {
+   "es": "De repente …",
+   "de": "Plötzlich …"
+  },
+  {
+   "es": "Al final …",
+   "de": "Am Ende …"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich war am Strand, als es anfing zu regnen.",
+   "es": "___ en la playa cuando empezó a llover.",
+   "options": [
+    "Estaba",
+    "Estuve"
+   ],
+   "answer": 0,
+   "explanation": "Hintergrund: Imperfekt."
+  },
+  {
+   "type": "gap",
+   "de": "Plötzlich kam Andrés.",
+   "es": "De repente ___ Andrés.",
+   "options": [
+    "llegó",
+    "llegaba"
+   ],
+   "answer": 0,
+   "explanation": "Was plötzlich passiert: Indefinido."
+  },
+  {
+   "type": "gap",
+   "de": "Es gab viele Leute.",
+   "es": "___ mucha gente.",
+   "options": [
+    "Había",
+    "Hay"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Am Ende tanzten wir.",
+   "es": "Al ___ bailamos.",
+   "options": [
+    "final",
+    "fin de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will wissen, was passiert ist.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué pasó ayer?",
+   "accepted": [
+    "estaba",
+    "cuando",
+    "de repente",
+    "fui"
+   ],
+   "tip": "Zum Beispiel: Estaba en el mercado cuando vi a Carmen."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will das Ende der Geschichte hören.",
+   "speaker": "Valentina",
+   "prompt": "¿Y al final?",
+   "accepted": [
+    "al final"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Al final, llegamos a casa muy tarde."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "Creo que es una buena idea."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde es zu teuer.",
+   "es": "Me parece muy caro."
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich auf dem Land.",
+   "es": "Antes vivía en el campo."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich am Strand.",
+   "es": "Ayer fui a la playa."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Was am Samstag passierte",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Te cuento lo que pasó el sábado?",
+     "de": "Soll ich dir erzählen, was am Samstag passiert ist?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Cuéntame.",
+     "de": "Klar! Erzähl."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estábamos en la playa con mi hermana. Hacía sol y había mucha gente.",
+     "de": "Wir waren mit meiner Schwester am Strand. Die Sonne schien und es waren viele Leute da."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "De repente, empezó a llover muchísimo.",
+     "de": "Plötzlich fing es an, wie verrückt zu regnen."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y qué hicieron?",
+     "de": "Und was habt ihr gemacht?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Corrimos al carro. Pero el carro no arrancaba.",
+     "de": "Wir rannten zum Auto. Aber das Auto sprang nicht an."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué vaina!",
+     "de": "So ein Mist!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Al final, un señor nos dio la cola hasta Acarigua.",
+     "de": "Am Ende hat uns ein Mann bis Acarigua mitgenommen."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Bühne und Handlung"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Estaba en la playa cuando empezó a llover.",
+     "de": "Ich war am Strand, als es anfing zu regnen."
+    },
+    {
+     "es": "Hacía sol. De repente, llegó Andrés.",
+     "de": "Die Sonne schien. Plötzlich kam Andrés."
+    },
+    {
+     "es": "Caminaba por el centro y vi a Carmen.",
+     "de": "Ich ging durchs Zentrum und sah Carmen."
+    }
+   ],
+   "question": "Was beschreibt das Imperfekt (estaba, hacía, caminaba)?",
+   "options": [
+    "Den Hintergrund: was gerade war",
+    "Die plötzliche Handlung",
+    "Die Zukunft"
+   ],
+   "answer": 0,
+   "explanation": "Imperfekt ist die Bühne: was gerade war. Indefinido ist die Handlung: was passierte (empezó, llegó, vi)."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jede Geschichte hat zwei Ebenen."
+    },
+    {
+     "de": "Die Bühne, im Imperfekt:"
+    },
+    {
+     "es": "estaba, hacía, había."
+    },
+    {
+     "de": "Und was passiert, im Indefinido:"
+    },
+    {
+     "es": "llegó, empezó, vi."
+    },
+    {
+     "de": "Verbunden oft mit"
+    },
+    {
+     "es": "cuando,"
+    },
+    {
+     "de": "als."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch drei Bühnen-Wörter: Es gab:"
+    },
+    {
+     "es": "había."
+    },
+    {
+     "de": "Die Sonne schien:"
+    },
+    {
+     "es": "hacía sol."
+    },
+    {
+     "de": "Es war spät:"
+    },
+    {
+     "es": "era tarde."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich war am Strand, als es anfing zu regnen.",
+   "es": "Estaba en la playa cuando empezó a llover."
+  },
+  {
+   "type": "practice",
+   "de": "Die Sonne schien.",
+   "es": "Hacía sol."
+  },
+  {
+   "type": "practice",
+   "de": "Es gab viele Leute.",
+   "es": "Había mucha gente."
+  },
+  {
+   "type": "practice",
+   "de": "Plötzlich kam Andrés.",
+   "es": "De repente, llegó Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ich ging durchs Zentrum und sah Carmen.",
+   "es": "Caminaba por el centro y vi a Carmen."
+  },
+  {
+   "type": "practice",
+   "de": "Es war spät und ich war müde.",
+   "es": "Era tarde y estaba cansado.",
+   "alt": [
+    "Era tarde y estaba cansada."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wir aßen gerade, als das Telefon klingelte.",
+   "es": "Comíamos cuando sonó el teléfono."
+  },
+  {
+   "type": "grammar",
+   "title": "Bühne und Handlung",
+   "header": [
+    "Imperfekt: die Bühne",
+    "Indefinido: was passiert"
+   ],
+   "rows": [
+    [
+     "Hacía sol.",
+     "Llegó Andrés."
+    ],
+    [
+     "Estaba en la playa.",
+     "Empezó a llover."
+    ],
+    [
+     "Había mucha gente.",
+     "Vi a Carmen."
+    ],
+    [
+     "Era tarde.",
+     "Sonó el teléfono."
+    ]
+   ],
+   "note": "Imperfekt: Wetter, Uhrzeit, Ort, Gefühle, was gerade lief. Indefinido: was plötzlich oder einmal passierte.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Bühne und Handlung",
+   "formula": "Imperfekt + cuando + Indefinido",
+   "es": "{bg} cuando {ev}.",
+   "de": "{bg}, als {ev}.",
+   "slots": {
+    "bg": [
+     {
+      "es": "estaba en la playa",
+      "de": "ich war am Strand"
+     },
+     {
+      "es": "comíamos",
+      "de": "wir aßen gerade"
+     },
+     {
+      "es": "caminaba por el centro",
+      "de": "ich ging durchs Zentrum"
+     },
+     {
+      "es": "hacía sol",
+      "de": "die Sonne schien"
+     }
+    ],
+    "ev": [
+     {
+      "es": "llegó Andrés",
+      "de": "Andrés kam"
+     },
+     {
+      "es": "empezó a llover",
+      "de": "es anfing zu regnen"
+     },
+     {
+      "es": "sonó el teléfono",
+      "de": "das Telefon klingelte"
+     },
+     {
+      "es": "vi a Carmen",
+      "de": "ich Carmen sah"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Die Geschichte fließt"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Damit die Geschichte fließt:"
+    },
+    {
+     "es": "primero,"
+    },
+    {
+     "de": "zuerst,"
+    },
+    {
+     "es": "luego,"
+    },
+    {
+     "de": "dann,"
+    },
+    {
+     "es": "de repente,"
+    },
+    {
+     "de": "plötzlich,"
+    },
+    {
+     "es": "por eso,"
+    },
+    {
+     "de": "deshalb,"
+    },
+    {
+     "es": "al final,"
+    },
+    {
+     "de": "am Ende."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Zuerst gingen wir zum Markt.",
+   "es": "Primero fuimos al mercado."
+  },
+  {
+   "type": "practice",
+   "de": "Dann aßen wir Arepas.",
+   "es": "Luego comimos arepas."
+  },
+  {
+   "type": "practice",
+   "de": "Plötzlich fing es an zu regnen.",
+   "es": "De repente, empezó a llover."
+  },
+  {
+   "type": "practice",
+   "de": "Deshalb kam ich spät.",
+   "es": "Por eso llegué tarde."
+  },
+  {
+   "type": "practice",
+   "de": "Am Ende tanzten wir.",
+   "es": "Al final, bailamos."
+  },
+  {
+   "type": "pattern",
+   "title": "Erzählfluss",
+   "formula": "primero …, luego … y al final …",
+   "es": "{a}, luego {b} y al final {c}.",
+   "de": "{a}, dann {b} und am Ende {c}.",
+   "slots": {
+    "a": [
+     {
+      "es": "primero fuimos al mercado",
+      "de": "zuerst gingen wir zum Markt"
+     },
+     {
+      "es": "primero desayunamos",
+      "de": "zuerst frühstückten wir"
+     }
+    ],
+    "b": [
+     {
+      "es": "comimos arepas",
+      "de": "aßen wir Arepas"
+     },
+     {
+      "es": "fuimos a la playa",
+      "de": "gingen wir an den Strand"
+     }
+    ],
+    "c": [
+     {
+      "es": "bailamos",
+      "de": "tanzten wir"
+     },
+     {
+      "es": "volvimos a casa",
+      "de": "fuhren wir nach Hause"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Plötzlich fing es an zu regnen.",
+   "es": "De repente, empezó a llover.",
+   "extra": [
+    "llovía"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Hacía mucho calor cuando llegamos a la playa.",
+   "options": [
+    "Es war sehr heiß, als wir am Strand ankamen.",
+    "Am Strand regnete es.",
+    "Es wurde heiß, als wir gingen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "había",
+     "de": "es gab"
+    },
+    {
+     "es": "de repente",
+     "de": "plötzlich"
+    },
+    {
+     "es": "luego",
+     "de": "dann"
+    },
+    {
+     "es": "al final",
+     "de": "am Ende"
+    },
+    {
+     "es": "cuando",
+     "de": "als"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn etwas schiefgeht? Dann sagen Venezolaner:"
+    },
+    {
+     "es": "¡Qué vaina!"
+    },
+    {
+     "de": "Vaina ist ein Allzweckwort: Ding, Sache, Mist. Je nach Ton!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "So ein Mist! (Venezuela)",
+   "es": "¡Qué vaina!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In den Llanos erzählt man sich gruselige Legenden."
+    },
+    {
+     "de": "Zum Beispiel von"
+    },
+    {
+     "es": "La Sayona,"
+    },
+    {
+     "de": "einer Geisterfrau, die nachts untreuen Männern erscheint."
+    },
+    {
+     "de": "Eine Geschichte, die jedes Kind in Venezuela kennt!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der berühmteste Erzähler Lateinamerikas: Gabriel García Márquez aus Kolumbien."
+    },
+    {
+     "de": "Sein Roman"
+    },
+    {
+     "es": "Cien años de soledad"
+    },
+    {
+     "de": "machte den magischen Realismus weltberühmt. 1982 bekam er den Nobelpreis."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wer schrieb „Cien años de soledad“?",
+   "options": [
+    "Gabriel García Márquez",
+    "Simón Bolívar",
+    "Miguel de Cervantes"
+   ],
+   "answer": 0,
+   "explanation": "Der Kolumbianer Gabriel García Márquez, Nobelpreis 1982."
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas erzählt dir etwas Unglaubliches.",
+   "speaker": "Lukas",
+   "prompt": "¡No me vas a creer lo que pasó!",
+   "accepted": [
+    "que paso",
+    "de verdad",
+    "cuentame",
+    "y"
+   ],
+   "tip": "Zum Beispiel: ¿Qué pasó? ¡Cuéntame!"
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl eine kleine Geschichte von deiner letzten Reise: Wo warst du, wie war das Wetter, was passierte plötzlich, und wie ging es aus?",
+   "checks": [
+    {
+     "label": "Die Bühne",
+     "keywords": [
+      "estaba",
+      "hacia",
+      "habia",
+      "era"
+     ]
+    },
+    {
+     "label": "Was passierte",
+     "keywords": [
+      "llego",
+      "empezo",
+      "vi",
+      "fuimos",
+      "comimos",
+      "fui"
+     ]
+    },
+    {
+     "label": "Verbindung",
+     "keywords": [
+      "primero",
+      "luego",
+      "de repente",
+      "por eso",
+      "cuando"
+     ]
+    },
+    {
+     "label": "Das Ende",
+     "keywords": [
+      "al final"
+     ]
+    }
+   ],
+   "example": "El año pasado estaba en Mérida. Hacía frío y había mucha gente. Primero fuimos al centro. De repente, empezó a llover. Por eso entramos en un café. Al final, bailamos salsa."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "había",
+     "de": "es gab"
+    },
+    {
+     "es": "hacía sol",
+     "de": "die Sonne schien"
+    },
+    {
+     "es": "estaba",
+     "de": "ich war (gerade)"
+    },
+    {
+     "es": "era tarde",
+     "de": "es war spät"
+    },
+    {
+     "es": "cuando",
+     "de": "als"
+    },
+    {
+     "es": "de repente",
+     "de": "plötzlich"
+    },
+    {
+     "es": "primero",
+     "de": "zuerst"
+    },
+    {
+     "es": "luego",
+     "de": "dann"
+    },
+    {
+     "es": "al final",
+     "de": "am Ende"
+    },
+    {
+     "es": "por eso",
+     "de": "deshalb"
+    },
+    {
+     "es": "empezó a …",
+     "de": "es fing an zu …"
+    },
+    {
+     "es": "llegó",
+     "de": "er, sie kam an"
+    },
+    {
+     "es": "vi",
+     "de": "ich sah"
+    },
+    {
+     "es": "sonó",
+     "de": "es klingelte"
+    },
+    {
+     "es": "la gente",
+     "de": "die Leute"
+    },
+    {
+     "es": "el cuento",
+     "de": "die Geschichte"
+    },
+    {
+     "es": "¡qué vaina!",
+     "de": "so ein Mist!",
+     "note": "Venezuela"
+    },
+    {
+     "es": "la Sayona",
+     "de": "Geisterfrau der Legende",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Was am Samstag passierte",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés erzählt Lukas von seinem Ausflug.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Te cuento lo que pasó el sábado?",
+     "de": "Soll ich dir erzählen, was am Samstag passiert ist?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Cuéntame.",
+     "de": "Klar! Erzähl."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estábamos en la playa con mi hermana. Hacía sol y había mucha gente.",
+     "de": "Wir waren mit meiner Schwester am Strand. Die Sonne schien und es waren viele Leute da."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "De repente, empezó a llover muchísimo.",
+     "de": "Plötzlich fing es an, wie verrückt zu regnen."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y qué hicieron?",
+     "de": "Und was habt ihr gemacht?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Corrimos al carro. Pero el carro no arrancaba.",
+     "de": "Wir rannten zum Auto. Aber das Auto sprang nicht an."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué vaina!",
+     "de": "So ein Mist!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Al final, un señor nos dio la cola hasta Acarigua.",
+     "de": "Am Ende hat uns ein Mann bis Acarigua mitgenommen."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie war das Wetter am Anfang?",
+   "options": [
+    "Sonnig",
+    "Regnerisch",
+    "Kalt"
+   ],
+   "answer": 0,
+   "explanation": "„Hacía sol y había mucha gente.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie kamen sie nach Hause?",
+   "options": [
+    "Ein Mann nahm sie mit",
+    "Mit dem Bus",
+    "Mit ihrem Auto"
+   ],
+   "answer": 0,
+   "explanation": "„Un señor nos dio la cola.“ Erinnerst du dich an Lektion 6?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 29 ist geschafft."
+    },
+    {
+     "de": "Du erzählst echte Geschichten: mit Bühne, Handlung und Ende."
+    },
+    {
+     "de": "In Lektion 30 bringen wir alle Zeiten zusammen."
+    }
+   ]
+  }
+ ]
+}

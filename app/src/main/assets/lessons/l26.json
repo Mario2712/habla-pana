@@ -1,0 +1,821 @@
+{
+ "id": "l26",
+ "number": 26,
+ "title": "Cuando era niño",
+ "subtitle": "Wie es früher war",
+ "minutes": 20,
+ "cover": "🧸",
+ "chapter": "Kapitel 6 · Erzählen",
+ "goals": [
+  "Ich kann erzählen, wie es früher war.",
+  "Ich kann Gewohnheiten von früher beschreiben: jugaba, vivía.",
+  "Ich kann früher und heute vergleichen."
+ ],
+ "homework": "Frag deine Frau auf Spanisch nach ihrer Kindheit: ¿Dónde vivías de niña? ¿Qué te gustaba hacer? Und erzähl von deiner.",
+ "travel": [
+  {
+   "es": "¿Cómo era …?",
+   "de": "Wie war …?"
+  },
+  {
+   "es": "Antes …, pero ahora …",
+   "de": "Früher …, aber jetzt …"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes ___ en Linz.",
+   "options": [
+    "vivía",
+    "viví",
+    "vivo"
+   ],
+   "answer": 0,
+   "explanation": "Gewohnheit früher: Imperfekt."
+  },
+  {
+   "type": "gap",
+   "de": "Als ich ein Kind war …",
+   "es": "Cuando ___ niño …",
+   "options": [
+    "era",
+    "fui",
+    "soy"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Jeden Sommer fuhren wir ans Meer.",
+   "es": "Todos los veranos ___ al mar.",
+   "options": [
+    "íbamos",
+    "fuimos",
+    "vamos"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich hatte einen Hund.",
+   "es": "___ un perro.",
+   "options": [
+    "Tenía",
+    "Tuve",
+    "Tengo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Kindheit.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué te gustaba hacer de niño?",
+   "accepted": [
+    "me gustaba",
+    "jugaba",
+    "iba"
+   ],
+   "tip": "Zum Beispiel: Me gustaba jugar fútbol y nadar en el lago."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt dich.",
+   "speaker": "Rosa",
+   "prompt": "¿Cómo eras de niño?",
+   "accepted": [
+    "era"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Era muy tímido, pero curioso."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich in Mérida.",
+   "es": "Ayer estuve en Mérida."
+  },
+  {
+   "type": "practice",
+   "de": "Was hast du heute gemacht?",
+   "es": "¿Qué hiciste hoy?"
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet gerade.",
+   "es": "Está lloviendo."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Als Andrés klein war",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Rosa, ¿cómo era Andrés de niño?",
+     "de": "Rosa, wie war Andrés als Kind?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Ay, era muy travieso! Jugaba metras todo el día.",
+     "de": "Ach, er war sehr frech! Er spielte den ganzen Tag mit Murmeln."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Mamá! Pero también estudiaba …",
+     "de": "Mama! Aber ich habe auch gelernt …"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Un poquito! Y los domingos íbamos al río.",
+     "de": "Ein bisschen! Und sonntags fuhren wir an den Fluss."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y vivían en Acarigua?",
+     "de": "Und wohnten Sie in Acarigua?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "No, antes vivíamos en el campo, cerca de Guanare.",
+     "de": "Nein, früher wohnten wir auf dem Land, bei Guanare."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué tiempos! Ahora todo es diferente.",
+     "de": "Was für Zeiten! Jetzt ist alles anders."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Früher"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Ahora vivo en Viena.",
+     "de": "Jetzt wohne ich in Wien."
+    },
+    {
+     "es": "Antes vivía en Linz.",
+     "de": "Früher wohnte ich in Linz."
+    },
+    {
+     "es": "Ahora trabajo mucho.",
+     "de": "Jetzt arbeite ich viel."
+    },
+    {
+     "es": "Antes jugaba todo el día.",
+     "de": "Früher spielte ich den ganzen Tag."
+    }
+   ],
+   "question": "Woran erkennst du: früher, immer wieder?",
+   "options": [
+    "An den Endungen -aba und -ía",
+    "An den Endungen -é und -í",
+    "An -ando"
+   ],
+   "answer": 0,
+   "explanation": "Das ist das Imperfekt. Es beschreibt Gewohnheiten und wie etwas früher war."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Früher:"
+    },
+    {
+     "es": "antes."
+    },
+    {
+     "de": "Als ich ein Kind war:"
+    },
+    {
+     "es": "cuando era niño."
+    },
+    {
+     "de": "Als Frau:"
+    },
+    {
+     "es": "cuando era niña."
+    },
+    {
+     "de": "Was man damals immer wieder tat, steht im Imperfekt:"
+    },
+    {
+     "es": "jugaba, vivía, tenía."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei -ar-Verben:"
+    },
+    {
+     "es": "jugaba, jugabas, jugaba."
+    },
+    {
+     "de": "Bei -er und -ir:"
+    },
+    {
+     "es": "vivía, tenía, comía."
+    },
+    {
+     "de": "Und zum Glück gibt's nur drei Ausnahmen:"
+    },
+    {
+     "es": "era, iba, veía."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes vivía en Linz."
+  },
+  {
+   "type": "practice",
+   "de": "Als ich ein Kind war, spielte ich Fußball.",
+   "es": "Cuando era niño, jugaba fútbol.",
+   "alt": [
+    "Cuando era niño, jugaba al fútbol.",
+    "Cuando era niña, jugaba fútbol."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich hatte einen Hund.",
+   "es": "Tenía un perro."
+  },
+  {
+   "type": "practice",
+   "de": "Wir wohnten auf dem Land.",
+   "es": "Vivíamos en el campo."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Oma kochte jeden Sonntag.",
+   "es": "Mi abuela cocinaba todos los domingos."
+  },
+  {
+   "type": "practice",
+   "de": "Ich war sehr schüchtern.",
+   "es": "Era muy tímido.",
+   "alt": [
+    "Era muy tímida."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Jeden Sommer fuhren wir ans Meer.",
+   "es": "Todos los veranos íbamos al mar."
+  },
+  {
+   "type": "practice",
+   "de": "Was hast du als Kind gern gemacht?",
+   "es": "¿Qué te gustaba hacer de niño?",
+   "alt": [
+    "¿Qué te gustaba hacer de niña?"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich mochte Schokolade.",
+   "es": "Me gustaba el chocolate."
+  },
+  {
+   "type": "grammar",
+   "title": "Das Imperfekt: wie es früher war",
+   "header": [
+    "",
+    "-ar (jugar)",
+    "-er/-ir (vivir)"
+   ],
+   "rows": [
+    [
+     "yo",
+     "jugaba",
+     "vivía"
+    ],
+    [
+     "tú",
+     "jugabas",
+     "vivías"
+    ],
+    [
+     "él, ella",
+     "jugaba",
+     "vivía"
+    ],
+    [
+     "nosotros",
+     "jugábamos",
+     "vivíamos"
+    ],
+    [
+     "ellos",
+     "jugaban",
+     "vivían"
+    ]
+   ],
+   "note": "Nur drei Ausnahmen: ser wird era, ir wird iba, ver wird veía. Bei ich und er ist die Form gleich.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Früher …",
+   "formula": "Zeit + Imperfekt",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "de niño",
+      "de": "als Kind"
+     },
+     {
+      "es": "antes",
+      "de": "früher"
+     },
+     {
+      "es": "todos los veranos",
+      "de": "jeden Sommer"
+     },
+     {
+      "es": "los domingos",
+      "de": "sonntags"
+     }
+    ],
+    "act": [
+     {
+      "es": "jugaba fútbol",
+      "de": "spielte ich Fußball"
+     },
+     {
+      "es": "vivía en el campo",
+      "de": "wohnte ich auf dem Land"
+     },
+     {
+      "es": "comía mucho chocolate",
+      "de": "aß ich viel Schokolade"
+     },
+     {
+      "es": "iba a la playa",
+      "de": "fuhr ich ans Meer"
+     },
+     {
+      "es": "tenía un perro",
+      "de": "hatte ich einen Hund"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Früher und heute"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und heute ist alles anders?"
+    },
+    {
+     "es": "Antes …, pero ahora …"
+    },
+    {
+     "de": "Früher …, aber jetzt …"
+    },
+    {
+     "es": "Antes vivía en Linz, pero ahora vivo en Viena."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich in Linz, aber jetzt wohne ich in Wien.",
+   "es": "Antes vivía en Linz, pero ahora vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Früher sprach ich kein Spanisch, aber jetzt schon.",
+   "es": "Antes no hablaba español, pero ahora sí."
+  },
+  {
+   "type": "practice",
+   "de": "Früher war ich schüchtern, aber jetzt nicht mehr.",
+   "es": "Antes era tímido, pero ahora no.",
+   "alt": [
+    "Antes era tímida, pero ahora no."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Früher und heute",
+   "formula": "Antes + Imperfekt, pero ahora + Gegenwart",
+   "es": "Antes {past}, pero ahora {now}.",
+   "de": "Früher {past}, aber jetzt {now}.",
+   "slots": {
+    "past": [
+     {
+      "es": "vivía en Linz",
+      "de": "wohnte ich in Linz"
+     },
+     {
+      "es": "trabajaba mucho",
+      "de": "arbeitete ich viel"
+     },
+     {
+      "es": "no hablaba español",
+      "de": "sprach ich kein Spanisch"
+     },
+     {
+      "es": "comía carne",
+      "de": "aß ich Fleisch"
+     }
+    ],
+    "now": [
+     {
+      "es": "vivo en Viena",
+      "de": "wohne ich in Wien"
+     },
+     {
+      "es": "estudio español",
+      "de": "lerne ich Spanisch"
+     },
+     {
+      "es": "hablo un poco",
+      "de": "spreche ich ein bisschen"
+     },
+     {
+      "es": "me levanto temprano",
+      "de": "stehe ich früh auf"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Als Kind hatte ich einen Hund.",
+   "es": "De niño tenía un perro.",
+   "extra": [
+    "tuve"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niña, vivía con mis abuelos en el campo.",
+   "options": [
+    "Als Kind wohnte ich mit meinen Großeltern auf dem Land.",
+    "Meine Großeltern wohnen auf dem Land.",
+    "Ich war gestern bei meinen Großeltern."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "antes",
+     "de": "früher"
+    },
+    {
+     "es": "de niño",
+     "de": "als Kind"
+    },
+    {
+     "es": "era",
+     "de": "ich war, er war"
+    },
+    {
+     "es": "tenía",
+     "de": "ich hatte"
+    },
+    {
+     "es": "íbamos",
+     "de": "wir gingen, fuhren"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Womit spielten Kinder in Venezuela?"
+    },
+    {
+     "de": "Mit"
+    },
+    {
+     "es": "metras,"
+    },
+    {
+     "de": "Murmeln. Mit dem"
+    },
+    {
+     "es": "trompo,"
+    },
+    {
+     "de": "dem Kreisel. Und mit dem"
+    },
+    {
+     "es": "papagayo,"
+    },
+    {
+     "de": "dem Drachen. Nicht der Vogel!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind spielte ich mit Murmeln. (Venezuela)",
+   "es": "De niño jugaba metras."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Warum heißt Venezuela eigentlich Venezuela?"
+    },
+    {
+     "de": "Klein-Venedig!"
+    },
+    {
+     "de": "Die ersten Europäer sahen 1499 Pfahlbauten im Maracaibo-See und dachten an Venedig."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was bedeutet der Name „Venezuela“?",
+   "options": [
+    "Land der Sonne",
+    "Klein-Venedig",
+    "Großer Fluss"
+   ],
+   "answer": 1,
+   "explanation": "Die Pfahlbauten im Maracaibo-See erinnerten an Venedig."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In vielen Familien wohnen die Großeltern mit im Haus oder ganz nah."
+    },
+    {
+     "de": "Und sie erzählen gern:"
+    },
+    {
+     "es": "Cuando yo era joven …"
+    },
+    {
+     "de": "Als ich jung war … Jetzt verstehst du's!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt, wo du als Kind gewohnt hast.",
+   "speaker": "Valentina",
+   "prompt": "¿Dónde vivías de niño?",
+   "accepted": [
+    "vivia",
+    "vivia en"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Vivía en un pueblo pequeño cerca de Salzburgo."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Andrés von deiner Kindheit: wo du gewohnt hast, was du gern gemacht hast, wie du warst. Und was heute anders ist.",
+   "checks": [
+    {
+     "label": "Wo du gewohnt hast",
+     "keywords": [
+      "vivia"
+     ]
+    },
+    {
+     "label": "Was du gemacht hast",
+     "keywords": [
+      "jugaba",
+      "iba",
+      "tenia",
+      "comia",
+      "me gustaba"
+     ]
+    },
+    {
+     "label": "Wie du warst",
+     "keywords": [
+      "era"
+     ]
+    },
+    {
+     "label": "Heute",
+     "keywords": [
+      "ahora",
+      "pero ahora"
+     ]
+    }
+   ],
+   "example": "De niño vivía en un pueblo pequeño. Jugaba fútbol todos los días y tenía un perro. Era muy tímido. Pero ahora vivo en Viena y hablo español."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "antes",
+     "de": "früher"
+    },
+    {
+     "es": "de niño / de niña",
+     "de": "als Kind"
+    },
+    {
+     "es": "cuando era niño",
+     "de": "als ich ein Kind war"
+    },
+    {
+     "es": "era",
+     "de": "ich war (früher)"
+    },
+    {
+     "es": "tenía",
+     "de": "ich hatte"
+    },
+    {
+     "es": "vivía",
+     "de": "ich wohnte"
+    },
+    {
+     "es": "jugaba",
+     "de": "ich spielte"
+    },
+    {
+     "es": "íbamos",
+     "de": "wir gingen, fuhren"
+    },
+    {
+     "es": "todos los días",
+     "de": "jeden Tag"
+    },
+    {
+     "es": "todos los domingos",
+     "de": "jeden Sonntag"
+    },
+    {
+     "es": "el campo",
+     "de": "das Land (nicht die Stadt)"
+    },
+    {
+     "es": "el abuelo / la abuela",
+     "de": "der Großvater / die Großmutter"
+    },
+    {
+     "es": "tímido / tímida",
+     "de": "schüchtern"
+    },
+    {
+     "es": "travieso / traviesa",
+     "de": "frech, verspielt"
+    },
+    {
+     "es": "ahora",
+     "de": "jetzt"
+    },
+    {
+     "es": "diferente",
+     "de": "anders"
+    },
+    {
+     "es": "las metras",
+     "de": "Murmeln",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el papagayo",
+     "de": "der Drachen (Spielzeug)",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Als Andrés klein war",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Rosa erzählt Lukas, wie Andrés als Kind war.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Rosa, ¿cómo era Andrés de niño?",
+     "de": "Rosa, wie war Andrés als Kind?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Ay, era muy travieso! Jugaba metras todo el día.",
+     "de": "Ach, er war sehr frech! Er spielte den ganzen Tag mit Murmeln."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Mamá! Pero también estudiaba …",
+     "de": "Mama! Aber ich habe auch gelernt …"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Un poquito! Y los domingos íbamos al río.",
+     "de": "Ein bisschen! Und sonntags fuhren wir an den Fluss."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y vivían en Acarigua?",
+     "de": "Und wohnten Sie in Acarigua?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "No, antes vivíamos en el campo, cerca de Guanare.",
+     "de": "Nein, früher wohnten wir auf dem Land, bei Guanare."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué tiempos! Ahora todo es diferente.",
+     "de": "Was für Zeiten! Jetzt ist alles anders."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie war Andrés als Kind?",
+   "options": [
+    "Frech und verspielt",
+    "Schüchtern",
+    "Sehr ernst"
+   ],
+   "answer": 0,
+   "explanation": "„Era muy travieso.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo wohnte die Familie früher?",
+   "options": [
+    "Auf dem Land bei Guanare",
+    "In Caracas",
+    "In Mérida"
+   ],
+   "answer": 0,
+   "explanation": "„Antes vivíamos en el campo, cerca de Guanare.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 26 ist geschafft."
+    },
+    {
+     "de": "Du erzählst, wie es früher war, und vergleichst mit heute."
+    },
+    {
+     "de": "In Lektion 27 beschreibst du Menschen und Orte."
+    }
+   ]
+  }
+ ]
+}

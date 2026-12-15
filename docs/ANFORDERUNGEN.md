@@ -197,7 +197,7 @@ Abstimmung.
 | AP9 | Test und Feedback (Version 0.1) | Test auf dem Pixel 7, Tempo-Rückmeldung nach Lektion 3 | MVP |
 | AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–13 erstellt, Gegenlesen offen | MVP |
 | AP13 | Teil 2 „Unterwegs“ (Lektion 14–25) | Siehe Roadmap (Abschnitt 11); Ziele, Alltagsaufgaben, Spickzettel, Rückblicke. Stand: Lektion 14–25 erstellt, Gegenlesen offen | MVP+ |
-| AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11) | später |
+| AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11). Stand: Lektion 26–30 erstellt, Gegenlesen offen | MVP+ |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm. Stand: umgesetzt (Vordergrunddienst, Kopfhörertasten, Benachrichtigung; ohne Spracherkennung) | V2 |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 

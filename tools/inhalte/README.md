@@ -17,5 +17,6 @@ python3 tools/inhalte/kapitel.py $L     # Titelbilder und Kapitel
 python3 tools/inhalte/ziele.py $L       # Ziele, Alltagsaufgabe, Spickzettel (Lektion 1–13)
 python3 tools/inhalte/lessons5.py $L    # Lektion 14 (Rückblick) bis 19
 python3 tools/inhalte/lessons6.py $L    # Lektion 20 (Rückblick) bis 25
+python3 tools/inhalte/lessons7.py $L    # Lektion 26 bis 30 (Rückblick)
 python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen
 ```
