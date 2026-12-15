@@ -38,4 +38,12 @@ class AnswerMatcherTest {
     @Test fun `nichts gehört ist falsch`() {
         assertEquals(AnswerMatcher.Verdict.WRONG, AnswerMatcher.check(emptyList(), listOf("Hola")).verdict)
     }
+
+    @Test fun `Ziffern der Spracherkennung werden zu Zahlwörtern`() {
+        assertEquals("tengo treinta y dos anos", AnswerMatcher.normalize("Tengo 32 años"))
+        assertEquals("cuesta veinte pesos", AnswerMatcher.normalize("Cuesta 20 pesos."))
+        assertEquals("dieciseis", AnswerMatcher.normalize("16"))
+        assertEquals(AnswerMatcher.Verdict.CORRECT, AnswerMatcher.check(listOf("tengo 35 años"), listOf("Tengo treinta y cinco años.")).verdict)
+        assertEquals("cien", AnswerMatcher.numberWords(100))
+    }
 }

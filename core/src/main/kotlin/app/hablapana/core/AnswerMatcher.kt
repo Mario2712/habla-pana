@@ -18,11 +18,34 @@ object AnswerMatcher {
     private val nonWord = Regex("[^\\p{L}\\p{N} ]")
     private val spaces = Regex("\\s+")
 
-    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen. */
+    private val digits = Regex("\\b\\d{1,3}\\b")
+
+    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen; Ziffern bis 100 als spanische Wörter. */
     fun normalize(s: String): String {
         val lower = s.lowercase(Locale.ROOT)
         val noAccents = Normalizer.normalize(lower, Normalizer.Form.NFD).replace(marks, "")
-        return noAccents.replace(nonWord, " ").replace(spaces, " ").trim()
+        val words = noAccents.replace(digits) { m -> numberWords(m.value.toInt()) ?: m.value }
+        return words.replace(nonWord, " ").replace(spaces, " ").trim()
+    }
+
+    private val small = listOf(
+        "cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve",
+        "diez", "once", "doce", "trece", "catorce", "quince", "dieciseis", "diecisiete", "dieciocho", "diecinueve",
+        "veinte", "veintiuno", "veintidos", "veintitres", "veinticuatro", "veinticinco", "veintiseis",
+        "veintisiete", "veintiocho", "veintinueve",
+    )
+    private val tens = mapOf(
+        3 to "treinta", 4 to "cuarenta", 5 to "cincuenta", 6 to "sesenta",
+        7 to "setenta", 8 to "ochenta", 9 to "noventa",
+    )
+
+    /** Spanisches Zahlwort (ohne Akzente) für 0 bis 100, sonst null. */
+    fun numberWords(n: Int): String? = when {
+        n < 0 -> null
+        n < 30 -> small[n]
+        n < 100 -> tens.getValue(n / 10) + if (n % 10 == 0) "" else " y " + small[n % 10]
+        n == 100 -> "cien"
+        else -> null
     }
 
     fun similarity(a: String, b: String): Double {

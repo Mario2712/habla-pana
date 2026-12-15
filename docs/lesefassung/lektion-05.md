@@ -1,0 +1,189 @@
+# Lektion 5: Los números
+
+*Zahlen, Alter und Preise*
+
+Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
+
+## Kurze Wiederholung
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 1 | Ich habe einen Bruder. | **Tengo un hermano.** |  |  |
+| 2 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
+| 3 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** |  |  |
+| 4 | Wie heißt deine Schwester? | **¿Cómo se llama tu hermana?** |  |  |
+
+## Eins bis zehn
+
+> Heute wird gezählt! Hör gut zu: **uno, dos, tres, cuatro, cinco.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 5 | eins, zwei, drei | **uno, dos, tres** |  |  |
+| 6 | vier, fünf | **cuatro, cinco** |  |  |
+
+> Weiter geht's: **seis, siete, ocho, nueve, diez.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 7 | sechs, sieben, acht | **seis, siete, ocho** |  |  |
+| 8 | neun, zehn | **nueve, diez** |  |  |
+
+> Mehr als eins? Dann gibt's ein S: **dos cafés, tres jugos.** Und aus uno wird vor einem Wort: **un.** **Un café.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 9 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
+| 10 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
+| 11 | Ich habe drei Kinder. | **Tengo tres hijos.** |  |  |
+| 12 | Vier Empanadas, bitte. | **Cuatro empanadas, por favor.** |  |  |
+
+## Elf bis zwanzig
+
+> Elf bis fünfzehn: **once, doce, trece, catorce, quince.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 13 | elf, zwölf, dreizehn | **once, doce, trece** |  |  |
+| 14 | vierzehn, fünfzehn | **catorce, quince** |  |  |
+
+> Ab sechzehn wird's leicht. Zehn und sechs: **dieciséis.** Dann: **diecisiete, dieciocho, diecinueve.** Und zwanzig: **veinte.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 15 | sechzehn, siebzehn | **dieciséis, diecisiete** |  |  |
+| 16 | achtzehn, neunzehn, zwanzig | **dieciocho, diecinueve, veinte** |  |  |
+
+🔗 **Paare finden:** **dos** = zwei · **cinco** = fünf · **diez** = zehn · **quince** = fünfzehn · **veinte** = zwanzig
+
+## Wie alt bist du?
+
+> Jetzt die großen Zahlen: **treinta, cuarenta, cincuenta.** Und weiter: **sesenta, setenta, ochenta, noventa, cien.** Dazwischen kommt ein Y: **treinta y dos.** Zweiunddreißig.
+
+> Und das Alter? Das hast du auf Spanisch! **¿Cuántos años tienes?** Wörtlich: Wie viele Jahre hast du? Andrés sagt: **Tengo treinta y dos años.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 17 | Wie alt bist du? | **¿Cuántos años tienes?** |  |  |
+| 18 | Ich bin zwanzig Jahre alt. | **Tengo veinte años.** |  |  |
+| 19 | Ich bin dreißig. | **Tengo treinta años.** |  |  |
+| 20 | Ich bin zweiunddreißig. | **Tengo treinta y dos años.** |  |  |
+| 21 | Ich bin vierzig Jahre alt. | **Tengo cuarenta años.** |  |  |
+
+> Er oder sie hat? **tiene.** **Mi mamá tiene sesenta años.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Meine Mutter ist sechzig. | **Mi mamá tiene sesenta años.** |  |  |
+| 23 | Mein Bruder ist achtundzwanzig. | **Mi hermano tiene veintiocho años.** |  | Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve. |
+
+🧩 **Satzbau:** Wie alt bist du? → **¿Cuántos años tienes?** (Ablenkwörter: tengo)
+
+✏️ **Lücke:** Ich bin fünfzehn Jahre alt. → **___ quince años.**  (Auswahl: Soy / Tengo / Estoy; richtig: Tengo)
+
+👂 **Hören:** **Tengo treinta y cinco años.** → Ich bin 35.  (Auswahl: Ich bin 25. / Ich bin 35. / Ich bin 53.)
+
+## Was kostet das?
+
+> Am Markt brauchst du diese Frage: **¿Cuánto cuesta?** Was kostet das? Die Antwort: **Cuesta diez pesos.** Mehrere Dinge? Dann: **cuestan.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 24 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
+| 25 | Was kostet der Kaffee? | **¿Cuánto cuesta el café?** |  |  |
+| 26 | Das kostet zehn Pesos. | **Cuesta diez pesos.** |  |  |
+| 27 | Was kosten die Empanadas? | **¿Cuánto cuestan las empanadas?** |  |  |
+| 28 | Sie kosten fünfzehn Pesos. | **Cuestan quince pesos.** |  |  |
+
+> Zu teuer? **¡Qué caro!** Ein Schnäppchen? **¡Qué barato!**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 29 | Wie teuer! | **¡Qué caro!** |  |  |
+| 30 | Wie billig! | **¡Qué barato!** |  |  |
+
+👂 **Hören:** **Cuesta veinte pesos.** → Das kostet zwanzig Pesos.  (Auswahl: Das kostet zwölf Pesos. / Das kostet zwanzig Pesos. / Das kostet zwei Pesos.)
+
+> **🌎 Gut zu wissen** Was steht auf dem Geldschein? Viele Länder haben den Peso: Mexiko, Kolumbien, Argentinien, Chile. Ecuador zahlt seit dem Jahr 2000 mit dem US-Dollar. Und in Venezuela? Da ist der Dollar im Alltag weit verbreitet. Neben dem Bolívar.
+
+**Frage:** Mit welcher Währung zahlt man in Ecuador?  
+Peso · ✔ US-Dollar · Bolívar
+
+> **🇻🇪 Typisch Venezuela** Und wenn das Geld knapp ist? In Venezuela sagt man für Geld gern: **real.** Also: **No tengo real.** Ich hab kein Geld.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 31 | Ich hab kein Geld. (Venezuela) | **No tengo real.** |  |  |
+
+> **🌎 Gut zu wissen** Auf dem Markt wird oft gehandelt. Frag ruhig freundlich: **¿Me hace un descuento?** Machen Sie mir einen Rabatt? Im Supermarkt? Lieber nicht!
+
+**Frage:** Wo wird in Lateinamerika oft gehandelt?  
+Im Supermarkt · ✔ Auf dem Markt · In der Apotheke
+
+💬 **Antworten:** Carmen fragt dich nach deinem Alter. Carmen: **¿Cuántos años tienes?**  
+Gilt als richtig, wenn die Antwort enthält: tengo / años. Zum Beispiel: Tengo cuarenta años.
+
+### Vokabeln
+
+| Spanisch | Deutsch | Hinweis |
+|---|---|---|
+| **uno, dos, tres** | eins, zwei, drei |  |
+| **cuatro, cinco, seis** | vier, fünf, sechs |  |
+| **siete, ocho** | sieben, acht |  |
+| **nueve, diez** | neun, zehn |  |
+| **once, doce, trece** | elf, zwölf, dreizehn |  |
+| **catorce, quince** | vierzehn, fünfzehn |  |
+| **dieciséis** | sechzehn |  |
+| **veinte** | zwanzig |  |
+| **treinta** | dreißig |  |
+| **cuarenta** | vierzig |  |
+| **cincuenta** | fünfzig |  |
+| **cien** | hundert |  |
+| **¿cuántos años tienes?** | wie alt bist du? |  |
+| **tengo … años** | ich bin … Jahre alt |  |
+| **tiene** | er/sie hat |  |
+| **¿cuánto cuesta?** | was kostet das? |  |
+| **cuestan** | sie kosten |  |
+| **el peso** | der Peso |  |
+| **¡qué caro!** | wie teuer! |  |
+| **¡qué barato!** | wie billig! |  |
+| **no tengo real** | ich hab kein Geld | Venezuela |
+
+### Dialog: Am Markt
+
+*Andrés kauft am Markt in Acarigua Obst.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **Buenas. ¿Cuánto cuestan los mangos?** | Hallo. Was kosten die Mangos? |
+| Señora | **Cinco mangos cuestan dos dólares.** | Fünf Mangos kosten zwei Dollar. |
+| Andrés | **¡Qué caro! ¿Y las piñas?** | Wie teuer! Und die Ananas? |
+| Señora | **Las piñas cuestan un dólar.** | Die Ananas kosten einen Dollar. |
+| Andrés | **Bueno. Quiero dos piñas y cinco mangos.** | Gut. Ich möchte zwei Ananas und fünf Mangos. |
+| Señora | **Son cuatro dólares.** | Das macht vier Dollar. |
+| Andrés | **Aquí tiene. ¡Gracias!** | Bitte schön. Danke! |
+| Señora | **¡A la orden, mijo!** | Gern geschehen, mein Junge! |
+
+**Frage:** Was kostet eine Ananas?  
+✔ Einen Dollar · Zwei Dollar · Vier Dollar
+
+**Frage:** Wie viel bezahlt Andrés insgesamt?  
+Zwei Dollar · ✔ Vier Dollar · Fünf Dollar
+
+> ¡Muy bien! Lektion 5 ist geschafft! Du zählst bis hundert. Du sagst dein Alter. Und du fragst nach dem Preis. In Lektion 6 findest du dich in der Stadt zurecht!
+
+## Zusatzaufgaben für den Übungsmix
+
+✏️ **Lücke:** Eins, zwei, drei. → **Uno, dos, ___.**  (Auswahl: tres / trece / treinta; richtig: tres)
+
+✏️ **Lücke:** Mein Papa ist fünfzig. → **Mi papá ___ cincuenta años.**  (Auswahl: tiene / tengo / es; richtig: tiene)
+
+✏️ **Lücke:** Was kostet der Kaffee? → **¿Cuánto ___ el café?**  (Auswahl: cuesta / cuestan; richtig: cuesta)
+
+✏️ **Lücke:** Was kosten die Empanadas? → **¿Cuánto ___ las empanadas?**  (Auswahl: cuesta / cuestan; richtig: cuestan)
+
+💬 **Antworten:** Am Markt sagt die Verkäuferin den Preis. Reagiere! Señora: **Son diez pesos.**  
+Gilt als richtig, wenn die Antwort enthält: aquí tiene / gracias / qué caro / qué barato / bueno. Zum Beispiel: ¡Qué barato! Aquí tiene.
+
+💬 **Antworten:** Carmen fragt nach deinen Geschwistern. Carmen: **¿Cuántos hermanos tienes?**  
+Gilt als richtig, wenn die Antwort enthält: tengo / no tengo. Zum Beispiel: Tengo dos hermanos.

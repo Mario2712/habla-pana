@@ -1,0 +1,794 @@
+{
+ "id": "l04",
+ "number": 4,
+ "title": "Mi familia",
+ "subtitle": "Familie und „ich habe“",
+ "minutes": 18,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich habe eine Schwester.",
+   "es": "___ una hermana.",
+   "options": [
+    "Tengo",
+    "Tienes",
+    "Soy"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hast du Kinder?",
+   "es": "¿___ hijos?",
+   "options": [
+    "Tengo",
+    "Tienes",
+    "Eres"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Meine Mutter heißt Rosa.",
+   "es": "___ mamá se llama Rosa.",
+   "options": [
+    "Mi",
+    "Tu",
+    "Mis"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Meine Eltern sind aus Mexiko.",
+   "es": "Mis padres ___ de México.",
+   "options": [
+    "es",
+    "son",
+    "soy"
+   ],
+   "answer": 1,
+   "explanation": "Mehrere Personen: son."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Mutter.",
+   "speaker": "Andrés",
+   "prompt": "¿Cómo se llama tu mamá?",
+   "accepted": [
+    "se llama",
+    "mi mamá",
+    "mi madre"
+   ],
+   "tip": "Zum Beispiel: Mi mamá se llama Eva."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen will wissen, ob du verheiratet bist.",
+   "speaker": "Carmen",
+   "prompt": "¿Estás casado?",
+   "accepted": [
+    "sí",
+    "no",
+    "estoy casado",
+    "estoy casada",
+    "no estoy casado"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, estoy casado."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was möchtest du?",
+   "es": "¿Qué quieres?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee mit Milch, bitte.",
+   "es": "Quiero un café con leche, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich.",
+   "es": "Soy de Austria."
+  },
+  {
+   "type": "section",
+   "title": "Ich habe …"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute lernst du die Familie von Andrés kennen!"
+    },
+    {
+     "de": "Erst ein superwichtiges Wort:"
+    },
+    {
+     "es": "tengo."
+    },
+    {
+     "de": "Ich habe."
+    },
+    {
+     "de": "Ein Bruder:"
+    },
+    {
+     "es": "un hermano."
+    },
+    {
+     "de": "Eine Schwester:"
+    },
+    {
+     "es": "una hermana."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe einen Bruder.",
+   "es": "Tengo un hermano."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe eine Schwester.",
+   "es": "Tengo una hermana."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe einen Bruder und eine Schwester.",
+   "es": "Tengo un hermano y una hermana."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und du hast?"
+    },
+    {
+     "es": "tienes."
+    },
+    {
+     "de": "Hast du Geschwister?"
+    },
+    {
+     "es": "¿Tienes hermanos?"
+    },
+    {
+     "de": "Praktisch: hermanos heißt Brüder. Und auch Geschwister!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Du hast eine Schwester.",
+   "es": "Tienes una hermana."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du einen Bruder?",
+   "es": "¿Tienes un hermano?"
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Geschwister?",
+   "es": "¿Tienes hermanos?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Keine Geschwister? Wie beim Kaffee: einfach no davor."
+    },
+    {
+     "es": "No tengo hermanos."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe keine Geschwister.",
+   "es": "No tengo hermanos."
+  },
+  {
+   "type": "practice",
+   "de": "Nein, ich habe keine Geschwister.",
+   "es": "No, no tengo hermanos."
+  },
+  {
+   "type": "build",
+   "de": "Ich habe einen Bruder und eine Schwester.",
+   "es": "Tengo un hermano y una hermana.",
+   "extra": [
+    "tienes"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Mein und dein"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mein:"
+    },
+    {
+     "es": "mi."
+    },
+    {
+     "de": "Dein:"
+    },
+    {
+     "es": "tu."
+    },
+    {
+     "es": "Mi hermana. Tu hermano."
+    },
+    {
+     "de": "Kleiner Trick: tu ohne Akzent heißt dein. Tú mit Akzent heißt du."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester.",
+   "es": "Mi hermana."
+  },
+  {
+   "type": "practice",
+   "de": "Dein Bruder.",
+   "es": "Tu hermano."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Er heißt, sie heißt:"
+    },
+    {
+     "es": "se llama."
+    },
+    {
+     "de": "Wie bei me llamo. Nur für jemand anderen."
+    },
+    {
+     "es": "Mi hermana se llama Daniela."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester heißt Daniela.",
+   "es": "Mi hermana se llama Daniela."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder heißt Luis.",
+   "es": "Mi hermano se llama Luis."
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt dein Bruder?",
+   "es": "¿Cómo se llama tu hermano?"
+  },
+  {
+   "type": "section",
+   "title": "Eltern und Kinder"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Vater und Mutter:"
+    },
+    {
+     "es": "el padre, la madre."
+    },
+    {
+     "de": "Im Alltag sagt man aber fast immer:"
+    },
+    {
+     "es": "papá y mamá."
+    },
+    {
+     "de": "Betonung am Ende!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mein Vater.",
+   "es": "Mi papá.",
+   "alt": [
+    "Mi padre."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mutter heißt Rosa.",
+   "es": "Mi mamá se llama Rosa.",
+   "alt": [
+    "Mi madre se llama Rosa."
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mehrere? Dann kommt ein S dazu."
+    },
+    {
+     "es": "Mis padres."
+    },
+    {
+     "de": "Meine Eltern."
+    },
+    {
+     "de": "Und sie sind:"
+    },
+    {
+     "es": "son."
+    },
+    {
+     "es": "Mis padres son de Acarigua."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Eltern.",
+   "es": "Mis padres."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Eltern sind aus Acarigua.",
+   "es": "Mis padres son de Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Geschwister sind aus Wien.",
+   "es": "Mis hermanos son de Viena."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Sohn und Tochter:"
+    },
+    {
+     "es": "el hijo, la hija."
+    },
+    {
+     "de": "Das H? Stumm, wie immer. Und Kinder:"
+    },
+    {
+     "es": "los hijos."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe einen Sohn.",
+   "es": "Tengo un hijo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe eine Tochter.",
+   "es": "Tengo una hija."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Kinder?",
+   "es": "¿Tienes hijos?"
+  },
+  {
+   "type": "practice",
+   "de": "Nein, ich habe keine Kinder.",
+   "es": "No, no tengo hijos."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und der Partner? Ehemann:"
+    },
+    {
+     "es": "el esposo."
+    },
+    {
+     "de": "Ehefrau:"
+    },
+    {
+     "es": "la esposa."
+    },
+    {
+     "de": "Ich bin verheiratet:"
+    },
+    {
+     "es": "Estoy casado."
+    },
+    {
+     "de": "Als Frau:"
+    },
+    {
+     "es": "Estoy casada."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau heißt Ana.",
+   "es": "Mi esposa se llama Ana."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin verheiratet.",
+   "es": "Estoy casado.",
+   "alt": [
+    "Estoy casada."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Bist du verheiratet?",
+   "es": "¿Estás casado?",
+   "alt": [
+    "¿Estás casada?"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist aus Venezuela.",
+   "es": "Mi esposa es de Venezuela."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "el padre",
+     "de": "der Vater"
+    },
+    {
+     "es": "la madre",
+     "de": "die Mutter"
+    },
+    {
+     "es": "el hermano",
+     "de": "der Bruder"
+    },
+    {
+     "es": "la hija",
+     "de": "die Tochter"
+    },
+    {
+     "es": "la esposa",
+     "de": "die Ehefrau"
+    }
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Mi hermano se llama Luis y mi hermana se llama Daniela.",
+   "options": [
+    "Mein Bruder heißt Luis und meine Schwester Daniela.",
+    "Mein Vater heißt Luis und meine Mutter Daniela.",
+    "Mein Sohn heißt Luis und meine Tochter Daniela."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie heißt du mit vollem Namen?"
+    },
+    {
+     "de": "In Lateinamerika hat man meist zwei Nachnamen."
+    },
+    {
+     "de": "Den ersten vom Vater. Den zweiten von der Mutter."
+    },
+    {
+     "de": "Andrés heißt zum Beispiel: Andrés Pérez Rodríguez."
+    },
+    {
+     "de": "Und wer heiratet, behält meist seine Namen."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt der zweite Nachname meist?",
+   "options": [
+    "Vom Vater",
+    "Von der Mutter",
+    "Vom Geburtsort"
+   ],
+   "answer": 1,
+   "explanation": "Erst der Nachname des Vaters, dann der der Mutter."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt wird's familiär auf Venezolanisch!"
+    },
+    {
+     "de": "Mütter, Tanten, sogar die Nachbarin sagen liebevoll:"
+    },
+    {
+     "es": "mijo"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "mija."
+    },
+    {
+     "de": "Kurz für mi hijo, mi hija."
+    },
+    {
+     "de": "Und die Eltern? Heißen oft:"
+    },
+    {
+     "es": "mis viejos."
+    },
+    {
+     "de": "Meine Alten. Klingt frech, ist aber zärtlich gemeint!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Junge! (liebevoll, Venezuela)",
+   "es": "¡Mijo!"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Eltern. (liebevoll)",
+   "es": "Mis viejos."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Familie ist in Lateinamerika riesig wichtig."
+    },
+    {
+     "de": "Sonntags isst man oft mit allen zusammen."
+    },
+    {
+     "de": "Großeltern, Tanten, Onkel, Cousins."
+    },
+    {
+     "de": "Da wird's laut, eng und gemütlich!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn ein Mädchen 15 wird?"
+    },
+    {
+     "de": "Dann gibt's in vielen Ländern ein großes Fest:"
+    },
+    {
+     "es": "la fiesta de quince años."
+    },
+    {
+     "de": "Mit Ballkleid, Walzer und der ganzen Verwandtschaft."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Welchen Geburtstag feiern Mädchen in vielen Ländern Lateinamerikas besonders groß?",
+   "options": [
+    "Den 15.",
+    "Den 18.",
+    "Den 21."
+   ],
+   "answer": 0,
+   "explanation": "Die „quinceañera“ ist oft größer als eine Hochzeit."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt dich nach deiner Familie.",
+   "speaker": "Valentina",
+   "prompt": "¿Tienes hermanos?",
+   "accepted": [
+    "tengo",
+    "no tengo",
+    "sí",
+    "no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, tengo una hermana. ¿Y tú?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "tengo",
+     "de": "ich habe"
+    },
+    {
+     "es": "tienes",
+     "de": "du hast"
+    },
+    {
+     "es": "el hermano / la hermana",
+     "de": "der Bruder / die Schwester"
+    },
+    {
+     "es": "los hermanos",
+     "de": "die Geschwister, die Brüder"
+    },
+    {
+     "es": "mi / tu",
+     "de": "mein / dein"
+    },
+    {
+     "es": "mis",
+     "de": "meine (mehrere)"
+    },
+    {
+     "es": "se llama",
+     "de": "er/sie heißt"
+    },
+    {
+     "es": "el padre / la madre",
+     "de": "der Vater / die Mutter"
+    },
+    {
+     "es": "papá / mamá",
+     "de": "Papa / Mama"
+    },
+    {
+     "es": "los padres",
+     "de": "die Eltern"
+    },
+    {
+     "es": "son",
+     "de": "sie sind"
+    },
+    {
+     "es": "el hijo / la hija",
+     "de": "der Sohn / die Tochter"
+    },
+    {
+     "es": "los hijos",
+     "de": "die Kinder"
+    },
+    {
+     "es": "el esposo / la esposa",
+     "de": "der Ehemann / die Ehefrau"
+    },
+    {
+     "es": "estoy casado / casada",
+     "de": "ich bin verheiratet"
+    },
+    {
+     "es": "el apellido",
+     "de": "der Nachname"
+    },
+    {
+     "es": "mijo / mija",
+     "de": "mein Junge / mein Mädchen (liebevoll)",
+     "note": "Venezuela"
+    },
+    {
+     "es": "mis viejos",
+     "de": "meine Eltern (liebevoll)"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Fotos von der Familie",
+   "intro": "Andrés zeigt Lukas Fotos auf dem Handy.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Mira, esta es mi familia.",
+     "de": "Schau, das ist meine Familie."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Quién es ella?",
+     "de": "Wer ist sie?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Es mi mamá. Se llama Rosa.",
+     "de": "Das ist meine Mama. Sie heißt Rosa."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y él? ¿Es tu papá?",
+     "de": "Und er? Ist das dein Papa?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, es mi hermano Luis. Mi papá no está en la foto.",
+     "de": "Nein, das ist mein Bruder Luis. Mein Papa ist nicht auf dem Foto."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Tienes más hermanos?",
+     "de": "Hast du noch mehr Geschwister?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, una hermana, Daniela. ¿Y tú? ¿Tienes hermanos?",
+     "de": "Ja, eine Schwester, Daniela. Und du? Hast du Geschwister?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, no tengo hermanos. Pero tengo una hija.",
+     "de": "Nein, ich habe keine Geschwister. Aber ich habe eine Tochter."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt die Mutter von Andrés?",
+   "options": [
+    "Carmen",
+    "Rosa",
+    "Daniela"
+   ],
+   "answer": 1,
+   "explanation": "„Es mi mamá. Se llama Rosa.“ Carmen ist seine Tante."
+  },
+  {
+   "type": "quiz",
+   "question": "Hat Lukas Geschwister?",
+   "options": [
+    "Ja, einen Bruder",
+    "Nein",
+    "Ja, eine Schwester"
+   ],
+   "answer": 1,
+   "explanation": "„No tengo hermanos. Pero tengo una hija.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 4 ist geschafft!"
+    },
+    {
+     "de": "Du erzählst von deiner Familie. Und du fragst nach."
+    },
+    {
+     "de": "In Lektion 5 wird gezählt. Zahlen, Alter und Preise!"
+    }
+   ]
+  }
+ ]
+}

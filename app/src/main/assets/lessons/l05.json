@@ -1,0 +1,773 @@
+{
+ "id": "l05",
+ "number": 5,
+ "title": "Los números",
+ "subtitle": "Zahlen, Alter und Preise",
+ "minutes": 18,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Eins, zwei, drei.",
+   "es": "Uno, dos, ___.",
+   "options": [
+    "tres",
+    "trece",
+    "treinta"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Mein Papa ist fünfzig.",
+   "es": "Mi papá ___ cincuenta años.",
+   "options": [
+    "tiene",
+    "tengo",
+    "es"
+   ],
+   "answer": 0,
+   "explanation": "Alter mit tener: tiene."
+  },
+  {
+   "type": "gap",
+   "de": "Was kostet der Kaffee?",
+   "es": "¿Cuánto ___ el café?",
+   "options": [
+    "cuesta",
+    "cuestan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Was kosten die Empanadas?",
+   "es": "¿Cuánto ___ las empanadas?",
+   "options": [
+    "cuesta",
+    "cuestan"
+   ],
+   "answer": 1,
+   "explanation": "Mehrere Dinge: cuestan."
+  },
+  {
+   "type": "respond",
+   "situation": "Am Markt sagt die Verkäuferin den Preis. Reagiere!",
+   "speaker": "Señora",
+   "prompt": "Son diez pesos.",
+   "accepted": [
+    "aquí tiene",
+    "gracias",
+    "qué caro",
+    "qué barato",
+    "bueno"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Qué barato! Aquí tiene."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt nach deinen Geschwistern.",
+   "speaker": "Carmen",
+   "prompt": "¿Cuántos hermanos tienes?",
+   "accepted": [
+    "tengo",
+    "no tengo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Tengo dos hermanos."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe einen Bruder.",
+   "es": "Tengo un hermano."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Kinder?",
+   "es": "¿Tienes hijos?"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mutter heißt Rosa.",
+   "es": "Mi mamá se llama Rosa."
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt deine Schwester?",
+   "es": "¿Cómo se llama tu hermana?"
+  },
+  {
+   "type": "section",
+   "title": "Eins bis zehn"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute wird gezählt! Hör gut zu:"
+    },
+    {
+     "es": "uno, dos, tres, cuatro, cinco."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "eins, zwei, drei",
+   "es": "uno, dos, tres"
+  },
+  {
+   "type": "practice",
+   "de": "vier, fünf",
+   "es": "cuatro, cinco"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Weiter geht's:"
+    },
+    {
+     "es": "seis, siete, ocho, nueve, diez."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "sechs, sieben, acht",
+   "es": "seis, siete, ocho"
+  },
+  {
+   "type": "practice",
+   "de": "neun, zehn",
+   "es": "nueve, diez"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mehr als eins? Dann gibt's ein S:"
+    },
+    {
+     "es": "dos cafés, tres jugos."
+    },
+    {
+     "de": "Und aus uno wird vor einem Wort:"
+    },
+    {
+     "es": "un."
+    },
+    {
+     "es": "Un café."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Zwei Kaffee, bitte.",
+   "es": "Dos cafés, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe zwei Brüder.",
+   "es": "Tengo dos hermanos."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe drei Kinder.",
+   "es": "Tengo tres hijos."
+  },
+  {
+   "type": "practice",
+   "de": "Vier Empanadas, bitte.",
+   "es": "Cuatro empanadas, por favor."
+  },
+  {
+   "type": "section",
+   "title": "Elf bis zwanzig"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Elf bis fünfzehn:"
+    },
+    {
+     "es": "once, doce, trece, catorce, quince."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "elf, zwölf, dreizehn",
+   "es": "once, doce, trece"
+  },
+  {
+   "type": "practice",
+   "de": "vierzehn, fünfzehn",
+   "es": "catorce, quince"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ab sechzehn wird's leicht. Zehn und sechs:"
+    },
+    {
+     "es": "dieciséis."
+    },
+    {
+     "de": "Dann:"
+    },
+    {
+     "es": "diecisiete, dieciocho, diecinueve."
+    },
+    {
+     "de": "Und zwanzig:"
+    },
+    {
+     "es": "veinte."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "sechzehn, siebzehn",
+   "es": "dieciséis, diecisiete"
+  },
+  {
+   "type": "practice",
+   "de": "achtzehn, neunzehn, zwanzig",
+   "es": "dieciocho, diecinueve, veinte"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "dos",
+     "de": "zwei"
+    },
+    {
+     "es": "cinco",
+     "de": "fünf"
+    },
+    {
+     "es": "diez",
+     "de": "zehn"
+    },
+    {
+     "es": "quince",
+     "de": "fünfzehn"
+    },
+    {
+     "es": "veinte",
+     "de": "zwanzig"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wie alt bist du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt die großen Zahlen:"
+    },
+    {
+     "es": "treinta, cuarenta, cincuenta."
+    },
+    {
+     "de": "Und weiter:"
+    },
+    {
+     "es": "sesenta, setenta, ochenta, noventa, cien."
+    },
+    {
+     "de": "Dazwischen kommt ein Y:"
+    },
+    {
+     "es": "treinta y dos."
+    },
+    {
+     "de": "Zweiunddreißig."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Alter? Das hast du auf Spanisch!"
+    },
+    {
+     "es": "¿Cuántos años tienes?"
+    },
+    {
+     "de": "Wörtlich: Wie viele Jahre hast du?"
+    },
+    {
+     "de": "Andrés sagt:"
+    },
+    {
+     "es": "Tengo treinta y dos años."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie alt bist du?",
+   "es": "¿Cuántos años tienes?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin zwanzig Jahre alt.",
+   "es": "Tengo veinte años."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin dreißig.",
+   "es": "Tengo treinta años."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin zweiunddreißig.",
+   "es": "Tengo treinta y dos años."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin vierzig Jahre alt.",
+   "es": "Tengo cuarenta años."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Er oder sie hat?"
+    },
+    {
+     "es": "tiene."
+    },
+    {
+     "es": "Mi mamá tiene sesenta años."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mutter ist sechzig.",
+   "es": "Mi mamá tiene sesenta años."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder ist achtundzwanzig.",
+   "es": "Mi hermano tiene veintiocho años.",
+   "note": "Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve."
+  },
+  {
+   "type": "build",
+   "de": "Wie alt bist du?",
+   "es": "¿Cuántos años tienes?",
+   "extra": [
+    "tengo"
+   ]
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin fünfzehn Jahre alt.",
+   "es": "___ quince años.",
+   "options": [
+    "Soy",
+    "Tengo",
+    "Estoy"
+   ],
+   "answer": 1,
+   "explanation": "Alter mit tener: Tengo quince años."
+  },
+  {
+   "type": "listen",
+   "es": "Tengo treinta y cinco años.",
+   "options": [
+    "Ich bin 25.",
+    "Ich bin 35.",
+    "Ich bin 53."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "section",
+   "title": "Was kostet das?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Am Markt brauchst du diese Frage:"
+    },
+    {
+     "es": "¿Cuánto cuesta?"
+    },
+    {
+     "de": "Was kostet das?"
+    },
+    {
+     "de": "Die Antwort:"
+    },
+    {
+     "es": "Cuesta diez pesos."
+    },
+    {
+     "de": "Mehrere Dinge? Dann:"
+    },
+    {
+     "es": "cuestan."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was kostet das?",
+   "es": "¿Cuánto cuesta?"
+  },
+  {
+   "type": "practice",
+   "de": "Was kostet der Kaffee?",
+   "es": "¿Cuánto cuesta el café?"
+  },
+  {
+   "type": "practice",
+   "de": "Das kostet zehn Pesos.",
+   "es": "Cuesta diez pesos."
+  },
+  {
+   "type": "practice",
+   "de": "Was kosten die Empanadas?",
+   "es": "¿Cuánto cuestan las empanadas?"
+  },
+  {
+   "type": "practice",
+   "de": "Sie kosten fünfzehn Pesos.",
+   "es": "Cuestan quince pesos."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zu teuer?"
+    },
+    {
+     "es": "¡Qué caro!"
+    },
+    {
+     "de": "Ein Schnäppchen?"
+    },
+    {
+     "es": "¡Qué barato!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie teuer!",
+   "es": "¡Qué caro!"
+  },
+  {
+   "type": "practice",
+   "de": "Wie billig!",
+   "es": "¡Qué barato!"
+  },
+  {
+   "type": "listen",
+   "es": "Cuesta veinte pesos.",
+   "options": [
+    "Das kostet zwölf Pesos.",
+    "Das kostet zwanzig Pesos.",
+    "Das kostet zwei Pesos."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Was steht auf dem Geldschein?"
+    },
+    {
+     "de": "Viele Länder haben den Peso: Mexiko, Kolumbien, Argentinien, Chile."
+    },
+    {
+     "de": "Ecuador zahlt seit dem Jahr 2000 mit dem US-Dollar."
+    },
+    {
+     "de": "Und in Venezuela? Da ist der Dollar im Alltag weit verbreitet. Neben dem Bolívar."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Mit welcher Währung zahlt man in Ecuador?",
+   "options": [
+    "Peso",
+    "US-Dollar",
+    "Bolívar"
+   ],
+   "answer": 1,
+   "explanation": "Ecuador hat den US-Dollar im Jahr 2000 als offizielle Währung eingeführt."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn das Geld knapp ist? In Venezuela sagt man für Geld gern:"
+    },
+    {
+     "es": "real."
+    },
+    {
+     "de": "Also:"
+    },
+    {
+     "es": "No tengo real."
+    },
+    {
+     "de": "Ich hab kein Geld."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hab kein Geld. (Venezuela)",
+   "es": "No tengo real."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Auf dem Markt wird oft gehandelt."
+    },
+    {
+     "de": "Frag ruhig freundlich:"
+    },
+    {
+     "es": "¿Me hace un descuento?"
+    },
+    {
+     "de": "Machen Sie mir einen Rabatt?"
+    },
+    {
+     "de": "Im Supermarkt? Lieber nicht!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo wird in Lateinamerika oft gehandelt?",
+   "options": [
+    "Im Supermarkt",
+    "Auf dem Markt",
+    "In der Apotheke"
+   ],
+   "answer": 1,
+   "explanation": "Auf Märkten ist Handeln üblich, im Supermarkt nicht."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt dich nach deinem Alter.",
+   "speaker": "Carmen",
+   "prompt": "¿Cuántos años tienes?",
+   "accepted": [
+    "tengo",
+    "años"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Tengo cuarenta años."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "uno, dos, tres",
+     "de": "eins, zwei, drei"
+    },
+    {
+     "es": "cuatro, cinco, seis",
+     "de": "vier, fünf, sechs"
+    },
+    {
+     "es": "siete, ocho",
+     "de": "sieben, acht"
+    },
+    {
+     "es": "nueve, diez",
+     "de": "neun, zehn"
+    },
+    {
+     "es": "once, doce, trece",
+     "de": "elf, zwölf, dreizehn"
+    },
+    {
+     "es": "catorce, quince",
+     "de": "vierzehn, fünfzehn"
+    },
+    {
+     "es": "dieciséis",
+     "de": "sechzehn"
+    },
+    {
+     "es": "veinte",
+     "de": "zwanzig"
+    },
+    {
+     "es": "treinta",
+     "de": "dreißig"
+    },
+    {
+     "es": "cuarenta",
+     "de": "vierzig"
+    },
+    {
+     "es": "cincuenta",
+     "de": "fünfzig"
+    },
+    {
+     "es": "cien",
+     "de": "hundert"
+    },
+    {
+     "es": "¿cuántos años tienes?",
+     "de": "wie alt bist du?"
+    },
+    {
+     "es": "tengo … años",
+     "de": "ich bin … Jahre alt"
+    },
+    {
+     "es": "tiene",
+     "de": "er/sie hat"
+    },
+    {
+     "es": "¿cuánto cuesta?",
+     "de": "was kostet das?"
+    },
+    {
+     "es": "cuestan",
+     "de": "sie kosten"
+    },
+    {
+     "es": "el peso",
+     "de": "der Peso"
+    },
+    {
+     "es": "¡qué caro!",
+     "de": "wie teuer!"
+    },
+    {
+     "es": "¡qué barato!",
+     "de": "wie billig!"
+    },
+    {
+     "es": "no tengo real",
+     "de": "ich hab kein Geld",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Am Markt",
+   "intro": "Andrés kauft am Markt in Acarigua Obst.",
+   "voices": {
+    "Andrés": "m",
+    "Señora": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Buenas. ¿Cuánto cuestan los mangos?",
+     "de": "Hallo. Was kosten die Mangos?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Cinco mangos cuestan dos dólares.",
+     "de": "Fünf Mangos kosten zwei Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué caro! ¿Y las piñas?",
+     "de": "Wie teuer! Und die Ananas?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Las piñas cuestan un dólar.",
+     "de": "Die Ananas kosten einen Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bueno. Quiero dos piñas y cinco mangos.",
+     "de": "Gut. Ich möchte zwei Ananas und fünf Mangos."
+    },
+    {
+     "speaker": "Señora",
+     "es": "Son cuatro dólares.",
+     "de": "Das macht vier Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Aquí tiene. ¡Gracias!",
+     "de": "Bitte schön. Danke!"
+    },
+    {
+     "speaker": "Señora",
+     "es": "¡A la orden, mijo!",
+     "de": "Gern geschehen, mein Junge!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was kostet eine Ananas?",
+   "options": [
+    "Einen Dollar",
+    "Zwei Dollar",
+    "Vier Dollar"
+   ],
+   "answer": 0,
+   "explanation": "„Las piñas cuestan un dólar.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viel bezahlt Andrés insgesamt?",
+   "options": [
+    "Zwei Dollar",
+    "Vier Dollar",
+    "Fünf Dollar"
+   ],
+   "answer": 1,
+   "explanation": "Zwei Ananas für je einen Dollar und fünf Mangos für zwei Dollar: „Son cuatro dólares.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 5 ist geschafft!"
+    },
+    {
+     "de": "Du zählst bis hundert. Du sagst dein Alter. Und du fragst nach dem Preis."
+    },
+    {
+     "de": "In Lektion 6 findest du dich in der Stadt zurecht!"
+    }
+   ]
+  }
+ ]
+}

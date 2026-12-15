@@ -1,0 +1,180 @@
+# Lektion 7: ¿Qué haces?
+
+*Arbeit, Wohnen, Sprachen*
+
+Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
+
+## Kurze Wiederholung
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 1 | Wo ist die Toilette? | **¿Dónde está el baño?** |  |  |
+| 2 | Sie ist rechts. | **Está a la derecha.** |  |  |
+| 3 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
+| 4 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
+
+## Arbeiten
+
+> Heute geht's um deinen Alltag! Ich arbeite: **trabajo.** Du arbeitest: **trabajas.** Er oder sie arbeitet: **trabaja.** Merk dir dieses Muster. Es klappt bei vielen Verben!
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 5 | Ich arbeite. | **Trabajo.** |  |  |
+| 6 | Ich arbeite viel. | **Trabajo mucho.** |  |  |
+| 7 | Arbeitest du? | **¿Trabajas?** |  |  |
+
+> In heißt: **en.** **Trabajo en Viena.** Ich arbeite in Wien.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 8 | Ich arbeite in Wien. | **Trabajo en Viena.** |  |  |
+| 9 | Wo arbeitest du? | **¿Dónde trabajas?** |  |  |
+| 10 | Andrés arbeitet in Acarigua. | **Andrés trabaja en Acarigua.** |  |  |
+| 11 | Ich arbeite in einer Bank. | **Trabajo en un banco.** |  |  |
+
+## Sprachen
+
+> Sprechen geht genauso: **hablo, hablas, habla.** Ich spreche Deutsch: **Hablo alemán.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 12 | Ich spreche Deutsch. | **Hablo alemán.** |  |  |
+| 13 | Sprichst du Spanisch? | **¿Hablas español?** |  |  |
+| 14 | Sie spricht Englisch. | **Habla inglés.** | Ella habla inglés. |  |
+
+> Ein bisschen: **un poco.** **Hablo un poco de español.** Ich spreche ein bisschen Spanisch. Bald mehr!
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 15 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
+| 16 | Sprichst du Deutsch? Ein bisschen. | **¿Hablas alemán? Un poco.** |  |  |
+
+✏️ **Lücke:** Sprichst du Englisch? → **¿___ inglés?**  (Auswahl: Hablo / Hablas / Habla; richtig: Hablas)
+
+> Und lernen? Genau gleich: **estudio, estudias, estudia.** **Estudio español.** Ich lerne Spanisch. Machst du ja gerade!
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 17 | Ich lerne Spanisch. | **Estudio español.** |  |  |
+| 18 | Was lernst du? | **¿Qué estudias?** |  |  |
+| 19 | Daniela studiert in Caracas. | **Daniela estudia en Caracas.** |  |  |
+
+🧩 **Satzbau:** Ich lerne ein bisschen Spanisch. → **Estudio un poco de español.** (Ablenkwörter: hablo)
+
+## Wohnen
+
+> Wohnen heißt **vivir.** Endet auf I-R. Da klingt's ein bisschen anders: **vivo, vives, vive.** Wo wohnst du? **¿Dónde vives?**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 20 | Ich wohne in Wien. | **Vivo en Viena.** |  |  |
+| 21 | Wo wohnst du? | **¿Dónde vives?** |  |  |
+| 22 | Andrés wohnt in Acarigua. | **Andrés vive en Acarigua.** |  |  |
+| 23 | Wohnst du hier? | **¿Vives aquí?** |  |  |
+
+👂 **Hören:** **Vivo en Viena, pero trabajo en Linz.** → Ich wohne in Wien, aber ich arbeite in Linz.  (Auswahl: Ich wohne in Linz und arbeite in Wien. / Ich wohne in Wien, aber ich arbeite in Linz. / Ich arbeite in Wien und wohne in Linz.)
+
+## Was machst du?
+
+> Was machst du? **¿Qué haces?** Beim Beruf sagst du einfach soy. Ohne Artikel! **Soy profesor. Soy médica. Soy ingeniero.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 24 | Was machst du? | **¿Qué haces?** |  |  |
+| 25 | Ich bin Lehrer. | **Soy profesor.** |  |  |
+| 26 | Ich bin Ärztin. | **Soy médica.** |  |  |
+| 27 | Ich bin Ingenieur. | **Soy ingeniero.** |  |  |
+| 28 | Andrés ist Mechaniker. | **Andrés es mecánico.** |  |  |
+
+🔗 **Paare finden:** **profesor** = Lehrer · **médica** = Ärztin · **ingeniero** = Ingenieur · **mecánico** = Mechaniker · **estudiante** = Student
+
+> Locker sagt man in vielen Ländern statt trabajo: **la chamba.** **Tengo mucha chamba.** Ich hab viel zu tun.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 29 | Ich hab viel zu tun. (locker) | **Tengo mucha chamba.** |  |  |
+
+> **🇻🇪 Typisch Venezuela** Und wenn dich etwas nervt? In Venezuela sagt man: **¡Qué ladilla!** Wie lästig! Ziemlich umgangssprachlich. Unter Freunden passt's.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 30 | Wie lästig! (Venezuela, locker) | **¡Qué ladilla!** |  |  |
+
+> **🌎 Gut zu wissen** Arbeit ohne Vertrag ist in Lateinamerika häufig. Etwa die Hälfte der Menschen arbeitet informell. Ohne Vertrag, oft ohne Versicherung. Zum Beispiel als Straßenverkäufer. In Venezuela heißen die: **buhoneros.**
+
+**Frage:** Wie viele Menschen arbeiten in Lateinamerika ungefähr informell?  
+Jeder Zehnte · ✔ Etwa die Hälfte · Fast niemand
+
+> **🌎 Gut zu wissen** Und die Mittagspause? Das Mittagessen, **el almuerzo,** ist oft die Hauptmahlzeit. Mittags warm und reichlich. Abends eher leicht.
+
+💬 **Antworten:** Valentina will wissen, was du machst. Valentina: **¿Y tú, qué haces? ¿Trabajas?**  
+Gilt als richtig, wenn die Antwort enthält: trabajo / soy / estudio / sí / no. Zum Beispiel: Sí, trabajo en un banco.
+
+### Vokabeln
+
+| Spanisch | Deutsch | Hinweis |
+|---|---|---|
+| **trabajo / trabajas / trabaja** | ich arbeite / du arbeitest / er arbeitet |  |
+| **hablo / hablas / habla** | ich spreche / du sprichst / er spricht |  |
+| **estudio / estudias / estudia** | ich lerne / du lernst / er lernt |  |
+| **vivo / vives / vive** | ich wohne / du wohnst / er wohnt |  |
+| **en** | in |  |
+| **¿dónde vives?** | wo wohnst du? |  |
+| **¿qué haces?** | was machst du? |  |
+| **el español** | Spanisch |  |
+| **el alemán** | Deutsch |  |
+| **el inglés** | Englisch |  |
+| **un poco de** | ein bisschen |  |
+| **mucho** | viel |  |
+| **pero** | aber |  |
+| **el profesor / la profesora** | der Lehrer / die Lehrerin |  |
+| **el médico / la médica** | der Arzt / die Ärztin |  |
+| **el ingeniero / la ingeniera** | der Ingenieur / die Ingenieurin |  |
+| **el mecánico** | der Mechaniker |  |
+| **el / la estudiante** | der Student / die Studentin |  |
+| **el almuerzo** | das Mittagessen |  |
+| **la chamba** | die Arbeit (locker) |  |
+| **¡qué ladilla!** | wie lästig! | Venezuela |
+| **el buhonero** | der Straßenverkäufer | Venezuela |
+
+### Dialog: Am Telefon
+
+*Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Valentina | **Andrés, ¿y qué haces tú? ¿Trabajas?** | Andrés, und was machst du? Arbeitest du? |
+| Andrés | **Sí, soy mecánico. Trabajo en un taller en Araure.** | Ja, ich bin Mechaniker. Ich arbeite in einer Werkstatt in Araure. |
+| Valentina | **¿Y vives en Araure?** | Und wohnst du in Araure? |
+| Andrés | **No, vivo en Acarigua. Está muy cerca. ¿Y tú?** | Nein, ich wohne in Acarigua. Das ist ganz nah. Und du? |
+| Valentina | **Yo estudio medicina en Bogotá.** | Ich studiere Medizin in Bogotá. |
+| Andrés | **¡Qué chévere! ¿Hablas inglés también?** | Wie toll! Sprichst du auch Englisch? |
+| Valentina | **Sí, hablo un poco. ¿Y tú?** | Ja, ein bisschen. Und du? |
+| Andrés | **¿Yo? ¡Nada!** | Ich? Gar nicht! |
+
+**Frage:** Was ist Andrés von Beruf?  
+Lehrer · ✔ Mechaniker · Arzt
+
+**Frage:** Was studiert Valentina?  
+✔ Medizin · Englisch · Musik
+
+> ¡Muy bien! Lektion 7 ist geschafft! Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst. In Lektion 8 wird's gemütlich. Was magst du?
+
+## Zusatzaufgaben für den Übungsmix
+
+✏️ **Lücke:** Wo wohnst du? → **¿Dónde ___?**  (Auswahl: vivo / vives / vive; richtig: vives)
+
+✏️ **Lücke:** Ich arbeite in Wien. → **___ en Viena.**  (Auswahl: Trabajo / Trabajas / Trabaja; richtig: Trabajo)
+
+✏️ **Lücke:** Sprichst du Englisch? → **¿___ inglés?**  (Auswahl: Hablo / Hablas / Habla; richtig: Hablas)
+
+✏️ **Lücke:** Ich bin Lehrerin. → **Soy ___.**  (Auswahl: profesora / una profesora; richtig: profesora)
+
+💬 **Antworten:** Valentina fragt, wo du wohnst. Valentina: **¿Dónde vives?**  
+Gilt als richtig, wenn die Antwort enthält: vivo en / vivo. Zum Beispiel: Vivo en Viena.
+
+💬 **Antworten:** Andrés fragt, ob du Englisch sprichst. Andrés: **¿Hablas inglés?**  
+Gilt als richtig, wenn die Antwort enthält: sí / no / hablo / un poco. Zum Beispiel: Sí, hablo un poco de inglés.
+
+💬 **Antworten:** Carmen fragt nach deinem Beruf. Carmen: **¿Y tú, qué haces?**  
+Gilt als richtig, wenn die Antwort enthält: soy / trabajo / estudio. Zum Beispiel: Soy ingeniero. Trabajo en Viena.

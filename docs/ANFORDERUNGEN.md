@@ -186,6 +186,6 @@ Abstimmung.
 | AP7 | Hörverstehen und Vokabeltrainer (c, b) | Dialog-Player mit langsamem Tempo, Wiederholungsstapel | MVP |
 | AP8 | Startseite, Fortschritt, Einstellungen, Logo (f) | Übersicht, Lernserie, Tempo-Einstellungen, App-Icon | MVP |
 | AP9 | Test und Feedback (Version 0.1) | Test auf dem Pixel 7, Tempo-Rückmeldung nach Lektion 3 | MVP |
-| AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen | MVP |
+| AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–8 erstellt, Gegenlesen offen | MVP |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm | V2 |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |

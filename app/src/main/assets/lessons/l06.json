@@ -1,0 +1,740 @@
+{
+ "id": "l06",
+ "number": 6,
+ "title": "¿Dónde está?",
+ "subtitle": "Den Weg finden",
+ "minutes": 18,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Wo ist die Toilette?",
+   "es": "¿Dónde está ___ baño?",
+   "options": [
+    "el",
+    "la"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gibt es hier eine Apotheke?",
+   "es": "¿___ una farmacia por aquí?",
+   "options": [
+    "Hay",
+    "Está",
+    "Es"
+   ],
+   "answer": 0,
+   "explanation": "Es gibt: hay."
+  },
+  {
+   "type": "gap",
+   "de": "Die Bank ist rechts.",
+   "es": "El banco está a la ___.",
+   "options": [
+    "derecha",
+    "izquierda",
+    "cerca"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Es ist nah.",
+   "es": "Está ___.",
+   "options": [
+    "cerca",
+    "lejos",
+    "allá"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Freund fragt, wo das Café ist.",
+   "speaker": "Andrés",
+   "prompt": "¿Dónde está el café?",
+   "accepted": [
+    "está",
+    "a la derecha",
+    "a la izquierda",
+    "derecho",
+    "allá",
+    "aquí",
+    "cerca",
+    "cuadras"
+   ],
+   "tip": "Zum Beispiel: Está a dos cuadras, a la derecha."
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas fragt, ob es weit ist.",
+   "speaker": "Lukas",
+   "prompt": "¿Está lejos?",
+   "accepted": [
+    "no",
+    "sí",
+    "está cerca",
+    "está lejos"
+   ],
+   "tip": "Zum Beispiel: No, está cerca."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was kostet das?",
+   "es": "¿Cuánto cuesta?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin dreißig Jahre alt.",
+   "es": "Tengo treinta años."
+  },
+  {
+   "type": "practice",
+   "de": "Zwei Kaffee, bitte.",
+   "es": "Dos cafés, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Geschwister?",
+   "es": "¿Tienes hermanos?"
+  },
+  {
+   "type": "section",
+   "title": "Wo ist …?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute bist du in der Stadt unterwegs!"
+    },
+    {
+     "de": "Die wichtigste Frage:"
+    },
+    {
+     "es": "¿Dónde está …?"
+    },
+    {
+     "de": "Wo ist …?"
+    },
+    {
+     "de": "Für Orte nimmt man"
+    },
+    {
+     "es": "está."
+    },
+    {
+     "de": "Nicht es!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und gleich die wichtigste Frage auf Reisen:"
+    },
+    {
+     "es": "¿Dónde está el baño?"
+    },
+    {
+     "de": "Wo ist die Toilette?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist die Toilette?",
+   "es": "¿Dónde está el baño?"
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist Andrés?",
+   "es": "¿Dónde está Andrés?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Höflich fragen? Starte mit:"
+    },
+    {
+     "es": "Disculpe."
+    },
+    {
+     "de": "Entschuldigen Sie."
+    },
+    {
+     "de": "Oder kurz:"
+    },
+    {
+     "es": "Perdón."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigen Sie, wo ist die Toilette?",
+   "es": "Disculpe, ¿dónde está el baño?",
+   "alt": [
+    "Perdón, ¿dónde está el baño?"
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der heißt:"
+    },
+    {
+     "es": "el."
+    },
+    {
+     "de": "Die heißt:"
+    },
+    {
+     "es": "la."
+    },
+    {
+     "es": "El banco. La farmacia. El supermercado."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist die Apotheke?",
+   "es": "¿Dónde está la farmacia?"
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigen Sie, wo ist die Bank?",
+   "es": "Disculpe, ¿dónde está el banco?"
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist der Supermarkt?",
+   "es": "¿Dónde está el supermercado?"
+  },
+  {
+   "type": "gap",
+   "de": "Wo ist die Apotheke?",
+   "es": "¿Dónde ___ la farmacia?",
+   "options": [
+    "es",
+    "está",
+    "son"
+   ],
+   "answer": 1,
+   "explanation": "Für Orte: estar, also está."
+  },
+  {
+   "type": "section",
+   "title": "Rechts, links, geradeaus"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Rechts:"
+    },
+    {
+     "es": "a la derecha."
+    },
+    {
+     "de": "Links:"
+    },
+    {
+     "es": "a la izquierda."
+    },
+    {
+     "de": "Geradeaus sagt man in Lateinamerika oft:"
+    },
+    {
+     "es": "derecho."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Rechts.",
+   "es": "A la derecha."
+  },
+  {
+   "type": "practice",
+   "de": "Links.",
+   "es": "A la izquierda."
+  },
+  {
+   "type": "practice",
+   "de": "Geradeaus.",
+   "es": "Derecho.",
+   "alt": [
+    "Todo derecho.",
+    "Recto."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Die Apotheke ist rechts.",
+   "es": "La farmacia está a la derecha."
+  },
+  {
+   "type": "practice",
+   "de": "Die Toilette ist links.",
+   "es": "El baño está a la izquierda."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hier:"
+    },
+    {
+     "es": "aquí."
+    },
+    {
+     "de": "Dort:"
+    },
+    {
+     "es": "allá."
+    },
+    {
+     "de": "Nah:"
+    },
+    {
+     "es": "cerca."
+    },
+    {
+     "de": "Weit:"
+    },
+    {
+     "es": "lejos."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Die Bank ist hier.",
+   "es": "El banco está aquí."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist dort.",
+   "es": "Está allá."
+  },
+  {
+   "type": "practice",
+   "de": "Ist es weit?",
+   "es": "¿Está lejos?"
+  },
+  {
+   "type": "practice",
+   "de": "Nein, es ist nah.",
+   "es": "No, está cerca."
+  },
+  {
+   "type": "build",
+   "de": "Die Apotheke ist links.",
+   "es": "La farmacia está a la izquierda.",
+   "extra": [
+    "derecha"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Es gibt …"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gibt es …? Ganz einfach:"
+    },
+    {
+     "es": "hay."
+    },
+    {
+     "es": "¿Hay un banco por aquí?"
+    },
+    {
+     "de": "Gibt es hier in der Nähe eine Bank?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier eine Apotheke?",
+   "es": "¿Hay una farmacia por aquí?"
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es eine Toilette?",
+   "es": "¿Hay un baño?"
+  },
+  {
+   "type": "practice",
+   "de": "Ja, es gibt einen Supermarkt.",
+   "es": "Sí, hay un supermercado."
+  },
+  {
+   "type": "practice",
+   "de": "Nein, hier gibt es keine Bank.",
+   "es": "No, aquí no hay banco.",
+   "alt": [
+    "No, no hay banco aquí."
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "La farmacia está a la derecha.",
+   "options": [
+    "Die Apotheke ist links.",
+    "Die Apotheke ist rechts.",
+    "Die Apotheke ist weit weg."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wege misst man in Lateinamerika in Häuserblocks."
+    },
+    {
+     "es": "Una cuadra."
+    },
+    {
+     "de": "Ein Block."
+    },
+    {
+     "es": "Está a dos cuadras."
+    },
+    {
+     "de": "Es ist zwei Blocks entfernt."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es ist zwei Blocks entfernt.",
+   "es": "Está a dos cuadras."
+  },
+  {
+   "type": "practice",
+   "de": "Die Bank ist drei Blocks entfernt.",
+   "es": "El banco está a tres cuadras."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn jemand sagt:"
+    },
+    {
+     "es": "ahorita?"
+    },
+    {
+     "de": "Dann heißt das: gleich."
+    },
+    {
+     "de": "Oder: irgendwann später."
+    },
+    {
+     "de": "Gelassen bleiben!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gleich!",
+   "es": "¡Ahorita!"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "a la derecha",
+     "de": "rechts"
+    },
+    {
+     "es": "a la izquierda",
+     "de": "links"
+    },
+    {
+     "es": "cerca",
+     "de": "nah"
+    },
+    {
+     "es": "lejos",
+     "de": "weit"
+    },
+    {
+     "es": "aquí",
+     "de": "hier"
+    },
+    {
+     "es": "la cuadra",
+     "de": "der Häuserblock"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie findet man eine Adresse?"
+    },
+    {
+     "de": "In Teilen Mittelamerikas, zum Beispiel in Costa Rica, gibt's oft keine Hausnummern."
+    },
+    {
+     "de": "Da heißt es dann: Von der Kirche zwei Blocks nach Norden."
+    },
+    {
+     "de": "Orientierung ist alles!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie beschreibt man in Costa Rica oft eine Adresse?",
+   "options": [
+    "Mit Postleitzahl",
+    "Mit Orientierungspunkten wie einer Kirche",
+    "Mit Koordinaten"
+   ],
+   "answer": 1,
+   "explanation": "Adressen werden oft über bekannte Orte beschrieben."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Fast jede Stadt in Venezuela hat eine"
+    },
+    {
+     "es": "Plaza Bolívar."
+    },
+    {
+     "de": "Den Hauptplatz mit einer Statue des Befreiers."
+    },
+    {
+     "de": "Perfekt zum Treffen. Und zum Orientieren!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn dich jemand mitnehmen soll?"
+    },
+    {
+     "de": "In Venezuela heißt das:"
+    },
+    {
+     "es": "la cola."
+    },
+    {
+     "de": "Also:"
+    },
+    {
+     "es": "¿Me das la cola?"
+    },
+    {
+     "de": "Nimmst du mich mit?"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Nimmst du mich mit? (Venezuela)",
+   "es": "¿Me das la cola?"
+  },
+  {
+   "type": "respond",
+   "situation": "Eine Touristin spricht dich an. Hilf ihr!",
+   "speaker": "Turista",
+   "prompt": "Disculpe, ¿dónde está el baño?",
+   "accepted": [
+    "a la derecha",
+    "a la izquierda",
+    "derecho",
+    "allá",
+    "aquí",
+    "está"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Está allá, a la izquierda."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿dónde está …?",
+     "de": "wo ist …?"
+    },
+    {
+     "es": "disculpe",
+     "de": "entschuldigen Sie"
+    },
+    {
+     "es": "perdón",
+     "de": "Verzeihung"
+    },
+    {
+     "es": "el baño",
+     "de": "die Toilette"
+    },
+    {
+     "es": "la farmacia",
+     "de": "die Apotheke"
+    },
+    {
+     "es": "el banco",
+     "de": "die Bank"
+    },
+    {
+     "es": "el supermercado",
+     "de": "der Supermarkt"
+    },
+    {
+     "es": "a la derecha",
+     "de": "rechts"
+    },
+    {
+     "es": "a la izquierda",
+     "de": "links"
+    },
+    {
+     "es": "derecho",
+     "de": "geradeaus"
+    },
+    {
+     "es": "aquí",
+     "de": "hier"
+    },
+    {
+     "es": "allá",
+     "de": "dort"
+    },
+    {
+     "es": "cerca",
+     "de": "nah"
+    },
+    {
+     "es": "lejos",
+     "de": "weit"
+    },
+    {
+     "es": "hay",
+     "de": "es gibt"
+    },
+    {
+     "es": "por aquí",
+     "de": "hier in der Nähe"
+    },
+    {
+     "es": "la cuadra",
+     "de": "der Häuserblock"
+    },
+    {
+     "es": "ahorita",
+     "de": "gleich (oder später)"
+    },
+    {
+     "es": "¿me das la cola?",
+     "de": "nimmst du mich mit?",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "In der Stadt",
+   "intro": "Lukas sucht eine Apotheke und fragt eine Frau.",
+   "voices": {
+    "Lukas": "m",
+    "Señora": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Disculpe, ¿hay una farmacia por aquí?",
+     "de": "Entschuldigen Sie, gibt es hier in der Nähe eine Apotheke?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Sí, hay una en la Plaza Bolívar.",
+     "de": "Ja, es gibt eine an der Plaza Bolívar."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Está lejos?",
+     "de": "Ist es weit?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "No, está cerca. A tres cuadras. Derecho y después a la izquierda.",
+     "de": "Nein, es ist nah. Drei Blocks. Geradeaus und dann links."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿A la izquierda? Muchas gracias.",
+     "de": "Links? Vielen Dank."
+    },
+    {
+     "speaker": "Señora",
+     "es": "De nada. ¡Que le vaya bien!",
+     "de": "Gern geschehen. Alles Gute!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wo ist die Apotheke?",
+   "options": [
+    "An der Plaza Bolívar",
+    "Neben der Bank",
+    "Am Busbahnhof"
+   ],
+   "answer": 0,
+   "explanation": "„Hay una en la Plaza Bolívar.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie kommt Lukas hin?",
+   "options": [
+    "Rechts und dann geradeaus",
+    "Geradeaus und dann links",
+    "Zehn Blocks nach rechts"
+   ],
+   "answer": 1,
+   "explanation": "„Derecho y después a la izquierda.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 6 ist geschafft!"
+    },
+    {
+     "de": "Du fragst nach dem Weg. Und du verstehst die Antwort."
+    },
+    {
+     "de": "In Lektion 7 geht's um deinen Alltag. Arbeit, Wohnen, Sprachen!"
+    }
+   ]
+  }
+ ]
+}

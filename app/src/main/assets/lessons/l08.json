@@ -1,0 +1,680 @@
+{
+ "id": "l08",
+ "number": 8,
+ "title": "Me gusta",
+ "subtitle": "Vorlieben und Freizeit",
+ "minutes": 18,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich mag Musik.",
+   "es": "Me ___ la música.",
+   "options": [
+    "gusta",
+    "gustan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich mag Hunde.",
+   "es": "Me ___ los perros.",
+   "options": [
+    "gusta",
+    "gustan"
+   ],
+   "answer": 1,
+   "explanation": "Mehrere Hunde: gustan."
+  },
+  {
+   "type": "gap",
+   "de": "Magst du Kaffee?",
+   "es": "¿___ gusta el café?",
+   "options": [
+    "Me",
+    "Te",
+    "Le"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich liebe Salsa!",
+   "es": "Me ___ la salsa.",
+   "options": [
+    "encanta",
+    "gustan",
+    "llamo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, was du gern machst.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué te gusta hacer?",
+   "accepted": [
+    "me gusta",
+    "me encanta",
+    "me gustan"
+   ],
+   "tip": "Zum Beispiel: Me gusta bailar y me encanta el fútbol."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen bietet dir Arepas an.",
+   "speaker": "Carmen",
+   "prompt": "¿Te gustan las arepas?",
+   "accepted": [
+    "sí",
+    "no",
+    "me gustan",
+    "me encantan"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Sí, me encantan!"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés lädt dich zur Party ein.",
+   "speaker": "Andrés",
+   "prompt": "Esta noche hay una fiesta. ¿Vamos?",
+   "accepted": [
+    "sí",
+    "claro",
+    "vamos",
+    "no",
+    "gracias"
+   ],
+   "tip": "Zum Beispiel: ¡Claro que sí! ¡Vamos!"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wo wohnst du?",
+   "es": "¿Dónde vives?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in Wien.",
+   "es": "Vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Ich spreche ein bisschen Spanisch.",
+   "es": "Hablo un poco de español."
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite viel.",
+   "es": "Trabajo mucho."
+  },
+  {
+   "type": "section",
+   "title": "Was gefällt dir?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute wird's gemütlich!"
+    },
+    {
+     "de": "Auf Spanisch dreht man's um."
+    },
+    {
+     "de": "Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir."
+    },
+    {
+     "es": "Me gusta el café."
+    },
+    {
+     "de": "Und hier mit Artikel: el café."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Kaffee.",
+   "es": "Me gusta el café."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Musik.",
+   "es": "Me gusta la música."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Spanisch.",
+   "es": "Me gusta el español."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Etwas gern tun? Einfach das Verb dazu:"
+    },
+    {
+     "es": "Me gusta bailar."
+    },
+    {
+     "de": "Ich tanze gern."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich tanze gern.",
+   "es": "Me gusta bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich lerne gern Spanisch.",
+   "es": "Me gusta estudiar español."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mag ich nicht? No davor:"
+    },
+    {
+     "es": "No me gusta el té."
+    },
+    {
+     "de": "Und aber heißt:"
+    },
+    {
+     "es": "pero."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag keinen Tee.",
+   "es": "No me gusta el té."
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite nicht gern.",
+   "es": "No me gusta trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Kaffee, aber keinen Tee.",
+   "es": "Me gusta el café, pero no el té."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und du? Magst du …?"
+    },
+    {
+     "es": "¿Te gusta …?"
+    },
+    {
+     "es": "¿Te gusta bailar?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Magst du Kaffee?",
+   "es": "¿Te gusta el café?"
+  },
+  {
+   "type": "practice",
+   "de": "Tanzt du gern?",
+   "es": "¿Te gusta bailar?"
+  },
+  {
+   "type": "practice",
+   "de": "Ja, sehr gern.",
+   "es": "Sí, me gusta mucho."
+  },
+  {
+   "type": "practice",
+   "de": "Was magst du?",
+   "es": "¿Qué te gusta?"
+  },
+  {
+   "type": "gap",
+   "de": "Ich mag Musik.",
+   "es": "Me ___ la música.",
+   "options": [
+    "gusta",
+    "gustan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Mehrere Dinge"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mehrere Dinge? Dann heißt es:"
+    },
+    {
+     "es": "gustan."
+    },
+    {
+     "es": "Me gustan las arepas."
+    },
+    {
+     "de": "Die Arepas gefallen mir."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Empanadas.",
+   "es": "Me gustan las empanadas."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Hunde.",
+   "es": "Me gustan los perros."
+  },
+  {
+   "type": "practice",
+   "de": "Magst du Arepas?",
+   "es": "¿Te gustan las arepas?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag keine Katzen.",
+   "es": "No me gustan los gatos."
+  },
+  {
+   "type": "build",
+   "de": "Magst du Musik?",
+   "es": "¿Te gusta la música?",
+   "extra": [
+    "gustan"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Er, sie, und richtig gern"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ihm oder ihr gefällt:"
+    },
+    {
+     "es": "le gusta."
+    },
+    {
+     "es": "A Andrés le gusta el béisbol."
+    },
+    {
+     "de": "Andrés mag Baseball."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Andrés mag Baseball.",
+   "es": "A Andrés le gusta el béisbol."
+  },
+  {
+   "type": "practice",
+   "de": "Sie tanzt gern.",
+   "es": "Le gusta bailar.",
+   "alt": [
+    "A ella le gusta bailar."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder mag Fußball.",
+   "es": "A mi hermano le gusta el fútbol."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Richtig, richtig gern?"
+    },
+    {
+     "es": "Me encanta."
+    },
+    {
+     "de": "Ich liebe es!"
+    },
+    {
+     "es": "Me encanta la salsa."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich liebe Salsa!",
+   "es": "¡Me encanta la salsa!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich liebe Arepas!",
+   "es": "¡Me encantan las arepas!"
+  },
+  {
+   "type": "listen",
+   "es": "No me gusta el té, pero me encanta el café.",
+   "options": [
+    "Ich mag Tee, aber keinen Kaffee.",
+    "Ich mag keinen Tee, aber ich liebe Kaffee.",
+    "Ich mag weder Tee noch Kaffee."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "me gusta",
+     "de": "ich mag"
+    },
+    {
+     "es": "no me gusta",
+     "de": "ich mag nicht"
+    },
+    {
+     "es": "me encanta",
+     "de": "ich liebe"
+    },
+    {
+     "es": "te gusta",
+     "de": "du magst"
+    },
+    {
+     "es": "le gusta",
+     "de": "er/sie mag"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und Sport?"
+    },
+    {
+     "de": "In Venezuela ist nicht Fußball die Nummer eins."
+    },
+    {
+     "de": "Sondern Baseball!"
+    },
+    {
+     "de": "Viele Venezolaner spielen sogar in der Profiliga der USA."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Welcher Sport ist in Venezuela besonders beliebt?",
+   "options": [
+    "Eishockey",
+    "Baseball",
+    "Rugby"
+   ],
+   "answer": 1,
+   "explanation": "Baseball, „el béisbol“, ist dort Volkssport."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Lateinamerika tanzt!"
+    },
+    {
+     "de": "Der Merengue kommt aus der Dominikanischen Republik."
+    },
+    {
+     "de": "Die Cumbia aus Kolumbien."
+    },
+    {
+     "de": "Und der Reggaetón vor allem aus Puerto Rico."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt der Merengue?",
+   "options": [
+    "Aus Mexiko",
+    "Aus der Dominikanischen Republik",
+    "Aus Chile"
+   ],
+   "answer": 1,
+   "explanation": "Der Merengue ist der Nationaltanz der Dominikanischen Republik."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und in den Llanos, der Heimat von Andrés?"
+    },
+    {
+     "de": "Da tanzt man"
+    },
+    {
+     "es": "el joropo."
+    },
+    {
+     "de": "Mit Harfe, Maracas und"
+    },
+    {
+     "es": "el cuatro."
+    },
+    {
+     "de": "Eine kleine Gitarre mit vier Saiten."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Joropo. (Venezuela)",
+   "es": "Me gusta el joropo."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Abends läuft in vielen Familien eine Telenovela."
+    },
+    {
+     "de": "Venezuela, Mexiko und Kolumbien produzieren seit Jahrzehnten erfolgreiche Serien."
+    },
+    {
+     "de": "Ideal zum Spanischlernen übrigens!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich auf einer Feier.",
+   "speaker": "Andrés",
+   "prompt": "¿Te gusta bailar?",
+   "accepted": [
+    "me gusta",
+    "no me gusta",
+    "sí",
+    "no",
+    "me encanta"
+   ],
+   "tip": "Zum Beispiel: ¡Sí, me encanta bailar!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "me gusta",
+     "de": "ich mag, es gefällt mir"
+    },
+    {
+     "es": "no me gusta",
+     "de": "ich mag nicht"
+    },
+    {
+     "es": "¿te gusta …?",
+     "de": "magst du …?"
+    },
+    {
+     "es": "le gusta",
+     "de": "er/sie mag"
+    },
+    {
+     "es": "me gustan",
+     "de": "ich mag (mehrere Dinge)"
+    },
+    {
+     "es": "me encanta",
+     "de": "ich liebe es"
+    },
+    {
+     "es": "¿qué te gusta?",
+     "de": "was magst du?"
+    },
+    {
+     "es": "bailar",
+     "de": "tanzen"
+    },
+    {
+     "es": "la música",
+     "de": "die Musik"
+    },
+    {
+     "es": "el béisbol",
+     "de": "Baseball"
+    },
+    {
+     "es": "el fútbol",
+     "de": "Fußball"
+    },
+    {
+     "es": "los perros",
+     "de": "die Hunde"
+    },
+    {
+     "es": "los gatos",
+     "de": "die Katzen"
+    },
+    {
+     "es": "la salsa",
+     "de": "Salsa"
+    },
+    {
+     "es": "la fiesta",
+     "de": "die Party, das Fest"
+    },
+    {
+     "es": "el joropo",
+     "de": "Tanz und Musik der Llanos",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el cuatro",
+     "de": "viersaitige Gitarre",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Am Wochenende",
+   "intro": "Andrés und Lukas reden über ihre Freizeit.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Andrés, ¿qué te gusta hacer el fin de semana?",
+     "de": "Andrés, was machst du gern am Wochenende?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Me gusta jugar béisbol con mis amigos. ¿Y a ti?",
+     "de": "Ich spiele gern Baseball mit meinen Freunden. Und du?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "A mí me gusta el fútbol. Pero el béisbol no mucho.",
+     "de": "Ich mag Fußball. Aber Baseball nicht so sehr."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y te gusta bailar?",
+     "de": "Und tanzt du gern?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, me encanta la salsa.",
+     "de": "Ja, ich liebe Salsa."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Chévere! Esta noche hay una fiesta. ¿Vamos?",
+     "de": "Super! Heute Abend gibt es eine Party. Gehen wir hin?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro que sí!",
+     "de": "Na klar!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht Andrés gern am Wochenende?",
+   "options": [
+    "Fußball spielen",
+    "Baseball mit Freunden spielen",
+    "Tanzen gehen"
+   ],
+   "answer": 1,
+   "explanation": "„Me gusta jugar béisbol con mis amigos.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was liebt Lukas?",
+   "options": [
+    "Salsa",
+    "Joropo",
+    "Baseball"
+   ],
+   "answer": 0,
+   "explanation": "„Me encanta la salsa.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 8 ist geschafft!"
+    },
+    {
+     "de": "Du sagst, was dir gefällt. Und was nicht."
+    },
+    {
+     "de": "Damit hast du schon richtig viel Spanisch im Gepäck. ¡Felicidades!"
+    }
+   ]
+  }
+ ]
+}
