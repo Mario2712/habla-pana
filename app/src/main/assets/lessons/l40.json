@@ -1,0 +1,662 @@
+{
+ "id": "l40",
+ "number": 40,
+ "title": "¡Lo lograste!",
+ "subtitle": "Der große Abschluss",
+ "minutes": 20,
+ "cover": "🏆",
+ "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
+ "goals": [
+  "Ich kann ein längeres Gespräch auf Spanisch führen.",
+  "Ich kann mich in allen typischen Urlaubssituationen verständigen.",
+  "Ich kann von mir erzählen: früher, jetzt und in Zukunft."
+ ],
+ "homework": "Plant gemeinsam eure nächste Reise, und führt das ganze Planungsgespräch auf Spanisch. ¡Buen viaje!",
+ "travel": [],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Gestern war ich am Strand.",
+   "es": "Ayer ___ a la playa.",
+   "options": [
+    "fui",
+    "iba"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Früher wohnte ich auf dem Land.",
+   "es": "Antes ___ en el campo.",
+   "options": [
+    "vivía",
+    "viví"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich ist es sonnig.",
+   "es": "Ojalá ___ sol.",
+   "options": [
+    "haga",
+    "hace"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich lerne seit einem Jahr Spanisch.",
+   "es": "Estudio español ___ hace un año.",
+   "options": [
+    "desde",
+    "hace"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa stellt dir viele Fragen.",
+   "speaker": "Rosa",
+   "prompt": "¡Cuéntame todo! ¿Cómo estás? ¿Qué hiciste este año?",
+   "accepted": [
+    "estoy",
+    "fui",
+    "estuve",
+    "trabaje",
+    "hice"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Estoy muy bien! Este año trabajé mucho y estudié español."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, wann du kommst.",
+   "speaker": "Andrés",
+   "prompt": "¿Cuándo vienen a Venezuela?",
+   "accepted": [
+    "vamos a",
+    "el proximo",
+    "en diciembre",
+    "viajaremos",
+    "ojala"
+   ],
+   "tip": "Zum Beispiel: En diciembre, si Dios quiere. ¡Ojalá podamos probar las hallacas!"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Großer Abschluss",
+   "text": "Vierzig Lektionen. ¡Lo lograste! Du hast es geschafft!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Du hast alle vierzig Lektionen geschafft."
+    },
+    {
+     "de": "Du kannst grüßen, bestellen, Wege finden, erzählen, planen, trösten, kochen und feiern. Auf Spanisch!"
+    },
+    {
+     "de": "Zeit für einen letzten großen Rückblick."
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Kannst du das? Tipp an, was du schon kannst.",
+   "items": [
+    "Ich kann mich vorstellen und von meiner Familie erzählen.",
+    "Ich kann im Café und im Restaurant bestellen.",
+    "Ich kann nach dem Weg fragen und Taxi oder Bus nehmen.",
+    "Ich kann ankommen, einchecken und Probleme lösen.",
+    "Ich kann beim Arzt und im Notfall sagen, was los ist.",
+    "Ich kann telefonieren und mich verabreden.",
+    "Ich kann von gestern erzählen: fui, trabajé, comí.",
+    "Ich kann beschreiben, wie es früher war: era, vivía, había.",
+    "Ich kann meine Meinung sagen und begründen.",
+    "Ich kann Ratschläge geben und Wünsche ausdrücken.",
+    "Ich kann über Pläne und Träume sprechen.",
+    "Ich kann über Gefühle sprechen und trösten."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Alles in einem Gespräch"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt kommen Sätze aus dem ganzen Kurs. Von Lektion 1 bis 39. Lass dir Zeit!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hallo! Ich heiße Lukas, ich bin aus Österreich und wohne in Wien.",
+   "es": "¡Hola! Me llamo Lukas, soy de Austria y vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist Venezolanerin, und wir haben eine Tochter.",
+   "es": "Mi esposa es venezolana y tenemos una hija."
+  },
+  {
+   "type": "practice",
+   "de": "Ich lerne seit einem Jahr Spanisch.",
+   "es": "Estudio español desde hace un año."
+  },
+  {
+   "type": "practice",
+   "de": "Früher verstand ich nichts, jetzt verstehe ich fast alles.",
+   "es": "Antes no entendía nada, ahora entiendo casi todo."
+  },
+  {
+   "type": "practice",
+   "de": "Letztes Jahr war ich in Mérida. Es war wunderschön.",
+   "es": "El año pasado estuve en Mérida. Era bonitísimo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich war am Strand, als es plötzlich anfing zu regnen.",
+   "es": "Estaba en la playa cuando de repente empezó a llover."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, die Arepas deiner Mutter sind die besten.",
+   "es": "Me parece que las arepas de tu mamá son las mejores."
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest uns in Wien besuchen.",
+   "es": "Deberías visitarnos en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich sehen wir uns an Weihnachten.",
+   "es": "Ojalá nos veamos en Navidad."
+  },
+  {
+   "type": "practice",
+   "de": "Nächstes Jahr werden wir nach Venezuela reisen.",
+   "es": "El próximo año viajaremos a Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin sehr glücklich, dass ich Spanisch spreche.",
+   "es": "Estoy muy feliz porque hablo español."
+  },
+  {
+   "type": "grammar",
+   "title": "Dein Spanisch auf einen Blick",
+   "header": [
+    "Muster",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Gegenwart",
+     "Vivo en Viena."
+    ],
+    [
+     "gerade jetzt",
+     "Estoy aprendiendo."
+    ],
+    [
+     "gestern (einmal)",
+     "Ayer fui al mercado."
+    ],
+    [
+     "früher (Gewohnheit)",
+     "Antes vivía en Linz."
+    ],
+    [
+     "Plan",
+     "Voy a viajar."
+    ],
+    [
+     "Zukunft",
+     "Viajaré a Venezuela."
+    ],
+    [
+     "Wunsch",
+     "Ojalá haga sol."
+    ],
+    [
+     "Rat",
+     "Deberías venir."
+    ],
+    [
+     "man",
+     "Aquí se baila salsa."
+    ]
+   ],
+   "note": "Neun Muster. Mit ihnen kannst du über fast alles sprechen. Der Rest kommt mit jedem Gespräch.",
+   "speak": [
+    1
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Hace un año no hablaba español. Hoy hablo con la familia de mi esposa y el próximo año viajaremos a Venezuela.",
+   "options": [
+    "Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela.",
+    "Ich spreche seit einem Jahr mit meiner Familie.",
+    "Meine Frau reist nächstes Jahr allein nach Venezuela."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Nächstes Jahr werden wir nach Venezuela reisen.",
+   "es": "El próximo año viajaremos a Venezuela.",
+   "extra": [
+    "viajamos"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "fui",
+     "de": "ich war / ging"
+    },
+    {
+     "es": "vivía",
+     "de": "ich wohnte (früher)"
+    },
+    {
+     "es": "voy a",
+     "de": "ich werde (Plan)"
+    },
+    {
+     "es": "viajaré",
+     "de": "ich werde reisen"
+    },
+    {
+     "es": "ojalá",
+     "de": "hoffentlich"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Lieblingsmuster zum Schluss"
+  },
+  {
+   "type": "pattern",
+   "title": "Drei Zeiten",
+   "formula": "gestern … + heute … + morgen …",
+   "es": "{past}, {now} y {future}.",
+   "de": "{past}, {now} und {future}.",
+   "slots": {
+    "past": [
+     {
+      "es": "ayer trabajé",
+      "de": "gestern habe ich gearbeitet"
+     },
+     {
+      "es": "anoche bailé salsa",
+      "de": "gestern Abend habe ich Salsa getanzt"
+     },
+     {
+      "es": "el sábado fui a la playa",
+      "de": "am Samstag war ich am Strand"
+     }
+    ],
+    "now": [
+     {
+      "es": "hoy estudio español",
+      "de": "heute lerne ich Spanisch"
+     },
+     {
+      "es": "hoy me levanto temprano",
+      "de": "heute stehe ich früh auf"
+     },
+     {
+      "es": "ahora tomo un café",
+      "de": "jetzt trinke ich einen Kaffee"
+     }
+    ],
+    "future": [
+     {
+      "es": "mañana voy a trabajar",
+      "de": "morgen werde ich arbeiten"
+     },
+     {
+      "es": "el domingo voy a bailar",
+      "de": "am Sonntag werde ich tanzen"
+     },
+     {
+      "es": "esta noche voy a bailar",
+      "de": "heute Abend werde ich tanzen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Bühne und Handlung",
+   "formula": "Imperfekt + cuando + Indefinido",
+   "es": "{bg} cuando {ev}.",
+   "de": "{bg}, als {ev}.",
+   "slots": {
+    "bg": [
+     {
+      "es": "estaba en la playa",
+      "de": "ich war am Strand"
+     },
+     {
+      "es": "comíamos",
+      "de": "wir aßen gerade"
+     },
+     {
+      "es": "caminaba por el centro",
+      "de": "ich ging durchs Zentrum"
+     },
+     {
+      "es": "hacía sol",
+      "de": "die Sonne schien"
+     }
+    ],
+    "ev": [
+     {
+      "es": "llegó Andrés",
+      "de": "Andrés kam"
+     },
+     {
+      "es": "empezó a llover",
+      "de": "es anfing zu regnen"
+     },
+     {
+      "es": "sonó el teléfono",
+      "de": "das Telefon klingelte"
+     },
+     {
+      "es": "vi a Carmen",
+      "de": "ich Carmen sah"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Eines Tages …",
+   "formula": "Zeit + Futur",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "algún día",
+      "de": "eines Tages"
+     },
+     {
+      "es": "el próximo año",
+      "de": "nächstes Jahr"
+     },
+     {
+      "es": "en diez años",
+      "de": "in zehn Jahren"
+     }
+    ],
+    "act": [
+     {
+      "es": "viajaré a Venezuela",
+      "de": "werde ich nach Venezuela reisen"
+     },
+     {
+      "es": "hablaré español perfectamente",
+      "de": "werde ich perfekt Spanisch sprechen"
+     },
+     {
+      "es": "viviré cerca del mar",
+      "de": "werde ich am Meer wohnen"
+     },
+     {
+      "es": "tendré una casa en Mérida",
+      "de": "werde ich ein Haus in Mérida haben"
+     },
+     {
+      "es": "aprenderé a bailar joropo",
+      "de": "werde ich Joropo tanzen lernen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Seit wann?",
+   "formula": "Gegenwart + desde hace + Zeit",
+   "es": "{act} desde hace {time}.",
+   "de": "{act} seit {time}.",
+   "slots": {
+    "act": [
+     {
+      "es": "vivo en Viena",
+      "de": "ich wohne in Wien"
+     },
+     {
+      "es": "estudio español",
+      "de": "ich lerne Spanisch"
+     },
+     {
+      "es": "estoy casado",
+      "de": "ich bin verheiratet"
+     },
+     {
+      "es": "trabajo aquí",
+      "de": "ich arbeite hier"
+     },
+     {
+      "es": "conozco a Andrés",
+      "de": "ich kenne Andrés"
+     }
+    ],
+    "time": [
+     {
+      "es": "tres meses",
+      "de": "drei Monaten"
+     },
+     {
+      "es": "dos años",
+      "de": "zwei Jahren"
+     },
+     {
+      "es": "mucho tiempo",
+      "de": "langer Zeit"
+     },
+     {
+      "es": "una semana",
+      "de": "einer Woche"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "dialog",
+   "title": "Ein Jahr später",
+   "intro": "Lukas und seine Frau sind zu Weihnachten in Acarigua. Die ganze Familie ist da.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m",
+    "Valentina": "f",
+    "Carmen": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "¡Lukas, mijo! ¡Bienvenidos! ¿Cómo estuvo el viaje?",
+     "de": "Lukas, mein Junge! Willkommen! Wie war die Reise?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Largo, pero muy bien! Les presento a mi esposa.",
+     "de": "Lang, aber sehr gut! Darf ich euch meine Frau vorstellen?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Mucho gusto! ¡Y qué bien hablas español, Lukas!",
+     "de": "Freut mich! Und wie gut du Spanisch sprichst, Lukas!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Gracias. Estudio todos los días, hasta cuando salgo a correr.",
+     "de": "Danke. Ich lerne jeden Tag, sogar wenn ich laufen gehe."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Y Valentina vino de Bogotá! Ya estamos todos.",
+     "de": "Und Valentina ist aus Bogotá gekommen! Jetzt sind wir alle da."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Feliz Navidad a todos! ¿Ya probaron las hallacas?",
+     "de": "Frohe Weihnachten euch allen! Habt ihr die Hallacas schon probiert?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Todavía no. ¡Pero hace un año que las quiero probar!",
+     "de": "Noch nicht. Aber ich will sie schon seit einem Jahr probieren!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Entonces, a comer! ¡Mi casa es tu casa!",
+     "de": "Dann ab zum Essen! Mein Haus ist dein Haus!"
+    },
+    {
+     "speaker": "Todos",
+     "es": "¡Salud!",
+     "de": "Prost!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wen stellt Lukas der Familie vor?",
+   "options": [
+    "Seine Frau",
+    "Seine Mutter",
+    "Seinen Chef"
+   ],
+   "answer": 0,
+   "explanation": "„Les presento a mi esposa.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was wollte Lukas schon seit einem Jahr probieren?",
+   "options": [
+    "Die Hallacas",
+    "Den Pabellón",
+    "Den Kaffee aus Mérida"
+   ],
+   "answer": 0,
+   "explanation": "„Hace un año que las quiero probar.“"
+  },
+  {
+   "type": "speak",
+   "situation": "Das große Finale: Stell dich Andrés' Familie an Weihnachten vor. Erzähl, wer du bist, was du im letzten Jahr erlebt hast, wie es dir geht, was dir an Venezuela gefällt, was du allen wünschst und was du vorhast.",
+   "checks": [
+    {
+     "label": "Wer du bist",
+     "keywords": [
+      "me llamo",
+      "soy de",
+      "vivo"
+     ]
+    },
+    {
+     "label": "Familie",
+     "keywords": [
+      "mi esposa",
+      "mi esposo",
+      "tengo"
+     ]
+    },
+    {
+     "label": "Letztes Jahr",
+     "keywords": [
+      "fui",
+      "estuve",
+      "trabaje",
+      "aprendi",
+      "estudie"
+     ]
+    },
+    {
+     "label": "Früher und jetzt",
+     "keywords": [
+      "antes",
+      "ahora",
+      "ya no",
+      "todavia",
+      "desde hace"
+     ]
+    },
+    {
+     "label": "Gefühle",
+     "keywords": [
+      "estoy",
+      "me siento",
+      "feliz",
+      "contento",
+      "contenta"
+     ]
+    },
+    {
+     "label": "Meinung",
+     "keywords": [
+      "me parece",
+      "creo que",
+      "me encanta",
+      "me gusta"
+     ]
+    },
+    {
+     "label": "Wünsche",
+     "keywords": [
+      "ojala",
+      "que tengan",
+      "feliz navidad",
+      "espero que"
+     ]
+    },
+    {
+     "label": "Pläne",
+     "keywords": [
+      "voy a",
+      "viajaremos",
+      "volveremos",
+      "el proximo ano"
+     ]
+    }
+   ],
+   "example": "¡Hola a todos! Me llamo Lukas, soy de Austria y vivo en Viena con mi esposa. Este año estudié mucho español. Antes no entendía nada, pero ahora entiendo casi todo. Estoy muy feliz de estar aquí. Me encanta Venezuela, y creo que las hallacas de Rosa son las mejores. ¡Ojalá nos veamos cada Navidad! El próximo año volveremos, si Dios quiere. ¡Feliz Navidad y salud!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Lo lograste! Du hast den ganzen Kurs geschafft."
+    },
+    {
+     "de": "Und jetzt? Bleib dran: Wiederholen, Satzbaukasten, Lauf-Modus."
+    },
+    {
+     "de": "Und vor allem: Sprich mit deiner Frau, mit ihrer Familie, mit allen. Jeden Tag ein bisschen."
+    },
+    {
+     "de": "¡Buen viaje, pana! Y mucho éxito."
+    }
+   ]
+  }
+ ]
+}

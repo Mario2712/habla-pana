@@ -1,0 +1,179 @@
+# Lektion 36: ¿Cómo te sientes?
+
+*Gefühle zeigen, trösten*
+
+Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
+
+**🎯 Ziele:** Ich kann sagen, wie ich mich fühle. · Ich kann fragen, was los ist, und trösten. · Ich kann sagen, was mich glücklich oder nervös macht.
+
+**💬 Aufgabe für den Alltag:** Frag deine Frau heute Abend auf Spanisch: ¿Cómo te sientes hoy? Und erzähl, wie es dir ging und warum.
+
+**🧳 Spickzettel:** **¿Qué te pasa?** (Was ist los?) · **¡No te preocupes!** (Mach dir keine Sorgen!) · **Me siento mal.** (Ich fühle mich schlecht.) · **¡Ánimo!** (Kopf hoch!)
+
+## Kurze Wiederholung
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 1 | Hoffentlich sehen wir uns bald! | **¡Ojalá nos veamos pronto!** |  |  |
+| 2 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
+| 3 | Eines Tages werde ich nach Venezuela reisen. | **Algún día viajaré a Venezuela.** |  |  |
+| 4 | Ich bin heute müde. | **Hoy estoy cansado.** | Hoy estoy cansada. |  |
+
+## Erst mal zuhören
+
+### Dialog: Vorschau: Kopf hoch!
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Lukas | **Andrés, ¿qué te pasa? Estás muy callado.** | Andrés, was ist los? Du bist so still. |
+| Andrés | **Estoy un poco triste. Valentina se va a Bogotá mañana.** | Ich bin ein bisschen traurig. Valentina fährt morgen nach Bogotá. |
+| Lukas | **Ay, entiendo. ¿Y cómo te sientes?** | Ach, verstehe. Und wie fühlst du dich? |
+| Andrés | **Preocupado. Creo que la voy a extrañar mucho.** | Besorgt. Ich glaube, ich werde sie sehr vermissen. |
+| Lukas | **¡No te preocupes! Bogotá no está tan lejos. ¿Por qué no la visitas en diciembre?** | Mach dir keine Sorgen! Bogotá ist nicht so weit. Warum besuchst du sie nicht im Dezember? |
+| Andrés | **¡Tienes razón! Eso me pone feliz.** | Du hast recht! Das macht mich glücklich. |
+
+## Wie fühlst du dich?
+
+> Wie fühlst du dich? **¿Cómo te sientes?** Ich fühle mich gut: **Me siento bien.** Und Gefühle sind ein Zustand. Also mit **estar:** **Estoy contento. Estoy triste.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 5 | Wie fühlst du dich? | **¿Cómo te sientes?** |  |  |
+| 6 | Ich fühle mich gut. | **Me siento bien.** |  |  |
+| 7 | Ich fühle mich nicht gut. | **No me siento bien.** |  |  |
+| 8 | Ich bin glücklich. | **Estoy feliz.** |  |  |
+| 9 | Ich freue mich sehr. | **Estoy muy contento.** | Estoy muy contenta. |  |
+| 10 | Ich bin traurig. | **Estoy triste.** |  |  |
+| 11 | Ich bin nervös. | **Estoy nervioso.** | Estoy nerviosa. |  |
+| 12 | Ich mache mir Sorgen. | **Estoy preocupado.** | Estoy preocupada. |  |
+| 13 | Ich bin wütend. | **Estoy enojado.** | Estoy enojada. |  |
+
+📐 **Grammatik kompakt: Gefühle mit estar**
+
+| Spanisch | Deutsch |
+|---|---|
+| estoy contento / contenta | ich bin froh |
+| estoy feliz | ich bin glücklich |
+| estoy triste | ich bin traurig |
+| estoy nervioso / nerviosa | ich bin nervös |
+| estoy preocupado / preocupada | ich mache mir Sorgen |
+| estoy enojado / enojada | ich bin wütend |
+
+💡 Gefühle sind ein Zustand: estar. Die Endung passt sich an, wer fühlt: contento oder contenta.
+
+## Was ist los?
+
+> Was ist los mit dir? **¿Qué te pasa?** Trösten: **¡No te preocupes!** Mach dir keine Sorgen. **¡Tranquilo!** Ganz ruhig. **¡Ánimo!** Kopf hoch!
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 14 | Was ist los mit dir? | **¿Qué te pasa?** |  |  |
+| 15 | Mach dir keine Sorgen! | **¡No te preocupes!** |  |  |
+| 16 | Ganz ruhig! | **¡Tranquilo!** | ¡Tranquila! |  |
+| 17 | Kopf hoch! | **¡Ánimo!** |  |  |
+| 18 | Ich freue mich, dich zu sehen. | **Me alegra verte.** |  |  |
+
+🧱 **Satzbaukasten „Gefühle mit Grund“:** Estoy + Gefühl + porque …  
+Muster: **Estoy {f} porque {r}.** = Ich bin {f}, weil {r}.  
+Bausteine: {f}: **contento** = froh / **nervioso** = nervös / **triste** = traurig / **cansado** = müde / **feliz** = glücklich; {r}: **mañana es mi cumpleaños** = morgen mein Geburtstag ist / **tengo un examen** = ich eine Prüfung habe / **llueve todo el día** = es den ganzen Tag regnet / **mi esposa está de viaje** = meine Frau verreist ist / **hablo un poco de español** = ich ein bisschen Spanisch spreche
+
+## Was macht dich glücklich?
+
+🔍 **Entdecke das Muster:** **Me gusta la música.** (Mir gefällt Musik.) · **La música me pone feliz.** (Musik macht mich glücklich.) · **El examen me pone nervioso.** (Die Prüfung macht mich nervös.) · **Los lunes me ponen triste.** (Montage machen mich traurig.)  
+Frage: Wie sagt man: Das macht mich …? → me pone + Gefühl. Wie bei me gusta: Die Sache steht am Ende, me pone davor. Bei mehreren: me ponen.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 19 | Musik macht mich glücklich. | **La música me pone feliz.** |  |  |
+| 20 | Die Prüfung macht mich nervös. | **El examen me pone nervioso.** |  |  |
+| 21 | Der Regen macht mich traurig. | **La lluvia me pone triste.** |  |  |
+
+🧱 **Satzbaukasten „Was macht dich …?“:** Sache + me pone + Gefühl  
+Muster: **{x} me pone {f}.** = {x} macht mich {f}.  
+Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el fútbol** = der Fußball / **la lluvia** = der Regen / **el tráfico** = der Verkehr; {f}: **feliz** = glücklich / **nervioso** = nervös / **triste** = traurig / **contento** = froh
+
+🧩 **Satzbau:** Ich mache mir Sorgen. → **Estoy preocupado.** (Ablenkwörter: soy)
+
+👂 **Hören:** **Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.** → Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.  (Auswahl: Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne. / Ich bin froh, weil meine Frau kommt. / Die Familie meiner Frau ist nervös.)
+
+🔗 **Paare finden:** **estoy feliz** = ich bin glücklich · **estoy triste** = ich bin traurig · **¿qué te pasa?** = was ist los? · **¡no te preocupes!** = keine Sorge! · **me pone nervioso** = macht mich nervös
+
+> **🇻🇪 Typisch Venezuela** Wütend heißt in Venezuela oft: **bravo** oder **brava.** **¡Mi mamá está brava!** Nicht verwechseln mit ¡Bravo! im Theater.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Er ist wütend. (Venezuela) | **Está bravo.** |  |  |
+
+> **🌎 Gut zu wissen** In Lateinamerika zeigt man Gefühle offener. Umarmungen, lautes Lachen, Tränen beim Abschied. Auch Männer umarmen sich ganz selbstverständlich.
+
+> **🌎 Gut zu wissen** In Umfragen zur Lebenszufriedenheit landen viele Länder Lateinamerikas erstaunlich weit oben. Trotz wirtschaftlicher Probleme. Familie und Gemeinschaft spielen eine große Rolle.
+
+**Frage:** Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?  
+✔ Familie und Gemeinschaft · Das Wetter · Der Fußball
+
+💬 **Antworten:** Andrés wirkt traurig. Andrés: **Hoy no me siento bien.**  
+Gilt als richtig, wenn die Antwort enthält: que te pasa / por que / no te preocupes / animo. Zum Beispiel: ¿Qué te pasa? ¡Ánimo, pana!
+
+🗣️ **Erzähl mal:** Andrés wirkt traurig. Frag, was los ist, sag, wie du dich fühlst, und muntere ihn auf.  
+Checkliste: Nachfragen (que te pasa, como te sientes); Eigene Gefühle (estoy, me siento); Trösten (no te preocupes, tranquilo, animo, ojala); Grund (porque)  
+Beispiel: **Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!**
+
+### Vokabeln
+
+| Spanisch | Deutsch | Hinweis |
+|---|---|---|
+| **¿cómo te sientes?** | wie fühlst du dich? |  |
+| **me siento …** | ich fühle mich … |  |
+| **¿qué te pasa?** | was ist los mit dir? |  |
+| **contento / contenta** | froh |  |
+| **feliz** | glücklich |  |
+| **triste** | traurig |  |
+| **nervioso / nerviosa** | nervös |  |
+| **preocupado / preocupada** | besorgt |  |
+| **enojado / enojada** | wütend |  |
+| **me pone …** | macht mich … |  |
+| **me alegra** | es freut mich |  |
+| **¡no te preocupes!** | mach dir keine Sorgen! |  |
+| **¡ánimo!** | Kopf hoch! |  |
+| **extrañar** | vermissen |  |
+| **callado / callada** | still, schweigsam |  |
+| **bravo / brava** | wütend | Venezuela |
+
+### Dialog: Kopf hoch!
+
+*Jetzt nochmal, mit allem, was du gelernt hast. Lukas merkt, dass Andrés bedrückt ist.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Lukas | **Andrés, ¿qué te pasa? Estás muy callado.** | Andrés, was ist los? Du bist so still. |
+| Andrés | **Estoy un poco triste. Valentina se va a Bogotá mañana.** | Ich bin ein bisschen traurig. Valentina fährt morgen nach Bogotá. |
+| Lukas | **Ay, entiendo. ¿Y cómo te sientes?** | Ach, verstehe. Und wie fühlst du dich? |
+| Andrés | **Preocupado. Creo que la voy a extrañar mucho.** | Besorgt. Ich glaube, ich werde sie sehr vermissen. |
+| Lukas | **¡No te preocupes! Bogotá no está tan lejos. ¿Por qué no la visitas en diciembre?** | Mach dir keine Sorgen! Bogotá ist nicht so weit. Warum besuchst du sie nicht im Dezember? |
+| Andrés | **¡Tienes razón! Eso me pone feliz.** | Du hast recht! Das macht mich glücklich. |
+
+**Frage:** Warum ist Andrés traurig?  
+✔ Valentina fährt nach Bogotá · Er hat Ärger in der Werkstatt · Das Wetter ist schlecht
+
+**Frage:** Was schlägt Lukas vor?  
+✔ Sie im Dezember zu besuchen · Sie zu vergessen · Nach Österreich zu kommen
+
+> ¡Muy bien! Lektion 36 ist geschafft. Du sprichst über Gefühle und kannst trösten. In Lektion 37 kochst du mit Rosa Arepas!
+
+## Zusatzaufgaben für den Übungsmix
+
+✏️ **Lücke:** Ich bin froh. (als Frau) → **Estoy ___.**  (Auswahl: contenta / contento; richtig: contenta)
+
+✏️ **Lücke:** Musik macht mich glücklich. → **La música me ___ feliz.**  (Auswahl: pone / pongo / pones; richtig: pone)
+
+✏️ **Lücke:** Was ist los mit dir? → **¿Qué te ___?**  (Auswahl: pasa / pasas / paso; richtig: pasa)
+
+✏️ **Lücke:** Ich fühle mich gut. → **Me ___ bien.**  (Auswahl: siento / sienta / sentí; richtig: siento)
+
+💬 **Antworten:** Valentina fragt dich. Valentina: **¿Cómo te sientes hoy?**  
+Gilt als richtig, wenn die Antwort enthält: me siento / estoy. Zum Beispiel: Me siento muy bien, gracias. Estoy contento.
+
+💬 **Antworten:** Lukas ist vor einem Telefonat nervös. Lukas: **Estoy muy nervioso.**  
+Gilt als richtig, wenn die Antwort enthält: tranquilo / no te preocupes / animo. Zum Beispiel: ¡Tranquilo! No te preocupes, todo va a salir bien.

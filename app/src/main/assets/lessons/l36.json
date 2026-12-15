@@ -1,0 +1,824 @@
+{
+ "id": "l36",
+ "number": 36,
+ "title": "¿Cómo te sientes?",
+ "subtitle": "Gefühle zeigen, trösten",
+ "minutes": 20,
+ "cover": "😊",
+ "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
+ "goals": [
+  "Ich kann sagen, wie ich mich fühle.",
+  "Ich kann fragen, was los ist, und trösten.",
+  "Ich kann sagen, was mich glücklich oder nervös macht."
+ ],
+ "homework": "Frag deine Frau heute Abend auf Spanisch: ¿Cómo te sientes hoy? Und erzähl, wie es dir ging und warum.",
+ "travel": [
+  {
+   "es": "¿Qué te pasa?",
+   "de": "Was ist los?"
+  },
+  {
+   "es": "¡No te preocupes!",
+   "de": "Mach dir keine Sorgen!"
+  },
+  {
+   "es": "Me siento mal.",
+   "de": "Ich fühle mich schlecht."
+  },
+  {
+   "es": "¡Ánimo!",
+   "de": "Kopf hoch!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich bin froh. (als Frau)",
+   "es": "Estoy ___.",
+   "options": [
+    "contenta",
+    "contento"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Musik macht mich glücklich.",
+   "es": "La música me ___ feliz.",
+   "options": [
+    "pone",
+    "pongo",
+    "pones"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Was ist los mit dir?",
+   "es": "¿Qué te ___?",
+   "options": [
+    "pasa",
+    "pasas",
+    "paso"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich fühle mich gut.",
+   "es": "Me ___ bien.",
+   "options": [
+    "siento",
+    "sienta",
+    "sentí"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt dich.",
+   "speaker": "Valentina",
+   "prompt": "¿Cómo te sientes hoy?",
+   "accepted": [
+    "me siento",
+    "estoy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me siento muy bien, gracias. Estoy contento."
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas ist vor einem Telefonat nervös.",
+   "speaker": "Lukas",
+   "prompt": "Estoy muy nervioso.",
+   "accepted": [
+    "tranquilo",
+    "no te preocupes",
+    "animo"
+   ],
+   "tip": "Zum Beispiel: ¡Tranquilo! No te preocupes, todo va a salir bien."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich sehen wir uns bald!",
+   "es": "¡Ojalá nos veamos pronto!"
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen.",
+   "es": "Deberías descansar."
+  },
+  {
+   "type": "practice",
+   "de": "Eines Tages werde ich nach Venezuela reisen.",
+   "es": "Algún día viajaré a Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin heute müde.",
+   "es": "Hoy estoy cansado.",
+   "alt": [
+    "Hoy estoy cansada."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Kopf hoch!",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Andrés, ¿qué te pasa? Estás muy callado.",
+     "de": "Andrés, was ist los? Du bist so still."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estoy un poco triste. Valentina se va a Bogotá mañana.",
+     "de": "Ich bin ein bisschen traurig. Valentina fährt morgen nach Bogotá."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Ay, entiendo. ¿Y cómo te sientes?",
+     "de": "Ach, verstehe. Und wie fühlst du dich?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Preocupado. Creo que la voy a extrañar mucho.",
+     "de": "Besorgt. Ich glaube, ich werde sie sehr vermissen."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No te preocupes! Bogotá no está tan lejos. ¿Por qué no la visitas en diciembre?",
+     "de": "Mach dir keine Sorgen! Bogotá ist nicht so weit. Warum besuchst du sie nicht im Dezember?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Tienes razón! Eso me pone feliz.",
+     "de": "Du hast recht! Das macht mich glücklich."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wie fühlst du dich?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie fühlst du dich?"
+    },
+    {
+     "es": "¿Cómo te sientes?"
+    },
+    {
+     "de": "Ich fühle mich gut:"
+    },
+    {
+     "es": "Me siento bien."
+    },
+    {
+     "de": "Und Gefühle sind ein Zustand. Also mit"
+    },
+    {
+     "es": "estar:"
+    },
+    {
+     "es": "Estoy contento. Estoy triste."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie fühlst du dich?",
+   "es": "¿Cómo te sientes?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich fühle mich gut.",
+   "es": "Me siento bien."
+  },
+  {
+   "type": "practice",
+   "de": "Ich fühle mich nicht gut.",
+   "es": "No me siento bien."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin glücklich.",
+   "es": "Estoy feliz."
+  },
+  {
+   "type": "practice",
+   "de": "Ich freue mich sehr.",
+   "es": "Estoy muy contento.",
+   "alt": [
+    "Estoy muy contenta."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin traurig.",
+   "es": "Estoy triste."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin nervös.",
+   "es": "Estoy nervioso.",
+   "alt": [
+    "Estoy nerviosa."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich mache mir Sorgen.",
+   "es": "Estoy preocupado.",
+   "alt": [
+    "Estoy preocupada."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin wütend.",
+   "es": "Estoy enojado.",
+   "alt": [
+    "Estoy enojada."
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Gefühle mit estar",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "estoy contento / contenta",
+     "ich bin froh"
+    ],
+    [
+     "estoy feliz",
+     "ich bin glücklich"
+    ],
+    [
+     "estoy triste",
+     "ich bin traurig"
+    ],
+    [
+     "estoy nervioso / nerviosa",
+     "ich bin nervös"
+    ],
+    [
+     "estoy preocupado / preocupada",
+     "ich mache mir Sorgen"
+    ],
+    [
+     "estoy enojado / enojada",
+     "ich bin wütend"
+    ]
+   ],
+   "note": "Gefühle sind ein Zustand: estar. Die Endung passt sich an, wer fühlt: contento oder contenta."
+  },
+  {
+   "type": "section",
+   "title": "Was ist los?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Was ist los mit dir?"
+    },
+    {
+     "es": "¿Qué te pasa?"
+    },
+    {
+     "de": "Trösten:"
+    },
+    {
+     "es": "¡No te preocupes!"
+    },
+    {
+     "de": "Mach dir keine Sorgen."
+    },
+    {
+     "es": "¡Tranquilo!"
+    },
+    {
+     "de": "Ganz ruhig."
+    },
+    {
+     "es": "¡Ánimo!"
+    },
+    {
+     "de": "Kopf hoch!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was ist los mit dir?",
+   "es": "¿Qué te pasa?"
+  },
+  {
+   "type": "practice",
+   "de": "Mach dir keine Sorgen!",
+   "es": "¡No te preocupes!"
+  },
+  {
+   "type": "practice",
+   "de": "Ganz ruhig!",
+   "es": "¡Tranquilo!",
+   "alt": [
+    "¡Tranquila!"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kopf hoch!",
+   "es": "¡Ánimo!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich freue mich, dich zu sehen.",
+   "es": "Me alegra verte."
+  },
+  {
+   "type": "pattern",
+   "title": "Gefühle mit Grund",
+   "formula": "Estoy + Gefühl + porque …",
+   "es": "Estoy {f} porque {r}.",
+   "de": "Ich bin {f}, weil {r}.",
+   "slots": {
+    "f": [
+     {
+      "es": "contento",
+      "de": "froh"
+     },
+     {
+      "es": "nervioso",
+      "de": "nervös"
+     },
+     {
+      "es": "triste",
+      "de": "traurig"
+     },
+     {
+      "es": "cansado",
+      "de": "müde"
+     },
+     {
+      "es": "feliz",
+      "de": "glücklich"
+     }
+    ],
+    "r": [
+     {
+      "es": "mañana es mi cumpleaños",
+      "de": "morgen mein Geburtstag ist"
+     },
+     {
+      "es": "tengo un examen",
+      "de": "ich eine Prüfung habe"
+     },
+     {
+      "es": "llueve todo el día",
+      "de": "es den ganzen Tag regnet"
+     },
+     {
+      "es": "mi esposa está de viaje",
+      "de": "meine Frau verreist ist"
+     },
+     {
+      "es": "hablo un poco de español",
+      "de": "ich ein bisschen Spanisch spreche"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Was macht dich glücklich?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me gusta la música.",
+     "de": "Mir gefällt Musik."
+    },
+    {
+     "es": "La música me pone feliz.",
+     "de": "Musik macht mich glücklich."
+    },
+    {
+     "es": "El examen me pone nervioso.",
+     "de": "Die Prüfung macht mich nervös."
+    },
+    {
+     "es": "Los lunes me ponen triste.",
+     "de": "Montage machen mich traurig."
+    }
+   ],
+   "question": "Wie sagt man: Das macht mich …?",
+   "options": [
+    "me pone + Gefühl",
+    "soy + Gefühl",
+    "tengo + Gefühl"
+   ],
+   "answer": 0,
+   "explanation": "Wie bei me gusta: Die Sache steht am Ende, me pone davor. Bei mehreren: me ponen."
+  },
+  {
+   "type": "practice",
+   "de": "Musik macht mich glücklich.",
+   "es": "La música me pone feliz."
+  },
+  {
+   "type": "practice",
+   "de": "Die Prüfung macht mich nervös.",
+   "es": "El examen me pone nervioso."
+  },
+  {
+   "type": "practice",
+   "de": "Der Regen macht mich traurig.",
+   "es": "La lluvia me pone triste."
+  },
+  {
+   "type": "pattern",
+   "title": "Was macht dich …?",
+   "formula": "Sache + me pone + Gefühl",
+   "es": "{x} me pone {f}.",
+   "de": "{x} macht mich {f}.",
+   "slots": {
+    "x": [
+     {
+      "es": "la música",
+      "de": "die Musik"
+     },
+     {
+      "es": "el café",
+      "de": "der Kaffee"
+     },
+     {
+      "es": "el fútbol",
+      "de": "der Fußball"
+     },
+     {
+      "es": "la lluvia",
+      "de": "der Regen"
+     },
+     {
+      "es": "el tráfico",
+      "de": "der Verkehr"
+     }
+    ],
+    "f": [
+     {
+      "es": "feliz",
+      "de": "glücklich"
+     },
+     {
+      "es": "nervioso",
+      "de": "nervös"
+     },
+     {
+      "es": "triste",
+      "de": "traurig"
+     },
+     {
+      "es": "contento",
+      "de": "froh"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Ich mache mir Sorgen.",
+   "es": "Estoy preocupado.",
+   "extra": [
+    "soy"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.",
+   "options": [
+    "Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.",
+    "Ich bin froh, weil meine Frau kommt.",
+    "Die Familie meiner Frau ist nervös."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "estoy feliz",
+     "de": "ich bin glücklich"
+    },
+    {
+     "es": "estoy triste",
+     "de": "ich bin traurig"
+    },
+    {
+     "es": "¿qué te pasa?",
+     "de": "was ist los?"
+    },
+    {
+     "es": "¡no te preocupes!",
+     "de": "keine Sorge!"
+    },
+    {
+     "es": "me pone nervioso",
+     "de": "macht mich nervös"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wütend heißt in Venezuela oft:"
+    },
+    {
+     "es": "bravo"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "brava."
+    },
+    {
+     "es": "¡Mi mamá está brava!"
+    },
+    {
+     "de": "Nicht verwechseln mit ¡Bravo! im Theater."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Er ist wütend. (Venezuela)",
+   "es": "Está bravo."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Lateinamerika zeigt man Gefühle offener."
+    },
+    {
+     "de": "Umarmungen, lautes Lachen, Tränen beim Abschied."
+    },
+    {
+     "de": "Auch Männer umarmen sich ganz selbstverständlich."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Umfragen zur Lebenszufriedenheit landen viele Länder Lateinamerikas erstaunlich weit oben."
+    },
+    {
+     "de": "Trotz wirtschaftlicher Probleme."
+    },
+    {
+     "de": "Familie und Gemeinschaft spielen eine große Rolle."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?",
+   "options": [
+    "Familie und Gemeinschaft",
+    "Das Wetter",
+    "Der Fußball"
+   ],
+   "answer": 0,
+   "explanation": "Enge Beziehungen zu Familie und Freunden."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés wirkt traurig.",
+   "speaker": "Andrés",
+   "prompt": "Hoy no me siento bien.",
+   "accepted": [
+    "que te pasa",
+    "por que",
+    "no te preocupes",
+    "animo"
+   ],
+   "tip": "Zum Beispiel: ¿Qué te pasa? ¡Ánimo, pana!"
+  },
+  {
+   "type": "speak",
+   "situation": "Andrés wirkt traurig. Frag, was los ist, sag, wie du dich fühlst, und muntere ihn auf.",
+   "checks": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "que te pasa",
+      "como te sientes"
+     ]
+    },
+    {
+     "label": "Eigene Gefühle",
+     "keywords": [
+      "estoy",
+      "me siento"
+     ]
+    },
+    {
+     "label": "Trösten",
+     "keywords": [
+      "no te preocupes",
+      "tranquilo",
+      "animo",
+      "ojala"
+     ]
+    },
+    {
+     "label": "Grund",
+     "keywords": [
+      "porque"
+     ]
+    }
+   ],
+   "example": "Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿cómo te sientes?",
+     "de": "wie fühlst du dich?"
+    },
+    {
+     "es": "me siento …",
+     "de": "ich fühle mich …"
+    },
+    {
+     "es": "¿qué te pasa?",
+     "de": "was ist los mit dir?"
+    },
+    {
+     "es": "contento / contenta",
+     "de": "froh"
+    },
+    {
+     "es": "feliz",
+     "de": "glücklich"
+    },
+    {
+     "es": "triste",
+     "de": "traurig"
+    },
+    {
+     "es": "nervioso / nerviosa",
+     "de": "nervös"
+    },
+    {
+     "es": "preocupado / preocupada",
+     "de": "besorgt"
+    },
+    {
+     "es": "enojado / enojada",
+     "de": "wütend"
+    },
+    {
+     "es": "me pone …",
+     "de": "macht mich …"
+    },
+    {
+     "es": "me alegra",
+     "de": "es freut mich"
+    },
+    {
+     "es": "¡no te preocupes!",
+     "de": "mach dir keine Sorgen!"
+    },
+    {
+     "es": "¡ánimo!",
+     "de": "Kopf hoch!"
+    },
+    {
+     "es": "extrañar",
+     "de": "vermissen"
+    },
+    {
+     "es": "callado / callada",
+     "de": "still, schweigsam"
+    },
+    {
+     "es": "bravo / brava",
+     "de": "wütend",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Kopf hoch!",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas merkt, dass Andrés bedrückt ist.",
+   "voices": {
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Andrés, ¿qué te pasa? Estás muy callado.",
+     "de": "Andrés, was ist los? Du bist so still."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estoy un poco triste. Valentina se va a Bogotá mañana.",
+     "de": "Ich bin ein bisschen traurig. Valentina fährt morgen nach Bogotá."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Ay, entiendo. ¿Y cómo te sientes?",
+     "de": "Ach, verstehe. Und wie fühlst du dich?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Preocupado. Creo que la voy a extrañar mucho.",
+     "de": "Besorgt. Ich glaube, ich werde sie sehr vermissen."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No te preocupes! Bogotá no está tan lejos. ¿Por qué no la visitas en diciembre?",
+     "de": "Mach dir keine Sorgen! Bogotá ist nicht so weit. Warum besuchst du sie nicht im Dezember?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Tienes razón! Eso me pone feliz.",
+     "de": "Du hast recht! Das macht mich glücklich."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum ist Andrés traurig?",
+   "options": [
+    "Valentina fährt nach Bogotá",
+    "Er hat Ärger in der Werkstatt",
+    "Das Wetter ist schlecht"
+   ],
+   "answer": 0,
+   "explanation": "„Valentina se va a Bogotá mañana.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was schlägt Lukas vor?",
+   "options": [
+    "Sie im Dezember zu besuchen",
+    "Sie zu vergessen",
+    "Nach Österreich zu kommen"
+   ],
+   "answer": 0,
+   "explanation": "„¿Por qué no la visitas en diciembre?“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 36 ist geschafft."
+    },
+    {
+     "de": "Du sprichst über Gefühle und kannst trösten."
+    },
+    {
+     "de": "In Lektion 37 kochst du mit Rosa Arepas!"
+    }
+   ]
+  }
+ ]
+}

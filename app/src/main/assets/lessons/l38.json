@@ -1,0 +1,810 @@
+{
+ "id": "l38",
+ "number": 38,
+ "title": "¡Qué paisaje!",
+ "subtitle": "Natur und Ausflüge",
+ "minutes": 20,
+ "cover": "🏞️",
+ "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
+ "goals": [
+  "Ich kann Natur und Landschaften beschreiben.",
+  "Ich kann steigern: altísimo, el más alto.",
+  "Ich kann von einem Ausflug erzählen."
+ ],
+ "homework": "Zeigt euch gegenseitig ein Urlaubsfoto und beschreibt es auf Spanisch: ¿Dónde fue? ¿Cómo era? ¿Qué hiciste?",
+ "travel": [
+  {
+   "es": "¡Qué paisaje tan bonito!",
+   "de": "Was für eine schöne Landschaft!"
+  },
+  {
+   "es": "¿Se puede nadar aquí?",
+   "de": "Kann man hier schwimmen?"
+  },
+  {
+   "es": "¿Cuánto tiempo se tarda en llegar?",
+   "de": "Wie lange braucht man bis dorthin?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Er ist extrem hoch.",
+   "es": "Es ___.",
+   "options": [
+    "altísimo",
+    "muy altísimo"
+   ],
+   "answer": 0,
+   "explanation": "-ísimo ist schon die Steigerung: kein muy davor."
+  },
+  {
+   "type": "gap",
+   "de": "Der höchste Wasserfall der Welt.",
+   "es": "La cascada más alta ___ mundo.",
+   "options": [
+    "del",
+    "de el",
+    "en el"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Der Strand war wunderschön.",
+   "es": "La playa ___ bonitísima.",
+   "options": [
+    "era",
+    "fue"
+   ],
+   "answer": 0,
+   "explanation": "Beschreibung in der Vergangenheit: Imperfekt."
+  },
+  {
+   "type": "gap",
+   "de": "Ich habe viele Vögel gesehen.",
+   "es": "___ muchos pájaros.",
+   "options": [
+    "Vi",
+    "Veía"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinem Lieblingsort.",
+   "speaker": "Andrés",
+   "prompt": "¿Cuál es el lugar más bonito que conoces?",
+   "accepted": [
+    "es",
+    "el mas",
+    "la mas",
+    "me gusta"
+   ],
+   "tip": "Zum Beispiel: Para mí, el lugar más bonito es el lago de Hallstatt."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach Canaima.",
+   "speaker": "Valentina",
+   "prompt": "¿Qué viste en Canaima?",
+   "accepted": [
+    "vi"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Vi el Salto Ángel. ¡Es altísimo!"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Misch das Mehl mit Wasser.",
+   "es": "Mezcla la harina con agua."
+  },
+  {
+   "type": "practice",
+   "de": "Ungefähr zehn Minuten.",
+   "es": "Más o menos diez minutos."
+  },
+  {
+   "type": "practice",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande que Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Ich war am Strand, als es anfing zu regnen.",
+   "es": "Estaba en la playa cuando empezó a llover."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Zurück aus Canaima",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Y qué tal Canaima?",
+     "de": "Und wie war Canaima?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Increíble! Vi el Salto Ángel. ¡Es altísimo!",
+     "de": "Unglaublich! Ich habe den Salto Ángel gesehen. Er ist extrem hoch!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Fuiste en curiara?",
+     "de": "Bist du mit dem Einbaum gefahren?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, tres horas por el río. Había muchísimos pájaros.",
+     "de": "Ja, drei Stunden auf dem Fluss. Es gab unglaublich viele Vögel."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y llovió?",
+     "de": "Und hat es geregnet?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un poco. Pero el paisaje era bonitísimo. Es el lugar más bonito que conozco.",
+     "de": "Ein bisschen. Aber die Landschaft war wunderschön. Es ist der schönste Ort, den ich kenne."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Te lo dije!",
+     "de": "Hab ich dir doch gesagt!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Landschaften"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Raus in die Natur!"
+    },
+    {
+     "es": "La montaña, el río, el mar."
+    },
+    {
+     "de": "Berg, Fluss, Meer."
+    },
+    {
+     "es": "La selva, la isla, la cascada."
+    },
+    {
+     "de": "Urwald, Insel, Wasserfall."
+    },
+    {
+     "de": "Und alles zusammen:"
+    },
+    {
+     "es": "el paisaje,"
+    },
+    {
+     "de": "die Landschaft."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was für eine schöne Landschaft!",
+   "es": "¡Qué paisaje tan bonito!"
+  },
+  {
+   "type": "practice",
+   "de": "Der Orinoco ist ein sehr langer Fluss.",
+   "es": "El Orinoco es un río muy largo."
+  },
+  {
+   "type": "practice",
+   "de": "Kann man hier schwimmen?",
+   "es": "¿Se puede nadar aquí?"
+  },
+  {
+   "type": "practice",
+   "de": "Wir sind auf einen Berg gestiegen.",
+   "es": "Subimos una montaña."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe viele Vögel gesehen.",
+   "es": "Vi muchos pájaros."
+  },
+  {
+   "type": "section",
+   "title": "Steigern"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "El Salto Ángel es muy alto.",
+     "de": "Der Salto Ángel ist sehr hoch."
+    },
+    {
+     "es": "¡Es altísimo!",
+     "de": "Er ist extrem hoch!"
+    },
+    {
+     "es": "Es la cascada más alta del mundo.",
+     "de": "Er ist der höchste Wasserfall der Welt."
+    },
+    {
+     "es": "La playa es bonitísima.",
+     "de": "Der Strand ist wunderschön."
+    }
+   ],
+   "question": "Was bedeutet die Endung -ísimo?",
+   "options": [
+    "Extrem, total, super",
+    "Ein bisschen",
+    "Nicht"
+   ],
+   "answer": 0,
+   "explanation": "-ísimo macht aus muy alto ein extrem hoch. Und der Höchste: el más alto."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Sehr hoch:"
+    },
+    {
+     "es": "muy alto."
+    },
+    {
+     "de": "Extrem hoch:"
+    },
+    {
+     "es": "altísimo."
+    },
+    {
+     "de": "Der Höchste:"
+    },
+    {
+     "es": "el más alto."
+    },
+    {
+     "de": "Bei Frauen und weiblichen Wörtern mit A:"
+    },
+    {
+     "es": "altísima, la más alta."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der Wasserfall ist extrem hoch.",
+   "es": "La cascada es altísima."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist der höchste Wasserfall der Welt.",
+   "es": "Es la cascada más alta del mundo."
+  },
+  {
+   "type": "practice",
+   "de": "Der Strand war wunderschön.",
+   "es": "La playa era bonitísima."
+  },
+  {
+   "type": "practice",
+   "de": "Das Essen war superlecker.",
+   "es": "La comida estuvo buenísima."
+  },
+  {
+   "type": "practice",
+   "de": "Was ist der schönste Ort, den du kennst?",
+   "es": "¿Cuál es el lugar más bonito que conoces?"
+  },
+  {
+   "type": "practice",
+   "de": "Am liebsten mag ich das Meer.",
+   "es": "Lo que más me gusta es el mar."
+  },
+  {
+   "type": "grammar",
+   "title": "Steigern",
+   "header": [
+    "normal",
+    "extrem",
+    "der / die …-ste"
+   ],
+   "rows": [
+    [
+     "alto",
+     "altísimo",
+     "el más alto"
+    ],
+    [
+     "bonita",
+     "bonitísima",
+     "la más bonita"
+    ],
+    [
+     "grande",
+     "grandísimo",
+     "el más grande"
+    ],
+    [
+     "bueno",
+     "buenísimo",
+     "el mejor"
+    ],
+    [
+     "malo",
+     "malísimo",
+     "el peor"
+    ]
+   ],
+   "note": "-ísimo statt muy: altísimo = extrem hoch. Bei gut und schlecht: el mejor, el peor.",
+   "speak": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Natur beschreiben",
+   "formula": "Ding + es + -ísimo",
+   "es": "{x} es {adj}.",
+   "de": "{x} ist {adj}.",
+   "slots": {
+    "x": [
+     {
+      "es": "el mar",
+      "de": "das Meer"
+     },
+     {
+      "es": "el río",
+      "de": "der Fluss"
+     },
+     {
+      "es": "el lago",
+      "de": "der See"
+     },
+     {
+      "es": "el paisaje",
+      "de": "die Landschaft"
+     },
+     {
+      "es": "el valle",
+      "de": "das Tal"
+     }
+    ],
+    "adj": [
+     {
+      "es": "bonitísimo",
+      "de": "wunderschön"
+     },
+     {
+      "es": "grandísimo",
+      "de": "riesig"
+     },
+     {
+      "es": "tranquilísimo",
+      "de": "total ruhig"
+     },
+     {
+      "es": "limpísimo",
+      "de": "total sauber"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Vom Ausflug erzählen",
+   "formula": "En + Ort + Vergangenheit",
+   "es": "En {place} {act}.",
+   "de": "In {place} {act}.",
+   "slots": {
+    "place": [
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     },
+     {
+      "es": "Los Roques",
+      "de": "Los Roques"
+     },
+     {
+      "es": "Canaima",
+      "de": "Canaima"
+     },
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     }
+    ],
+    "act": [
+     {
+      "es": "vi muchos pájaros",
+      "de": "habe ich viele Vögel gesehen"
+     },
+     {
+      "es": "subí una montaña",
+      "de": "bin ich auf einen Berg gestiegen"
+     },
+     {
+      "es": "nadé en el mar",
+      "de": "bin ich im Meer geschwommen"
+     },
+     {
+      "es": "comí pescado fresco",
+      "de": "habe ich frischen Fisch gegessen"
+     },
+     {
+      "es": "hacía mucho calor",
+      "de": "war es sehr heiß"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Das ist der höchste Wasserfall der Welt.",
+   "es": "Es la cascada más alta del mundo.",
+   "extra": [
+    "muy"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "El paisaje era bonitísimo y había muchísimos pájaros.",
+   "options": [
+    "Die Landschaft war wunderschön und es gab sehr viele Vögel.",
+    "Es gab keine Vögel.",
+    "Die Landschaft war hässlich."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la montaña",
+     "de": "der Berg"
+    },
+    {
+     "es": "el río",
+     "de": "der Fluss"
+    },
+    {
+     "es": "la cascada",
+     "de": "der Wasserfall"
+    },
+    {
+     "es": "altísimo",
+     "de": "extrem hoch"
+    },
+    {
+     "es": "el más alto",
+     "de": "der höchste"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Im Süden Venezuelas stehen die"
+    },
+    {
+     "es": "tepuyes,"
+    },
+    {
+     "de": "riesige Tafelberge mit senkrechten Wänden."
+    },
+    {
+     "de": "Der bekannteste ist der Roraima, an der Grenze zu Brasilien und Guyana."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und in den Llanos lebt der"
+    },
+    {
+     "es": "chigüire,"
+    },
+    {
+     "de": "das Wasserschwein. Das größte Nagetier der Welt!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ein Wasserschwein! (Venezuela)",
+   "es": "¡Un chigüire!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der Amazonas-Regenwald erstreckt sich über neun Länder Südamerikas."
+    },
+    {
+     "de": "Er ist der größte tropische Regenwald der Erde."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Über wie viele Länder erstreckt sich der Amazonas-Regenwald?",
+   "options": [
+    "Drei",
+    "Neun",
+    "Zwanzig"
+   ],
+   "answer": 1,
+   "explanation": "Über neun Länder, der größte Teil in Brasilien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ganz anders im Norden Chiles: die Atacama."
+    },
+    {
+     "de": "Eine der trockensten Wüsten der Welt. Manche Orte dort haben jahrelang keinen Regen gesehen."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Einheimischer zeigt dir einen See.",
+   "speaker": "Señor",
+   "prompt": "¿Le gusta el paisaje?",
+   "accepted": [
+    "me gusta",
+    "me encanta",
+    "bonitisimo",
+    "precioso",
+    "que paisaje"
+   ],
+   "tip": "Zum Beispiel: ¡Me encanta! ¡Qué paisaje tan bonito!"
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Valentina von deinem schönsten Ausflug in die Natur: wo du warst, wie es aussah, was du gesehen und gemacht hast.",
+   "checks": [
+    {
+     "label": "Wo",
+     "keywords": [
+      "fui",
+      "estuve",
+      "en"
+     ]
+    },
+    {
+     "label": "Wie es aussah",
+     "keywords": [
+      "era",
+      "habia",
+      "bonito",
+      "bonita",
+      "bonitisimo",
+      "bonitisima",
+      "altisimo",
+      "grandisimo"
+     ]
+    },
+    {
+     "label": "Was du gemacht hast",
+     "keywords": [
+      "vi",
+      "subi",
+      "nade",
+      "comi",
+      "caminamos"
+     ]
+    },
+    {
+     "label": "Steigerung",
+     "keywords": [
+      "el mas",
+      "la mas",
+      "el mejor",
+      "la mejor"
+     ]
+    }
+   ],
+   "example": "El año pasado fui a los Alpes. El paisaje era bonitísimo y había un lago tranquilísimo. Subí una montaña y vi muchos pájaros. Es el lugar más bonito que conozco."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "el paisaje",
+     "de": "die Landschaft"
+    },
+    {
+     "es": "la montaña",
+     "de": "der Berg"
+    },
+    {
+     "es": "el río",
+     "de": "der Fluss"
+    },
+    {
+     "es": "el mar",
+     "de": "das Meer"
+    },
+    {
+     "es": "el lago",
+     "de": "der See"
+    },
+    {
+     "es": "la selva",
+     "de": "der Urwald"
+    },
+    {
+     "es": "la isla",
+     "de": "die Insel"
+    },
+    {
+     "es": "la cascada",
+     "de": "der Wasserfall"
+    },
+    {
+     "es": "el pájaro",
+     "de": "der Vogel"
+    },
+    {
+     "es": "altísimo / altísima",
+     "de": "extrem hoch"
+    },
+    {
+     "es": "bonitísimo / bonitísima",
+     "de": "wunderschön"
+    },
+    {
+     "es": "el más … / la más …",
+     "de": "der / die …-ste"
+    },
+    {
+     "es": "el lugar",
+     "de": "der Ort"
+    },
+    {
+     "es": "subir",
+     "de": "hinaufsteigen"
+    },
+    {
+     "es": "nadar",
+     "de": "schwimmen"
+    },
+    {
+     "es": "increíble",
+     "de": "unglaublich"
+    },
+    {
+     "es": "el tepuy",
+     "de": "Tafelberg",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el chigüire",
+     "de": "das Wasserschwein",
+     "note": "Venezuela"
+    },
+    {
+     "es": "la curiara",
+     "de": "Einbaum-Boot",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Zurück aus Canaima",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas erzählt Andrés von seinem Ausflug.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Y qué tal Canaima?",
+     "de": "Und wie war Canaima?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Increíble! Vi el Salto Ángel. ¡Es altísimo!",
+     "de": "Unglaublich! Ich habe den Salto Ángel gesehen. Er ist extrem hoch!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Fuiste en curiara?",
+     "de": "Bist du mit dem Einbaum gefahren?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, tres horas por el río. Había muchísimos pájaros.",
+     "de": "Ja, drei Stunden auf dem Fluss. Es gab unglaublich viele Vögel."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y llovió?",
+     "de": "Und hat es geregnet?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un poco. Pero el paisaje era bonitísimo. Es el lugar más bonito que conozco.",
+     "de": "Ein bisschen. Aber die Landschaft war wunderschön. Es ist der schönste Ort, den ich kenne."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Te lo dije!",
+     "de": "Hab ich dir doch gesagt!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas in Canaima gesehen?",
+   "options": [
+    "Den Salto Ángel",
+    "Den Roraima",
+    "Das Meer"
+   ],
+   "answer": 0,
+   "explanation": "„Vi el Salto Ángel.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie kam Lukas zum Wasserfall?",
+   "options": [
+    "Mit dem Einbaum auf dem Fluss",
+    "Mit dem Bus",
+    "Zu Fuß"
+   ],
+   "answer": 0,
+   "explanation": "„Tres horas por el río“ in einer curiara."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 38 ist geschafft."
+    },
+    {
+     "de": "Du beschreibst Landschaften und erzählst von Ausflügen."
+    },
+    {
+     "de": "In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!"
+    }
+   ]
+  }
+ ]
+}
