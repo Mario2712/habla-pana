@@ -1,0 +1,183 @@
+# Lektion 24: ¿Aló?
+
+*Telefonieren und Nachrichten*
+
+Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.
+
+**🎯 Ziele:** Ich kann telefonieren und mich melden. · Ich kann Freunde um etwas bitten: llámame, escríbeme. · Ich kann Nummern austauschen und mich verabreden.
+
+**💬 Aufgabe für den Alltag:** Schick deiner Frau heute eine Sprachnachricht auf Spanisch, mindestens drei Sätze. Und bitte sie, auf Spanisch zu antworten!
+
+**🧳 Spickzettel:** **¿Aló?** (Hallo? (am Telefon)) · **No te escucho bien.** (Ich höre dich nicht gut.) · **¿Me pasas tu número?** (Gibst du mir deine Nummer?) · **Mándame la dirección, por favor.** (Schick mir bitte die Adresse.) · **Te llamo más tarde.** (Ich rufe dich später an.)
+
+## Kurze Wiederholung
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 1 | Ich habe mein Handy verloren. | **Perdí mi celular.** |  |  |
+| 2 | Ich verstehe nicht. | **No entiendo.** |  |  |
+| 3 | Können Sie das wiederholen? | **¿Me puede repetir?** |  |  |
+| 4 | Was machst du gerade? | **¿Qué estás haciendo?** |  |  |
+
+## Erst mal zuhören
+
+### Dialog: Vorschau: Schlechte Verbindung
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **¿Aló?** | Hallo? |
+| Valentina | **¡Hola, Andrés! Habla Valentina.** | Hallo, Andrés! Hier ist Valentina. |
+| Andrés | **¡Valentina! No te escucho bien. ¿Dónde estás?** | Valentina! Ich höre dich nicht gut. Wo bist du? |
+| Valentina | **Estoy en el bus. ¿Me escuchas ahora?** | Ich bin im Bus. Hörst du mich jetzt? |
+| Andrés | **Sí, ahora sí. ¿Qué pasó?** | Ja, jetzt schon. Was gibt's? |
+| Valentina | **Mañana voy a Acarigua. ¿Nos vemos?** | Morgen komme ich nach Acarigua. Sehen wir uns? |
+| Andrés | **¡Claro! Mándame un audio cuando llegues.** | Klar! Schick mir eine Sprachnachricht, wenn du ankommst. |
+| Valentina | **¡Dale! … ¿Aló? ¿Andrés? ¡Se cortó!** | Abgemacht! … Hallo? Andrés? Die Verbindung ist weg! |
+
+## ¿Aló?
+
+> Das Handy klingelt! In Venezuela und vielen anderen Ländern meldet man sich mit: **¿Aló?** Und dann: **Habla Lukas.** Hier spricht Lukas.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 5 | Hallo? (am Telefon) | **¿Aló?** |  |  |
+| 6 | Hier spricht Lukas. | **Habla Lukas.** |  |  |
+| 7 | Wer ist dran? | **¿Quién habla?** |  |  |
+| 8 | Ist Valentina da? | **¿Está Valentina?** |  |  |
+| 9 | Einen Moment, bitte. | **Un momento, por favor.** |  |  |
+
+> Schlechte Verbindung? **No te escucho bien.** Ich höre dich nicht gut. **Se cortó.** Die Verbindung ist weg. **Te llamo más tarde.** Ich rufe dich später an.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 10 | Ich höre dich nicht gut. | **No te escucho bien.** |  |  |
+| 11 | Die Verbindung ist abgebrochen. | **Se cortó.** |  |  |
+| 12 | Ich rufe dich später an. | **Te llamo más tarde.** |  |  |
+| 13 | Rufst du mich morgen an? | **¿Me llamas mañana?** |  |  |
+
+## Ruf mich an!
+
+🔍 **Entdecke das Muster:** **Llama a Carmen.** (Ruf Carmen an.) · **Llámame.** (Ruf mich an.) · **Escribe un mensaje.** (Schreib eine Nachricht.) · **Escríbeme.** (Schreib mir.)  
+Frage: Wo steht das me bei einer Aufforderung? → Hinten am Verb angehängt. Bei Aufforderungen hängt me hinten dran: llámame, escríbeme. Der Akzent hält die Betonung an ihrem Platz.
+
+> Unter Freunden fordert man so auf: **Llama. Escribe.** Ruf an. Schreib. Mit mir: **Llámame. Escríbeme.**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 14 | Ruf mich an! | **¡Llámame!** |  |  |
+| 15 | Schreib mir! | **¡Escríbeme!** |  |  |
+| 16 | Ruf mich morgen an. | **Llámame mañana.** |  |  |
+| 17 | Schreib mir auf WhatsApp. | **Escríbeme por WhatsApp.** |  |  |
+| 18 | Schick mir eine Sprachnachricht. | **Mándame un audio.** |  |  |
+| 19 | Warte auf mich! | **¡Espérame!** |  |  |
+
+📐 **Grammatik kompakt: Aufforderungen unter Freunden**
+
+| Verb | du! | mit mir |
+|---|---|---|
+| llamar | llama | llámame |
+| escribir | escribe | escríbeme |
+| mandar | manda | mándame |
+| esperar | espera | espérame |
+| ayudar | ayuda | ayúdame |
+
+💡 Die du-Aufforderung sieht aus wie die er-Form: él llama, ¡llama! Und me hängt sich hinten an.
+
+🧱 **Satzbaukasten „Bitten unter Freunden“:** Aufforderung + me + Zeit  
+Muster: **{a} {when}, por favor.** = {a} {when}, bitte.  
+Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **contéstame** = antworte mir; {when}: **mañana** = morgen / **esta noche** = heute Abend / **más tarde** = später / **el sábado** = am Samstag
+
+## Nummern und Nachrichten
+
+> Gibst du mir deine Nummer? **¿Me pasas tu número?** Nummern sagt man oft Ziffer für Ziffer: **Mi número es cero, seis, seis, cuatro …**
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 20 | Was ist deine Nummer? | **¿Cuál es tu número?** |  |  |
+| 21 | Gibst du mir deine Nummer? | **¿Me pasas tu número?** |  |  |
+| 22 | Ich schreibe dir auf WhatsApp. | **Te escribo por WhatsApp.** |  |  |
+| 23 | Schick mir bitte die Adresse. | **Mándame la dirección, por favor.** |  |  |
+
+🧩 **Satzbau:** Ruf mich morgen an. → **Llámame mañana.** (Ablenkwörter: llama)
+
+👂 **Hören:** **No te escucho bien. Te llamo más tarde.** → Ich höre dich nicht gut. Ich rufe dich später an.  (Auswahl: Ich höre dich nicht gut. Ich rufe dich später an. / Ruf mich später an. / Ich höre dich gut.)
+
+🔗 **Paare finden:** **¿aló?** = Hallo? (Telefon) · **se cortó** = die Verbindung ist weg · **llámame** = ruf mich an · **escríbeme** = schreib mir · **un audio** = eine Sprachnachricht
+
+> **🇻🇪 Typisch Venezuela** Venezolaner lieben **audios.** Sprachnachrichten, gern auch mal fünf Minuten lang! Und wenn's schnell gehen soll: Mándame un audio.
+
+> **🌎 Gut zu wissen** In ganz Lateinamerika läuft fast alles über WhatsApp. Auch Ärzte, Läden, Taxis und Posadas. Und am Telefon? In Mexiko meldet man sich übrigens mit **¿Bueno?**
+
+**Frage:** Wie meldet man sich in Mexiko am Telefon?  
+¿Aló? · ✔ ¿Bueno? · ¿Diga?
+
+> **🌎 Gut zu wissen** Ländervorwahlen: Venezuela +58, Kolumbien +57, Mexiko +52. Österreich ist +43, Deutschland +49.
+
+💬 **Antworten:** Valentina will sich verabreden. Valentina: **¿Me llamas mañana?**  
+Gilt als richtig, wenn die Antwort enthält: si / te llamo / claro / dale. Zum Beispiel: ¡Claro! Te llamo mañana a las diez.
+
+🗣️ **Erzähl mal:** Ruf Valentina an: Melde dich, verabrede dich mit ihr, bitte sie, dir die Adresse zu schicken, und verabschiede dich.  
+Checkliste: Melden (alo, habla, soy); Verabreden (quieres, a las, sabado, manana, nos vemos); Bitte (mandame, escribeme, llamame); Abschied (chao, hasta, nos vemos)  
+Beispiel: **¿Aló? ¡Hola, Valentina! Habla Lukas. ¿Quieres ir al cine el sábado? Mándame la dirección, por favor. ¡Chao, nos vemos!**
+
+### Vokabeln
+
+| Spanisch | Deutsch | Hinweis |
+|---|---|---|
+| **¿aló?** | Hallo? (am Telefon) |  |
+| **habla …** | hier spricht … |  |
+| **¿quién habla?** | wer ist dran? |  |
+| **un momento** | einen Moment |  |
+| **no te escucho bien** | ich höre dich nicht gut |  |
+| **se cortó** | die Verbindung ist weg |  |
+| **te llamo más tarde** | ich rufe dich später an |  |
+| **¡llámame!** | ruf mich an! |  |
+| **¡escríbeme!** | schreib mir! |  |
+| **¡mándame …!** | schick mir …! |  |
+| **¡espérame!** | warte auf mich! |  |
+| **el número** | die Nummer |  |
+| **¿me pasas tu número?** | gibst du mir deine Nummer? |  |
+| **el mensaje** | die Nachricht |  |
+| **el audio** | die Sprachnachricht |  |
+| **la dirección** | die Adresse |  |
+
+### Dialog: Schlechte Verbindung
+
+*Jetzt nochmal, mit allem, was du gelernt hast. Valentina ruft Andrés aus dem Bus an.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **¿Aló?** | Hallo? |
+| Valentina | **¡Hola, Andrés! Habla Valentina.** | Hallo, Andrés! Hier ist Valentina. |
+| Andrés | **¡Valentina! No te escucho bien. ¿Dónde estás?** | Valentina! Ich höre dich nicht gut. Wo bist du? |
+| Valentina | **Estoy en el bus. ¿Me escuchas ahora?** | Ich bin im Bus. Hörst du mich jetzt? |
+| Andrés | **Sí, ahora sí. ¿Qué pasó?** | Ja, jetzt schon. Was gibt's? |
+| Valentina | **Mañana voy a Acarigua. ¿Nos vemos?** | Morgen komme ich nach Acarigua. Sehen wir uns? |
+| Andrés | **¡Claro! Mándame un audio cuando llegues.** | Klar! Schick mir eine Sprachnachricht, wenn du ankommst. |
+| Valentina | **¡Dale! … ¿Aló? ¿Andrés? ¡Se cortó!** | Abgemacht! … Hallo? Andrés? Die Verbindung ist weg! |
+
+**Frage:** Wo ist Valentina?  
+✔ Im Bus · Zu Hause · An der Uni
+
+**Frage:** Was soll Valentina schicken, wenn sie ankommt?  
+✔ Eine Sprachnachricht · Ein Foto · Die Adresse
+
+> ¡Muy bien! Lektion 24 ist geschafft. Du telefonierst, schreibst und verabredest dich. In Lektion 25 bist du zu Gast bei Andrés' Familie!
+
+## Zusatzaufgaben für den Übungsmix
+
+✏️ **Lücke:** Ruf mich an! → **¡___!**  (Auswahl: Llámame / Me llama / Llamo; richtig: Llámame)
+
+✏️ **Lücke:** Die Verbindung ist abgebrochen. → **Se ___.**  (Auswahl: cortó / corta / corto; richtig: cortó)
+
+✏️ **Lücke:** Ich höre dich nicht gut. → **No te ___ bien.**  (Auswahl: escucho / escuchas; richtig: escucho)
+
+✏️ **Lücke:** Schreib mir! → **¡___!**  (Auswahl: Escríbeme / Me escribe / Escribo; richtig: Escríbeme)
+
+💬 **Antworten:** Jemand ruft dich an. Valentina: **¿Aló? ¿Quién habla?**  
+Gilt als richtig, wenn die Antwort enthält: habla / soy / hola. Zum Beispiel: ¡Hola! Habla Lukas.
+
+💬 **Antworten:** Andrés will deine Nummer. Andrés: **¿Me pasas tu número?**  
+Gilt als richtig, wenn die Antwort enthält: mi numero / si / claro. Zum Beispiel: ¡Claro! Mi número es …

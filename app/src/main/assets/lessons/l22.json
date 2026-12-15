@@ -1,0 +1,834 @@
+{
+ "id": "l22",
+ "number": 22,
+ "title": "Me duele …",
+ "subtitle": "Apotheke und Arzt",
+ "minutes": 20,
+ "cover": "💊",
+ "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
+ "goals": [
+  "Ich kann sagen, was mir wehtut.",
+  "Ich kann Symptome beschreiben und sagen, seit wann.",
+  "Ich kann in der Apotheke um ein Mittel bitten."
+ ],
+ "homework": "Spiel Arzt mit deiner Frau: Sie fragt ¿Qué le duele?, du antwortest. Dann tauscht ihr die Rollen.",
+ "travel": [
+  {
+   "es": "Me duele la cabeza.",
+   "de": "Ich habe Kopfschmerzen."
+  },
+  {
+   "es": "Tengo fiebre.",
+   "de": "Ich habe Fieber."
+  },
+  {
+   "es": "¿Tiene algo para la tos?",
+   "de": "Haben Sie etwas gegen Husten?"
+  },
+  {
+   "es": "Necesito un médico.",
+   "de": "Ich brauche einen Arzt."
+  },
+  {
+   "es": "Soy alérgico a …",
+   "de": "Ich bin allergisch gegen …"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Mir tut der Kopf weh.",
+   "es": "Me ___ la cabeza.",
+   "options": [
+    "duele",
+    "duelen"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Mir tun die Füße weh.",
+   "es": "Me ___ los pies.",
+   "options": [
+    "duele",
+    "duelen"
+   ],
+   "answer": 1,
+   "explanation": "Mehrere Füße: duelen."
+  },
+  {
+   "type": "gap",
+   "de": "Meine Frau ist krank.",
+   "es": "Mi esposa está ___.",
+   "options": [
+    "enferma",
+    "enfermo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Eine Tablette alle acht Stunden.",
+   "es": "Una pastilla ___ ocho horas.",
+   "options": [
+    "cada",
+    "para",
+    "con"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Die Ärztin fragt dich.",
+   "speaker": "Doctora",
+   "prompt": "¿Qué le duele?",
+   "accepted": [
+    "me duele",
+    "me duelen"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me duele la garganta."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Ärztin will wissen, seit wann.",
+   "speaker": "Doctora",
+   "prompt": "¿Desde cuándo tiene fiebre?",
+   "accepted": [
+    "desde"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Desde ayer."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist sehr heiß.",
+   "es": "Hace mucho calor."
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet gerade.",
+   "es": "Está lloviendo."
+  },
+  {
+   "type": "practice",
+   "de": "Was machst du gerade?",
+   "es": "¿Qué estás haciendo?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich brauche einen Regenschirm.",
+   "es": "Necesito un paraguas."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: In der Apotheke",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Farmacéutica": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Farmacéutica",
+     "es": "Buenas tardes. ¿En qué le puedo ayudar?",
+     "de": "Guten Tag. Wie kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas. Me duele mucho la garganta y tengo tos.",
+     "de": "Hallo. Mir tut der Hals sehr weh und ich habe Husten."
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "¿Tiene fiebre?",
+     "de": "Haben Sie Fieber?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un poco, desde ayer.",
+     "de": "Ein bisschen, seit gestern."
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "Le doy estas pastillas. Tome una cada ocho horas.",
+     "de": "Ich gebe Ihnen diese Tabletten. Nehmen Sie alle acht Stunden eine."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y tiene algo para las picaduras de mosquito?",
+     "de": "Und haben Sie etwas gegen Mückenstiche?"
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "Sí, esta crema. Y use repelente por la noche.",
+     "de": "Ja, diese Creme. Und benutzen Sie abends Mückenschutz."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Muchas gracias. ¿Cuánto es?",
+     "de": "Vielen Dank. Was macht das?"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wo tut's weh?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me gusta el café.",
+     "de": "Mir gefällt der Kaffee."
+    },
+    {
+     "es": "Me duele la cabeza.",
+     "de": "Mir tut der Kopf weh."
+    },
+    {
+     "es": "Me gustan las arepas.",
+     "de": "Mir gefallen die Arepas."
+    },
+    {
+     "es": "Me duelen los pies.",
+     "de": "Mir tun die Füße weh."
+    }
+   ],
+   "question": "Was haben gustar und doler gemeinsam?",
+   "options": [
+    "Gleiches Muster: me + duele oder duelen",
+    "Gar nichts",
+    "Beide stehen in der Vergangenheit"
+   ],
+   "answer": 0,
+   "explanation": "Wörtlich: Der Kopf tut mir weh. Genau wie me gusta: Der Kaffee gefällt mir."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Was tut Ihnen weh?"
+    },
+    {
+     "es": "¿Qué le duele?"
+    },
+    {
+     "de": "Mir tut der Kopf weh:"
+    },
+    {
+     "es": "Me duele la cabeza."
+    },
+    {
+     "de": "Der Bauch:"
+    },
+    {
+     "es": "el estómago."
+    },
+    {
+     "de": "Der Hals:"
+    },
+    {
+     "es": "la garganta."
+    },
+    {
+     "de": "Mehrere?"
+    },
+    {
+     "es": "Me duelen los pies."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mir tut der Kopf weh.",
+   "es": "Me duele la cabeza."
+  },
+  {
+   "type": "practice",
+   "de": "Mir tut der Bauch weh.",
+   "es": "Me duele el estómago."
+  },
+  {
+   "type": "practice",
+   "de": "Mir tut der Hals weh.",
+   "es": "Me duele la garganta."
+  },
+  {
+   "type": "practice",
+   "de": "Mir tun die Füße weh.",
+   "es": "Me duelen los pies."
+  },
+  {
+   "type": "practice",
+   "de": "Was tut Ihnen weh?",
+   "es": "¿Qué le duele?"
+  },
+  {
+   "type": "practice",
+   "de": "Mir tut alles weh.",
+   "es": "Me duele todo."
+  },
+  {
+   "type": "grammar",
+   "title": "Wehtun: doler",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "me duele la cabeza",
+     "mir tut der Kopf weh"
+    ],
+    [
+     "te duele",
+     "dir tut … weh"
+    ],
+    [
+     "le duele",
+     "ihm, ihr, Ihnen tut … weh"
+    ],
+    [
+     "me duelen los pies",
+     "mir tun die Füße weh"
+    ]
+   ],
+   "note": "Wie gustar: duele bei einem Körperteil, duelen bei mehreren."
+  },
+  {
+   "type": "pattern",
+   "title": "Wem tut was weh?",
+   "formula": "me / le + duele(n) + Körperteil",
+   "es": "{who} {x}.",
+   "de": "{who} {x}.",
+   "slots": {
+    "who": [
+     {
+      "es": "me",
+      "de": "mir"
+     },
+     {
+      "es": "a mi esposa le",
+      "de": "meiner Frau"
+     },
+     {
+      "es": "a Andrés le",
+      "de": "Andrés"
+     },
+     {
+      "es": "a la niña le",
+      "de": "dem Mädchen"
+     }
+    ],
+    "x": [
+     {
+      "es": "duele la cabeza",
+      "de": "tut der Kopf weh"
+     },
+     {
+      "es": "duele el estómago",
+      "de": "tut der Bauch weh"
+     },
+     {
+      "es": "duele la espalda",
+      "de": "tut der Rücken weh"
+     },
+     {
+      "es": "duelen los pies",
+      "de": "tun die Füße weh"
+     },
+     {
+      "es": "duele la garganta",
+      "de": "tut der Hals weh"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Ich bin krank"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich bin krank:"
+    },
+    {
+     "es": "Estoy enfermo."
+    },
+    {
+     "de": "Als Frau:"
+    },
+    {
+     "es": "Estoy enferma."
+    },
+    {
+     "de": "Fieber:"
+    },
+    {
+     "es": "Tengo fiebre."
+    },
+    {
+     "de": "Husten:"
+    },
+    {
+     "es": "Tengo tos."
+    },
+    {
+     "de": "Seit gestern:"
+    },
+    {
+     "es": "desde ayer."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin krank.",
+   "es": "Estoy enfermo.",
+   "alt": [
+    "Estoy enferma."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe Fieber.",
+   "es": "Tengo fiebre."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe Husten.",
+   "es": "Tengo tos."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist krank.",
+   "es": "Mi esposa está enferma."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe seit gestern Fieber.",
+   "es": "Tengo fiebre desde ayer."
+  },
+  {
+   "type": "section",
+   "title": "In der Apotheke"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Haben Sie etwas gegen Kopfschmerzen?"
+    },
+    {
+     "es": "¿Tiene algo para el dolor de cabeza?"
+    },
+    {
+     "de": "Eine Tablette:"
+    },
+    {
+     "es": "una pastilla."
+    },
+    {
+     "de": "Alle acht Stunden:"
+    },
+    {
+     "es": "cada ocho horas."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie etwas gegen Kopfschmerzen?",
+   "es": "¿Tiene algo para el dolor de cabeza?"
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie etwas gegen Husten?",
+   "es": "¿Tiene algo para la tos?"
+  },
+  {
+   "type": "practice",
+   "de": "Eine Tablette alle acht Stunden.",
+   "es": "Una pastilla cada ocho horas."
+  },
+  {
+   "type": "practice",
+   "de": "Ich brauche einen Arzt.",
+   "es": "Necesito un médico."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin allergisch gegen Penicillin.",
+   "es": "Soy alérgico a la penicilina.",
+   "alt": [
+    "Soy alérgica a la penicilina."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "In der Apotheke",
+   "formula": "¿Tiene algo para … ?",
+   "es": "¿Tiene algo para {x}?",
+   "de": "Haben Sie etwas gegen {x}?",
+   "slots": {
+    "x": [
+     {
+      "es": "el dolor de cabeza",
+      "de": "Kopfschmerzen"
+     },
+     {
+      "es": "la tos",
+      "de": "Husten"
+     },
+     {
+      "es": "la fiebre",
+      "de": "Fieber"
+     },
+     {
+      "es": "el dolor de estómago",
+      "de": "Bauchschmerzen"
+     },
+     {
+      "es": "las picaduras de mosquito",
+      "de": "Mückenstiche"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "build",
+   "de": "Ich habe seit gestern Fieber.",
+   "es": "Tengo fiebre desde ayer.",
+   "extra": [
+    "tos"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Tome una pastilla cada ocho horas y beba mucha agua.",
+   "options": [
+    "Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.",
+    "Nehmen Sie acht Tabletten.",
+    "Trinken Sie kein Wasser."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la cabeza",
+     "de": "der Kopf"
+    },
+    {
+     "es": "el estómago",
+     "de": "der Bauch"
+    },
+    {
+     "es": "la garganta",
+     "de": "der Hals"
+    },
+    {
+     "es": "la fiebre",
+     "de": "das Fieber"
+    },
+    {
+     "es": "la pastilla",
+     "de": "die Tablette"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zu viel gefeiert? In Venezuela hat man dann eine Maus!"
+    },
+    {
+     "es": "Tengo un ratón."
+    },
+    {
+     "de": "Ratón heißt dort auch: Kater, nach einer langen Nacht."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe einen Kater. (Venezuela)",
+   "es": "Tengo un ratón."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In vielen Ländern Lateinamerikas bekommst du in der Apotheke viele Medikamente ohne Rezept."
+    },
+    {
+     "de": "Praktisch! Aber lass dich beraten und nimm nichts auf gut Glück."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In tropischen Gebieten gibt es Dengue, übertragen von Mücken."
+    },
+    {
+     "de": "Abends lange Kleidung und Mückenschutz helfen."
+    },
+    {
+     "de": "Mückenschutz heißt:"
+    },
+    {
+     "es": "el repelente."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was hilft in den Tropen gegen Mückenstiche?",
+   "options": [
+    "Mückenschutz und lange Kleidung",
+    "Kaltes Wasser",
+    "Nichts"
+   ],
+   "answer": 0,
+   "explanation": "„Repelente“ und lange Kleidung, vor allem abends."
+  },
+  {
+   "type": "respond",
+   "situation": "In der Apotheke fragt die Apothekerin.",
+   "speaker": "Farmacéutica",
+   "prompt": "¿En qué le puedo ayudar?",
+   "accepted": [
+    "tiene algo para",
+    "me duele",
+    "tengo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me duele la cabeza. ¿Tiene algo para el dolor de cabeza?"
+  },
+  {
+   "type": "speak",
+   "situation": "Du bist beim Arzt. Sag, was dir wehtut, seit wann, welche Symptome du hast, und frag, was du nehmen sollst.",
+   "checks": [
+    {
+     "label": "Was wehtut",
+     "keywords": [
+      "me duele",
+      "me duelen"
+     ]
+    },
+    {
+     "label": "Symptome",
+     "keywords": [
+      "fiebre",
+      "tos",
+      "enfermo",
+      "enferma"
+     ]
+    },
+    {
+     "label": "Seit wann",
+     "keywords": [
+      "desde"
+     ]
+    },
+    {
+     "label": "Medikament",
+     "keywords": [
+      "pastilla",
+      "algo para",
+      "cada"
+     ]
+    }
+   ],
+   "example": "Me duele mucho la garganta y tengo tos. Tengo fiebre desde ayer. ¿Tiene algo para la tos? ¿Cada cuántas horas tomo la pastilla?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿qué le duele?",
+     "de": "was tut Ihnen weh?"
+    },
+    {
+     "es": "me duele / me duelen",
+     "de": "mir tut / tun … weh"
+    },
+    {
+     "es": "la cabeza",
+     "de": "der Kopf"
+    },
+    {
+     "es": "el estómago",
+     "de": "der Bauch, der Magen"
+    },
+    {
+     "es": "la garganta",
+     "de": "der Hals"
+    },
+    {
+     "es": "la espalda",
+     "de": "der Rücken"
+    },
+    {
+     "es": "los pies",
+     "de": "die Füße"
+    },
+    {
+     "es": "estoy enfermo / enferma",
+     "de": "ich bin krank"
+    },
+    {
+     "es": "tengo fiebre",
+     "de": "ich habe Fieber"
+    },
+    {
+     "es": "tengo tos",
+     "de": "ich habe Husten"
+    },
+    {
+     "es": "desde ayer",
+     "de": "seit gestern"
+    },
+    {
+     "es": "¿tiene algo para …?",
+     "de": "haben Sie etwas gegen …?"
+    },
+    {
+     "es": "la pastilla",
+     "de": "die Tablette"
+    },
+    {
+     "es": "cada ocho horas",
+     "de": "alle acht Stunden"
+    },
+    {
+     "es": "el médico / la médica",
+     "de": "der Arzt / die Ärztin"
+    },
+    {
+     "es": "soy alérgico a …",
+     "de": "ich bin allergisch gegen …"
+    },
+    {
+     "es": "el repelente",
+     "de": "der Mückenschutz"
+    },
+    {
+     "es": "tener un ratón",
+     "de": "einen Kater haben",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "In der Apotheke",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas fühlt sich nicht gut und geht in eine Apotheke.",
+   "voices": {
+    "Farmacéutica": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Farmacéutica",
+     "es": "Buenas tardes. ¿En qué le puedo ayudar?",
+     "de": "Guten Tag. Wie kann ich Ihnen helfen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas. Me duele mucho la garganta y tengo tos.",
+     "de": "Hallo. Mir tut der Hals sehr weh und ich habe Husten."
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "¿Tiene fiebre?",
+     "de": "Haben Sie Fieber?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un poco, desde ayer.",
+     "de": "Ein bisschen, seit gestern."
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "Le doy estas pastillas. Tome una cada ocho horas.",
+     "de": "Ich gebe Ihnen diese Tabletten. Nehmen Sie alle acht Stunden eine."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y tiene algo para las picaduras de mosquito?",
+     "de": "Und haben Sie etwas gegen Mückenstiche?"
+    },
+    {
+     "speaker": "Farmacéutica",
+     "es": "Sí, esta crema. Y use repelente por la noche.",
+     "de": "Ja, diese Creme. Und benutzen Sie abends Mückenschutz."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Muchas gracias. ¿Cuánto es?",
+     "de": "Vielen Dank. Was macht das?"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas?",
+   "options": [
+    "Halsweh und Husten",
+    "Bauchschmerzen",
+    "Rückenschmerzen"
+   ],
+   "answer": 0,
+   "explanation": "„Me duele mucho la garganta y tengo tos.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie oft soll er eine Tablette nehmen?",
+   "options": [
+    "Alle acht Stunden",
+    "Zweimal am Tag",
+    "Nur morgens"
+   ],
+   "answer": 0,
+   "explanation": "„Tome una cada ocho horas.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 22 ist geschafft."
+    },
+    {
+     "de": "Du sagst, was dir fehlt, und bekommst Hilfe."
+    },
+    {
+     "de": "In Lektion 23 geht's um echte Notfälle. ¡Pilas!"
+    }
+   ]
+  }
+ ]
+}
