@@ -29,4 +29,18 @@ class RunPlanTest {
         assertTrue(RunPlan.pauseMillis("Hola.", 1.4f) > RunPlan.pauseMillis("Hola.", 1f))
         assertEquals(80, RunPlan.itemsForMinutes(20))
     }
+
+    @Test fun `schwierige Wörter kommen mit Beispielsatz, leichte nicht`() {
+        val hard = Card("w:tengo:es", "tengo", "ich habe", Lang.ES, ease = 2.1, lapses = 1, example = "Tengo un hermano.", exampleDe = "Ich habe einen Bruder.")
+        val hardNoExample = Card("w:pana:de", "Kumpel", "pana", Lang.DE, ease = 2.35)
+        val easy = Card("w:hola:es", "hola", "hallo", Lang.ES, ease = 2.6, reps = 3)
+        val items = RunPlan.hardItems(listOf(easy, hardNoExample, hard))
+        assertEquals(listOf(RunItem("Ich habe einen Bruder.", "Tengo un hermano."), RunItem("Kumpel", "pana")), items)
+    }
+
+    @Test fun `beide Richtungen derselben Vokabel ergeben nur einen Satz`() {
+        val a = Card("w:tengo:es", "tengo", "ich habe", Lang.ES, ease = 2.1, example = "Tengo un hermano.", exampleDe = "Ich habe einen Bruder.")
+        val b = a.copy(id = "w:tengo:de", front = "ich habe", back = "tengo", frontLang = Lang.DE)
+        assertEquals(1, RunPlan.hardItems(listOf(a, b)).size)
+    }
 }

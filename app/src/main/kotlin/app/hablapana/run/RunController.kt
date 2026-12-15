@@ -48,13 +48,30 @@ class RunController(
     private var items: List<RunItem> = emptyList()
     private var pauseFactor = 1f
     private var repeat = true
+    private var announce = true
+    private var hardStart = Int.MAX_VALUE
     private var startedAt = 0L
 
-    fun start(title: String, items: List<RunItem>, pauseFactor: Float, repeat: Boolean) {
-        if (items.isEmpty()) return
-        this.items = items
+    /**
+     * @param hard schwierige Wörter, die nach den normalen Sätzen noch einmal kommen
+     * @param announce alle 10 Sätze eine kurze Zwischenansage
+     */
+    fun start(
+        title: String,
+        items: List<RunItem>,
+        pauseFactor: Float,
+        repeat: Boolean,
+        hard: List<RunItem> = emptyList(),
+        announce: Boolean = true,
+    ) {
+        val extra = hard.filter { h -> items.none { it.es == h.es } }
+        if (items.isEmpty() && extra.isEmpty()) return
+        this.items = items + extra
+        this.hardStart = if (extra.isEmpty()) Int.MAX_VALUE else items.size
         this.pauseFactor = pauseFactor
         this.repeat = repeat
+        this.announce = announce
+        val items = this.items
         startedAt = System.currentTimeMillis()
         _state.value = State(running = true, title = title, total = items.size, item = items.first())
         ContextCompat.startForegroundService(context, Intent(context, RunService::class.java))
@@ -72,6 +89,16 @@ class RunController(
             }
             for (i in from until items.size) {
                 val item = items[i]
+                if (i == hardStart) {
+                    _state.update { it.copy(index = i, item = null, phase = Phase.INTRO) }
+                    speaker.speak("Und jetzt nochmal die schwierigen Wörter aus deinem Wiederholungsstapel.", Lang.DE)
+                    delay(600)
+                } else if (announce && i > from && i % 10 == 0) {
+                    _state.update { it.copy(phase = Phase.INTRO) }
+                    val left = items.size - i
+                    speaker.speak("Noch $left ${if (left == 1) "Satz" else "Sätze"}. Weiter so!", Lang.DE)
+                    delay(500)
+                }
                 _state.update { it.copy(index = i, item = item, phase = Phase.PROMPT) }
                 speaker.speak(item.de, Lang.DE)
                 _state.update { it.copy(phase = Phase.THINK) }

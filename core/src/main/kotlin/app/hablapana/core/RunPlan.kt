@@ -41,6 +41,28 @@ object RunPlan {
         return chosen.values.shuffled(random).take(count)
     }
 
+    /**
+     * Schwierige Wörter aus dem Wiederholungsstapel (schon mal vergessen oder als schwer bewertet),
+     * am liebsten mit ihrem Beispielsatz aus der Lektion. Die schwierigsten zuerst.
+     */
+    fun hardItems(cards: Collection<Card>, max: Int = 8): List<RunItem> =
+        cards.filter { it.lapses > 0 || it.ease < HARD_EASE }
+            .sortedWith(compareBy<Card>({ it.ease }, { -it.lapses }))
+            .map { c ->
+                val example = c.example
+                val exampleDe = c.exampleDe
+                when {
+                    example != null && exampleDe != null && words(example) <= 12 -> RunItem(exampleDe, example)
+                    c.frontLang == Lang.ES -> RunItem(c.back, c.front)
+                    else -> RunItem(c.front, c.back)
+                }
+            }
+            .distinctBy { it.es }
+            .take(max)
+
+    /** Unter diesem Ease-Wert gilt eine Karte als schwierig (nach „Schwer“ oder „Nochmal“). */
+    const val HARD_EASE = 2.4
+
     /** Denkpause nach dem deutschen Satz: länger bei längeren Sätzen. */
     fun pauseMillis(es: String, factor: Float = 1f): Long = ((1500 + 450 * words(es)) * factor).toLong()
 

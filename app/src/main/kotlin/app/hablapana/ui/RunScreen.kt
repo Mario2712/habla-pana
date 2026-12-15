@@ -89,7 +89,8 @@ private fun Setup(app: HablaApp) {
         val lessons = source?.let { listOf(it) } ?: completed
         val items = RunPlan.items(lessons, RunPlan.itemsForMinutes(settings.runMinutes))
         val title = source?.let { "Lektion ${it.number} · ${it.title}" } ?: "Alles gemischt"
-        app.run.start(title, items, settings.runPause, settings.runRepeat)
+        val hard = if (settings.runHardWords) RunPlan.hardItems(progress.cards.values) else emptyList()
+        app.run.start(title, items, settings.runPause, settings.runRepeat, hard = hard, announce = settings.runAnnounce)
     }
     val notifications = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { start() }
     fun update(change: (app.hablapana.core.Settings) -> app.hablapana.core.Settings) =
@@ -104,7 +105,7 @@ private fun Setup(app: HablaApp) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text("So geht's", fontWeight = FontWeight.Bold)
                     Text("Du hörst einen deutschen Satz. In der Pause sagst du ihn laut auf Spanisch. Dann kommt die Lösung, und du sprichst nach.")
-                    Text("Du kannst den Bildschirm sperren. Pause und Weiter gehen über die Kopfhörertaste oder die Benachrichtigung.",
+                    Text("Läuft ganz von selbst, auch bei gesperrtem Bildschirm. Wer möchte, steuert über die Kopfhörertaste oder die Benachrichtigung.",
                         style = MaterialTheme.typography.bodySmall)
                 }
             }
@@ -121,6 +122,29 @@ private fun Setup(app: HablaApp) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Lösung zweimal hören", modifier = Modifier.weight(1f), fontWeight = FontWeight.Bold)
                 Switch(checked = settings.runRepeat, onCheckedChange = { v -> update { it.copy(runRepeat = v) } })
+            }
+        }
+        item {
+            val hardCount = remember(progress.cards) { RunPlan.hardItems(progress.cards.values).size }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Schwierige Wörter am Ende", fontWeight = FontWeight.Bold)
+                    Text(
+                        if (hardCount == 0) "Aus deinem Wiederholungsstapel. Im Moment ist nichts schwierig. ¡Bien!"
+                        else "$hardCount aus deinem Wiederholungsstapel, möglichst als ganzer Satz",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+                Switch(checked = settings.runHardWords, onCheckedChange = { v -> update { it.copy(runHardWords = v) } })
+            }
+        }
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Zwischenansagen", fontWeight = FontWeight.Bold)
+                    Text("Alle 10 Sätze: „Noch 30 Sätze. Weiter so!“", style = MaterialTheme.typography.bodySmall)
+                }
+                Switch(checked = settings.runAnnounce, onCheckedChange = { v -> update { it.copy(runAnnounce = v) } })
             }
         }
         item { Text("Was üben?", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }

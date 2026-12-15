@@ -18,6 +18,9 @@ data class Settings(
     val runMinutes: Int = 20,
     val runPause: Float = 1.0f,
     val runRepeat: Boolean = true,
+    /** Lauf-Modus: schwierige Wörter am Ende, Zwischenansagen alle 10 Sätze */
+    val runHardWords: Boolean = true,
+    val runAnnounce: Boolean = true,
 )
 
 /** Der gesamte Lernstand; wird als JSON-Datei auf dem Gerät gespeichert. */
