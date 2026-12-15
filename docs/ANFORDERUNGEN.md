@@ -198,7 +198,7 @@ Abstimmung.
 | AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–13 erstellt, Gegenlesen offen | MVP |
 | AP13 | Teil 2 „Unterwegs“ (Lektion 14–25) | Siehe Roadmap (Abschnitt 11); Ziele, Alltagsaufgaben, Spickzettel, Rückblicke. Stand: Lektion 14–25 erstellt, Gegenlesen offen | MVP+ |
 | AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11) | später |
-| AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm | V2 |
+| AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm. Stand: umgesetzt (Vordergrunddienst, Kopfhörertasten, Benachrichtigung; ohne Spracherkennung) | V2 |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 
 ## 11. Roadmap: monatelang lernen, im Urlaub sprechen

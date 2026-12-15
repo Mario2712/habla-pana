@@ -1,6 +1,7 @@
 package app.hablapana.audio
 
 import android.content.Context
+import android.media.AudioAttributes
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.speech.tts.Voice
@@ -52,6 +53,13 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             ready.complete(false)
             return
         }
+        // Über den Medien-Kanal ausgeben: Lautstärketasten und Kopfhörer wie bei Musik
+        tts.setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_MEDIA)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                .build(),
+        )
         tts.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(utteranceId: String?) {}
             override fun onDone(utteranceId: String?) = finish(utteranceId)

@@ -14,6 +14,10 @@ data class Settings(
     val autoPlay: Boolean = true,
     val showTranslations: Boolean = false,
     val unlockAll: Boolean = false,
+    /** Lauf-Modus: Dauer in Minuten, Pausenfaktor (0.7 / 1.0 / 1.4), Lösung zweimal */
+    val runMinutes: Int = 20,
+    val runPause: Float = 1.0f,
+    val runRepeat: Boolean = true,
 )
 
 /** Der gesamte Lernstand; wird als JSON-Datei auf dem Gerät gespeichert. */

@@ -22,6 +22,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onStop() {
         super.onStop()
-        (application as HablaApp).speaker.stop()
+        // Im Lauf-Modus weiterlesen, auch bei gesperrtem Bildschirm
+        val app = application as HablaApp
+        if (!app.run.state.value.running) app.speaker.stop()
     }
 }

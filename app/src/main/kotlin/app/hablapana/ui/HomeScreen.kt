@@ -68,12 +68,14 @@ fun HomeScreen(
     openSettings: () -> Unit,
     openBook: () -> Unit,
     openPhrasebook: () -> Unit,
+    openRun: () -> Unit,
 ) {
     val progress by app.progress.state.collectAsState()
     val lessons = app.lessons.all
     val today = ProgressRepository.today()
     val stats = progress.cardStats(today)
     val current = lessons.firstOrNull { !progress.isCompleted(it.id) }
+    val run by app.run.state.collectAsState()
 
     Scaffold(
         topBar = {
@@ -102,6 +104,12 @@ fun HomeScreen(
                         Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
                         Tile("🧳", "Spickzettel", Modifier.weight(1f), onClick = openPhrasebook)
                     }
+                    Tile(
+                        if (run.running) "🏃 läuft …" else "🏃",
+                        if (run.running) "Lauf-Modus · ${run.index + 1} von ${run.total}" else "Lauf-Modus · freihändig lernen, z. B. beim Joggen",
+                        Modifier.fillMaxWidth(),
+                        onClick = openRun,
+                    )
                 }
             }
             lessons.groupBy { it.chapter }.forEach { (chapter, list) ->
