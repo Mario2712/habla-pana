@@ -1,0 +1,788 @@
+{
+ "id": "l33",
+ "number": 33,
+ "title": "¡Felicidades!",
+ "subtitle": "Feste und Traditionen",
+ "minutes": 20,
+ "cover": "🎉",
+ "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
+ "goals": [
+  "Ich kann gratulieren und Glückwünsche sagen.",
+  "Ich kann über Feste und Traditionen sprechen: se celebra, se come.",
+  "Ich kann fragen: ¿Cómo se dice …?"
+ ],
+ "homework": "Frag deine Frau auf Spanisch, wie in ihrer Familie Weihnachten oder Geburtstage gefeiert wurden: ¿Cómo se celebraba la Navidad en tu casa?",
+ "travel": [
+  {
+   "es": "¡Felicidades!",
+   "de": "Herzlichen Glückwunsch!"
+  },
+  {
+   "es": "¡Feliz cumpleaños!",
+   "de": "Alles Gute zum Geburtstag!"
+  },
+  {
+   "es": "¿Cómo se dice esto en español?",
+   "de": "Wie sagt man das auf Spanisch?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "In Venezuela isst man Hallaca.",
+   "es": "En Venezuela ___ come hallaca.",
+   "options": [
+    "se",
+    "es"
+   ],
+   "answer": 0,
+   "explanation": "se + Verb = man."
+  },
+  {
+   "type": "gap",
+   "de": "Wie alt wirst du?",
+   "es": "¿Cuántos años ___?",
+   "options": [
+    "cumples",
+    "cumpleaños"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Alles Gute zum Geburtstag!",
+   "es": "¡Feliz ___!",
+   "options": [
+    "cumpleaños",
+    "cumplir"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie sagt man das?",
+   "es": "¿Cómo ___ dice esto?",
+   "options": [
+    "se",
+    "es"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt nach Österreich.",
+   "speaker": "Rosa",
+   "prompt": "¿Qué se come en Navidad en Austria?",
+   "accepted": [
+    "se come",
+    "comemos"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Se come pescado o pato, y muchas galletas."
+  },
+  {
+   "type": "respond",
+   "situation": "Es ist Mitternacht am 31. Dezember.",
+   "speaker": "Andrés",
+   "prompt": "¡Feliz año nuevo!",
+   "accepted": [
+    "igualmente",
+    "feliz ano nuevo",
+    "feliz ano"
+   ],
+   "tip": "Zum Beispiel: ¡Igualmente! ¡Feliz año nuevo!"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich ist es sonnig!",
+   "es": "¡Ojalá haga sol!"
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute!",
+   "es": "¡Que te vaya bien!"
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen.",
+   "es": "Deberías descansar."
+  },
+  {
+   "type": "practice",
+   "de": "Prost!",
+   "es": "¡Salud!"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Rosas Geburtstag",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m",
+    "Rosa": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Mamá, feliz cumpleaños!",
+     "de": "Mama, alles Gute zum Geburtstag!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Felicidades, Rosa! Esto es para usted, un regalo de Austria.",
+     "de": "Herzlichen Glückwunsch, Rosa! Das ist für Sie, ein Geschenk aus Österreich."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Ay, qué lindo! ¿Qué es?",
+     "de": "Ach, wie schön! Was ist das?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Son chocolates de Viena.",
+     "de": "Das sind Pralinen aus Wien."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Me encantan! Gracias, mijo.",
+     "de": "Die liebe ich! Danke, mein Junge."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo se celebra un cumpleaños aquí?",
+     "de": "Wie feiert man hier einen Geburtstag?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Se canta, se baila y se come torta. ¡Y la fiesta dura hasta tarde!",
+     "de": "Man singt, tanzt und isst Torte. Und die Party geht bis spät!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Vamos a picar la torta!",
+     "de": "Lasst uns die Torte anschneiden!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Gratulieren"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Herzlichen Glückwunsch!"
+    },
+    {
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Zum Geburtstag:"
+    },
+    {
+     "es": "¡Feliz cumpleaños!"
+    },
+    {
+     "de": "Zu Weihnachten:"
+    },
+    {
+     "es": "¡Feliz Navidad!"
+    },
+    {
+     "de": "Und zu Neujahr:"
+    },
+    {
+     "es": "¡Feliz año nuevo!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Herzlichen Glückwunsch!",
+   "es": "¡Felicidades!"
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute zum Geburtstag!",
+   "es": "¡Feliz cumpleaños!"
+  },
+  {
+   "type": "practice",
+   "de": "Frohe Weihnachten!",
+   "es": "¡Feliz Navidad!"
+  },
+  {
+   "type": "practice",
+   "de": "Frohes neues Jahr!",
+   "es": "¡Feliz año nuevo!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Alter? Man wird nicht älter, man erfüllt Jahre:"
+    },
+    {
+     "es": "cumplir años."
+    },
+    {
+     "es": "¿Cuántos años cumples?"
+    },
+    {
+     "de": "Wie alt wirst du?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie alt wirst du?",
+   "es": "¿Cuántos años cumples?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich werde vierzig.",
+   "es": "Cumplo cuarenta años."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist für dich, ein Geschenk.",
+   "es": "Es para ti, un regalo."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist für Sie.",
+   "es": "Es para usted."
+  },
+  {
+   "type": "pattern",
+   "title": "Glückwünsche",
+   "formula": "¡Feliz + Anlass!",
+   "es": "¡Feliz {x}!",
+   "de": "{x}!",
+   "slots": {
+    "x": [
+     {
+      "es": "cumpleaños",
+      "de": "Alles Gute zum Geburtstag"
+     },
+     {
+      "es": "Navidad",
+      "de": "Frohe Weihnachten"
+     },
+     {
+      "es": "año nuevo",
+      "de": "Frohes neues Jahr"
+     },
+     {
+      "es": "viaje",
+      "de": "Gute Reise"
+     },
+     {
+      "es": "aniversario",
+      "de": "Alles Gute zum Jahrestag"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "section",
+   "title": "Wie man feiert"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "En Venezuela se come hallaca en Navidad.",
+     "de": "In Venezuela isst man an Weihnachten Hallaca."
+    },
+    {
+     "es": "En México se celebra el Día de Muertos.",
+     "de": "In Mexiko feiert man den Tag der Toten."
+    },
+    {
+     "es": "Aquí se habla español.",
+     "de": "Hier spricht man Spanisch."
+    },
+    {
+     "es": "¿Cómo se dice esto?",
+     "de": "Wie sagt man das?"
+    }
+   ],
+   "question": "Was bedeutet se + Verb in diesen Sätzen?",
+   "options": [
+    "man …",
+    "sich …",
+    "er …"
+   ],
+   "answer": 0,
+   "explanation": "Se + er-Form heißt man: se come, man isst. Super praktisch, um über Bräuche zu sprechen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie feiert man?"
+    },
+    {
+     "es": "¿Cómo se celebra?"
+    },
+    {
+     "de": "Se plus Verb heißt: man."
+    },
+    {
+     "es": "Se canta, se baila, se come."
+    },
+    {
+     "de": "Man singt, man tanzt, man isst. Und der Lebensretter:"
+    },
+    {
+     "es": "¿Cómo se dice …?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was feiert man in Venezuela?",
+   "es": "¿Qué se celebra en Venezuela?"
+  },
+  {
+   "type": "practice",
+   "de": "In Mexiko feiert man den Tag der Toten.",
+   "es": "En México se celebra el Día de Muertos."
+  },
+  {
+   "type": "practice",
+   "de": "An Weihnachten isst man Hallaca.",
+   "es": "En Navidad se come hallaca."
+  },
+  {
+   "type": "practice",
+   "de": "Hier spricht man Spanisch.",
+   "es": "Aquí se habla español."
+  },
+  {
+   "type": "practice",
+   "de": "Wie sagt man das auf Spanisch?",
+   "es": "¿Cómo se dice esto en español?"
+  },
+  {
+   "type": "grammar",
+   "title": "Man: se + Verb",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "se habla",
+     "man spricht"
+    ],
+    [
+     "se come",
+     "man isst"
+    ],
+    [
+     "se baila",
+     "man tanzt"
+    ],
+    [
+     "se celebra",
+     "man feiert"
+    ],
+    [
+     "se dice",
+     "man sagt"
+    ]
+   ],
+   "note": "Bei mehreren Dingen: se comen hallacas, se venden flores."
+  },
+  {
+   "type": "pattern",
+   "title": "Bräuche",
+   "formula": "An … + se + Verb",
+   "es": "{when} se {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "en Navidad",
+      "de": "an Weihnachten"
+     },
+     {
+      "es": "en año nuevo",
+      "de": "an Neujahr"
+     },
+     {
+      "es": "en el cumpleaños",
+      "de": "am Geburtstag"
+     },
+     {
+      "es": "en carnaval",
+      "de": "im Karneval"
+     }
+    ],
+    "act": [
+     {
+      "es": "come mucho",
+      "de": "isst man viel"
+     },
+     {
+      "es": "baila toda la noche",
+      "de": "tanzt man die ganze Nacht"
+     },
+     {
+      "es": "canta",
+      "de": "singt man"
+     },
+     {
+      "es": "visita a la familia",
+      "de": "besucht man die Familie"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Wie sagt man das auf Spanisch?",
+   "es": "¿Cómo se dice esto en español?",
+   "extra": [
+    "es"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "En mi casa se celebra la Navidad con toda la familia.",
+   "options": [
+    "Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.",
+    "Ich feiere nie Weihnachten.",
+    "Meine Familie feiert Geburtstag."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "¡felicidades!",
+     "de": "Glückwunsch!"
+    },
+    {
+     "es": "cumplir años",
+     "de": "Geburtstag haben"
+    },
+    {
+     "es": "el regalo",
+     "de": "das Geschenk"
+    },
+    {
+     "es": "se celebra",
+     "de": "man feiert"
+    },
+    {
+     "es": "¿cómo se dice …?",
+     "de": "wie sagt man …?"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Weihnachten in Venezuela klingt nach"
+    },
+    {
+     "es": "gaitas,"
+    },
+    {
+     "de": "fröhlicher Musik aus Maracaibo."
+    },
+    {
+     "de": "Und auf den Tisch kommen Hallacas und"
+    },
+    {
+     "es": "pan de jamón,"
+    },
+    {
+     "de": "ein Brot mit Schinken, Oliven und Rosinen."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Silvester in Lateinamerika: Um Mitternacht isst man zwölf Trauben, eine pro Glockenschlag, für zwölf Wünsche."
+    },
+    {
+     "de": "In Venezuela und Kolumbien läuft mancher mit einem Koffer um den Block."
+    },
+    {
+     "de": "Dann reist man im neuen Jahr viel!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht man um Mitternacht an Silvester?",
+   "options": [
+    "Zwölf Trauben essen",
+    "Zwölf Kerzen anzünden",
+    "Zwölf Mal tanzen"
+   ],
+   "answer": 0,
+   "explanation": "Eine Traube pro Glockenschlag, für jeden Monat ein Wunsch."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Mexiko feiert man am 1. und 2. November den"
+    },
+    {
+     "es": "Día de Muertos."
+    },
+    {
+     "de": "Mit bunten Altären, Fotos, Blumen und Lieblingsessen der Verstorbenen."
+    },
+    {
+     "de": "Kein trauriges Fest, sondern ein fröhliches Erinnern. Es ist sogar UNESCO-Kulturerbe."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wann feiert man in Mexiko den Día de Muertos?",
+   "options": [
+    "Am 1. und 2. November",
+    "Am 24. Dezember",
+    "Im Februar"
+   ],
+   "answer": 0,
+   "explanation": "Am 1. und 2. November."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés hat heute Geburtstag.",
+   "speaker": "Andrés",
+   "prompt": "¡Hoy es mi cumpleaños!",
+   "accepted": [
+    "feliz cumpleanos",
+    "felicidades"
+   ],
+   "tip": "Zum Beispiel: ¡Feliz cumpleaños, pana! ¿Cuántos años cumples?"
+  },
+  {
+   "type": "speak",
+   "situation": "Du bist auf Rosas Geburtstag eingeladen. Gratuliere, überreiche ein Geschenk, stoß an und frag, wie man in Venezuela feiert.",
+   "checks": [
+    {
+     "label": "Gratulieren",
+     "keywords": [
+      "feliz cumpleanos",
+      "felicidades"
+     ]
+    },
+    {
+     "label": "Geschenk",
+     "keywords": [
+      "regalo",
+      "para ti",
+      "para usted"
+     ]
+    },
+    {
+     "label": "Anstoßen",
+     "keywords": [
+      "salud"
+     ]
+    },
+    {
+     "label": "Nach Bräuchen fragen",
+     "keywords": [
+      "se celebra",
+      "como se",
+      "que se"
+     ]
+    }
+   ],
+   "example": "¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria. ¡Salud! ¿Cómo se celebra un cumpleaños en Venezuela?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¡felicidades!",
+     "de": "herzlichen Glückwunsch!"
+    },
+    {
+     "es": "¡feliz cumpleaños!",
+     "de": "alles Gute zum Geburtstag!"
+    },
+    {
+     "es": "¡feliz Navidad!",
+     "de": "frohe Weihnachten!"
+    },
+    {
+     "es": "¡feliz año nuevo!",
+     "de": "frohes neues Jahr!"
+    },
+    {
+     "es": "cumplir años",
+     "de": "Geburtstag haben"
+    },
+    {
+     "es": "¿cuántos años cumples?",
+     "de": "wie alt wirst du?"
+    },
+    {
+     "es": "el regalo",
+     "de": "das Geschenk"
+    },
+    {
+     "es": "la torta",
+     "de": "der Kuchen, die Torte"
+    },
+    {
+     "es": "la fiesta",
+     "de": "das Fest, die Party"
+    },
+    {
+     "es": "celebrar",
+     "de": "feiern"
+    },
+    {
+     "es": "se celebra",
+     "de": "man feiert"
+    },
+    {
+     "es": "¿cómo se dice …?",
+     "de": "wie sagt man …?"
+    },
+    {
+     "es": "lindo / linda",
+     "de": "hübsch, schön"
+    },
+    {
+     "es": "picar la torta",
+     "de": "die Torte anschneiden",
+     "note": "Venezuela"
+    },
+    {
+     "es": "las gaitas",
+     "de": "Weihnachtsmusik",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el pan de jamón",
+     "de": "Weihnachtsbrot",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Rosas Geburtstag",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Die Familie feiert Rosas Geburtstag. Lukas ist eingeladen.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m",
+    "Rosa": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Mamá, feliz cumpleaños!",
+     "de": "Mama, alles Gute zum Geburtstag!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Felicidades, Rosa! Esto es para usted, un regalo de Austria.",
+     "de": "Herzlichen Glückwunsch, Rosa! Das ist für Sie, ein Geschenk aus Österreich."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Ay, qué lindo! ¿Qué es?",
+     "de": "Ach, wie schön! Was ist das?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Son chocolates de Viena.",
+     "de": "Das sind Pralinen aus Wien."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Me encantan! Gracias, mijo.",
+     "de": "Die liebe ich! Danke, mein Junge."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo se celebra un cumpleaños aquí?",
+     "de": "Wie feiert man hier einen Geburtstag?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Se canta, se baila y se come torta. ¡Y la fiesta dura hasta tarde!",
+     "de": "Man singt, tanzt und isst Torte. Und die Party geht bis spät!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Vamos a picar la torta!",
+     "de": "Lasst uns die Torte anschneiden!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was schenkt Lukas?",
+   "options": [
+    "Pralinen aus Wien",
+    "Blumen",
+    "Kaffee"
+   ],
+   "answer": 0,
+   "explanation": "„Son chocolates de Viena.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie feiert man in Venezuela einen Geburtstag?",
+   "options": [
+    "Singen, tanzen, Torte essen",
+    "Nur zu Abend essen",
+    "Früh schlafen gehen"
+   ],
+   "answer": 0,
+   "explanation": "„Se canta, se baila y se come torta.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Lektion 33 ist geschafft."
+    },
+    {
+     "de": "Du gratulierst, feierst mit und fragst nach Bräuchen."
+    },
+    {
+     "de": "In Lektion 34 blicken wir in die Zukunft."
+    }
+   ]
+  }
+ ]
+}

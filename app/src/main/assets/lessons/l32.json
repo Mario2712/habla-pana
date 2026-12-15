@@ -1,0 +1,783 @@
+{
+ "id": "l32",
+ "number": 32,
+ "title": "¡Ojalá!",
+ "subtitle": "Wünsche und Hoffnungen",
+ "minutes": 20,
+ "cover": "🌠",
+ "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
+ "goals": [
+  "Ich kann Wünsche und Hoffnungen ausdrücken: ojalá, espero que.",
+  "Ich kann gute Wünsche sagen: ¡Que te vaya bien!",
+  "Ich kenne die wichtigsten Formen nach ojalá."
+ ],
+ "homework": "Wünsch deiner Frau morgens auf Spanisch etwas für den Tag: ¡Que tengas un buen día! Und abends: ¡Que descanses!",
+ "travel": [
+  {
+   "es": "¡Que te vaya bien!",
+   "de": "Alles Gute!"
+  },
+  {
+   "es": "¡Buen viaje!",
+   "de": "Gute Reise!"
+  },
+  {
+   "es": "¡Que te mejores!",
+   "de": "Gute Besserung!"
+  },
+  {
+   "es": "¡Ojalá nos veamos pronto!",
+   "de": "Hoffentlich sehen wir uns bald!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Hoffentlich ist es sonnig!",
+   "es": "¡Ojalá ___ sol!",
+   "options": [
+    "haga",
+    "hace"
+   ],
+   "answer": 0,
+   "explanation": "Nach ojalá: haga statt hace."
+  },
+  {
+   "type": "gap",
+   "de": "Ich hoffe, es geht dir gut.",
+   "es": "Espero que ___ bien.",
+   "options": [
+    "estés",
+    "estás"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Einen schönen Tag!",
+   "es": "¡Que ___ un buen día!",
+   "options": [
+    "tengas",
+    "tienes"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gute Besserung!",
+   "es": "¡Que te ___!",
+   "options": [
+    "mejores",
+    "mejoras"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina erzählt dir etwas.",
+   "speaker": "Valentina",
+   "prompt": "Mañana tengo un examen.",
+   "accepted": [
+    "ojala",
+    "que te vaya bien",
+    "suerte",
+    "espero que"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Que te vaya muy bien! ¡Mucha suerte!"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fühlt sich nicht gut.",
+   "speaker": "Andrés",
+   "prompt": "Estoy enfermo.",
+   "accepted": [
+    "que te mejores",
+    "ojala",
+    "deberias"
+   ],
+   "tip": "Zum Beispiel: ¡Que te mejores! Deberías descansar."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen.",
+   "es": "Deberías descansar."
+  },
+  {
+   "type": "practice",
+   "de": "Was empfiehlst du mir?",
+   "es": "¿Qué me recomiendas?"
+  },
+  {
+   "type": "practice",
+   "de": "Man muss vorsichtig sein.",
+   "es": "Hay que tener cuidado."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Vor der Prüfung",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Valentina": "f",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Mañana tengo mi examen de medicina. Estoy muy nerviosa.",
+     "de": "Morgen habe ich meine Medizinprüfung. Ich bin sehr nervös."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Tranquila! Ojalá te vaya muy bien.",
+     "de": "Ganz ruhig! Hoffentlich läuft's super."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Espero que no sea muy difícil.",
+     "de": "Ich hoffe, sie ist nicht zu schwer."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Vas a ver que todo sale bien. ¿Quieres que te llame después?",
+     "de": "Du wirst sehen, alles geht gut. Soll ich dich danach anrufen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí, por favor. ¡Ojalá pueda dormir esta noche!",
+     "de": "Ja, bitte. Hoffentlich kann ich heute Nacht schlafen!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Que descanses! Y ¡mucha suerte!",
+     "de": "Schlaf gut! Und viel Glück!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Hoffentlich!"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Hace sol.",
+     "de": "Es ist sonnig."
+    },
+    {
+     "es": "¡Ojalá haga sol!",
+     "de": "Hoffentlich ist es sonnig!"
+    },
+    {
+     "es": "Tienes tiempo.",
+     "de": "Du hast Zeit."
+    },
+    {
+     "es": "Espero que tengas tiempo.",
+     "de": "Ich hoffe, du hast Zeit."
+    }
+   ],
+   "question": "Was passiert nach ojalá und espero que?",
+   "options": [
+    "Das Verb ändert seine Form: haga, tengas",
+    "Nichts",
+    "Es kommt ein Verb in der Grundform"
+   ],
+   "answer": 0,
+   "explanation": "Das ist der Subjuntivo, die Möglichkeitsform. Für Wünsche und Hoffnungen. Fürs Erste reichen ein paar Formen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hoffentlich heißt:"
+    },
+    {
+     "es": "¡Ojalá!"
+    },
+    {
+     "de": "Danach ändert das Verb seine Form:"
+    },
+    {
+     "es": "¡Ojalá haga sol!"
+    },
+    {
+     "de": "Hoffentlich ist es sonnig."
+    },
+    {
+     "de": "Genauso nach"
+    },
+    {
+     "es": "espero que,"
+    },
+    {
+     "de": "ich hoffe, dass."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Faustregel: Bei -ar-Verben kommt ein E:"
+    },
+    {
+     "es": "hable."
+    },
+    {
+     "de": "Bei -er und -ir ein A:"
+    },
+    {
+     "es": "coma, viva."
+    },
+    {
+     "de": "Und die häufigsten lernst du einfach als Wendung."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich ist es sonnig!",
+   "es": "¡Ojalá haga sol!"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich regnet es nicht!",
+   "es": "¡Ojalá no llueva!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hoffe, es geht dir gut.",
+   "es": "Espero que estés bien."
+  },
+  {
+   "type": "practice",
+   "de": "Ich hoffe, es gefällt dir.",
+   "es": "Espero que te guste."
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich können wir uns sehen.",
+   "es": "Ojalá podamos vernos."
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich bis bald!",
+   "es": "¡Ojalá nos veamos pronto!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte, dass du mitkommst.",
+   "es": "Quiero que vengas."
+  },
+  {
+   "type": "grammar",
+   "title": "Nach ojalá und espero que",
+   "header": [
+    "normal",
+    "nach ojalá / espero que",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "hace",
+     "haga",
+     "macht"
+    ],
+    [
+     "tiene",
+     "tenga",
+     "hat"
+    ],
+    [
+     "está",
+     "esté",
+     "ist (gerade)"
+    ],
+    [
+     "es",
+     "sea",
+     "ist"
+    ],
+    [
+     "puede",
+     "pueda",
+     "kann"
+    ],
+    [
+     "va",
+     "vaya",
+     "geht"
+    ],
+    [
+     "habla",
+     "hable",
+     "spricht"
+    ],
+    [
+     "come",
+     "coma",
+     "isst"
+    ]
+   ],
+   "note": "-ar-Verben bekommen ein e (hable), -er- und -ir-Verben ein a (coma). Viele häufige Verben sind unregelmäßig: am besten als Wendung lernen.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Hoffentlich …",
+   "formula": "¡Ojalá + Subjuntivo!",
+   "es": "¡Ojalá {x}!",
+   "de": "Hoffentlich {x}!",
+   "slots": {
+    "x": [
+     {
+      "es": "haga sol",
+      "de": "ist es sonnig"
+     },
+     {
+      "es": "no llueva",
+      "de": "regnet es nicht"
+     },
+     {
+      "es": "podamos ir a la playa",
+      "de": "können wir an den Strand gehen"
+     },
+     {
+      "es": "te guste Viena",
+      "de": "gefällt dir Wien"
+     },
+     {
+      "es": "tengas tiempo",
+      "de": "hast du Zeit"
+     },
+     {
+      "es": "nos veamos pronto",
+      "de": "sehen wir uns bald"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "section",
+   "title": "Gute Wünsche"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gute Wünsche beginnen oft mit"
+    },
+    {
+     "es": "¡Que …!"
+    },
+    {
+     "es": "¡Que te vaya bien!"
+    },
+    {
+     "de": "Alles Gute!"
+    },
+    {
+     "es": "¡Que tengas un buen día!"
+    },
+    {
+     "de": "Einen schönen Tag!"
+    },
+    {
+     "es": "¡Que te mejores!"
+    },
+    {
+     "de": "Gute Besserung!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute!",
+   "es": "¡Que te vaya bien!"
+  },
+  {
+   "type": "practice",
+   "de": "Einen schönen Tag!",
+   "es": "¡Que tengas un buen día!"
+  },
+  {
+   "type": "practice",
+   "de": "Gute Besserung!",
+   "es": "¡Que te mejores!"
+  },
+  {
+   "type": "practice",
+   "de": "Schlaf gut!",
+   "es": "¡Que descanses!"
+  },
+  {
+   "type": "practice",
+   "de": "Viel Spaß!",
+   "es": "¡Que disfrutes!"
+  },
+  {
+   "type": "practice",
+   "de": "Gute Reise!",
+   "es": "¡Buen viaje!"
+  },
+  {
+   "type": "practice",
+   "de": "Viel Glück!",
+   "es": "¡Buena suerte!",
+   "alt": [
+    "¡Mucha suerte!"
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Gute Wünsche",
+   "formula": "¡Que + Subjuntivo!",
+   "es": "¡Que {x}!",
+   "de": "{x}!",
+   "slots": {
+    "x": [
+     {
+      "es": "te vaya bien",
+      "de": "alles Gute"
+     },
+     {
+      "es": "tengas un buen viaje",
+      "de": "gute Reise"
+     },
+     {
+      "es": "te mejores",
+      "de": "gute Besserung"
+     },
+     {
+      "es": "disfrutes",
+      "de": "viel Spaß"
+     },
+     {
+      "es": "descanses",
+      "de": "schlaf gut"
+     },
+     {
+      "es": "tengas un buen día",
+      "de": "einen schönen Tag"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "build",
+   "de": "Hoffentlich regnet es nicht!",
+   "es": "¡Ojalá no llueva!",
+   "extra": [
+    "llueve"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Espero que te guste Venezuela. ¡Que tengas un buen viaje!",
+   "options": [
+    "Ich hoffe, dir gefällt Venezuela. Gute Reise!",
+    "Dir gefällt Venezuela nicht.",
+    "Ich mag Venezuela. Gute Nacht!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "¡ojalá!",
+     "de": "hoffentlich!"
+    },
+    {
+     "es": "espero que …",
+     "de": "ich hoffe, dass …"
+    },
+    {
+     "es": "¡que te vaya bien!",
+     "de": "alles Gute!"
+    },
+    {
+     "es": "¡que te mejores!",
+     "de": "gute Besserung!"
+    },
+    {
+     "es": "¡que descanses!",
+     "de": "schlaf gut!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein schöner Brauch in Venezuela: Kinder, auch erwachsene, begrüßen Eltern und Großeltern mit:"
+    },
+    {
+     "es": "¡La bendición!"
+    },
+    {
+     "de": "Und bekommen zurück:"
+    },
+    {
+     "es": "¡Dios te bendiga!"
+    },
+    {
+     "de": "Gott segne dich."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Segen, bitte! (Begrüßung der Eltern, Venezuela)",
+   "es": "¡La bendición!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ojalá kommt aus dem Arabischen."
+    },
+    {
+     "de": "Es bedeutet ursprünglich: So Gott will."
+    },
+    {
+     "de": "Ein Erbe von fast 800 Jahren arabischer Kultur in Spanien. Auch"
+    },
+    {
+     "es": "azúcar"
+    },
+    {
+     "de": "und"
+    },
+    {
+     "es": "aceite"
+    },
+    {
+     "de": "kommen daher."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt das Wort „ojalá“?",
+   "options": [
+    "Aus dem Arabischen",
+    "Aus dem Lateinischen",
+    "Aus einer indigenen Sprache"
+   ],
+   "answer": 0,
+   "explanation": "Es bedeutete ursprünglich „so Gott will“."
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas fliegt morgen.",
+   "speaker": "Lukas",
+   "prompt": "Mañana me voy de viaje.",
+   "accepted": [
+    "buen viaje",
+    "que te vaya",
+    "que disfrutes",
+    "ojala"
+   ],
+   "tip": "Zum Beispiel: ¡Buen viaje! ¡Que disfrutes mucho!"
+  },
+  {
+   "type": "speak",
+   "situation": "Lukas fliegt morgen zurück nach Österreich. Verabschiede dich mit guten Wünschen und Hoffnungen fürs Wiedersehen.",
+   "checks": [
+    {
+     "label": "Gute Wünsche",
+     "keywords": [
+      "que te vaya",
+      "que tengas",
+      "buen viaje",
+      "que disfrutes"
+     ]
+    },
+    {
+     "label": "Hoffnung",
+     "keywords": [
+      "ojala",
+      "espero que"
+     ]
+    },
+    {
+     "label": "Wiedersehen",
+     "keywords": [
+      "pronto",
+      "nos veamos",
+      "volver",
+      "vengas"
+     ]
+    },
+    {
+     "label": "Danke",
+     "keywords": [
+      "gracias"
+     ]
+    }
+   ],
+   "example": "¡Gracias por todo, Lukas! ¡Que tengas un buen viaje! Espero que vuelvas pronto. ¡Ojalá nos veamos el año que viene!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¡ojalá!",
+     "de": "hoffentlich!"
+    },
+    {
+     "es": "espero que …",
+     "de": "ich hoffe, dass …"
+    },
+    {
+     "es": "quiero que …",
+     "de": "ich möchte, dass …"
+    },
+    {
+     "es": "¡que te vaya bien!",
+     "de": "alles Gute!"
+    },
+    {
+     "es": "¡que tengas un buen día!",
+     "de": "einen schönen Tag!"
+    },
+    {
+     "es": "¡que te mejores!",
+     "de": "gute Besserung!"
+    },
+    {
+     "es": "¡que descanses!",
+     "de": "schlaf gut!"
+    },
+    {
+     "es": "¡que disfrutes!",
+     "de": "viel Spaß!"
+    },
+    {
+     "es": "¡buen viaje!",
+     "de": "gute Reise!"
+    },
+    {
+     "es": "¡buena suerte!",
+     "de": "viel Glück!"
+    },
+    {
+     "es": "nervioso / nerviosa",
+     "de": "nervös"
+    },
+    {
+     "es": "el examen",
+     "de": "die Prüfung"
+    },
+    {
+     "es": "¡la bendición!",
+     "de": "Segensgruß an die Eltern",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Vor der Prüfung",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Valentina ruft Andrés am Abend vor ihrer Prüfung an.",
+   "voices": {
+    "Valentina": "f",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Mañana tengo mi examen de medicina. Estoy muy nerviosa.",
+     "de": "Morgen habe ich meine Medizinprüfung. Ich bin sehr nervös."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Tranquila! Ojalá te vaya muy bien.",
+     "de": "Ganz ruhig! Hoffentlich läuft's super."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Espero que no sea muy difícil.",
+     "de": "Ich hoffe, sie ist nicht zu schwer."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Vas a ver que todo sale bien. ¿Quieres que te llame después?",
+     "de": "Du wirst sehen, alles geht gut. Soll ich dich danach anrufen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí, por favor. ¡Ojalá pueda dormir esta noche!",
+     "de": "Ja, bitte. Hoffentlich kann ich heute Nacht schlafen!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Que descanses! Y ¡mucha suerte!",
+     "de": "Schlaf gut! Und viel Glück!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum ist Valentina nervös?",
+   "options": [
+    "Sie hat eine Prüfung",
+    "Sie fliegt weg",
+    "Sie ist krank"
+   ],
+   "answer": 0,
+   "explanation": "„Mañana tengo mi examen de medicina.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was bietet Andrés an?",
+   "options": [
+    "Sie nach der Prüfung anzurufen",
+    "Mit zur Prüfung zu kommen",
+    "Mit ihr zu lernen"
+   ],
+   "answer": 0,
+   "explanation": "„¿Quieres que te llame después?“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 32 ist geschafft."
+    },
+    {
+     "de": "Du wünschst, hoffst und schickst gute Wünsche."
+    },
+    {
+     "de": "In Lektion 33 wird gefeiert! ¡Felicidades!"
+    }
+   ]
+  }
+ ]
+}

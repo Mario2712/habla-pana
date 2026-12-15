@@ -1,0 +1,763 @@
+{
+ "id": "l34",
+ "number": 34,
+ "title": "El próximo año",
+ "subtitle": "Pläne, Träume, Zukunft",
+ "minutes": 20,
+ "cover": "🔭",
+ "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
+ "goals": [
+  "Ich kann über Pläne und Träume sprechen.",
+  "Ich kann die Zukunft mit -é, -ás, -á bilden.",
+  "Ich kann Vermutungen äußern: creo que será …"
+ ],
+ "homework": "Erzähl deiner Frau auf Spanisch von einem Traum: Algún día me gustaría … Und frag nach ihrem: ¿Cuál es tu sueño?",
+ "travel": [
+  {
+   "es": "Algún día volveré.",
+   "de": "Eines Tages komme ich wieder."
+  },
+  {
+   "es": "Ya veremos.",
+   "de": "Wir werden sehen."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Eines Tages werde ich nach Venezuela reisen.",
+   "es": "Algún día ___ a Venezuela.",
+   "options": [
+    "viajaré",
+    "viajé",
+    "viajo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das wird ein gutes Jahr.",
+   "es": "___ un buen año.",
+   "options": [
+    "Será",
+    "Fue",
+    "Es"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich werde Zeit haben.",
+   "es": "___ tiempo.",
+   "options": [
+    "Tendré",
+    "Teneré"
+   ],
+   "answer": 0,
+   "explanation": "tener ist unregelmäßig: tendré."
+  },
+  {
+   "type": "gap",
+   "de": "Was wirst du machen?",
+   "es": "¿Qué ___?",
+   "options": [
+    "harás",
+    "hacerás"
+   ],
+   "answer": 0,
+   "explanation": "hacer ist unregelmäßig: haré, harás."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach deinem Traum.",
+   "speaker": "Valentina",
+   "prompt": "¿Cuál es tu sueño?",
+   "accepted": [
+    "mi sueno",
+    "me gustaria",
+    "quiero",
+    "algun dia"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Mi sueño es vivir cerca del mar."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach dem nächsten Jahr.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué harás el próximo año?",
+   "accepted": [
+    "voy a",
+    "viajare",
+    "hablare",
+    "sere",
+    "tendre",
+    "hare"
+   ],
+   "tip": "Zum Beispiel: Viajaré a Venezuela con mi esposa."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute zum Geburtstag!",
+   "es": "¡Feliz cumpleaños!"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich sehen wir uns bald!",
+   "es": "¡Ojalá nos veamos pronto!"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich arbeiten.",
+   "es": "Mañana voy a trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Träume",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Valentina": "f",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Andrés, ¿qué harás el próximo año?",
+     "de": "Andrés, was wirst du nächstes Jahr machen?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Voy a abrir mi propio taller. ¡Ese es mi sueño!",
+     "de": "Ich mache meine eigene Werkstatt auf. Das ist mein Traum!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué bien! ¿Aquí en Acarigua?",
+     "de": "Wie schön! Hier in Acarigua?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, si Dios quiere. ¿Y tú?",
+     "de": "Ja, so Gott will. Und du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Terminaré la carrera y trabajaré en un hospital. Algún día me gustaría vivir en Europa.",
+     "de": "Ich werde das Studium abschließen und in einem Krankenhaus arbeiten. Eines Tages würde ich gern in Europa leben."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿En Europa? Podrás visitar a Lukas en Viena.",
+     "de": "In Europa? Dann kannst du Lukas in Wien besuchen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Ya veremos!",
+     "de": "Wir werden sehen!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Die Zukunft"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Mañana voy a trabajar.",
+     "de": "Morgen werde ich arbeiten. (Plan)"
+    },
+    {
+     "es": "Algún día viajaré a Venezuela.",
+     "de": "Eines Tages werde ich nach Venezuela reisen."
+    },
+    {
+     "es": "En diez años hablaré español perfectamente.",
+     "de": "In zehn Jahren werde ich perfekt Spanisch sprechen."
+    },
+    {
+     "es": "Será difícil.",
+     "de": "Das wird schwer."
+    }
+   ],
+   "question": "Was haben viajaré, hablaré und será gemeinsam?",
+   "options": [
+    "Die Endung -é oder -á an der Grundform",
+    "Sie sind Vergangenheit",
+    "Sie heißen gerade jetzt"
+   ],
+   "answer": 0,
+   "explanation": "Das Futur: Grundform plus -é, -ás, -á. Klingt etwas weiter weg oder feierlicher als voy a."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Du kennst schon:"
+    },
+    {
+     "es": "voy a viajar."
+    },
+    {
+     "de": "Für Pläne. Für Träume und Vermutungen gibt es das Futur:"
+    },
+    {
+     "es": "viajaré."
+    },
+    {
+     "de": "Ganz einfach: Grundform plus"
+    },
+    {
+     "es": "-é, -ás, -á."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Eines Tages werde ich nach Venezuela reisen.",
+   "es": "Algún día viajaré a Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Nächstes Jahr werde ich besser Spanisch sprechen.",
+   "es": "El próximo año hablaré mejor español."
+  },
+  {
+   "type": "practice",
+   "de": "In zehn Jahren werde ich in Mérida wohnen.",
+   "es": "En diez años viviré en Mérida."
+  },
+  {
+   "type": "practice",
+   "de": "Das wird schön.",
+   "es": "Será bonito."
+  },
+  {
+   "type": "practice",
+   "de": "Ich werde Zeit haben.",
+   "es": "Tendré tiempo."
+  },
+  {
+   "type": "practice",
+   "de": "Was wirst du machen?",
+   "es": "¿Qué harás?"
+  },
+  {
+   "type": "practice",
+   "de": "Wir werden sehen.",
+   "es": "Ya veremos."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen wird es regnen.",
+   "es": "Mañana lloverá.",
+   "alt": [
+    "Mañana va a llover."
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Das Futur",
+   "header": [
+    "",
+    "hablar",
+    "ser"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablaré",
+     "seré"
+    ],
+    [
+     "tú",
+     "hablarás",
+     "serás"
+    ],
+    [
+     "él, ella",
+     "hablará",
+     "será"
+    ],
+    [
+     "nosotros",
+     "hablaremos",
+     "seremos"
+    ],
+    [
+     "ellos",
+     "hablarán",
+     "serán"
+    ]
+   ],
+   "note": "Unregelmäßig ist nur der Stamm: tendré, haré, podré, saldré, vendré. Die Endungen bleiben gleich.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Eines Tages …",
+   "formula": "Zeit + Futur",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "algún día",
+      "de": "eines Tages"
+     },
+     {
+      "es": "el próximo año",
+      "de": "nächstes Jahr"
+     },
+     {
+      "es": "en diez años",
+      "de": "in zehn Jahren"
+     }
+    ],
+    "act": [
+     {
+      "es": "viajaré a Venezuela",
+      "de": "werde ich nach Venezuela reisen"
+     },
+     {
+      "es": "hablaré español perfectamente",
+      "de": "werde ich perfekt Spanisch sprechen"
+     },
+     {
+      "es": "viviré cerca del mar",
+      "de": "werde ich am Meer wohnen"
+     },
+     {
+      "es": "tendré una casa en Mérida",
+      "de": "werde ich ein Haus in Mérida haben"
+     },
+     {
+      "es": "aprenderé a bailar joropo",
+      "de": "werde ich Joropo tanzen lernen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Träume und Vermutungen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mein Traum ist:"
+    },
+    {
+     "es": "Mi sueño es …"
+    },
+    {
+     "de": "Ich möchte … werden:"
+    },
+    {
+     "es": "Quiero ser …"
+    },
+    {
+     "de": "Und Vermutungen mit"
+    },
+    {
+     "es": "creo que"
+    },
+    {
+     "de": "plus Futur:"
+    },
+    {
+     "es": "Creo que será un buen año."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mein Traum ist, am Meer zu wohnen.",
+   "es": "Mi sueño es vivir cerca del mar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte Lehrer werden.",
+   "es": "Quiero ser profesor.",
+   "alt": [
+    "Quiero ser profesora."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was ist dein Traum?",
+   "es": "¿Cuál es tu sueño?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, das wird ein gutes Jahr.",
+   "es": "Creo que será un buen año."
+  },
+  {
+   "type": "pattern",
+   "title": "Vermutungen",
+   "formula": "creo que + Futur (Meinungen aus Lektion 28)",
+   "es": "Creo que {x}.",
+   "de": "Ich glaube, {x}.",
+   "slots": {
+    "x": [
+     {
+      "es": "será un buen año",
+      "de": "es wird ein gutes Jahr"
+     },
+     {
+      "es": "mañana lloverá",
+      "de": "morgen wird es regnen"
+     },
+     {
+      "es": "el viaje será fantástico",
+      "de": "die Reise wird fantastisch"
+     },
+     {
+      "es": "mi esposa estará contenta",
+      "de": "meine Frau wird sich freuen"
+     },
+     {
+      "es": "tendremos mucho trabajo",
+      "de": "wir werden viel Arbeit haben"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "build",
+   "de": "Eines Tages werde ich nach Venezuela reisen.",
+   "es": "Algún día viajaré a Venezuela.",
+   "extra": [
+    "viajé"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "El próximo año tendré más tiempo y aprenderé a bailar.",
+   "options": [
+    "Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.",
+    "Letztes Jahr hatte ich Zeit zum Tanzen.",
+    "Ich tanze jedes Jahr."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "algún día",
+     "de": "eines Tages"
+    },
+    {
+     "es": "viajaré",
+     "de": "ich werde reisen"
+    },
+    {
+     "es": "será",
+     "de": "es wird sein"
+    },
+    {
+     "es": "tendré",
+     "de": "ich werde haben"
+    },
+    {
+     "es": "ya veremos",
+     "de": "wir werden sehen"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezolaner hängen an Pläne oft an:"
+    },
+    {
+     "es": "si Dios quiere."
+    },
+    {
+     "de": "So Gott will."
+    },
+    {
+     "es": "Mañana viajo, si Dios quiere."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen reise ich, so Gott will.",
+   "es": "Mañana viajo, si Dios quiere."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Lateinamerika ist jung."
+    },
+    {
+     "de": "Das Durchschnittsalter liegt bei rund 30 Jahren. In Europa sind es über 40."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie alt sind die Menschen in Lateinamerika im Durchschnitt ungefähr?",
+   "options": [
+    "20 Jahre",
+    "30 Jahre",
+    "45 Jahre"
+   ],
+   "answer": 1,
+   "explanation": "Rund 30 Jahre, in Europa über 40."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Spanisch wächst."
+    },
+    {
+     "de": "In den USA sprechen über 40 Millionen Menschen zu Hause Spanisch."
+    },
+    {
+     "de": "Damit ist Spanisch dort die zweite Sprache des Landes."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas fragt, wann du nach Venezuela kommst.",
+   "speaker": "Lukas",
+   "prompt": "¿Cuándo vendrás a Venezuela?",
+   "accepted": [
+    "vendre",
+    "ire",
+    "el proximo ano",
+    "algun dia",
+    "voy a"
+   ],
+   "tip": "Zum Beispiel: Vendré el próximo año, si Dios quiere."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Andrés von deinen Plänen und Träumen: Was machst du nächstes Jahr, wo wirst du in zehn Jahren sein, was ist dein Traum?",
+   "checks": [
+    {
+     "label": "Plan",
+     "keywords": [
+      "voy a",
+      "el proximo ano"
+     ]
+    },
+    {
+     "label": "Zukunft",
+     "keywords": [
+      "viajare",
+      "hablare",
+      "vivire",
+      "tendre",
+      "sere",
+      "hare",
+      "aprendere",
+      "podre"
+     ]
+    },
+    {
+     "label": "Traum",
+     "keywords": [
+      "mi sueno",
+      "me gustaria",
+      "quiero ser",
+      "algun dia"
+     ]
+    },
+    {
+     "label": "Vermutung",
+     "keywords": [
+      "creo que"
+     ]
+    }
+   ],
+   "example": "El próximo año voy a viajar a Venezuela con mi esposa. En diez años hablaré español perfectamente. Mi sueño es tener una casa cerca del mar. Creo que será fantástico."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "el próximo año",
+     "de": "nächstes Jahr"
+    },
+    {
+     "es": "algún día",
+     "de": "eines Tages"
+    },
+    {
+     "es": "en diez años",
+     "de": "in zehn Jahren"
+    },
+    {
+     "es": "viajaré",
+     "de": "ich werde reisen"
+    },
+    {
+     "es": "hablaré",
+     "de": "ich werde sprechen"
+    },
+    {
+     "es": "viviré",
+     "de": "ich werde wohnen"
+    },
+    {
+     "es": "seré / será",
+     "de": "ich werde sein / es wird sein"
+    },
+    {
+     "es": "tendré",
+     "de": "ich werde haben"
+    },
+    {
+     "es": "haré",
+     "de": "ich werde machen"
+    },
+    {
+     "es": "podré",
+     "de": "ich werde können"
+    },
+    {
+     "es": "ya veremos",
+     "de": "wir werden sehen"
+    },
+    {
+     "es": "el sueño",
+     "de": "der Traum"
+    },
+    {
+     "es": "mi sueño es …",
+     "de": "mein Traum ist …"
+    },
+    {
+     "es": "quiero ser …",
+     "de": "ich möchte … werden"
+    },
+    {
+     "es": "propio / propia",
+     "de": "eigen"
+    },
+    {
+     "es": "si Dios quiere",
+     "de": "so Gott will",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Träume",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Valentina sprechen über die Zukunft.",
+   "voices": {
+    "Valentina": "f",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Andrés, ¿qué harás el próximo año?",
+     "de": "Andrés, was wirst du nächstes Jahr machen?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Voy a abrir mi propio taller. ¡Ese es mi sueño!",
+     "de": "Ich mache meine eigene Werkstatt auf. Das ist mein Traum!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué bien! ¿Aquí en Acarigua?",
+     "de": "Wie schön! Hier in Acarigua?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, si Dios quiere. ¿Y tú?",
+     "de": "Ja, so Gott will. Und du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Terminaré la carrera y trabajaré en un hospital. Algún día me gustaría vivir en Europa.",
+     "de": "Ich werde das Studium abschließen und in einem Krankenhaus arbeiten. Eines Tages würde ich gern in Europa leben."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿En Europa? Podrás visitar a Lukas en Viena.",
+     "de": "In Europa? Dann kannst du Lukas in Wien besuchen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Ya veremos!",
+     "de": "Wir werden sehen!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist Andrés' Traum?",
+   "options": [
+    "Eine eigene Werkstatt",
+    "In Europa leben",
+    "Arzt werden"
+   ],
+   "answer": 0,
+   "explanation": "„Voy a abrir mi propio taller.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo möchte Valentina eines Tages leben?",
+   "options": [
+    "In Europa",
+    "In Acarigua",
+    "In Mérida"
+   ],
+   "answer": 0,
+   "explanation": "„Algún día me gustaría vivir en Europa.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 34 ist geschafft."
+    },
+    {
+     "de": "Du sprichst über Pläne, Träume und Vermutungen."
+    },
+    {
+     "de": "In Lektion 35 schauen wir zurück, auf Rat, Wünsche, Feste und Zukunft."
+    }
+   ]
+  }
+ ]
+}
