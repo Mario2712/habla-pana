@@ -48,11 +48,11 @@ class RunService : Service() {
         )
         session = MediaSession(this, "HablaPanaRun").apply {
             setCallback(object : MediaSession.Callback() {
-                override fun onPlay() = controller.resume()
-                override fun onPause() = controller.pause()
-                override fun onSkipToNext() = controller.next()
-                override fun onSkipToPrevious() = controller.again()
-                override fun onStop() = controller.stop()
+                override fun onPlay() = this@RunService.controller.resume()
+                override fun onPause() = this@RunService.controller.pause()
+                override fun onSkipToNext() = this@RunService.controller.next()
+                override fun onSkipToPrevious() = this@RunService.controller.again()
+                override fun onStop() = this@RunService.controller.stop()
             })
             isActive = true
         }
