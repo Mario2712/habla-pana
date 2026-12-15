@@ -499,6 +499,37 @@
    "es": "¡Me encantan las arepas!"
   },
   {
+   "type": "grammar",
+   "title": "Das Verb gustar",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "me gusta",
+     "ich mag"
+    ],
+    [
+     "te gusta",
+     "du magst"
+    ],
+    [
+     "le gusta",
+     "er, sie mag"
+    ],
+    [
+     "nos gusta",
+     "wir mögen"
+    ],
+    [
+     "les gusta",
+     "sie mögen"
+    ]
+   ],
+   "note": "gusta bei einem Ding oder einem Verb (me gusta bailar), gustan bei mehreren Dingen (me gustan las arepas)."
+  },
+  {
    "type": "pattern",
    "title": "Gern mit der Familie",
    "formula": "Me gusta + Tätigkeit + con + Familie (Lektion 4 und 7)",

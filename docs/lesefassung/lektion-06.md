@@ -79,6 +79,19 @@ Frage: Wann sagt man está statt es? → Wenn es darum geht, wo etwas gerade ist
 | 18 | Ist es weit? | **¿Está lejos?** |  |  |
 | 19 | Nein, es ist nah. | **No, está cerca.** |  |  |
 
+📐 **Grammatik kompakt: ser oder estar?**
+
+| Beispiel | Warum? |
+|---|---|
+| Soy de Austria. | ser: Herkunft |
+| Soy ingeniero. | ser: Beruf |
+| Es venezolana. | ser: Nationalität |
+| Estoy en Viena. | estar: wo ich gerade bin |
+| Estoy bien. | estar: wie es mir geht |
+| El baño está aquí. | estar: wo etwas ist |
+
+💡 Faustregel: ser sagt, wer oder was jemand ist. estar sagt, wo und wie es gerade ist.
+
 🧱 **Satzbaukasten „Wo ist was?“:** Ort + está + Richtung  
 Muster: **{place} está {dir}.** = {place} ist {dir}.  
 Bausteine: {place}: **el baño** = die Toilette / **la farmacia** = die Apotheke / **el banco** = die Bank / **el supermercado** = der Supermarkt; {dir}: **a la derecha** = rechts / **a la izquierda** = links / **cerca** = in der Nähe / **allá** = dort / **a dos cuadras** = zwei Blocks entfernt

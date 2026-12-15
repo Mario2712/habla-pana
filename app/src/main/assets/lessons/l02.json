@@ -416,6 +416,37 @@
    ]
   },
   {
+   "type": "grammar",
+   "title": "Das Verb ser (sein)",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "soy",
+     "ich bin"
+    ],
+    [
+     "eres",
+     "du bist"
+    ],
+    [
+     "es",
+     "er, sie ist"
+    ],
+    [
+     "somos",
+     "wir sind"
+    ],
+    [
+     "son",
+     "sie sind"
+    ]
+   ],
+   "note": "Mit ser sagst du, wer du bist und woher du kommst: Soy de Austria. Soy austriaco."
+  },
+  {
    "type": "pattern",
    "title": "Wer kommt woher?",
    "formula": "soy / eres / es + de + Ort",

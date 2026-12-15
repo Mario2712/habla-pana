@@ -17,6 +17,7 @@ sealed interface Screen {
     data class Lesson(val id: String) : Screen
     data class Exercises(val id: String) : Screen
     data object Patterns : Screen
+    data object Book : Screen
     data object Review : Screen
     data object Settings : Screen
 }
@@ -43,6 +44,7 @@ fun AppRoot(app: HablaApp) {
             openPatterns = { screen = Screen.Patterns },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
+            openBook = { screen = Screen.Book },
         )
         is Screen.Lesson -> {
             val lesson = app.lessons.byId(s.id)
@@ -67,6 +69,7 @@ fun AppRoot(app: HablaApp) {
             ReviewScreen(app, onExit = home)
         }
         Screen.Settings -> SettingsScreen(app, onBack = home)
+        Screen.Book -> PatternBookScreen(app, onBack = home)
     }
 }
 

@@ -527,6 +527,47 @@
    "es": "¿Vives aquí?"
   },
   {
+   "type": "grammar",
+   "title": "Verben auf -ar und -ir",
+   "header": [
+    "",
+    "trabajar",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "trabajo",
+     "vivo"
+    ],
+    [
+     "tú",
+     "trabajas",
+     "vives"
+    ],
+    [
+     "él, ella",
+     "trabaja",
+     "vive"
+    ],
+    [
+     "nosotros",
+     "trabajamos",
+     "vivimos"
+    ],
+    [
+     "ellos",
+     "trabajan",
+     "viven"
+    ]
+   ],
+   "note": "Das Muster gilt für fast alle Verben: hablar wie trabajar, escribir wie vivir.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
    "type": "pattern",
    "title": "Wer wohnt und arbeitet wo?",
    "formula": "Person + Verb + en + Ort (Familie aus Lektion 4)",

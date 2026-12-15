@@ -1,0 +1,17 @@
+# Erzeugung der Lektionen
+
+Die Lektionen in `app/src/main/assets/lessons/` wurden mit diesen Skripten erzeugt.
+**Maßgeblich sind die JSON-Dateien.** Kleine Korrekturen (z. B. nach dem Gegenlesen) direkt
+dort eintragen. Die Skripte dienen als Vorlage für neue Lektionen und um größere Umbauten
+nachvollziehbar zu machen; ein erneuter Lauf überschreibt die JSON-Dateien.
+
+Reihenfolge:
+
+```sh
+L=app/src/main/assets/lessons
+python3 tools/inhalte/lessons2.py $L    # Lektion 1–3
+python3 tools/inhalte/lessons3.py $L    # Lektion 4–8
+python3 tools/inhalte/didactics.py $L   # Lektion 1–8: Entdecken, Grammatik, Satzbaukasten, Erzähl mal, Vorschau-Dialog
+python3 tools/inhalte/lessons4.py $L    # Lektion 9–13
+python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen
+```

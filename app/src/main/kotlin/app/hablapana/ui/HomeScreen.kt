@@ -49,6 +49,7 @@ fun HomeScreen(
     openPatterns: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
+    openBook: () -> Unit,
 ) {
     val progress by app.progress.state.collectAsState()
     val lessons = app.lessons.all
@@ -60,6 +61,7 @@ fun HomeScreen(
             TopAppBar(
                 title = { Text("Habla Pana", fontWeight = FontWeight.Bold) },
                 actions = {
+                    TextButton(onClick = openBook) { Text("📐 Musterbuch") }
                     IconButton(onClick = openSettings) { Icon(Icons.Filled.Settings, contentDescription = "Einstellungen") }
                 },
             )

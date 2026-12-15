@@ -102,6 +102,18 @@ Bausteine: {who}: **Me** = Ich mag / **A Andrés le** = Andrés mag / **A mi her
 | 24 | Ich liebe Salsa! | **¡Me encanta la salsa!** |  |  |
 | 25 | Ich liebe Arepas! | **¡Me encantan las arepas!** |  |  |
 
+📐 **Grammatik kompakt: Das Verb gustar**
+
+| Spanisch | Deutsch |
+|---|---|
+| me gusta | ich mag |
+| te gusta | du magst |
+| le gusta | er, sie mag |
+| nos gusta | wir mögen |
+| les gusta | sie mögen |
+
+💡 gusta bei einem Ding oder einem Verb (me gusta bailar), gustan bei mehreren Dingen (me gustan las arepas).
+
 🧱 **Satzbaukasten „Gern mit der Familie“:** Me gusta + Tätigkeit + con + Familie (Lektion 4 und 7)  
 Muster: **Me gusta {act} con {fam}.** = Ich {act} gern mit {fam}.  
 Bausteine: {act}: **bailar** = tanze / **hablar español** = spreche Spanisch / **estudiar** = lerne / **jugar fútbol** = spiele Fußball; {fam}: **mi hermano** = meinem Bruder / **mi esposa** = meiner Frau / **mis amigos** = meinen Freunden / **mi hija** = meiner Tochter / **mis padres** = meinen Eltern

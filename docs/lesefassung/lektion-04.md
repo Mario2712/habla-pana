@@ -96,6 +96,18 @@ Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind.
 |---|---|---|---|---|
 | 20 | Meine Eltern. | **Mis padres.** |  |  |
 | 21 | Meine Eltern sind aus Acarigua. | **Mis padres son de Acarigua.** |  |  |
+
+📐 **Grammatik kompakt: Mein und dein**
+
+| eins | mehrere | Deutsch |
+|---|---|---|
+| mi hermano | mis hermanos | mein Bruder, meine Geschwister |
+| tu hermana | tus hermanas | deine Schwester, deine Schwestern |
+
+💡 Bei mehreren kommt einfach ein s dazu: mi wird zu mis, tu zu tus.
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
 | 22 | Meine Geschwister sind aus Wien. | **Mis hermanos son de Viena.** |  |  |
 
 > Sohn und Tochter: **el hijo, la hija.** Das H? Stumm, wie immer. Und Kinder: **los hijos.**
@@ -106,6 +118,18 @@ Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind.
 | 24 | Ich habe eine Tochter. | **Tengo una hija.** |  |  |
 | 25 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
 | 26 | Nein, ich habe keine Kinder. | **No, no tengo hijos.** |  |  |
+
+📐 **Grammatik kompakt: Das Verb tener (haben)**
+
+| Spanisch | Deutsch |
+|---|---|
+| tengo | ich habe |
+| tienes | du hast |
+| tiene | er, sie hat |
+| tenemos | wir haben |
+| tienen | sie haben |
+
+💡 Nach no tengo fällt un oder una meist weg: No tengo hermanos.
 
 🧱 **Satzbaukasten „Was hast du?“:** tengo / tienes + un/una + Familie  
 Muster: **{v} {obj}.** = {v} {obj}.  

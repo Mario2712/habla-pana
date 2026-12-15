@@ -79,6 +79,18 @@ Frage: Was ändert sich von Satz zu Satz? → Nur das Verb: soy, eres, es. Das M
 | 20 | Carmen ist aus Bogotá. | **Carmen es de Bogotá.** |  |  |
 | 21 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
 
+📐 **Grammatik kompakt: Das Verb ser (sein)**
+
+| Spanisch | Deutsch |
+|---|---|
+| soy | ich bin |
+| eres | du bist |
+| es | er, sie ist |
+| somos | wir sind |
+| son | sie sind |
+
+💡 Mit ser sagst du, wer du bist und woher du kommst: Soy de Austria. Soy austriaco.
+
 🧱 **Satzbaukasten „Wer kommt woher?“:** soy / eres / es + de + Ort  
 Muster: **{subj} de {place}.** = {subj} aus {place}.  
 Bausteine: {subj}: **Soy** = Ich bin / **Eres** = Du bist / **Andrés es** = Andrés ist / **Carmen es** = Carmen ist; {place}: **México** = Mexiko / **Colombia** = Kolumbien / **Austria** = Österreich / **Venezuela** = Venezuela / **Alemania** = Deutschland / **Lima** = Lima

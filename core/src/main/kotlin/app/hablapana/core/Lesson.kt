@@ -145,6 +145,22 @@ sealed class Step {
     @SerialName("speak")
     data class Speak(val situation: String, val checks: List<Check>, val example: String) : Step()
 
+    /**
+     * Grammatik kompakt: kleine Tabelle, die ein entdecktes Muster festhält.
+     * [speak] = Spalten, die beim Antippen einer Zeile vorgelesen werden (Spanisch).
+     */
+    @Serializable
+    @SerialName("grammar")
+    data class Grammar(
+        val title: String,
+        val header: List<String> = emptyList(),
+        val rows: List<List<String>>,
+        val note: String = "",
+        val speak: List<Int> = listOf(0),
+    ) : Step() {
+        fun spoken(row: List<String>): String = speak.mapNotNull { row.getOrNull(it) }.joinToString(", ")
+    }
+
     /** Verständnisfrage. */
     @Serializable
     @SerialName("quiz")

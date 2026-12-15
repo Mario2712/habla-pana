@@ -151,6 +151,7 @@ internal fun StepView(
         is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
         is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext)
         is Step.Speak -> SpeakStep(step, speaker, listener, onNext)
+        is Step.Grammar -> GrammarStep(step, speaker, onNext)
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
         is Step.Quiz -> QuizStep(step, onNext)

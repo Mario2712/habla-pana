@@ -63,6 +63,8 @@ Lernende aber aktiv und bekommt Rückmeldung.
      spätere Lektionen kombinieren Bausteine früherer Lektionen.
    - *Erzähl mal:* Freies Sprechen in mehreren Sätzen mit Checkliste der verwendeten Muster.
    - *Wörter im Zusammenhang:* Vokabeln werden mit einem Beispielsatz aus der Lektion wiederholt.
+   - *Grammatik im Kontext:* erst entdecken (🔍), dann kurz festhalten (📐 Grammatik kompakt, eine
+     kleine Tabelle), dann sofort anwenden (🧱). Alle Tabellen und Muster stehen im Musterbuch.
 9. **Wissenswertes, wo es passt:** Kurze Einschübe „🌎 Gut zu wissen“ zu Gesellschaft,
    Geschichte, Politik und Gepflogenheiten Lateinamerikas, jeweils mit einer Quizfrage.
    Sachlich und neutral formuliert; sie zählen nicht als Lernstoff.
@@ -193,6 +195,6 @@ Abstimmung.
 | AP7 | Hörverstehen und Vokabeltrainer (c, b) | Dialog-Player mit langsamem Tempo, Wiederholungsstapel | MVP |
 | AP8 | Startseite, Fortschritt, Einstellungen, Logo (f) | Übersicht, Lernserie, Tempo-Einstellungen, App-Icon | MVP |
 | AP9 | Test und Feedback (Version 0.1) | Test auf dem Pixel 7, Tempo-Rückmeldung nach Lektion 3 | MVP |
-| AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–8 erstellt, Gegenlesen offen | MVP |
+| AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–13 erstellt, Gegenlesen offen | MVP |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm | V2 |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |

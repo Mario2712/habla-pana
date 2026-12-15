@@ -84,6 +84,12 @@ object Content {
                         }
                     }
                 }
+                is Step.Grammar -> {
+                    if (step.rows.isEmpty()) p += "$at: Grammatik-Tabelle ohne Zeilen"
+                    val width = if (step.header.isNotEmpty()) step.header.size else step.rows.firstOrNull()?.size ?: 0
+                    if (step.rows.any { it.size != width }) p += "$at: Grammatik-Zeilen unterschiedlich lang"
+                    if (step.speak.any { it !in 0 until width }) p += "$at: Vorlese-Spalte außerhalb der Tabelle"
+                }
                 is Step.Speak -> {
                     if (step.checks.isEmpty()) p += "$at: Erzähl mal braucht eine Checkliste"
                     step.checks.forEach { if (it.keywords.isEmpty()) p += "$at: Punkt „${it.label}“ ohne Stichwörter" }

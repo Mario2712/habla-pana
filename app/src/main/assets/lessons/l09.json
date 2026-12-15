@@ -1,0 +1,910 @@
+{
+ "id": "l09",
+ "number": 9,
+ "title": "¿Qué hora es?",
+ "subtitle": "Uhrzeit und Wochentage",
+ "minutes": 20,
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Es ist halb vier.",
+   "es": "Son las tres ___ media.",
+   "options": [
+    "y",
+    "menos",
+    "de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Es ist eins.",
+   "es": "___ la una.",
+   "options": [
+    "Es",
+    "Son"
+   ],
+   "answer": 0,
+   "explanation": "Nur bei eins: es la una."
+  },
+  {
+   "type": "gap",
+   "de": "Ich arbeite um neun.",
+   "es": "Trabajo ___ las nueve.",
+   "options": [
+    "a",
+    "en",
+    "de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Am Montag",
+   "es": "___ lunes",
+   "options": [
+    "El",
+    "La"
+   ],
+   "answer": 0,
+   "explanation": "Wochentage sind männlich: el lunes."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, wann du arbeitest.",
+   "speaker": "Andrés",
+   "prompt": "¿A qué hora trabajas?",
+   "accepted": [
+    "a las",
+    "a la",
+    "trabajo",
+    "no trabajo"
+   ],
+   "tip": "Zum Beispiel: Trabajo a las ocho de la mañana."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach deinem Wochenende.",
+   "speaker": "Valentina",
+   "prompt": "¿Qué haces el sábado?",
+   "accepted": [
+    "el sabado",
+    "me gusta",
+    "trabajo",
+    "bailo",
+    "estudio"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: El sábado me gusta bailar."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Kaffee.",
+   "es": "Me gusta el café."
+  },
+  {
+   "type": "practice",
+   "de": "Tanzt du gern?",
+   "es": "¿Te gusta bailar?"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder mag Fußball.",
+   "es": "A mi hermano le gusta el fútbol."
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in Wien.",
+   "es": "Vivo en Viena."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Ein Anruf",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Hola, Valentina! ¿Qué hora es allá?",
+     "de": "Hallo, Valentina! Wie spät ist es bei dir?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Son las siete. ¿Y en Acarigua?",
+     "de": "Es ist sieben. Und in Acarigua?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Aquí son las ocho. Hay una hora de diferencia.",
+     "de": "Hier ist es acht. Es gibt eine Stunde Unterschied."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Es verdad! Oye, tengo clase a las nueve.",
+     "de": "Stimmt! Du, ich habe um neun Vorlesung."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Hablamos el sábado?",
+     "de": "Reden wir am Samstag?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí. El sábado a las diez de la mañana.",
+     "de": "Ja. Am Samstag um zehn Uhr morgens."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Perfecto! Hasta el sábado.",
+     "de": "Perfekt! Bis Samstag."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wie spät ist es?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Es la una.",
+     "de": "Es ist eins."
+    },
+    {
+     "es": "Son las dos.",
+     "de": "Es ist zwei."
+    },
+    {
+     "es": "Son las cinco.",
+     "de": "Es ist fünf."
+    },
+    {
+     "es": "Son las diez.",
+     "de": "Es ist zehn."
+    }
+   ],
+   "question": "Warum heißt es einmal es und sonst son?",
+   "options": [
+    "Bei eins ist es eine Stunde, sonst sind es mehrere",
+    "Das ist Zufall",
+    "Morgens es, abends son"
+   ],
+   "answer": 0,
+   "explanation": "Es la una: eine Stunde. Son las dos: mehrere Stunden. Logisch, oder?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie spät ist es?"
+    },
+    {
+     "es": "¿Qué hora es?"
+    },
+    {
+     "de": "Um eins:"
+    },
+    {
+     "es": "Es la una."
+    },
+    {
+     "de": "Ab zwei:"
+    },
+    {
+     "es": "Son las dos."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie spät ist es?",
+   "es": "¿Qué hora es?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist eins.",
+   "es": "Es la una."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist zwei.",
+   "es": "Son las dos."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist acht.",
+   "es": "Son las ocho."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt aufgepasst!"
+    },
+    {
+     "de": "Halb heißt:"
+    },
+    {
+     "es": "y media."
+    },
+    {
+     "de": "Aber Spanisch zählt von der vollen Stunde weiter."
+    },
+    {
+     "es": "Son las tres y media."
+    },
+    {
+     "de": "Drei und halb. Also: halb vier!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es ist halb vier.",
+   "es": "Son las tres y media."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist halb neun.",
+   "es": "Son las ocho y media."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Viertel nach:"
+    },
+    {
+     "es": "y cuarto."
+    },
+    {
+     "de": "Viertel vor:"
+    },
+    {
+     "es": "menos cuarto."
+    },
+    {
+     "es": "Son las cinco menos cuarto."
+    },
+    {
+     "de": "In Lateinamerika hörst du auch:"
+    },
+    {
+     "es": "Un cuarto para las cinco."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es ist Viertel nach zwei.",
+   "es": "Son las dos y cuarto."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist Viertel vor fünf.",
+   "es": "Son las cinco menos cuarto.",
+   "alt": [
+    "Es un cuarto para las cinco.",
+    "Son un cuarto para las cinco."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es ist zehn nach sieben.",
+   "es": "Son las siete y diez."
+  },
+  {
+   "type": "grammar",
+   "title": "Die Uhrzeit",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "Es la una.",
+     "Es ist eins."
+    ],
+    [
+     "Son las dos.",
+     "Es ist zwei."
+    ],
+    [
+     "Son las dos y cuarto.",
+     "Viertel nach zwei"
+    ],
+    [
+     "Son las dos y media.",
+     "halb drei"
+    ],
+    [
+     "Son las tres menos cuarto.",
+     "Viertel vor drei"
+    ]
+   ],
+   "note": "Halb drei sagt man auf Spanisch als „zwei und halb“: las dos y media."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "y media",
+     "de": "halb (+1)"
+    },
+    {
+     "es": "y cuarto",
+     "de": "Viertel nach"
+    },
+    {
+     "es": "menos cuarto",
+     "de": "Viertel vor"
+    },
+    {
+     "es": "en punto",
+     "de": "genau (Uhr)"
+    },
+    {
+     "es": "de la mañana",
+     "de": "morgens"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Um wie viel Uhr?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Um wie viel Uhr?"
+    },
+    {
+     "es": "¿A qué hora?"
+    },
+    {
+     "de": "Um acht:"
+    },
+    {
+     "es": "A las ocho."
+    },
+    {
+     "de": "Um eins:"
+    },
+    {
+     "es": "A la una."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr?",
+   "es": "¿A qué hora?"
+  },
+  {
+   "type": "practice",
+   "de": "Um acht.",
+   "es": "A las ocho."
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr arbeitest du?",
+   "es": "¿A qué hora trabajas?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite um neun.",
+   "es": "Trabajo a las nueve."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Morgens, nachmittags, abends:"
+    },
+    {
+     "es": "de la mañana, de la tarde, de la noche."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Um acht Uhr morgens.",
+   "es": "A las ocho de la mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Um drei Uhr nachmittags.",
+   "es": "A las tres de la tarde."
+  },
+  {
+   "type": "practice",
+   "de": "Um zehn Uhr abends.",
+   "es": "A las diez de la noche."
+  },
+  {
+   "type": "listen",
+   "es": "Trabajo a las nueve de la mañana.",
+   "options": [
+    "Ich arbeite um neun Uhr morgens.",
+    "Ich arbeite um neun Uhr abends.",
+    "Ich arbeite um halb neun."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "pattern",
+   "title": "Wann machst du was?",
+   "formula": "Tätigkeit + a las + Uhrzeit",
+   "es": "{act} a las {time}.",
+   "de": "Um {time} {act}.",
+   "slots": {
+    "act": [
+     {
+      "es": "trabajo",
+      "de": "arbeite ich"
+     },
+     {
+      "es": "estudio español",
+      "de": "lerne ich Spanisch"
+     },
+     {
+      "es": "bailo",
+      "de": "tanze ich"
+     },
+     {
+      "es": "hablo con mi mamá",
+      "de": "spreche ich mit meiner Mama"
+     }
+    ],
+    "time": [
+     {
+      "es": "ocho",
+      "de": "acht"
+     },
+     {
+      "es": "nueve",
+      "de": "neun"
+     },
+     {
+      "es": "diez",
+      "de": "zehn"
+     },
+     {
+      "es": "tres",
+      "de": "drei"
+     },
+     {
+      "es": "siete y media",
+      "de": "halb acht"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Die Woche"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Wochentage:"
+    },
+    {
+     "es": "lunes, martes, miércoles, jueves, viernes."
+    },
+    {
+     "de": "Und das Wochenende:"
+    },
+    {
+     "es": "sábado, domingo."
+    },
+    {
+     "de": "Alle klein geschrieben!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Montag, Dienstag, Mittwoch",
+   "es": "lunes, martes, miércoles"
+  },
+  {
+   "type": "practice",
+   "de": "Donnerstag, Freitag",
+   "es": "jueves, viernes"
+  },
+  {
+   "type": "practice",
+   "de": "Samstag, Sonntag",
+   "es": "sábado, domingo"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Am Montag:"
+    },
+    {
+     "es": "el lunes."
+    },
+    {
+     "de": "Und immer montags:"
+    },
+    {
+     "es": "los lunes."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag.",
+   "es": "El sábado."
+  },
+  {
+   "type": "practice",
+   "de": "Montags arbeite ich.",
+   "es": "Los lunes trabajo."
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag tanze ich gern.",
+   "es": "El domingo me gusta bailar."
+  },
+  {
+   "type": "pattern",
+   "title": "Wochenplan",
+   "formula": "el + Tag + Tätigkeit",
+   "es": "{day} {act}.",
+   "de": "{day} {act}.",
+   "slots": {
+    "day": [
+     {
+      "es": "el lunes",
+      "de": "am Montag"
+     },
+     {
+      "es": "el martes",
+      "de": "am Dienstag"
+     },
+     {
+      "es": "el viernes",
+      "de": "am Freitag"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "el domingo",
+      "de": "am Sonntag"
+     }
+    ],
+    "act": [
+     {
+      "es": "trabajo",
+      "de": "arbeite ich"
+     },
+     {
+      "es": "estudio español",
+      "de": "lerne ich Spanisch"
+     },
+     {
+      "es": "hablo con mi familia",
+      "de": "spreche ich mit meiner Familie"
+     },
+     {
+      "es": "bailo salsa",
+      "de": "tanze ich Salsa"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezuela hat eine eigene Zeitzone: eine Stunde vor Kolumbien."
+    },
+    {
+     "de": "2007 hat das Land die Uhren sogar um eine halbe Stunde zurückgestellt."
+    },
+    {
+     "de": "2016 kam die alte Zeit zurück."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie spät ist es in Bogotá, wenn es in Caracas acht Uhr ist?",
+   "options": [
+    "Sieben",
+    "Acht",
+    "Neun"
+   ],
+   "answer": 0,
+   "explanation": "Kolumbien liegt eine Stunde hinter Venezuela."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Eine Einladung um acht?"
+    },
+    {
+     "de": "Bei Freunden kommt man in vielen Ländern Lateinamerikas lieber etwas später."
+    },
+    {
+     "de": "Beim Arzt oder im Büro gilt aber: pünktlich sein!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Auf venezolanischen Hochzeiten und Partys wird's um Mitternacht oft wild."
+    },
+    {
+     "de": "Dann kommt"
+    },
+    {
+     "es": "la hora loca."
+    },
+    {
+     "de": "Die verrückte Stunde! Mit Masken, Pfeifen, Hüten und lauter Musik."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Die verrückte Stunde! (Venezuela)",
+   "es": "¡La hora loca!"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés hat kein Handy dabei.",
+   "speaker": "Andrés",
+   "prompt": "Oye, ¿qué hora es?",
+   "accepted": [
+    "es la",
+    "son las"
+   ],
+   "tip": "Zum Beispiel: Son las cuatro y media."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Valentina von deiner Woche: Wann arbeitest du, wann hast du frei, was machst du am Wochenende?",
+   "checks": [
+    {
+     "label": "Uhrzeit",
+     "keywords": [
+      "a las",
+      "a la"
+     ]
+    },
+    {
+     "label": "Wochentag",
+     "keywords": [
+      "lunes",
+      "martes",
+      "miercoles",
+      "jueves",
+      "viernes",
+      "sabado",
+      "domingo"
+     ]
+    },
+    {
+     "label": "Arbeit oder Lernen",
+     "keywords": [
+      "trabajo",
+      "estudio"
+     ]
+    },
+    {
+     "label": "Freizeit",
+     "keywords": [
+      "me gusta",
+      "bailo",
+      "me encanta"
+     ]
+    }
+   ],
+   "example": "Los lunes trabajo a las ocho de la mañana. El sábado no trabajo. El domingo me gusta bailar salsa."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿qué hora es?",
+     "de": "wie spät ist es?"
+    },
+    {
+     "es": "es la una",
+     "de": "es ist eins"
+    },
+    {
+     "es": "son las …",
+     "de": "es ist … Uhr"
+    },
+    {
+     "es": "y media",
+     "de": "halb (+1 Stunde)"
+    },
+    {
+     "es": "y cuarto",
+     "de": "Viertel nach"
+    },
+    {
+     "es": "menos cuarto",
+     "de": "Viertel vor"
+    },
+    {
+     "es": "en punto",
+     "de": "genau … Uhr"
+    },
+    {
+     "es": "¿a qué hora?",
+     "de": "um wie viel Uhr?"
+    },
+    {
+     "es": "a las …",
+     "de": "um … Uhr"
+    },
+    {
+     "es": "de la mañana",
+     "de": "morgens"
+    },
+    {
+     "es": "de la tarde",
+     "de": "nachmittags"
+    },
+    {
+     "es": "de la noche",
+     "de": "abends"
+    },
+    {
+     "es": "lunes",
+     "de": "Montag"
+    },
+    {
+     "es": "martes",
+     "de": "Dienstag"
+    },
+    {
+     "es": "miércoles",
+     "de": "Mittwoch"
+    },
+    {
+     "es": "jueves",
+     "de": "Donnerstag"
+    },
+    {
+     "es": "viernes",
+     "de": "Freitag"
+    },
+    {
+     "es": "sábado",
+     "de": "Samstag"
+    },
+    {
+     "es": "domingo",
+     "de": "Sonntag"
+    },
+    {
+     "es": "el fin de semana",
+     "de": "das Wochenende"
+    },
+    {
+     "es": "la hora loca",
+     "de": "Partyhöhepunkt um Mitternacht",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Ein Anruf",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés ruft Valentina in Bogotá an.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Hola, Valentina! ¿Qué hora es allá?",
+     "de": "Hallo, Valentina! Wie spät ist es bei dir?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Son las siete. ¿Y en Acarigua?",
+     "de": "Es ist sieben. Und in Acarigua?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Aquí son las ocho. Hay una hora de diferencia.",
+     "de": "Hier ist es acht. Es gibt eine Stunde Unterschied."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Es verdad! Oye, tengo clase a las nueve.",
+     "de": "Stimmt! Du, ich habe um neun Vorlesung."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Hablamos el sábado?",
+     "de": "Reden wir am Samstag?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí. El sábado a las diez de la mañana.",
+     "de": "Ja. Am Samstag um zehn Uhr morgens."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Perfecto! Hasta el sábado.",
+     "de": "Perfekt! Bis Samstag."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie spät ist es in Bogotá?",
+   "options": [
+    "Sieben Uhr",
+    "Acht Uhr",
+    "Neun Uhr"
+   ],
+   "answer": 0,
+   "explanation": "„Son las siete.“ In Acarigua ist es schon acht."
+  },
+  {
+   "type": "quiz",
+   "question": "Wann telefonieren die beiden wieder?",
+   "options": [
+    "Am Samstag um zehn",
+    "Am Sonntag um acht",
+    "Heute um neun"
+   ],
+   "answer": 0,
+   "explanation": "„El sábado a las diez de la mañana.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 9 ist geschafft!"
+    },
+    {
+     "de": "Du sagst die Uhrzeit, verabredest dich und planst deine Woche."
+    },
+    {
+     "de": "In Lektion 10 geht's raus: an den Strand!"
+    }
+   ]
+  }
+ ]
+}

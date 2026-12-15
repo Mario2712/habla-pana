@@ -415,6 +415,41 @@
    "es": "No, está cerca."
   },
   {
+   "type": "grammar",
+   "title": "ser oder estar?",
+   "header": [
+    "Beispiel",
+    "Warum?"
+   ],
+   "rows": [
+    [
+     "Soy de Austria.",
+     "ser: Herkunft"
+    ],
+    [
+     "Soy ingeniero.",
+     "ser: Beruf"
+    ],
+    [
+     "Es venezolana.",
+     "ser: Nationalität"
+    ],
+    [
+     "Estoy en Viena.",
+     "estar: wo ich gerade bin"
+    ],
+    [
+     "Estoy bien.",
+     "estar: wie es mir geht"
+    ],
+    [
+     "El baño está aquí.",
+     "estar: wo etwas ist"
+    ]
+   ],
+   "note": "Faustregel: ser sagt, wer oder was jemand ist. estar sagt, wo und wie es gerade ist."
+  },
+  {
    "type": "pattern",
    "title": "Wo ist was?",
    "formula": "Ort + está + Richtung",

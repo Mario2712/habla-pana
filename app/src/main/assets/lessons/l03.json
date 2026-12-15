@@ -476,6 +476,37 @@
    "es": "Quiero un jugo y una empanada de queso."
   },
   {
+   "type": "grammar",
+   "title": "Ein und der",
+   "header": [
+    "männlich",
+    "weiblich"
+   ],
+   "rows": [
+    [
+     "un café",
+     "una empanada"
+    ],
+    [
+     "el café",
+     "la empanada"
+    ],
+    [
+     "un jugo",
+     "una arepa"
+    ],
+    [
+     "el jugo",
+     "la arepa"
+    ]
+   ],
+   "note": "Wörter auf -a sind meist weiblich (una, la), die meisten anderen männlich (un, el).",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
    "type": "pattern",
    "title": "Bestellen",
    "formula": "Quiero + Getränk + con/sin … + y + Essen",

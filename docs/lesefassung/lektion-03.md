@@ -85,6 +85,17 @@ Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter
 | 19 | Einen Kaffee und eine Empanada. | **Un café y una empanada.** |  |  |
 | 20 | Ich möchte einen Saft und eine Empanada mit Käse. | **Quiero un jugo y una empanada de queso.** |  |  |
 
+📐 **Grammatik kompakt: Ein und der**
+
+| männlich | weiblich |
+|---|---|
+| un café | una empanada |
+| el café | la empanada |
+| un jugo | una arepa |
+| el jugo | la arepa |
+
+💡 Wörter auf -a sind meist weiblich (una, la), die meisten anderen männlich (un, el).
+
 🧱 **Satzbaukasten „Bestellen“:** Quiero + Getränk + con/sin … + y + Essen  
 Muster: **Quiero {drink} {mod} y {food}, por favor.** = Ich möchte {drink} {mod} und {food}, bitte.  
 Bausteine: {drink}: **un café** = einen Kaffee / **un té** = einen Tee; {mod}: **con leche** = mit Milch / **sin azúcar** = ohne Zucker; {food}: **una empanada de queso** = eine Empanada mit Käse / **una empanada de pollo** = eine Empanada mit Hähnchen / **una empanada de carne** = eine Empanada mit Fleisch

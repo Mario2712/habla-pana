@@ -483,6 +483,32 @@
    "es": "Mis padres son de Acarigua."
   },
   {
+   "type": "grammar",
+   "title": "Mein und dein",
+   "header": [
+    "eins",
+    "mehrere",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "mi hermano",
+     "mis hermanos",
+     "mein Bruder, meine Geschwister"
+    ],
+    [
+     "tu hermana",
+     "tus hermanas",
+     "deine Schwester, deine Schwestern"
+    ]
+   ],
+   "note": "Bei mehreren kommt einfach ein s dazu: mi wird zu mis, tu zu tus.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
    "type": "practice",
    "de": "Meine Geschwister sind aus Wien.",
    "es": "Mis hermanos son de Viena."
@@ -523,6 +549,37 @@
    "type": "practice",
    "de": "Nein, ich habe keine Kinder.",
    "es": "No, no tengo hijos."
+  },
+  {
+   "type": "grammar",
+   "title": "Das Verb tener (haben)",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "tengo",
+     "ich habe"
+    ],
+    [
+     "tienes",
+     "du hast"
+    ],
+    [
+     "tiene",
+     "er, sie hat"
+    ],
+    [
+     "tenemos",
+     "wir haben"
+    ],
+    [
+     "tienen",
+     "sie haben"
+    ]
+   ],
+   "note": "Nach no tengo fällt un oder una meist weg: No tengo hermanos."
   },
   {
    "type": "pattern",

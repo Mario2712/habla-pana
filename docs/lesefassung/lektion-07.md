@@ -99,6 +99,18 @@ Frage: Was ist bei vivir anders als bei trabajar? → Bei du und er steht e stat
 | 22 | Andrés wohnt in Acarigua. | **Andrés vive en Acarigua.** |  |  |
 | 23 | Wohnst du hier? | **¿Vives aquí?** |  |  |
 
+📐 **Grammatik kompakt: Verben auf -ar und -ir**
+
+|  | trabajar | vivir |
+|---|---|---|
+| yo | trabajo | vivo |
+| tú | trabajas | vives |
+| él, ella | trabaja | vive |
+| nosotros | trabajamos | vivimos |
+| ellos | trabajan | viven |
+
+💡 Das Muster gilt für fast alle Verben: hablar wie trabajar, escribir wie vivir.
+
 🧱 **Satzbaukasten „Wer wohnt und arbeitet wo?“:** Person + Verb + en + Ort (Familie aus Lektion 4)  
 Muster: **{sv} en {place}.** = {sv} in {place}.  
 Bausteine: {sv}: **Vivo** = Ich wohne / **Trabajo** = Ich arbeite / **Mi hermana vive** = Meine Schwester wohnt / **Andrés trabaja** = Andrés arbeitet / **Estudio** = Ich studiere; {place}: **Viena** = Wien / **Caracas** = Caracas / **Bogotá** = Bogotá / **Austria** = Österreich / **Acarigua** = Acarigua
