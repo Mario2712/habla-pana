@@ -16,6 +16,7 @@ sealed interface Screen {
     data object Home : Screen
     data class Lesson(val id: String) : Screen
     data class Exercises(val id: String) : Screen
+    data object Patterns : Screen
     data object Review : Screen
     data object Settings : Screen
 }
@@ -25,6 +26,12 @@ fun AppRoot(app: HablaApp) {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     val progress by app.progress.state.collectAsState()
     LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
+    LaunchedEffect(Unit) {
+        val today = ProgressRepository.today()
+        app.progress.update { p ->
+            app.lessons.all.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
+        }
+    }
     BackHandler(enabled = screen != Screen.Home) { screen = Screen.Home }
     val home = { screen = Screen.Home }
 
@@ -33,6 +40,7 @@ fun AppRoot(app: HablaApp) {
             app = app,
             openLesson = { screen = Screen.Lesson(it) },
             openExercises = { screen = Screen.Exercises(it) },
+            openPatterns = { screen = Screen.Patterns },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
         )
@@ -49,6 +57,10 @@ fun AppRoot(app: HablaApp) {
                 StudyTimer(app)
                 ExerciseScreen(app, lesson, onExit = home)
             }
+        }
+        Screen.Patterns -> {
+            StudyTimer(app)
+            PatternMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
         }
         Screen.Review -> {
             StudyTimer(app)

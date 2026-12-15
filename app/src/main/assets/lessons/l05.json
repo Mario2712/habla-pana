@@ -104,6 +104,62 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Markt",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Señora": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Buenas. ¿Cuánto cuestan los mangos?",
+     "de": "Hallo. Was kosten die Mangos?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Cinco mangos cuestan dos dólares.",
+     "de": "Fünf Mangos kosten zwei Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué caro! ¿Y las piñas?",
+     "de": "Wie teuer! Und die Ananas?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Las piñas cuestan un dólar.",
+     "de": "Die Ananas kosten einen Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bueno. Quiero dos piñas y cinco mangos.",
+     "de": "Gut. Ich möchte zwei Ananas und fünf Mangos."
+    },
+    {
+     "speaker": "Señora",
+     "es": "Son cuatro dólares.",
+     "de": "Das macht vier Dollar."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Aquí tiene. ¡Gracias!",
+     "de": "Bitte schön. Danke!"
+    },
+    {
+     "speaker": "Señora",
+     "es": "¡A la orden, mijo!",
+     "de": "Gern geschehen, mein Junge!"
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Eins bis zehn"
   },
   {
@@ -149,6 +205,35 @@
    "es": "nueve, diez"
   },
   {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "un café",
+     "de": "ein Kaffee"
+    },
+    {
+     "es": "dos cafés",
+     "de": "zwei Kaffee"
+    },
+    {
+     "es": "una empanada",
+     "de": "eine Empanada"
+    },
+    {
+     "es": "tres empanadas",
+     "de": "drei Empanadas"
+    }
+   ],
+   "question": "Wie bildet man die Mehrzahl?",
+   "options": [
+    "Mit einem -s am Ende",
+    "Mit los davor",
+    "Gar nicht"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -187,6 +272,56 @@
    "type": "practice",
    "de": "Vier Empanadas, bitte.",
    "es": "Cuatro empanadas, por favor."
+  },
+  {
+   "type": "pattern",
+   "title": "Mehrere bestellen",
+   "formula": "Zahl + Ding mit -s",
+   "es": "{num} {item}, por favor.",
+   "de": "{num} {item}, bitte.",
+   "slots": {
+    "num": [
+     {
+      "es": "dos",
+      "de": "zwei"
+     },
+     {
+      "es": "tres",
+      "de": "drei"
+     },
+     {
+      "es": "cuatro",
+      "de": "vier"
+     },
+     {
+      "es": "cinco",
+      "de": "fünf"
+     },
+     {
+      "es": "seis",
+      "de": "sechs"
+     }
+    ],
+    "item": [
+     {
+      "es": "cafés",
+      "de": "Kaffee"
+     },
+     {
+      "es": "empanadas",
+      "de": "Empanadas"
+     },
+     {
+      "es": "jugos",
+      "de": "Säfte"
+     },
+     {
+      "es": "arepas",
+      "de": "Arepas"
+     }
+    ]
+   },
+   "count": 5
   },
   {
    "type": "section",
@@ -372,6 +507,60 @@
    "note": "Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve."
   },
   {
+   "type": "pattern",
+   "title": "Wie alt?",
+   "formula": "Person + tiene + Zahl + años (Familie aus Lektion 4)",
+   "es": "{person} tiene {age} años.",
+   "de": "{person} ist {age} Jahre alt.",
+   "slots": {
+    "person": [
+     {
+      "es": "mi mamá",
+      "de": "meine Mutter"
+     },
+     {
+      "es": "mi papá",
+      "de": "mein Vater"
+     },
+     {
+      "es": "mi hermano",
+      "de": "mein Bruder"
+     },
+     {
+      "es": "mi hermana",
+      "de": "meine Schwester"
+     },
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     }
+    ],
+    "age": [
+     {
+      "es": "treinta y dos",
+      "de": "zweiunddreißig"
+     },
+     {
+      "es": "cuarenta y cinco",
+      "de": "fünfundvierzig"
+     },
+     {
+      "es": "cincuenta",
+      "de": "fünfzig"
+     },
+     {
+      "es": "veintiocho",
+      "de": "achtundzwanzig"
+     },
+     {
+      "es": "sesenta y tres",
+      "de": "dreiundsechzig"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "build",
    "de": "Wie alt bist du?",
    "es": "¿Cuántos años tienes?",
@@ -455,6 +644,56 @@
    "type": "practice",
    "de": "Sie kosten fünfzehn Pesos.",
    "es": "Cuestan quince pesos."
+  },
+  {
+   "type": "pattern",
+   "title": "Preise",
+   "formula": "Ding + cuesta + Zahl + pesos",
+   "es": "{item} cuesta {price} pesos.",
+   "de": "{item} kostet {price} Pesos.",
+   "slots": {
+    "item": [
+     {
+      "es": "el café",
+      "de": "der Kaffee"
+     },
+     {
+      "es": "la empanada",
+      "de": "die Empanada"
+     },
+     {
+      "es": "el jugo",
+      "de": "der Saft"
+     },
+     {
+      "es": "la arepa",
+      "de": "die Arepa"
+     }
+    ],
+    "price": [
+     {
+      "es": "diez",
+      "de": "zehn"
+     },
+     {
+      "es": "quince",
+      "de": "fünfzehn"
+     },
+     {
+      "es": "veinte",
+      "de": "zwanzig"
+     },
+     {
+      "es": "treinta",
+      "de": "dreißig"
+     },
+     {
+      "es": "cincuenta",
+      "de": "fünfzig"
+     }
+    ]
+   },
+   "count": 4
   },
   {
    "type": "explain",
@@ -593,6 +832,42 @@
    "tip": "Zum Beispiel: Tengo cuarenta años."
   },
   {
+   "type": "speak",
+   "situation": "Am Markt plauderst du mit der Verkäuferin. Sag, wie alt du bist und wie viele Geschwister du hast. Dann frag nach Preisen.",
+   "checks": [
+    {
+     "label": "Dein Alter",
+     "keywords": [
+      "anos"
+     ]
+    },
+    {
+     "label": "Deine Familie",
+     "keywords": [
+      "tengo",
+      "hermanos",
+      "hijos"
+     ]
+    },
+    {
+     "label": "Nach dem Preis fragen",
+     "keywords": [
+      "cuanto cuesta",
+      "cuanto cuestan",
+      "cuanto es"
+     ]
+    },
+    {
+     "label": "Auf den Preis reagieren",
+     "keywords": [
+      "que caro",
+      "que barato"
+     ]
+    }
+   ],
+   "example": "Tengo cuarenta años y tengo dos hermanos. ¿Cuánto cuestan los mangos? ¡Qué caro!"
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -685,7 +960,7 @@
   {
    "type": "dialog",
    "title": "Am Markt",
-   "intro": "Andrés kauft am Markt in Acarigua Obst.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés kauft am Markt in Acarigua Obst.",
    "voices": {
     "Andrés": "m",
     "Señora": "f"

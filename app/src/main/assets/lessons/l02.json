@@ -108,6 +108,52 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Busbahnhof",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Buenas! ¿Eres de aquí?",
+     "de": "Hallo! Bist du von hier?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy de Acarigua. ¿Y tú? ¿De dónde eres?",
+     "de": "Ja, ich bin aus Acarigua. Und du? Woher bist du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Soy de Bogotá. Me llamo Valentina.",
+     "de": "Ich bin aus Bogotá. Ich heiße Valentina."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Mucho gusto, Valentina. Yo soy Andrés.",
+     "de": "Freut mich, Valentina. Ich bin Andrés."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Igualmente. ¿Y tu amigo? ¿Es venezolano?",
+     "de": "Gleichfalls. Und dein Freund? Ist er Venezolaner?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, no es venezolano. Es austriaco.",
+     "de": "Nein, er ist kein Venezolaner. Er ist Österreicher."
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Woher kommst du?"
   },
   {
@@ -284,6 +330,31 @@
    "title": "Er und sie"
   },
   {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Soy de Austria.",
+     "de": "Ich bin aus Österreich."
+    },
+    {
+     "es": "Eres de México.",
+     "de": "Du bist aus Mexiko."
+    },
+    {
+     "es": "Es de Lima.",
+     "de": "Er ist aus Lima."
+    }
+   ],
+   "question": "Was ändert sich von Satz zu Satz?",
+   "options": [
+    "Nur das Verb: soy, eres, es",
+    "Das Wort de",
+    "Gar nichts"
+   ],
+   "answer": 0,
+   "explanation": "Das Muster bleibt gleich: Verb + de + Ort. Nur das Verb passt sich an: soy (ich), eres (du), es (er, sie)."
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -343,6 +414,60 @@
    "alt": [
     "¿De dónde es él?"
    ]
+  },
+  {
+   "type": "pattern",
+   "title": "Wer kommt woher?",
+   "formula": "soy / eres / es + de + Ort",
+   "es": "{subj} de {place}.",
+   "de": "{subj} aus {place}.",
+   "slots": {
+    "subj": [
+     {
+      "es": "Soy",
+      "de": "Ich bin"
+     },
+     {
+      "es": "Eres",
+      "de": "Du bist"
+     },
+     {
+      "es": "Andrés es",
+      "de": "Andrés ist"
+     },
+     {
+      "es": "Carmen es",
+      "de": "Carmen ist"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 6
   },
   {
    "type": "section",
@@ -430,6 +555,60 @@
    "es": "¿Eres de México? No, soy de Venezuela."
   },
   {
+   "type": "pattern",
+   "title": "Nein sagen",
+   "formula": "no + Verb + de + Ort",
+   "es": "{subj} de {place}.",
+   "de": "{subj} aus {place}.",
+   "slots": {
+    "subj": [
+     {
+      "es": "No soy",
+      "de": "Ich bin nicht"
+     },
+     {
+      "es": "No eres",
+      "de": "Du bist nicht"
+     },
+     {
+      "es": "Andrés no es",
+      "de": "Andrés ist nicht"
+     },
+     {
+      "es": "Valentina no es",
+      "de": "Valentina ist nicht"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "listen",
    "es": "No, no soy de México.",
    "options": [
@@ -489,6 +668,35 @@
    ],
    "answer": 1,
    "explanation": "Simón Bolívar, genannt „el Libertador“, der Befreier."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Andrés: Soy venezolano.",
+     "de": "Andrés: Ich bin Venezolaner."
+    },
+    {
+     "es": "Daniela: Soy venezolana.",
+     "de": "Daniela: Ich bin Venezolanerin."
+    },
+    {
+     "es": "Lukas: Soy austriaco.",
+     "de": "Lukas: Ich bin Österreicher."
+    },
+    {
+     "es": "Ana: Soy austriaca.",
+     "de": "Ana: Ich bin Österreicherin."
+    }
+   ],
+   "question": "Was fällt dir auf?",
+   "options": [
+    "Männer enden auf -o, Frauen auf -a",
+    "Frauen enden auf -o",
+    "Das hängt vom Land ab"
+   ],
+   "answer": 0,
+   "explanation": ""
   },
   {
    "type": "explain",
@@ -646,6 +854,45 @@
    "tip": "Zum Beispiel: Soy de Austria. ¿Y tú?"
   },
   {
+   "type": "speak",
+   "situation": "Du sitzt im Bus neben Valentina. Stell dich vor, sag woher du kommst und frag sie dasselbe.",
+   "checks": [
+    {
+     "label": "Name",
+     "keywords": [
+      "me llamo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "soy de"
+     ]
+    },
+    {
+     "label": "Nationalität",
+     "keywords": [
+      "austriaco",
+      "austriaca",
+      "aleman",
+      "alemana",
+      "venezolano",
+      "venezolana"
+     ]
+    },
+    {
+     "label": "Zurückfragen",
+     "keywords": [
+      "de donde eres",
+      "y tu",
+      "eres de"
+     ]
+    }
+   ],
+   "example": "Hola, me llamo Lukas. Soy de Austria, soy austriaco. ¿Y tú? ¿De dónde eres?"
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -714,7 +961,7 @@
   {
    "type": "dialog",
    "title": "Am Busbahnhof",
-   "intro": "Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.",
    "voices": {
     "Andrés": "m",
     "Valentina": "f"

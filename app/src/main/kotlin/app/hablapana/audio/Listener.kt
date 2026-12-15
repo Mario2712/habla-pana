@@ -20,7 +20,7 @@ sealed interface Heard {
 class Listener(private val context: Context) {
     fun isAvailable(): Boolean = SpeechRecognizer.isRecognitionAvailable(context)
 
-    suspend fun listen(onReady: () -> Unit = {}): Heard = suspendCancellableCoroutine { cont ->
+    suspend fun listen(longForm: Boolean = false, onReady: () -> Unit = {}): Heard = suspendCancellableCoroutine { cont ->
         val recognizer = SpeechRecognizer.createSpeechRecognizer(context)
         val main = Handler(Looper.getMainLooper())
         var destroyed = false
@@ -54,6 +54,11 @@ class Listener(private val context: Context) {
             putExtra(RecognizerIntent.EXTRA_LANGUAGE, "es-US")
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
             putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
+            if (longForm) {
+                // Längere Pausen erlauben, damit mehrere Sätze am Stück gehen (nicht jedes Gerät beachtet das)
+                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 2500L)
+                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 2500L)
+            }
         }
         recognizer.startListening(intent)
         cont.invokeOnCancellation { release(cancel = true) }

@@ -116,6 +116,57 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Wochenende",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Andrés, ¿qué te gusta hacer el fin de semana?",
+     "de": "Andrés, was machst du gern am Wochenende?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Me gusta jugar béisbol con mis amigos. ¿Y a ti?",
+     "de": "Ich spiele gern Baseball mit meinen Freunden. Und du?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "A mí me gusta el fútbol. Pero el béisbol no mucho.",
+     "de": "Ich mag Fußball. Aber Baseball nicht so sehr."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y te gusta bailar?",
+     "de": "Und tanzt du gern?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, me encanta la salsa.",
+     "de": "Ja, ich liebe Salsa."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Chévere! Esta noche hay una fiesta. ¿Vamos?",
+     "de": "Super! Heute Abend gibt es eine Party. Gehen wir hin?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro que sí!",
+     "de": "Na klar!"
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Was gefällt dir?"
   },
   {
@@ -258,6 +309,35 @@
    "title": "Mehrere Dinge"
   },
   {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me gusta el café.",
+     "de": "Ich mag Kaffee."
+    },
+    {
+     "es": "Me gusta la música.",
+     "de": "Ich mag Musik."
+    },
+    {
+     "es": "Me gustan las arepas.",
+     "de": "Ich mag Arepas."
+    },
+    {
+     "es": "Me gustan los perros.",
+     "de": "Ich mag Hunde."
+    }
+   ],
+   "question": "Wann sagt man gustan?",
+   "options": [
+    "Wenn das, was man mag, Mehrzahl ist",
+    "Wenn man etwas sehr mag",
+    "Bei Essen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -342,6 +422,56 @@
    "es": "A mi hermano le gusta el fútbol."
   },
   {
+   "type": "pattern",
+   "title": "Wer mag was?",
+   "formula": "me / le + gusta(n) + Ding",
+   "es": "{who} {thing}.",
+   "de": "{who} {thing}.",
+   "slots": {
+    "who": [
+     {
+      "es": "Me",
+      "de": "Ich mag"
+     },
+     {
+      "es": "A Andrés le",
+      "de": "Andrés mag"
+     },
+     {
+      "es": "A mi hermano le",
+      "de": "Mein Bruder mag"
+     },
+     {
+      "es": "A mi esposa le",
+      "de": "Meine Frau mag"
+     }
+    ],
+    "thing": [
+     {
+      "es": "gusta el café",
+      "de": "Kaffee"
+     },
+     {
+      "es": "gusta la música",
+      "de": "Musik"
+     },
+     {
+      "es": "gustan las arepas",
+      "de": "Arepas"
+     },
+     {
+      "es": "gustan los perros",
+      "de": "Hunde"
+     },
+     {
+      "es": "gusta el béisbol",
+      "de": "Baseball"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -367,6 +497,56 @@
    "type": "practice",
    "de": "Ich liebe Arepas!",
    "es": "¡Me encantan las arepas!"
+  },
+  {
+   "type": "pattern",
+   "title": "Gern mit der Familie",
+   "formula": "Me gusta + Tätigkeit + con + Familie (Lektion 4 und 7)",
+   "es": "Me gusta {act} con {fam}.",
+   "de": "Ich {act} gern mit {fam}.",
+   "slots": {
+    "act": [
+     {
+      "es": "bailar",
+      "de": "tanze"
+     },
+     {
+      "es": "hablar español",
+      "de": "spreche Spanisch"
+     },
+     {
+      "es": "estudiar",
+      "de": "lerne"
+     },
+     {
+      "es": "jugar fútbol",
+      "de": "spiele Fußball"
+     }
+    ],
+    "fam": [
+     {
+      "es": "mi hermano",
+      "de": "meinem Bruder"
+     },
+     {
+      "es": "mi esposa",
+      "de": "meiner Frau"
+     },
+     {
+      "es": "mis amigos",
+      "de": "meinen Freunden"
+     },
+     {
+      "es": "mi hija",
+      "de": "meiner Tochter"
+     },
+     {
+      "es": "mis padres",
+      "de": "meinen Eltern"
+     }
+    ]
+   },
+   "count": 5
   },
   {
    "type": "listen",
@@ -520,6 +700,68 @@
    "tip": "Zum Beispiel: ¡Sí, me encanta bailar!"
   },
   {
+   "type": "speak",
+   "situation": "Großes Finale! Andrés stellt dich seiner Familie vor. Erzähl ausführlich von dir, mit allem aus Lektion 1 bis 8.",
+   "checks": [
+    {
+     "label": "Begrüßen",
+     "keywords": [
+      "hola",
+      "buenos dias",
+      "buenas"
+     ]
+    },
+    {
+     "label": "Name",
+     "keywords": [
+      "me llamo"
+     ]
+    },
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "soy de"
+     ]
+    },
+    {
+     "label": "Wohnort",
+     "keywords": [
+      "vivo en"
+     ]
+    },
+    {
+     "label": "Familie",
+     "keywords": [
+      "tengo",
+      "mi esposa",
+      "mi esposo",
+      "hermano",
+      "hermana",
+      "hijo",
+      "hija",
+      "casado",
+      "casada"
+     ]
+    },
+    {
+     "label": "Arbeit",
+     "keywords": [
+      "trabajo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Vorlieben",
+     "keywords": [
+      "me gusta",
+      "me encanta",
+      "me gustan"
+     ]
+    }
+   ],
+   "example": "¡Hola! Me llamo Lukas. Soy de Austria y vivo en Viena. Estoy casado y tengo una hija. Soy ingeniero. Me gusta el fútbol y me encanta la salsa."
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -597,7 +839,7 @@
   {
    "type": "dialog",
    "title": "Am Wochenende",
-   "intro": "Andrés und Lukas reden über ihre Freizeit.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas reden über ihre Freizeit.",
    "voices": {
     "Andrés": "m",
     "Lukas": "m"

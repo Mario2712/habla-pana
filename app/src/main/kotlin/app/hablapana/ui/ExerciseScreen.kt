@@ -35,17 +35,41 @@ import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.core.Exercises
 import app.hablapana.core.Lesson
+import app.hablapana.core.Patterns
+import app.hablapana.core.Step
 
-/** Übungsmix: abwechslungsreiche Aufgaben zu einer Lektion, jedes Mal neu gemischt. */
-@OptIn(ExperimentalMaterial3Api::class)
+/** Übungsmix einer Lektion: abwechslungsreiche Aufgaben, jedes Mal neu gemischt. */
 @Composable
 fun ExerciseScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = "🎯 Übungsmix · Lektion ${lesson.number}",
+        names = remember(lesson.id) { Exercises.names(lesson) },
+        makeTasks = { Exercises.mix(lesson) },
+        onExit = onExit,
+    )
+}
+
+/** Satzbaukasten: neue Sätze aus den Mustern aller abgeschlossenen Lektionen. */
+@Composable
+fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = "🧱 Satzbaukasten · alle Muster",
+        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        makeTasks = { Patterns.mixAll(lessons) },
+        onExit = onExit,
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun TaskScreen(app: HablaApp, title: String, names: Set<String>, makeTasks: () -> List<Step>, onExit: () -> Unit) {
     val progress by app.progress.state.collectAsState()
     val context = LocalContext.current
     val listener = remember { Listener(context) }
-    val names = remember(lesson.id) { Exercises.names(lesson) }
     var round by remember { mutableIntStateOf(0) }
-    val tasks = remember(round) { Exercises.mix(lesson) }
+    val tasks = remember(round) { makeTasks() }
     var index by remember(round) { mutableIntStateOf(0) }
     val results = remember(round) { mutableStateMapOf<Int, Boolean>() }
     var finished by remember(round) { mutableStateOf(false) }
@@ -56,7 +80,7 @@ fun ExerciseScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
                 navigationIcon = { IconButton(onClick = onExit) { Icon(Icons.Filled.Close, contentDescription = "Schließen") } },
                 title = {
                     Column {
-                        Text("🎯 Übungsmix · Lektion ${lesson.number}", style = MaterialTheme.typography.titleMedium)
+                        Text(title, style = MaterialTheme.typography.titleMedium)
                         LinearProgressIndicator(
                             progress = { if (finished) 1f else (index + 1f) / tasks.size },
                             modifier = Modifier.fillMaxWidth().padding(top = 6.dp, end = 16.dp),
@@ -86,7 +110,7 @@ fun ExerciseScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
                     Text("$right von ${results.size} Aufgaben auf Anhieb richtig.",
                         style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
                     Text(
-                        if (right == results.size) "Du hast Lektion ${lesson.number} voll im Griff."
+                        if (right == results.size) "Du hast das voll im Griff."
                         else "Jeder Mix ist anders. Noch eine Runde?",
                         textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),
                     )

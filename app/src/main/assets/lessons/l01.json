@@ -164,6 +164,53 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Vor dem Café",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Hola, Carmen! ¿Cómo estás?",
+     "de": "Hallo, Carmen! Wie geht's dir?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Hola, Andrés! Muy bien, ¿y tú?",
+     "de": "Hallo, Andrés! Sehr gut, und dir?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bien, gracias. Mira, él es Lukas.",
+     "de": "Gut, danke. Schau, das ist Lukas."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Hola, Lukas. Mucho gusto.",
+     "de": "Hallo, Lukas. Freut mich."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Igualmente. ¿Cómo te llamas?",
+     "de": "Gleichfalls. Wie heißt du?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Me llamo Carmen. ¡Bienvenido!",
+     "de": "Ich heiße Carmen. Willkommen!"
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Hallo sagen"
   },
   {
@@ -562,6 +609,27 @@
    "es": "Hola, soy Ana."
   },
   {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿Cómo estás?",
+     "de": "Wie geht's dir?"
+    },
+    {
+     "es": "¿Cómo te llamas?",
+     "de": "Wie heißt du?"
+    }
+   ],
+   "question": "Welches Wort steckt in beiden Fragen? Und was heißt es wohl?",
+   "options": [
+    "cómo: wie",
+    "qué: was",
+    "tú: du"
+   ],
+   "answer": 0,
+   "explanation": "Mit ¿Cómo …? fragst du nach dem Wie. Das brauchst du ständig."
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -693,6 +761,66 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "pattern",
+   "title": "Begrüßen und fragen",
+   "formula": "¡Gruß, Name! + Frage",
+   "es": "¡{greet}, {name}! {q}",
+   "de": "{greet}, {name}! {q}",
+   "slots": {
+    "greet": [
+     {
+      "es": "Hola",
+      "de": "Hallo"
+     },
+     {
+      "es": "Buenos días",
+      "de": "Guten Morgen"
+     },
+     {
+      "es": "Buenas tardes",
+      "de": "Guten Tag"
+     },
+     {
+      "es": "Buenas noches",
+      "de": "Guten Abend"
+     }
+    ],
+    "name": [
+     {
+      "es": "Carmen",
+      "de": "Carmen"
+     },
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     },
+     {
+      "es": "Ana",
+      "de": "Ana"
+     },
+     {
+      "es": "Lukas",
+      "de": "Lukas"
+     }
+    ],
+    "q": [
+     {
+      "es": "¿Cómo estás?",
+      "de": "Wie geht's dir?"
+     },
+     {
+      "es": "¿Qué tal?",
+      "de": "Wie läuft's?"
+     },
+     {
+      "es": "¿Cómo te llamas?",
+      "de": "Wie heißt du?"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "respond",
    "situation": "Carmen begrüßt dich auf der Straße. Antworte ihr!",
    "speaker": "Carmen",
@@ -705,6 +833,46 @@
    ],
    "female": true,
    "tip": "Zum Beispiel: Muy bien, gracias. ¿Y tú?"
+  },
+  {
+   "type": "speak",
+   "situation": "Carmen ist neu in der Nachbarschaft. Begrüße sie, stell dich vor und frag nach ihr. Sprich ruhig mehrere Sätze nacheinander.",
+   "checks": [
+    {
+     "label": "Begrüßen",
+     "keywords": [
+      "hola",
+      "buenos dias",
+      "buenas tardes",
+      "buenas noches",
+      "buenas"
+     ]
+    },
+    {
+     "label": "Deinen Namen sagen",
+     "keywords": [
+      "me llamo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Nach ihr fragen",
+     "keywords": [
+      "como estas",
+      "que tal",
+      "como te llamas",
+      "y tu"
+     ]
+    },
+    {
+     "label": "Freut mich",
+     "keywords": [
+      "mucho gusto",
+      "igualmente"
+     ]
+    }
+   ],
+   "example": "¡Hola! Me llamo Lukas. Mucho gusto. ¿Cómo te llamas? ¿Qué tal?"
   },
   {
    "type": "vocab",
@@ -794,7 +962,7 @@
   {
    "type": "dialog",
    "title": "Vor dem Café",
-   "intro": "Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.",
    "voices": {
     "Andrés": "m",
     "Carmen": "f",

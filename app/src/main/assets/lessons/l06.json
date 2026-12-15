@@ -107,7 +107,82 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: In der Stadt",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Lukas": "m",
+    "Señora": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Disculpe, ¿hay una farmacia por aquí?",
+     "de": "Entschuldigen Sie, gibt es hier in der Nähe eine Apotheke?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "Sí, hay una en la Plaza Bolívar.",
+     "de": "Ja, es gibt eine an der Plaza Bolívar."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Está lejos?",
+     "de": "Ist es weit?"
+    },
+    {
+     "speaker": "Señora",
+     "es": "No, está cerca. A tres cuadras. Derecho y después a la izquierda.",
+     "de": "Nein, es ist nah. Drei Blocks. Geradeaus und dann links."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿A la izquierda? Muchas gracias.",
+     "de": "Links? Vielen Dank."
+    },
+    {
+     "speaker": "Señora",
+     "es": "De nada. ¡Que le vaya bien!",
+     "de": "Gern geschehen. Alles Gute!"
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Wo ist …?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Andrés es de Venezuela.",
+     "de": "Andrés ist aus Venezuela."
+    },
+    {
+     "es": "Andrés está en Viena.",
+     "de": "Andrés ist (gerade) in Wien."
+    },
+    {
+     "es": "Soy de Austria.",
+     "de": "Ich bin aus Österreich."
+    },
+    {
+     "es": "El baño está a la derecha.",
+     "de": "Die Toilette ist rechts."
+    }
+   ],
+   "question": "Wann sagt man está statt es?",
+   "options": [
+    "Wenn es darum geht, wo etwas gerade ist",
+    "Wenn es um die Herkunft geht",
+    "Bei Namen"
+   ],
+   "answer": 0,
+   "explanation": "Herkunft und wer man ist: ser (soy, es). Wo man gerade ist: estar (está)."
   },
   {
    "type": "explain",
@@ -340,6 +415,56 @@
    "es": "No, está cerca."
   },
   {
+   "type": "pattern",
+   "title": "Wo ist was?",
+   "formula": "Ort + está + Richtung",
+   "es": "{place} está {dir}.",
+   "de": "{place} ist {dir}.",
+   "slots": {
+    "place": [
+     {
+      "es": "el baño",
+      "de": "die Toilette"
+     },
+     {
+      "es": "la farmacia",
+      "de": "die Apotheke"
+     },
+     {
+      "es": "el banco",
+      "de": "die Bank"
+     },
+     {
+      "es": "el supermercado",
+      "de": "der Supermarkt"
+     }
+    ],
+    "dir": [
+     {
+      "es": "a la derecha",
+      "de": "rechts"
+     },
+     {
+      "es": "a la izquierda",
+      "de": "links"
+     },
+     {
+      "es": "cerca",
+      "de": "in der Nähe"
+     },
+     {
+      "es": "allá",
+      "de": "dort"
+     },
+     {
+      "es": "a dos cuadras",
+      "de": "zwei Blocks entfernt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "build",
    "de": "Die Apotheke ist links.",
    "es": "La farmacia está a la izquierda.",
@@ -390,6 +515,38 @@
    "alt": [
     "No, no hay banco aquí."
    ]
+  },
+  {
+   "type": "pattern",
+   "title": "Gibt es …?",
+   "formula": "Disculpe, ¿hay + un/una … + por aquí?",
+   "es": "Disculpe, ¿hay {place} por aquí?",
+   "de": "Entschuldigen Sie, gibt es hier in der Nähe {place}?",
+   "slots": {
+    "place": [
+     {
+      "es": "una farmacia",
+      "de": "eine Apotheke"
+     },
+     {
+      "es": "un banco",
+      "de": "eine Bank"
+     },
+     {
+      "es": "un supermercado",
+      "de": "einen Supermarkt"
+     },
+     {
+      "es": "un baño",
+      "de": "eine Toilette"
+     },
+     {
+      "es": "un café",
+      "de": "ein Café"
+     }
+    ]
+   },
+   "count": 4
   },
   {
    "type": "listen",
@@ -578,6 +735,46 @@
    "tip": "Zum Beispiel: Está allá, a la izquierda."
   },
   {
+   "type": "speak",
+   "situation": "Ein Tourist fragt dich nach der Apotheke. Erklär ihm den Weg in mehreren Sätzen.",
+   "checks": [
+    {
+     "label": "Sagen, wo sie ist",
+     "keywords": [
+      "esta",
+      "hay"
+     ]
+    },
+    {
+     "label": "Richtung",
+     "keywords": [
+      "derecha",
+      "izquierda",
+      "derecho"
+     ]
+    },
+    {
+     "label": "Entfernung",
+     "keywords": [
+      "cuadras",
+      "cerca",
+      "lejos"
+     ]
+    },
+    {
+     "label": "Freundlich sein",
+     "keywords": [
+      "de nada",
+      "con gusto",
+      "a la orden",
+      "disculpe",
+      "perdon"
+     ]
+    }
+   ],
+   "example": "La farmacia está cerca. Derecho dos cuadras y después a la izquierda. ¡De nada!"
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -662,7 +859,7 @@
   {
    "type": "dialog",
    "title": "In der Stadt",
-   "intro": "Lukas sucht eine Apotheke und fragt eine Frau.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas sucht eine Apotheke und fragt eine Frau.",
    "voices": {
     "Lukas": "m",
     "Señora": "f"

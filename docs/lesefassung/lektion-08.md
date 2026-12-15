@@ -13,6 +13,22 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
 | 4 | Ich arbeite viel. | **Trabajo mucho.** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Am Wochenende
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Lukas | **Andrés, ¿qué te gusta hacer el fin de semana?** | Andrés, was machst du gern am Wochenende? |
+| Andrés | **Me gusta jugar béisbol con mis amigos. ¿Y a ti?** | Ich spiele gern Baseball mit meinen Freunden. Und du? |
+| Lukas | **A mí me gusta el fútbol. Pero el béisbol no mucho.** | Ich mag Fußball. Aber Baseball nicht so sehr. |
+| Andrés | **¿Y te gusta bailar?** | Und tanzt du gern? |
+| Lukas | **Sí, me encanta la salsa.** | Ja, ich liebe Salsa. |
+| Andrés | **¡Chévere! Esta noche hay una fiesta. ¿Vamos?** | Super! Heute Abend gibt es eine Party. Gehen wir hin? |
+| Lukas | **¡Claro que sí!** | Na klar! |
+
 ## Was gefällt dir?
 
 > Heute wird's gemütlich! Auf Spanisch dreht man's um. Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir. **Me gusta el café.** Und hier mit Artikel: el café.
@@ -51,6 +67,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Mehrere Dinge
 
+🔍 **Entdecke das Muster:** **Me gusta el café.** (Ich mag Kaffee.) · **Me gusta la música.** (Ich mag Musik.) · **Me gustan las arepas.** (Ich mag Arepas.) · **Me gustan los perros.** (Ich mag Hunde.)  
+Frage: Wann sagt man gustan? → Wenn das, was man mag, Mehrzahl ist. 
+
 > Mehrere Dinge? Dann heißt es: **gustan.** **Me gustan las arepas.** Die Arepas gefallen mir.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -72,12 +91,20 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 22 | Sie tanzt gern. | **Le gusta bailar.** | A ella le gusta bailar. |  |
 | 23 | Mein Bruder mag Fußball. | **A mi hermano le gusta el fútbol.** |  |  |
 
+🧱 **Satzbaukasten „Wer mag was?“:** me / le + gusta(n) + Ding  
+Muster: **{who} {thing}.** = {who} {thing}.  
+Bausteine: {who}: **Me** = Ich mag / **A Andrés le** = Andrés mag / **A mi hermano le** = Mein Bruder mag / **A mi esposa le** = Meine Frau mag; {thing}: **gusta el café** = Kaffee / **gusta la música** = Musik / **gustan las arepas** = Arepas / **gustan los perros** = Hunde / **gusta el béisbol** = Baseball
+
 > Richtig, richtig gern? **Me encanta.** Ich liebe es! **Me encanta la salsa.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 24 | Ich liebe Salsa! | **¡Me encanta la salsa!** |  |  |
 | 25 | Ich liebe Arepas! | **¡Me encantan las arepas!** |  |  |
+
+🧱 **Satzbaukasten „Gern mit der Familie“:** Me gusta + Tätigkeit + con + Familie (Lektion 4 und 7)  
+Muster: **Me gusta {act} con {fam}.** = Ich {act} gern mit {fam}.  
+Bausteine: {act}: **bailar** = tanze / **hablar español** = spreche Spanisch / **estudiar** = lerne / **jugar fútbol** = spiele Fußball; {fam}: **mi hermano** = meinem Bruder / **mi esposa** = meiner Frau / **mis amigos** = meinen Freunden / **mi hija** = meiner Tochter / **mis padres** = meinen Eltern
 
 👂 **Hören:** **No me gusta el té, pero me encanta el café.** → Ich mag keinen Tee, aber ich liebe Kaffee.  (Auswahl: Ich mag Tee, aber keinen Kaffee. / Ich mag keinen Tee, aber ich liebe Kaffee. / Ich mag weder Tee noch Kaffee.)
 
@@ -104,6 +131,10 @@ Aus Mexiko · ✔ Aus der Dominikanischen Republik · Aus Chile
 💬 **Antworten:** Andrés fragt dich auf einer Feier. Andrés: **¿Te gusta bailar?**  
 Gilt als richtig, wenn die Antwort enthält: me gusta / no me gusta / sí / no / me encanta. Zum Beispiel: ¡Sí, me encanta bailar!
 
+🗣️ **Erzähl mal:** Großes Finale! Andrés stellt dich seiner Familie vor. Erzähl ausführlich von dir, mit allem aus Lektion 1 bis 8.  
+Checkliste: Begrüßen (hola, buenos dias, buenas); Name (me llamo); Herkunft (soy de); Wohnort (vivo en); Familie (tengo, mi esposa, mi esposo, hermano, hermana, hijo, hija, casado, casada); Arbeit (trabajo, soy); Vorlieben (me gusta, me encanta, me gustan)  
+Beispiel: **¡Hola! Me llamo Lukas. Soy de Austria y vivo en Viena. Estoy casado y tengo una hija. Soy ingeniero. Me gusta el fútbol y me encanta la salsa.**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -128,7 +159,7 @@ Gilt als richtig, wenn die Antwort enthält: me gusta / no me gusta / sí / no /
 
 ### Dialog: Am Wochenende
 
-*Andrés und Lukas reden über ihre Freizeit.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas reden über ihre Freizeit.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

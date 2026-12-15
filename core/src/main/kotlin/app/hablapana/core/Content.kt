@@ -70,6 +70,24 @@ object Content {
                     if (step.es.split(GAP).size != 2) p += "$at: Lückentext braucht genau eine Lücke ($GAP)"
                     if (step.answer !in step.options.indices) p += "$at: richtige Antwort außerhalb der Liste"
                 }
+                is Step.Discover -> {
+                    if (step.examples.size < 2) p += "$at: Entdecken braucht mindestens 2 Beispiele"
+                    if (step.answer !in step.options.indices) p += "$at: richtige Antwort außerhalb der Liste"
+                }
+                is Step.Pattern -> {
+                    val keys = Patterns.placeholders(step.es)
+                    if (keys != Patterns.placeholders(step.de)) p += "$at: Platzhalter in es und de verschieden"
+                    keys.filter { step.slots[it].isNullOrEmpty() }.forEach { p += "$at: Baustein {$it} hat keine Werte" }
+                    if (keys.isNotEmpty() && keys.all { !step.slots[it].isNullOrEmpty() }) {
+                        Patterns.generate(step, kotlin.random.Random(0), 50).forEach {
+                            if (it.es.split(" ").size > 16) p += "$at: erzeugter Satz zu lang: ${it.es}"
+                        }
+                    }
+                }
+                is Step.Speak -> {
+                    if (step.checks.isEmpty()) p += "$at: Erzähl mal braucht eine Checkliste"
+                    step.checks.forEach { if (it.keywords.isEmpty()) p += "$at: Punkt „${it.label}“ ohne Stichwörter" }
+                }
                 is Step.Respond -> {
                     if (step.accepted.isEmpty()) p += "$at: Antworten braucht mindestens eine richtige Antwort"
                     if (step.prompt.isBlank()) p += "$at: Frage fehlt"

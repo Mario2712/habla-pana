@@ -13,6 +13,23 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Woher bist du? | **¿De dónde eres?** |  |  |
 | 4 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Fotos von der Familie
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **Mira, esta es mi familia.** | Schau, das ist meine Familie. |
+| Lukas | **¿Quién es ella?** | Wer ist sie? |
+| Andrés | **Es mi mamá. Se llama Rosa.** | Das ist meine Mama. Sie heißt Rosa. |
+| Lukas | **¿Y él? ¿Es tu papá?** | Und er? Ist das dein Papa? |
+| Andrés | **No, es mi hermano Luis. Mi papá no está en la foto.** | Nein, das ist mein Bruder Luis. Mein Papa ist nicht auf dem Foto. |
+| Lukas | **¿Tienes más hermanos?** | Hast du noch mehr Geschwister? |
+| Andrés | **Sí, una hermana, Daniela. ¿Y tú? ¿Tienes hermanos?** | Ja, eine Schwester, Daniela. Und du? Hast du Geschwister? |
+| Lukas | **No, no tengo hermanos. Pero tengo una hija.** | Nein, ich habe keine Geschwister. Aber ich habe eine Tochter. |
+
 ## Ich habe …
 
 > Heute lernst du die Familie von Andrés kennen! Erst ein superwichtiges Wort: **tengo.** Ich habe. Ein Bruder: **un hermano.** Eine Schwester: **una hermana.**
@@ -57,6 +74,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 16 | Mein Bruder heißt Luis. | **Mi hermano se llama Luis.** |  |  |
 | 17 | Wie heißt dein Bruder? | **¿Cómo se llama tu hermano?** |  |  |
 
+🧱 **Satzbaukasten „Nach Namen fragen“:** ¿Cómo se llama + tu …?  
+Muster: **¿Cómo se llama {fam}?** = Wie heißt {fam}?  
+Bausteine: {fam}: **tu hermano** = dein Bruder / **tu hermana** = deine Schwester / **tu papá** = dein Vater / **tu mamá** = deine Mutter / **tu esposa** = deine Frau / **tu hijo** = dein Sohn / **tu hija** = deine Tochter
+
 ## Eltern und Kinder
 
 > Vater und Mutter: **el padre, la madre.** Im Alltag sagt man aber fast immer: **papá y mamá.** Betonung am Ende!
@@ -65,6 +86,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 |---|---|---|---|---|
 | 18 | Mein Vater. | **Mi papá.** | Mi padre. |  |
 | 19 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** | Mi madre se llama Rosa. |  |
+
+🔍 **Entdecke das Muster:** **mi hermano** (mein Bruder) · **mis hermanos** (meine Geschwister) · **mi hija** (meine Tochter) · **mis hijos** (meine Kinder)  
+Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind. 
 
 > Mehrere? Dann kommt ein S dazu. **Mis padres.** Meine Eltern. Und sie sind: **son.** **Mis padres son de Acarigua.**
 
@@ -83,6 +107,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 25 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
 | 26 | Nein, ich habe keine Kinder. | **No, no tengo hijos.** |  |  |
 
+🧱 **Satzbaukasten „Was hast du?“:** tengo / tienes + un/una + Familie  
+Muster: **{v} {obj}.** = {v} {obj}.  
+Bausteine: {v}: **Tengo** = Ich habe / **Tienes** = Du hast; {obj}: **un hermano** = einen Bruder / **una hermana** = eine Schwester / **un hijo** = einen Sohn / **una hija** = eine Tochter
+
 > Und der Partner? Ehemann: **el esposo.** Ehefrau: **la esposa.** Ich bin verheiratet: **Estoy casado.** Als Frau: **Estoy casada.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -91,6 +119,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 28 | Ich bin verheiratet. | **Estoy casado.** | Estoy casada. |  |
 | 29 | Bist du verheiratet? | **¿Estás casado?** | ¿Estás casada? |  |
 | 30 | Meine Frau ist aus Venezuela. | **Mi esposa es de Venezuela.** |  |  |
+
+🧱 **Satzbaukasten „Familie und Herkunft“:** Familie + es de + Ort (aus Lektion 2)  
+Muster: **{fam} es de {place}.** = {fam} ist aus {place}.  
+Bausteine: {fam}: **mi esposa** = meine Frau / **mi hermano** = mein Bruder / **mi mamá** = meine Mutter / **mi papá** = mein Vater; {place}: **México** = Mexiko / **Colombia** = Kolumbien / **Austria** = Österreich / **Venezuela** = Venezuela / **Alemania** = Deutschland / **Lima** = Lima
 
 🔗 **Paare finden:** **el padre** = der Vater · **la madre** = die Mutter · **el hermano** = der Bruder · **la hija** = die Tochter · **la esposa** = die Ehefrau
 
@@ -118,6 +150,10 @@ Vom Vater · ✔ Von der Mutter · Vom Geburtsort
 💬 **Antworten:** Valentina fragt dich nach deiner Familie. Valentina: **¿Tienes hermanos?**  
 Gilt als richtig, wenn die Antwort enthält: tengo / no tengo / sí / no. Zum Beispiel: Sí, tengo una hermana. ¿Y tú?
 
+🗣️ **Erzähl mal:** Zeig Andrés ein Foto von deiner Familie und erzähl dazu.  
+Checkliste: Geschwister (hermano, hermana, hermanos); Eltern (papa, mama, padres); Namen (se llama); Partner oder Kinder (esposa, esposo, hijo, hija, hijos, casado, casada); Herkunft (es de, son de)  
+Beispiel: **Mira, esta es mi familia. Tengo una hermana, se llama Eva. Mis padres son de Viena. Estoy casado y mi esposa es de Venezuela.**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -143,7 +179,7 @@ Gilt als richtig, wenn die Antwort enthält: tengo / no tengo / sí / no. Zum Be
 
 ### Dialog: Fotos von der Familie
 
-*Andrés zeigt Lukas Fotos auf dem Handy.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés zeigt Lukas Fotos auf dem Handy.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

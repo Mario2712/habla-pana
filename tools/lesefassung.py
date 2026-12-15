@@ -20,6 +20,15 @@ def special(st):
         return [f"👂 **Hören:** **{st['es']}** → {st['options'][st['answer']]}  (Auswahl: {' / '.join(st['options'])})", ""]
     if t == "gap":
         return [f"✏️ **Lücke:** {st['de']} → **{st['es']}**  (Auswahl: {' / '.join(st['options'])}; richtig: {st['options'][st['answer']]})", ""]
+    if t == "discover":
+        ex = " · ".join(f"**{e['es']}** ({e['de']})" for e in st["examples"])
+        return [f"🔍 **Entdecke das Muster:** {ex}  ", f"Frage: {st['question']} → {st['options'][st['answer']]}. {st.get('explanation','')}", ""]
+    if t == "pattern":
+        slots = "; ".join(f"{{{k}}}: " + " / ".join(f"**{o['es']}** = {o['de']}" for o in v) for k, v in st["slots"].items())
+        return [f"🧱 **Satzbaukasten „{st['title']}“:** {st['formula']}  ", f"Muster: **{st['es']}** = {st['de']}  ", f"Bausteine: {slots}", ""]
+    if t == "speak":
+        checks = "; ".join(f"{c['label']} ({', '.join(c['keywords'])})" for c in st["checks"])
+        return [f"🗣️ **Erzähl mal:** {st['situation']}  ", f"Checkliste: {checks}  ", f"Beispiel: **{st['example']}**", ""]
     if t == "respond":
         return [f"💬 **Antworten:** {st['situation']} {st['speaker']}: **{st['prompt']}**  ",
                 f"Gilt als richtig, wenn die Antwort enthält: {' / '.join(st['accepted'])}. {st.get('tip','')}", ""]

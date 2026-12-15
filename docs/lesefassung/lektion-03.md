@@ -13,9 +13,30 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Nein, ich bin nicht aus Mexiko. | **No, no soy de México.** |  |  |
 | 4 | Guten Morgen! Wie geht's dir? | **¡Buenos días! ¿Cómo estás?** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Im Café von Carmen
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **¡Buenos días, tía!** | Guten Morgen, Tante! |
+| Carmen | **¡Hola, mijo! ¿Qué quieres?** | Hallo, mein Junge! Was möchtest du? |
+| Andrés | **Una arepa de queso y un marrón, por favor.** | Eine Arepa mit Käse und einen Kaffee mit Milch, bitte. |
+| Carmen | **¿Y tu amigo? ¿Qué quiere?** | Und dein Freund? Was möchte er? |
+| Lukas | **¿Me da una empanada de pollo, por favor? Y un jugo.** | Bekomme ich eine Empanada mit Hähnchen, bitte? Und einen Saft. |
+| Carmen | **¿Quieres café también?** | Möchtest du auch Kaffee? |
+| Lukas | **No, gracias. No quiero café.** | Nein, danke. Ich möchte keinen Kaffee. |
+| Andrés | **Gracias, tía. ¿Cuánto es?** | Danke, Tante. Was macht das? |
+| Carmen | **¡Nada, mijo! ¡A la orden!** | Nichts, mein Junge! Gern geschehen! |
+
 ## Ich möchte …
 
 > Hunger? Wir gehen mit Andrés ins Café! Das wichtigste Wort zum Bestellen: **quiero.** Ich möchte. Wörtlich: ich will. Klingt frech? Ist es nicht! Vor allem mit **por favor.** Bitte.
+
+🔍 **Entdecke das Muster:** **un café** (ein Kaffee) · **un jugo** (ein Saft) · **una empanada** (eine Empanada) · **una arepa** (eine Arepa)  
+Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter auf -a sind meist weiblich: una. Die meisten anderen sind männlich: un.
 
 > Ein Kaffee: **un café.** Eine Empanada: **una empanada.** Warum mal **un,** mal **una?** Café ist männlich. Empanada ist weiblich. Fertig! Also: **Quiero un café.**
 
@@ -64,6 +85,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 19 | Einen Kaffee und eine Empanada. | **Un café y una empanada.** |  |  |
 | 20 | Ich möchte einen Saft und eine Empanada mit Käse. | **Quiero un jugo y una empanada de queso.** |  |  |
 
+🧱 **Satzbaukasten „Bestellen“:** Quiero + Getränk + con/sin … + y + Essen  
+Muster: **Quiero {drink} {mod} y {food}, por favor.** = Ich möchte {drink} {mod} und {food}, bitte.  
+Bausteine: {drink}: **un café** = einen Kaffee / **un té** = einen Tee; {mod}: **con leche** = mit Milch / **sin azúcar** = ohne Zucker; {food}: **una empanada de queso** = eine Empanada mit Käse / **una empanada de pollo** = eine Empanada mit Hähnchen / **una empanada de carne** = eine Empanada mit Fleisch
+
 ✏️ **Lücke:** Ich möchte einen Saft. → **Quiero ___ jugo.**  (Auswahl: un / una; richtig: un)
 
 🧩 **Satzbau:** Ich möchte einen Kaffee mit Milch. → **Quiero un café con leche.** (Ablenkwörter: una, sin)
@@ -76,6 +101,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 |---|---|---|---|---|
 | 21 | Bekomme ich einen Kaffee, bitte? | **¿Me da un café, por favor?** |  |  |
 | 22 | Bekomme ich eine Empanada mit Käse, bitte? | **¿Me da una empanada de queso, por favor?** |  |  |
+
+🧱 **Satzbaukasten „Höflich bestellen“:** ¿Me da + Ding, por favor?  
+Muster: **¿Me da {item}, por favor?** = Bekomme ich {item}, bitte?  
+Bausteine: {item}: **un café con leche** = einen Kaffee mit Milch / **un té sin azúcar** = einen Tee ohne Zucker / **un jugo** = einen Saft / **una empanada de pollo** = eine Empanada mit Hähnchen / **la cuenta** = die Rechnung
 
 ## Was möchtest du?
 
@@ -128,6 +157,10 @@ la cuenta · ✔ la propina · el azúcar
 💬 **Antworten:** Du stehst im Café. Die Kellnerin fragt, was du möchtest. Bestell etwas! Carmen: **¡Buenos días! ¿Qué quieres?**  
 Gilt als richtig, wenn die Antwort enthält: quiero un café / quiero un té / quiero un jugo / quiero una empanada / me da / quiero. Zum Beispiel: Quiero un café con leche y una empanada de queso, por favor.
 
+🗣️ **Erzähl mal:** Du bist im Café. Bestell ein Getränk und etwas zu essen, frag nach dem Preis und bedank dich.  
+Checkliste: Grüßen (buenos dias, buenas, hola); Bestellen (quiero, me da); Mit oder ohne (con, sin, de); Nach dem Preis fragen (cuanto es, cuanto cuesta, la cuenta); Danke sagen (gracias)  
+Beispiel: **¡Buenos días! Quiero un café con leche y una empanada de queso, por favor. ¿Cuánto es? ¡Gracias!**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -159,7 +192,7 @@ Gilt als richtig, wenn die Antwort enthält: quiero un café / quiero un té / q
 
 ### Dialog: Im Café von Carmen
 
-*Andrés und Lukas frühstücken in Acarigua. Carmen, die Tante von Andrés, bedient.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas frühstücken in Acarigua. Carmen, die Tante von Andrés, bedient.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

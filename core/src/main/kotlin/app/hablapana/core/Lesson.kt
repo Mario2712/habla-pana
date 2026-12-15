@@ -16,6 +16,16 @@ data class Lesson(
     val exercises: List<Step> = emptyList(),
 ) {
     val words: List<Word> get() = steps.filterIsInstance<Step.Vocab>().flatMap { it.words }
+
+    /** Erster Übungssatz der Lektion, in dem die Vokabel vorkommt: für das Lernen im Zusammenhang. */
+    fun exampleFor(word: Word): Step.Practice? {
+        val head = AnswerMatcher.normalize(word.es.substringBefore(" / ").replace("…", " ")).trim()
+        if (head.isEmpty()) return null
+        return steps.filterIsInstance<Step.Practice>().firstOrNull { p ->
+            val sentence = " " + AnswerMatcher.normalize(p.es) + " "
+            sentence.contains(" $head ") && AnswerMatcher.normalize(p.es) != head
+        }
+    }
 }
 
 enum class Lang { DE, ES }
@@ -104,6 +114,37 @@ sealed class Step {
         val tip: String = "",
     ) : Step()
 
+    /** Entdecke das Muster: Beispiele ansehen, Regel selbst herausfinden. */
+    @Serializable
+    @SerialName("discover")
+    data class Discover(
+        val examples: List<WordPair>,
+        val question: String,
+        val options: List<String>,
+        val answer: Int,
+        val explanation: String = "",
+    ) : Step()
+
+    /**
+     * Satzbaukasten: ein Muster mit Platzhaltern wie {getraenk}. Daraus entstehen jedes Mal
+     * neue Sätze, die gesprochen werden. [formula] zeigt das Muster in Kurzform.
+     */
+    @Serializable
+    @SerialName("pattern")
+    data class Pattern(
+        val title: String,
+        val formula: String,
+        val es: String,
+        val de: String,
+        val slots: Map<String, List<WordPair>>,
+        val count: Int = 5,
+    ) : Step()
+
+    /** Erzähl mal: frei mehrere Sätze sprechen; die Checkliste zeigt, was schon vorkam. */
+    @Serializable
+    @SerialName("speak")
+    data class Speak(val situation: String, val checks: List<Check>, val example: String) : Step()
+
     /** Verständnisfrage. */
     @Serializable
     @SerialName("quiz")
@@ -126,6 +167,9 @@ const val GAP = "___"
 
 /** Abzeichen für Wissenswertes (Gesellschaft, Geschichte, Gepflogenheiten); zählt nicht als Lernstoff. */
 const val CULTURE_BADGE = "🌎 Gut zu wissen"
+
+@Serializable
+data class Check(val label: String, val keywords: List<String>)
 
 @Serializable
 data class WordPair(val es: String, val de: String)

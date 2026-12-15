@@ -16,6 +16,9 @@ data class Card(
     val reps: Int = 0,
     val lapses: Int = 0,
     val due: Long = 0,
+    /** Beispielsatz aus der Lektion (Spanisch und Deutsch), für das Lernen im Zusammenhang */
+    val example: String? = null,
+    val exampleDe: String? = null,
 ) {
     val isNew: Boolean get() = reps == 0 && lapses == 0
 }
@@ -56,8 +59,10 @@ object Scheduler {
     }
 
     /** Für jede Vokabel eine Karte in beide Richtungen. */
-    fun cardsFor(word: Word, today: Long): List<Card> = listOf(
-        Card(id = "w:${word.es}:es", front = word.es, back = word.de, frontLang = Lang.ES, due = today),
-        Card(id = "w:${word.es}:de", front = word.de, back = word.es, frontLang = Lang.DE, due = today),
+    fun cardsFor(word: Word, today: Long, example: Step.Practice? = null): List<Card> = listOf(
+        Card(id = "w:${word.es}:es", front = word.es, back = word.de, frontLang = Lang.ES, due = today,
+            example = example?.es, exampleDe = example?.de),
+        Card(id = "w:${word.es}:de", front = word.de, back = word.es, frontLang = Lang.DE, due = today,
+            example = example?.es, exampleDe = example?.de),
     )
 }

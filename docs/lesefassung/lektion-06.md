@@ -13,7 +13,25 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
 | 4 | Hast du Geschwister? | **¿Tienes hermanos?** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: In der Stadt
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Lukas | **Disculpe, ¿hay una farmacia por aquí?** | Entschuldigen Sie, gibt es hier in der Nähe eine Apotheke? |
+| Señora | **Sí, hay una en la Plaza Bolívar.** | Ja, es gibt eine an der Plaza Bolívar. |
+| Lukas | **¿Está lejos?** | Ist es weit? |
+| Señora | **No, está cerca. A tres cuadras. Derecho y después a la izquierda.** | Nein, es ist nah. Drei Blocks. Geradeaus und dann links. |
+| Lukas | **¿A la izquierda? Muchas gracias.** | Links? Vielen Dank. |
+| Señora | **De nada. ¡Que le vaya bien!** | Gern geschehen. Alles Gute! |
+
 ## Wo ist …?
+
+🔍 **Entdecke das Muster:** **Andrés es de Venezuela.** (Andrés ist aus Venezuela.) · **Andrés está en Viena.** (Andrés ist (gerade) in Wien.) · **Soy de Austria.** (Ich bin aus Österreich.) · **El baño está a la derecha.** (Die Toilette ist rechts.)  
+Frage: Wann sagt man está statt es? → Wenn es darum geht, wo etwas gerade ist. Herkunft und wer man ist: ser (soy, es). Wo man gerade ist: estar (está).
 
 > Heute bist du in der Stadt unterwegs! Die wichtigste Frage: **¿Dónde está …?** Wo ist …? Für Orte nimmt man **está.** Nicht es!
 
@@ -61,6 +79,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 18 | Ist es weit? | **¿Está lejos?** |  |  |
 | 19 | Nein, es ist nah. | **No, está cerca.** |  |  |
 
+🧱 **Satzbaukasten „Wo ist was?“:** Ort + está + Richtung  
+Muster: **{place} está {dir}.** = {place} ist {dir}.  
+Bausteine: {place}: **el baño** = die Toilette / **la farmacia** = die Apotheke / **el banco** = die Bank / **el supermercado** = der Supermarkt; {dir}: **a la derecha** = rechts / **a la izquierda** = links / **cerca** = in der Nähe / **allá** = dort / **a dos cuadras** = zwei Blocks entfernt
+
 🧩 **Satzbau:** Die Apotheke ist links. → **La farmacia está a la izquierda.** (Ablenkwörter: derecha)
 
 ## Es gibt …
@@ -73,6 +95,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 21 | Gibt es eine Toilette? | **¿Hay un baño?** |  |  |
 | 22 | Ja, es gibt einen Supermarkt. | **Sí, hay un supermercado.** |  |  |
 | 23 | Nein, hier gibt es keine Bank. | **No, aquí no hay banco.** | No, no hay banco aquí. |  |
+
+🧱 **Satzbaukasten „Gibt es …?“:** Disculpe, ¿hay + un/una … + por aquí?  
+Muster: **Disculpe, ¿hay {place} por aquí?** = Entschuldigen Sie, gibt es hier in der Nähe {place}?  
+Bausteine: {place}: **una farmacia** = eine Apotheke / **un banco** = eine Bank / **un supermercado** = einen Supermarkt / **un baño** = eine Toilette / **un café** = ein Café
 
 👂 **Hören:** **La farmacia está a la derecha.** → Die Apotheke ist rechts.  (Auswahl: Die Apotheke ist links. / Die Apotheke ist rechts. / Die Apotheke ist weit weg.)
 
@@ -107,6 +133,10 @@ Mit Postleitzahl · ✔ Mit Orientierungspunkten wie einer Kirche · Mit Koordin
 💬 **Antworten:** Eine Touristin spricht dich an. Hilf ihr! Turista: **Disculpe, ¿dónde está el baño?**  
 Gilt als richtig, wenn die Antwort enthält: a la derecha / a la izquierda / derecho / allá / aquí / está. Zum Beispiel: Está allá, a la izquierda.
 
+🗣️ **Erzähl mal:** Ein Tourist fragt dich nach der Apotheke. Erklär ihm den Weg in mehreren Sätzen.  
+Checkliste: Sagen, wo sie ist (esta, hay); Richtung (derecha, izquierda, derecho); Entfernung (cuadras, cerca, lejos); Freundlich sein (de nada, con gusto, a la orden, disculpe, perdon)  
+Beispiel: **La farmacia está cerca. Derecho dos cuadras y después a la izquierda. ¡De nada!**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -133,7 +163,7 @@ Gilt als richtig, wenn die Antwort enthält: a la derecha / a la izquierda / der
 
 ### Dialog: In der Stadt
 
-*Lukas sucht eine Apotheke und fragt eine Frau.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Lukas sucht eine Apotheke und fragt eine Frau.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

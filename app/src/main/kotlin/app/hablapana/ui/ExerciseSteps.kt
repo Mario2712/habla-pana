@@ -62,7 +62,7 @@ class MicState {
 }
 
 @Composable
-fun rememberMic(listener: Listener, onHeard: (List<String>) -> Unit): MicState {
+fun rememberMic(listener: Listener, longForm: Boolean = false, onHeard: (List<String>) -> Unit): MicState {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val state = remember { MicState() }
@@ -74,7 +74,7 @@ fun rememberMic(listener: Listener, onHeard: (List<String>) -> Unit): MicState {
         state.open = false
         state.listening = true
         job = scope.launch {
-            val heard = listener.listen(onReady = { state.open = true })
+            val heard = listener.listen(longForm = longForm, onReady = { state.open = true })
             state.listening = false
             when (heard) {
                 is Heard.Text -> latest(heard.alternatives)
@@ -98,7 +98,7 @@ fun rememberMic(listener: Listener, onHeard: (List<String>) -> Unit): MicState {
 }
 
 @Composable
-private fun MicStatus(mic: MicState) {
+internal fun MicStatus(mic: MicState) {
     if (mic.listening) {
         Text(if (mic.open) "🎤 Ich höre zu …" else "Mikrofon startet …",
             color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleMedium)
@@ -107,13 +107,13 @@ private fun MicStatus(mic: MicState) {
 }
 
 @Composable
-private fun ResultLine(ok: Boolean, good: String = "✅ ¡Muy bien!", bad: String = "❌ Nicht ganz.") {
+internal fun ResultLine(ok: Boolean, good: String = "✅ ¡Muy bien!", bad: String = "❌ Nicht ganz.") {
     Text(if (ok) good else bad, color = if (ok) Feedback.good else Feedback.wrong,
         style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
 }
 
 @Composable
-private fun SolutionCard(es: String, de: String? = null, note: String? = null) {
+internal fun SolutionCard(es: String, de: String? = null, note: String? = null) {
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer), modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(es, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
@@ -125,7 +125,7 @@ private fun SolutionCard(es: String, de: String? = null, note: String? = null) {
 
 /** Antwortknopf, der nach der Wahl grün/rot gefärbt wird. */
 @Composable
-private fun ChoiceButton(text: String, state: Boolean?, onClick: () -> Unit) {
+internal fun ChoiceButton(text: String, state: Boolean?, onClick: () -> Unit) {
     val color: Color? = when (state) { true -> Feedback.good; false -> Feedback.wrong; null -> null }
     OutlinedButton(
         onClick = onClick,

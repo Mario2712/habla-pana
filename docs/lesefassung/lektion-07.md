@@ -13,6 +13,23 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
 | 4 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Am Telefon
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Valentina | **Andrés, ¿y qué haces tú? ¿Trabajas?** | Andrés, und was machst du? Arbeitest du? |
+| Andrés | **Sí, soy mecánico. Trabajo en un taller en Araure.** | Ja, ich bin Mechaniker. Ich arbeite in einer Werkstatt in Araure. |
+| Valentina | **¿Y vives en Araure?** | Und wohnst du in Araure? |
+| Andrés | **No, vivo en Acarigua. Está muy cerca. ¿Y tú?** | Nein, ich wohne in Acarigua. Das ist ganz nah. Und du? |
+| Valentina | **Yo estudio medicina en Bogotá.** | Ich studiere Medizin in Bogotá. |
+| Andrés | **¡Qué chévere! ¿Hablas inglés también?** | Wie toll! Sprichst du auch Englisch? |
+| Valentina | **Sí, hablo un poco. ¿Y tú?** | Ja, ein bisschen. Und du? |
+| Andrés | **¿Yo? ¡Nada!** | Ich? Gar nicht! |
+
 ## Arbeiten
 
 > Heute geht's um deinen Alltag! Ich arbeite: **trabajo.** Du arbeitest: **trabajas.** Er oder sie arbeitet: **trabaja.** Merk dir dieses Muster. Es klappt bei vielen Verben!
@@ -33,6 +50,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 11 | Ich arbeite in einer Bank. | **Trabajo en un banco.** |  |  |
 
 ## Sprachen
+
+🔍 **Entdecke das Muster:** **trabajo** (ich arbeite) · **trabajas** (du arbeitest) · **trabaja** (er/sie arbeitet) · **hablo** (ich spreche)  
+Frage: Wie sagt man dann wohl: du sprichst? → hablas. Gleiches Muster: -o für ich, -as für du, -a für er und sie.
 
 > Sprechen geht genauso: **hablo, hablas, habla.** Ich spreche Deutsch: **Hablo alemán.**
 
@@ -59,9 +79,16 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 18 | Was lernst du? | **¿Qué estudias?** |  |  |
 | 19 | Daniela studiert in Caracas. | **Daniela estudia en Caracas.** |  |  |
 
+🧱 **Satzbaukasten „Sprachen“:** Person + hablo/estudio … + Sprache  
+Muster: **{sv} {lang}.** = {sv} {lang}.  
+Bausteine: {sv}: **Hablo** = Ich spreche / **Hablas** = Du sprichst / **Mi esposa habla** = Meine Frau spricht / **Estudio** = Ich lerne / **Andrés estudia** = Andrés lernt; {lang}: **español** = Spanisch / **alemán** = Deutsch / **inglés** = Englisch / **un poco de español** = ein bisschen Spanisch
+
 🧩 **Satzbau:** Ich lerne ein bisschen Spanisch. → **Estudio un poco de español.** (Ablenkwörter: hablo)
 
 ## Wohnen
+
+🔍 **Entdecke das Muster:** **vivo** (ich wohne) · **vives** (du wohnst) · **vive** (er/sie wohnt) · **trabajas** (du arbeitest)  
+Frage: Was ist bei vivir anders als bei trabajar? → Bei du und er steht e statt a. Verben auf -ir (und -er): vivo, vives, vive. Auf -ar: trabajo, trabajas, trabaja.
 
 > Wohnen heißt **vivir.** Endet auf I-R. Da klingt's ein bisschen anders: **vivo, vives, vive.** Wo wohnst du? **¿Dónde vives?**
 
@@ -71,6 +98,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 21 | Wo wohnst du? | **¿Dónde vives?** |  |  |
 | 22 | Andrés wohnt in Acarigua. | **Andrés vive en Acarigua.** |  |  |
 | 23 | Wohnst du hier? | **¿Vives aquí?** |  |  |
+
+🧱 **Satzbaukasten „Wer wohnt und arbeitet wo?“:** Person + Verb + en + Ort (Familie aus Lektion 4)  
+Muster: **{sv} en {place}.** = {sv} in {place}.  
+Bausteine: {sv}: **Vivo** = Ich wohne / **Trabajo** = Ich arbeite / **Mi hermana vive** = Meine Schwester wohnt / **Andrés trabaja** = Andrés arbeitet / **Estudio** = Ich studiere; {place}: **Viena** = Wien / **Caracas** = Caracas / **Bogotá** = Bogotá / **Austria** = Österreich / **Acarigua** = Acarigua
 
 👂 **Hören:** **Vivo en Viena, pero trabajo en Linz.** → Ich wohne in Wien, aber ich arbeite in Linz.  (Auswahl: Ich wohne in Linz und arbeite in Wien. / Ich wohne in Wien, aber ich arbeite in Linz. / Ich arbeite in Wien und wohne in Linz.)
 
@@ -110,6 +141,10 @@ Jeder Zehnte · ✔ Etwa die Hälfte · Fast niemand
 💬 **Antworten:** Valentina will wissen, was du machst. Valentina: **¿Y tú, qué haces? ¿Trabajas?**  
 Gilt als richtig, wenn die Antwort enthält: trabajo / soy / estudio / sí / no. Zum Beispiel: Sí, trabajo en un banco.
 
+🗣️ **Erzähl mal:** Valentina will mehr über dich wissen. Erzähl von deiner Arbeit, wo du wohnst und welche Sprachen du sprichst.  
+Checkliste: Beruf (soy, trabajo); Wohnort (vivo); Sprachen (hablo); Spanisch lernen (estudio)  
+Beispiel: **Soy ingeniero y trabajo en Viena. Vivo en Viena con mi esposa. Hablo alemán e inglés, y estudio español.**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -139,7 +174,7 @@ Gilt als richtig, wenn die Antwort enthält: trabajo / soy / estudio / sí / no.
 
 ### Dialog: Am Telefon
 
-*Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

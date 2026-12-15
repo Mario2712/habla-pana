@@ -46,6 +46,7 @@ fun HomeScreen(
     app: HablaApp,
     openLesson: (String) -> Unit,
     openExercises: (String) -> Unit,
+    openPatterns: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
 ) {
@@ -93,6 +94,22 @@ fun HomeScreen(
                                 stats.due == 0 -> "Alles wiederholt. ¡Chévere!"
                                 else -> "${stats.due} Karten sind heute fällig."
                             },
+                        )
+                    }
+                }
+            }
+            item {
+                val done = progress.completed.size
+                Card(
+                    onClick = openPatterns,
+                    enabled = done > 0,
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+                ) {
+                    Column(Modifier.fillMaxWidth().padding(16.dp)) {
+                        Text("🧱 Satzbaukasten", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                        Text(
+                            if (done == 0) "Nach der ersten Lektion baust du hier eigene Sätze aus allen Mustern."
+                            else "Neue Sätze aus den Mustern von $done ${if (done == 1) "Lektion" else "Lektionen"}. Jedes Mal anders.",
                         )
                     }
                 }

@@ -115,6 +115,62 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Telefon",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Andrés, ¿y qué haces tú? ¿Trabajas?",
+     "de": "Andrés, und was machst du? Arbeitest du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy mecánico. Trabajo en un taller en Araure.",
+     "de": "Ja, ich bin Mechaniker. Ich arbeite in einer Werkstatt in Araure."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y vives en Araure?",
+     "de": "Und wohnst du in Araure?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, vivo en Acarigua. Está muy cerca. ¿Y tú?",
+     "de": "Nein, ich wohne in Acarigua. Das ist ganz nah. Und du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Yo estudio medicina en Bogotá.",
+     "de": "Ich studiere Medizin in Bogotá."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué chévere! ¿Hablas inglés también?",
+     "de": "Wie toll! Sprichst du auch Englisch?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí, hablo un poco. ¿Y tú?",
+     "de": "Ja, ein bisschen. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Yo? ¡Nada!",
+     "de": "Ich? Gar nicht!"
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Arbeiten"
   },
   {
@@ -201,6 +257,35 @@
   {
    "type": "section",
    "title": "Sprachen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "trabajo",
+     "de": "ich arbeite"
+    },
+    {
+     "es": "trabajas",
+     "de": "du arbeitest"
+    },
+    {
+     "es": "trabaja",
+     "de": "er/sie arbeitet"
+    },
+    {
+     "es": "hablo",
+     "de": "ich spreche"
+    }
+   ],
+   "question": "Wie sagt man dann wohl: du sprichst?",
+   "options": [
+    "hablas",
+    "habla",
+    "hablo"
+   ],
+   "answer": 0,
+   "explanation": "Gleiches Muster: -o für ich, -as für du, -a für er und sie."
   },
   {
    "type": "explain",
@@ -308,6 +393,56 @@
    "es": "Daniela estudia en Caracas."
   },
   {
+   "type": "pattern",
+   "title": "Sprachen",
+   "formula": "Person + hablo/estudio … + Sprache",
+   "es": "{sv} {lang}.",
+   "de": "{sv} {lang}.",
+   "slots": {
+    "sv": [
+     {
+      "es": "Hablo",
+      "de": "Ich spreche"
+     },
+     {
+      "es": "Hablas",
+      "de": "Du sprichst"
+     },
+     {
+      "es": "Mi esposa habla",
+      "de": "Meine Frau spricht"
+     },
+     {
+      "es": "Estudio",
+      "de": "Ich lerne"
+     },
+     {
+      "es": "Andrés estudia",
+      "de": "Andrés lernt"
+     }
+    ],
+    "lang": [
+     {
+      "es": "español",
+      "de": "Spanisch"
+     },
+     {
+      "es": "alemán",
+      "de": "Deutsch"
+     },
+     {
+      "es": "inglés",
+      "de": "Englisch"
+     },
+     {
+      "es": "un poco de español",
+      "de": "ein bisschen Spanisch"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "build",
    "de": "Ich lerne ein bisschen Spanisch.",
    "es": "Estudio un poco de español.",
@@ -318,6 +453,35 @@
   {
    "type": "section",
    "title": "Wohnen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "vivo",
+     "de": "ich wohne"
+    },
+    {
+     "es": "vives",
+     "de": "du wohnst"
+    },
+    {
+     "es": "vive",
+     "de": "er/sie wohnt"
+    },
+    {
+     "es": "trabajas",
+     "de": "du arbeitest"
+    }
+   ],
+   "question": "Was ist bei vivir anders als bei trabajar?",
+   "options": [
+    "Bei du und er steht e statt a",
+    "Gar nichts",
+    "Bei ich steht -a"
+   ],
+   "answer": 0,
+   "explanation": "Verben auf -ir (und -er): vivo, vives, vive. Auf -ar: trabajo, trabajas, trabaja."
   },
   {
    "type": "explain",
@@ -361,6 +525,60 @@
    "type": "practice",
    "de": "Wohnst du hier?",
    "es": "¿Vives aquí?"
+  },
+  {
+   "type": "pattern",
+   "title": "Wer wohnt und arbeitet wo?",
+   "formula": "Person + Verb + en + Ort (Familie aus Lektion 4)",
+   "es": "{sv} en {place}.",
+   "de": "{sv} in {place}.",
+   "slots": {
+    "sv": [
+     {
+      "es": "Vivo",
+      "de": "Ich wohne"
+     },
+     {
+      "es": "Trabajo",
+      "de": "Ich arbeite"
+     },
+     {
+      "es": "Mi hermana vive",
+      "de": "Meine Schwester wohnt"
+     },
+     {
+      "es": "Andrés trabaja",
+      "de": "Andrés arbeitet"
+     },
+     {
+      "es": "Estudio",
+      "de": "Ich studiere"
+     }
+    ],
+    "place": [
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     }
+    ]
+   },
+   "count": 6
   },
   {
    "type": "listen",
@@ -557,6 +775,38 @@
    "tip": "Zum Beispiel: Sí, trabajo en un banco."
   },
   {
+   "type": "speak",
+   "situation": "Valentina will mehr über dich wissen. Erzähl von deiner Arbeit, wo du wohnst und welche Sprachen du sprichst.",
+   "checks": [
+    {
+     "label": "Beruf",
+     "keywords": [
+      "soy",
+      "trabajo"
+     ]
+    },
+    {
+     "label": "Wohnort",
+     "keywords": [
+      "vivo"
+     ]
+    },
+    {
+     "label": "Sprachen",
+     "keywords": [
+      "hablo"
+     ]
+    },
+    {
+     "label": "Spanisch lernen",
+     "keywords": [
+      "estudio"
+     ]
+    }
+   ],
+   "example": "Soy ingeniero y trabajo en Viena. Vivo en Viena con mi esposa. Hablo alemán e inglés, y estudio español."
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -654,7 +904,7 @@
   {
    "type": "dialog",
    "title": "Am Telefon",
-   "intro": "Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.",
    "voices": {
     "Andrés": "m",
     "Valentina": "f"

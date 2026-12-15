@@ -105,6 +105,62 @@
   },
   {
    "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Fotos von der Familie",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Mira, esta es mi familia.",
+     "de": "Schau, das ist meine Familie."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Quién es ella?",
+     "de": "Wer ist sie?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Es mi mamá. Se llama Rosa.",
+     "de": "Das ist meine Mama. Sie heißt Rosa."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y él? ¿Es tu papá?",
+     "de": "Und er? Ist das dein Papa?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, es mi hermano Luis. Mi papá no está en la foto.",
+     "de": "Nein, das ist mein Bruder Luis. Mein Papa ist nicht auf dem Foto."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Tienes más hermanos?",
+     "de": "Hast du noch mehr Geschwister?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, una hermana, Daniela. ¿Y tú? ¿Tienes hermanos?",
+     "de": "Ja, eine Schwester, Daniela. Und du? Hast du Geschwister?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, no tengo hermanos. Pero tengo una hija.",
+     "de": "Nein, ich habe keine Geschwister. Aber ich habe eine Tochter."
+    }
+   ]
+  },
+  {
+   "type": "section",
    "title": "Ich habe …"
   },
   {
@@ -285,6 +341,46 @@
    "es": "¿Cómo se llama tu hermano?"
   },
   {
+   "type": "pattern",
+   "title": "Nach Namen fragen",
+   "formula": "¿Cómo se llama + tu …?",
+   "es": "¿Cómo se llama {fam}?",
+   "de": "Wie heißt {fam}?",
+   "slots": {
+    "fam": [
+     {
+      "es": "tu hermano",
+      "de": "dein Bruder"
+     },
+     {
+      "es": "tu hermana",
+      "de": "deine Schwester"
+     },
+     {
+      "es": "tu papá",
+      "de": "dein Vater"
+     },
+     {
+      "es": "tu mamá",
+      "de": "deine Mutter"
+     },
+     {
+      "es": "tu esposa",
+      "de": "deine Frau"
+     },
+     {
+      "es": "tu hijo",
+      "de": "dein Sohn"
+     },
+     {
+      "es": "tu hija",
+      "de": "deine Tochter"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
    "type": "section",
    "title": "Eltern und Kinder"
   },
@@ -323,6 +419,35 @@
    "alt": [
     "Mi madre se llama Rosa."
    ]
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "mi hermano",
+     "de": "mein Bruder"
+    },
+    {
+     "es": "mis hermanos",
+     "de": "meine Geschwister"
+    },
+    {
+     "es": "mi hija",
+     "de": "meine Tochter"
+    },
+    {
+     "es": "mis hijos",
+     "de": "meine Kinder"
+    }
+   ],
+   "question": "Wann sagt man mis statt mi?",
+   "options": [
+    "Wenn es mehrere sind",
+    "Bei Frauen",
+    "Bei Kindern"
+   ],
+   "answer": 0,
+   "explanation": ""
   },
   {
    "type": "explain",
@@ -400,6 +525,44 @@
    "es": "No, no tengo hijos."
   },
   {
+   "type": "pattern",
+   "title": "Was hast du?",
+   "formula": "tengo / tienes + un/una + Familie",
+   "es": "{v} {obj}.",
+   "de": "{v} {obj}.",
+   "slots": {
+    "v": [
+     {
+      "es": "Tengo",
+      "de": "Ich habe"
+     },
+     {
+      "es": "Tienes",
+      "de": "Du hast"
+     }
+    ],
+    "obj": [
+     {
+      "es": "un hermano",
+      "de": "einen Bruder"
+     },
+     {
+      "es": "una hermana",
+      "de": "eine Schwester"
+     },
+     {
+      "es": "un hijo",
+      "de": "einen Sohn"
+     },
+     {
+      "es": "una hija",
+      "de": "eine Tochter"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
    "type": "explain",
    "segments": [
     {
@@ -453,6 +616,60 @@
    "type": "practice",
    "de": "Meine Frau ist aus Venezuela.",
    "es": "Mi esposa es de Venezuela."
+  },
+  {
+   "type": "pattern",
+   "title": "Familie und Herkunft",
+   "formula": "Familie + es de + Ort (aus Lektion 2)",
+   "es": "{fam} es de {place}.",
+   "de": "{fam} ist aus {place}.",
+   "slots": {
+    "fam": [
+     {
+      "es": "mi esposa",
+      "de": "meine Frau"
+     },
+     {
+      "es": "mi hermano",
+      "de": "mein Bruder"
+     },
+     {
+      "es": "mi mamá",
+      "de": "meine Mutter"
+     },
+     {
+      "es": "mi papá",
+      "de": "mein Vater"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 4
   },
   {
    "type": "match",
@@ -626,6 +843,54 @@
    "tip": "Zum Beispiel: Sí, tengo una hermana. ¿Y tú?"
   },
   {
+   "type": "speak",
+   "situation": "Zeig Andrés ein Foto von deiner Familie und erzähl dazu.",
+   "checks": [
+    {
+     "label": "Geschwister",
+     "keywords": [
+      "hermano",
+      "hermana",
+      "hermanos"
+     ]
+    },
+    {
+     "label": "Eltern",
+     "keywords": [
+      "papa",
+      "mama",
+      "padres"
+     ]
+    },
+    {
+     "label": "Namen",
+     "keywords": [
+      "se llama"
+     ]
+    },
+    {
+     "label": "Partner oder Kinder",
+     "keywords": [
+      "esposa",
+      "esposo",
+      "hijo",
+      "hija",
+      "hijos",
+      "casado",
+      "casada"
+     ]
+    },
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "es de",
+      "son de"
+     ]
+    }
+   ],
+   "example": "Mira, esta es mi familia. Tengo una hermana, se llama Eva. Mis padres son de Viena. Estoy casado y mi esposa es de Venezuela."
+  },
+  {
    "type": "vocab",
    "words": [
     {
@@ -706,7 +971,7 @@
   {
    "type": "dialog",
    "title": "Fotos von der Familie",
-   "intro": "Andrés zeigt Lukas Fotos auf dem Handy.",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés zeigt Lukas Fotos auf dem Handy.",
    "voices": {
     "Andrés": "m",
     "Lukas": "m"

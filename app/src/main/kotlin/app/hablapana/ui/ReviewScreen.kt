@@ -31,6 +31,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -40,6 +41,7 @@ import app.hablapana.core.Grade
 import app.hablapana.core.Lang
 import app.hablapana.data.ProgressRepository
 import app.hablapana.ui.theme.Feedback
+import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -58,11 +60,20 @@ fun ReviewScreen(app: HablaApp, onExit: () -> Unit) {
         player.play { app.speaker.speak(es, Lang.ES) }
     }
 
-    // Spanische Vorderseite sofort vorlesen, deutsche erst beim Aufdecken
+    // Spanische Vorderseite sofort vorlesen; beim Aufdecken die Lösung und den Beispielsatz
     LaunchedEffect(round, revealed) {
         val c = card ?: return@LaunchedEffect
         if (!revealed && c.frontLang == Lang.ES) speakSpanishSide(c)
-        if (revealed && c.frontLang == Lang.DE) speakSpanishSide(c)
+        if (revealed) {
+            val es = if (c.frontLang == Lang.ES) c.front else c.back
+            player.play {
+                if (c.frontLang == Lang.DE) app.speaker.speak(es, Lang.ES)
+                c.example?.let {
+                    delay(300)
+                    app.speaker.speak(it, Lang.ES)
+                }
+            }
+        }
     }
 
     fun grade(g: Grade) {
@@ -111,6 +122,11 @@ fun ReviewScreen(app: HablaApp, onExit: () -> Unit) {
                     if (revealed) {
                         HorizontalDivider()
                         Text(card.back, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
+                        card.example?.let { ex ->
+                            Text("📌 Im Zusammenhang", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
+                            Text(ex, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            card.exampleDe?.let { Text(it, fontStyle = FontStyle.Italic) }
+                        }
                     }
                 }
             }

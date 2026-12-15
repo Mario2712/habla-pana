@@ -14,6 +14,21 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 > So läuft's: Du hörst einen deutschen Satz. Du sagst ihn auf Spanisch. Laut! Dann hörst du die Lösung. Fehler? Super! Genau so lernst du. Los geht's!
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Vor dem Café
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **¡Hola, Carmen! ¿Cómo estás?** | Hallo, Carmen! Wie geht's dir? |
+| Carmen | **¡Hola, Andrés! Muy bien, ¿y tú?** | Hallo, Andrés! Sehr gut, und dir? |
+| Andrés | **Bien, gracias. Mira, él es Lukas.** | Gut, danke. Schau, das ist Lukas. |
+| Carmen | **Hola, Lukas. Mucho gusto.** | Hallo, Lukas. Freut mich. |
+| Lukas | **Igualmente. ¿Cómo te llamas?** | Gleichfalls. Wie heißt du? |
+| Carmen | **Me llamo Carmen. ¡Bienvenido!** | Ich heiße Carmen. Willkommen! |
+
 ## Hallo sagen
 
 > Fangen wir ganz einfach an: **Hola.** Hörst du's? Das H ist stumm. Also nur: **Hola.**
@@ -108,6 +123,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 26 | Ich bin Andrés. | **Soy Andrés.** |  |  |
 | 27 | Hallo, ich bin Ana. | **Hola, soy Ana.** |  |  |
 
+🔍 **Entdecke das Muster:** **¿Cómo estás?** (Wie geht's dir?) · **¿Cómo te llamas?** (Wie heißt du?)  
+Frage: Welches Wort steckt in beiden Fragen? Und was heißt es wohl? → cómo: wie. Mit ¿Cómo …? fragst du nach dem Wie. Das brauchst du ständig.
+
 > Und wie fragst du nach dem Namen? **¿Cómo te llamas?** Das **cómo** kennst du schon. Von **¿Cómo estás?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -132,8 +150,16 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 > **🌎 Gut zu wissen** Hast du's gemerkt? Wir duzen hier. Mit **tú.** Bei Älteren und Fremden sagt man oft **usted.** Das ist das Sie. Und in Kolumbien? Da siezen sich sogar Freunde manchmal!
 
+🧱 **Satzbaukasten „Begrüßen und fragen“:** ¡Gruß, Name! + Frage  
+Muster: **¡{greet}, {name}! {q}** = {greet}, {name}! {q}  
+Bausteine: {greet}: **Hola** = Hallo / **Buenos días** = Guten Morgen / **Buenas tardes** = Guten Tag / **Buenas noches** = Guten Abend; {name}: **Carmen** = Carmen / **Andrés** = Andrés / **Ana** = Ana / **Lukas** = Lukas; {q}: **¿Cómo estás?** = Wie geht's dir? / **¿Qué tal?** = Wie läuft's? / **¿Cómo te llamas?** = Wie heißt du?
+
 💬 **Antworten:** Carmen begrüßt dich auf der Straße. Antworte ihr! Carmen: **¡Hola! ¿Qué tal? ¿Cómo estás?**  
 Gilt als richtig, wenn die Antwort enthält: bien / muy bien / estoy bien / todo bien. Zum Beispiel: Muy bien, gracias. ¿Y tú?
+
+🗣️ **Erzähl mal:** Carmen ist neu in der Nachbarschaft. Begrüße sie, stell dich vor und frag nach ihr. Sprich ruhig mehrere Sätze nacheinander.  
+Checkliste: Begrüßen (hola, buenos dias, buenas tardes, buenas noches, buenas); Deinen Namen sagen (me llamo, soy); Nach ihr fragen (como estas, que tal, como te llamas, y tu); Freut mich (mucho gusto, igualmente)  
+Beispiel: **¡Hola! Me llamo Lukas. Mucho gusto. ¿Cómo te llamas? ¿Qué tal?**
 
 ### Vokabeln
 
@@ -161,7 +187,7 @@ Gilt als richtig, wenn die Antwort enthält: bien / muy bien / estoy bien / todo
 
 ### Dialog: Vor dem Café
 
-*Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

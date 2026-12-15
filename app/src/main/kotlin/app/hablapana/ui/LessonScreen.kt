@@ -87,11 +87,11 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
     fun next() {
         val today = ProgressRepository.today()
         val step = lesson.steps[index]
-        if (step is Step.Vocab) app.progress.update { it.withWords(step.words, today) }
+        if (step is Step.Vocab) app.progress.update { it.withWords(step.words, today, lesson) }
         if (index < last) {
             goTo(index + 1)
         } else {
-            app.progress.update { it.withWords(lesson.words, today).withCompleted(lesson.id, today) }
+            app.progress.update { it.withWords(lesson.words, today, lesson).withCompleted(lesson.id, today) }
             finished = true
         }
     }
@@ -147,7 +147,10 @@ internal fun StepView(
         is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
         is Step.Section -> SectionStep(step, onNext)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
-        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext)
+        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult)
+        is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
+        is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext)
+        is Step.Speak -> SpeakStep(step, speaker, listener, onNext)
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
         is Step.Quiz -> QuizStep(step, onNext)
@@ -237,7 +240,15 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
 private enum class Phase { ASK, LISTENING, REVEALED }
 
 @Composable
-private fun PracticeStep(step: Step.Practice, speaker: Speaker, listener: Listener, autoPlay: Boolean, onNext: () -> Unit) {
+internal fun PracticeStep(
+    step: Step.Practice,
+    speaker: Speaker,
+    listener: Listener,
+    autoPlay: Boolean,
+    onNext: () -> Unit,
+    label: String = "Sag auf Spanisch:",
+    onResult: (Boolean) -> Unit = {},
+) {
     val context = LocalContext.current
     val player = rememberPlayer()
     val scope = rememberCoroutineScope()
@@ -249,7 +260,16 @@ private fun PracticeStep(step: Step.Practice, speaker: Speaker, listener: Listen
     var listenJob by remember { mutableStateOf<Job?>(null) }
     val canListen = remember { listener.isAvailable() }
 
+    var reported by remember { mutableStateOf(false) }
+    fun report(ok: Boolean) {
+        if (!reported) {
+            reported = true
+            onResult(ok)
+        }
+    }
+
     fun reveal() {
+        report(false)
         phase = Phase.REVEALED
         player.play { speaker.speak(step.es, Lang.ES) }
     }
@@ -263,7 +283,9 @@ private fun PracticeStep(step: Step.Practice, speaker: Speaker, listener: Listen
         listenJob = scope.launch {
             when (val heard = listener.listen(onReady = { micOpen = true })) {
                 is Heard.Text -> {
-                    result = AnswerMatcher.check(heard.alternatives, step.accepted)
+                    val r = AnswerMatcher.check(heard.alternatives, step.accepted)
+                    result = r
+                    report(r.verdict == AnswerMatcher.Verdict.CORRECT)
                     reveal()
                 }
                 is Heard.Failed -> {
@@ -309,7 +331,7 @@ private fun PracticeStep(step: Step.Practice, speaker: Speaker, listener: Listen
             }
         }
     }) {
-        Label("Sag auf Spanisch:")
+        Label(label)
         Text(
             step.de,
             style = MaterialTheme.typography.headlineSmall,

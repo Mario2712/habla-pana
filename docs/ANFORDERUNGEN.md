@@ -56,6 +56,13 @@ Lernende aber aktiv und bekommt Rückmeldung.
      etwa *¡epa!, pana, chévere, ¿qué más?, un marrón, ¡a la orden!*
    - Höchstens etwa ein Fünftel einer Lektion; geübt wird vor allem das allgemeine Spanisch
    - Vokabeln mit regionaler Bedeutung tragen den Hinweis „Venezuela“
+10. **Kontext und Mustererkennung statt Einzelwörter:** Ziel ist, selbständig Sätze zu bilden.
+   - *Erst hören, dann verstehen:* Jede Lektion beginnt mit dem Dialog als Vorschau und endet mit ihm.
+   - *Entdecke das Muster:* Beispiele zeigen, Regel selbst finden lassen, dann erst erklären.
+   - *Satzbaukasten:* Muster mit austauschbaren Bausteinen erzeugen immer neue, nie geübte Sätze;
+     spätere Lektionen kombinieren Bausteine früherer Lektionen.
+   - *Erzähl mal:* Freies Sprechen in mehreren Sätzen mit Checkliste der verwendeten Muster.
+   - *Wörter im Zusammenhang:* Vokabeln werden mit einem Beispielsatz aus der Lektion wiederholt.
 9. **Wissenswertes, wo es passt:** Kurze Einschübe „🌎 Gut zu wissen“ zu Gesellschaft,
    Geschichte, Politik und Gepflogenheiten Lateinamerikas, jeweils mit einer Quizfrage.
    Sachlich und neutral formuliert; sie zählen nicht als Lernstoff.

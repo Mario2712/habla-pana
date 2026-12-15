@@ -13,6 +13,21 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Ich heiße Ana. Freut mich. | **Me llamo Ana, mucho gusto.** |  |  |
 | 4 | Wie heißt du? | **¿Cómo te llamas?** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Am Busbahnhof
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Valentina | **¡Buenas! ¿Eres de aquí?** | Hallo! Bist du von hier? |
+| Andrés | **Sí, soy de Acarigua. ¿Y tú? ¿De dónde eres?** | Ja, ich bin aus Acarigua. Und du? Woher bist du? |
+| Valentina | **Soy de Bogotá. Me llamo Valentina.** | Ich bin aus Bogotá. Ich heiße Valentina. |
+| Andrés | **Mucho gusto, Valentina. Yo soy Andrés.** | Freut mich, Valentina. Ich bin Andrés. |
+| Valentina | **Igualmente. ¿Y tu amigo? ¿Es venezolano?** | Gleichfalls. Und dein Freund? Ist er Venezolaner? |
+| Andrés | **No, no es venezolano. Es austriaco.** | Nein, er ist kein Venezolaner. Er ist Österreicher. |
+
 ## Woher kommst du?
 
 > Erinnerst du dich? **Soy Andrés.** Ich bin Andrés. Mit **soy** sagst du auch, woher du kommst. Du brauchst nur ein kleines Wort: **de.** Das heißt: aus. Andrés sagt stolz: **Soy de Venezuela.**
@@ -51,6 +66,9 @@ Spanisch · ✔ Portugiesisch · Englisch
 
 ## Er und sie
 
+🔍 **Entdecke das Muster:** **Soy de Austria.** (Ich bin aus Österreich.) · **Eres de México.** (Du bist aus Mexiko.) · **Es de Lima.** (Er ist aus Lima.)  
+Frage: Was ändert sich von Satz zu Satz? → Nur das Verb: soy, eres, es. Das Muster bleibt gleich: Verb + de + Ort. Nur das Verb passt sich an: soy (ich), eres (du), es (er, sie).
+
 > Er ist? Sie ist? Ganz einfach: **es.** Andrés ist aus Venezuela: **Andrés es de Venezuela.** Er und sie lässt man meist weg. **Es** sagt schon alles.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -60,6 +78,10 @@ Spanisch · ✔ Portugiesisch · Englisch
 | 19 | Sie ist aus Lima. | **Es de Lima.** | Ella es de Lima. |  |
 | 20 | Carmen ist aus Bogotá. | **Carmen es de Bogotá.** |  |  |
 | 21 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
+
+🧱 **Satzbaukasten „Wer kommt woher?“:** soy / eres / es + de + Ort  
+Muster: **{subj} de {place}.** = {subj} aus {place}.  
+Bausteine: {subj}: **Soy** = Ich bin / **Eres** = Du bist / **Andrés es** = Andrés ist / **Carmen es** = Carmen ist; {place}: **México** = Mexiko / **Colombia** = Kolumbien / **Austria** = Österreich / **Venezuela** = Venezuela / **Alemania** = Deutschland / **Lima** = Lima
 
 ## Nein und ja
 
@@ -80,6 +102,10 @@ Spanisch · ✔ Portugiesisch · Englisch
 | 27 | Ja, ich bin aus Österreich. | **Sí, soy de Austria.** |  |  |
 | 28 | Bist du aus Mexiko? Nein, ich bin aus Venezuela. | **¿Eres de México? No, soy de Venezuela.** |  |  |
 
+🧱 **Satzbaukasten „Nein sagen“:** no + Verb + de + Ort  
+Muster: **{subj} de {place}.** = {subj} aus {place}.  
+Bausteine: {subj}: **No soy** = Ich bin nicht / **No eres** = Du bist nicht / **Andrés no es** = Andrés ist nicht / **Valentina no es** = Valentina ist nicht; {place}: **México** = Mexiko / **Colombia** = Kolumbien / **Austria** = Österreich / **Venezuela** = Venezuela / **Alemania** = Deutschland / **Lima** = Lima
+
 👂 **Hören:** **No, no soy de México.** → Nein, ich bin nicht aus Mexiko.  (Auswahl: Ja, ich bin aus Mexiko. / Nein, ich bin nicht aus Mexiko. / Bist du aus Mexiko?)
 
 ✏️ **Lücke:** Er ist nicht aus Lima. → **___ es de Lima.**  (Auswahl: Sí / No / De; richtig: No)
@@ -90,6 +116,9 @@ Spanisch · ✔ Portugiesisch · Englisch
 
 **Frage:** Nach wem ist Bolivien benannt?  
 Nach einem Fluss · ✔ Nach Simón Bolívar · Nach einer Königin
+
+🔍 **Entdecke das Muster:** **Andrés: Soy venezolano.** (Andrés: Ich bin Venezolaner.) · **Daniela: Soy venezolana.** (Daniela: Ich bin Venezolanerin.) · **Lukas: Soy austriaco.** (Lukas: Ich bin Österreicher.) · **Ana: Soy austriaca.** (Ana: Ich bin Österreicherin.)  
+Frage: Was fällt dir auf? → Männer enden auf -o, Frauen auf -a. 
 
 > Andrés sagt auch: **Soy venezolano.** Und seine Schwester Daniela? **Soy venezolana.** Merkst du's? O für Männer. A für Frauen. Das klappt bei vielen Wörtern!
 
@@ -117,6 +146,10 @@ Nach einem Fluss · ✔ Nach Simón Bolívar · Nach einer Königin
 💬 **Antworten:** Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte! Valentina: **¡Buenas! ¿De dónde eres?**  
 Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / soy austríaco / soy austriaca / soy de alemania / soy alemán / soy alemana / soy de. Zum Beispiel: Soy de Austria. ¿Y tú?
 
+🗣️ **Erzähl mal:** Du sitzt im Bus neben Valentina. Stell dich vor, sag woher du kommst und frag sie dasselbe.  
+Checkliste: Name (me llamo, soy); Herkunft (soy de); Nationalität (austriaco, austriaca, aleman, alemana, venezolano, venezolana); Zurückfragen (de donde eres, y tu, eres de)  
+Beispiel: **Hola, me llamo Lukas. Soy de Austria, soy austriaco. ¿Y tú? ¿De dónde eres?**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -139,7 +172,7 @@ Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / so
 
 ### Dialog: Am Busbahnhof
 
-*Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

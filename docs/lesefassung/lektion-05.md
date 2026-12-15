@@ -13,6 +13,23 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** |  |  |
 | 4 | Wie heißt deine Schwester? | **¿Cómo se llama tu hermana?** |  |  |
 
+## Erst mal zuhören
+
+### Dialog: Vorschau: Am Markt
+
+*Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Andrés | **Buenas. ¿Cuánto cuestan los mangos?** | Hallo. Was kosten die Mangos? |
+| Señora | **Cinco mangos cuestan dos dólares.** | Fünf Mangos kosten zwei Dollar. |
+| Andrés | **¡Qué caro! ¿Y las piñas?** | Wie teuer! Und die Ananas? |
+| Señora | **Las piñas cuestan un dólar.** | Die Ananas kosten einen Dollar. |
+| Andrés | **Bueno. Quiero dos piñas y cinco mangos.** | Gut. Ich möchte zwei Ananas und fünf Mangos. |
+| Señora | **Son cuatro dólares.** | Das macht vier Dollar. |
+| Andrés | **Aquí tiene. ¡Gracias!** | Bitte schön. Danke! |
+| Señora | **¡A la orden, mijo!** | Gern geschehen, mein Junge! |
+
 ## Eins bis zehn
 
 > Heute wird gezählt! Hör gut zu: **uno, dos, tres, cuatro, cinco.**
@@ -29,6 +46,9 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 7 | sechs, sieben, acht | **seis, siete, ocho** |  |  |
 | 8 | neun, zehn | **nueve, diez** |  |  |
 
+🔍 **Entdecke das Muster:** **un café** (ein Kaffee) · **dos cafés** (zwei Kaffee) · **una empanada** (eine Empanada) · **tres empanadas** (drei Empanadas)  
+Frage: Wie bildet man die Mehrzahl? → Mit einem -s am Ende. 
+
 > Mehr als eins? Dann gibt's ein S: **dos cafés, tres jugos.** Und aus uno wird vor einem Wort: **un.** **Un café.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -37,6 +57,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 10 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
 | 11 | Ich habe drei Kinder. | **Tengo tres hijos.** |  |  |
 | 12 | Vier Empanadas, bitte. | **Cuatro empanadas, por favor.** |  |  |
+
+🧱 **Satzbaukasten „Mehrere bestellen“:** Zahl + Ding mit -s  
+Muster: **{num} {item}, por favor.** = {num} {item}, bitte.  
+Bausteine: {num}: **dos** = zwei / **tres** = drei / **cuatro** = vier / **cinco** = fünf / **seis** = sechs; {item}: **cafés** = Kaffee / **empanadas** = Empanadas / **jugos** = Säfte / **arepas** = Arepas
 
 ## Elf bis zwanzig
 
@@ -77,6 +101,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 22 | Meine Mutter ist sechzig. | **Mi mamá tiene sesenta años.** |  |  |
 | 23 | Mein Bruder ist achtundzwanzig. | **Mi hermano tiene veintiocho años.** |  | Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve. |
 
+🧱 **Satzbaukasten „Wie alt?“:** Person + tiene + Zahl + años (Familie aus Lektion 4)  
+Muster: **{person} tiene {age} años.** = {person} ist {age} Jahre alt.  
+Bausteine: {person}: **mi mamá** = meine Mutter / **mi papá** = mein Vater / **mi hermano** = mein Bruder / **mi hermana** = meine Schwester / **Andrés** = Andrés; {age}: **treinta y dos** = zweiunddreißig / **cuarenta y cinco** = fünfundvierzig / **cincuenta** = fünfzig / **veintiocho** = achtundzwanzig / **sesenta y tres** = dreiundsechzig
+
 🧩 **Satzbau:** Wie alt bist du? → **¿Cuántos años tienes?** (Ablenkwörter: tengo)
 
 ✏️ **Lücke:** Ich bin fünfzehn Jahre alt. → **___ quince años.**  (Auswahl: Soy / Tengo / Estoy; richtig: Tengo)
@@ -94,6 +122,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 26 | Das kostet zehn Pesos. | **Cuesta diez pesos.** |  |  |
 | 27 | Was kosten die Empanadas? | **¿Cuánto cuestan las empanadas?** |  |  |
 | 28 | Sie kosten fünfzehn Pesos. | **Cuestan quince pesos.** |  |  |
+
+🧱 **Satzbaukasten „Preise“:** Ding + cuesta + Zahl + pesos  
+Muster: **{item} cuesta {price} pesos.** = {item} kostet {price} Pesos.  
+Bausteine: {item}: **el café** = der Kaffee / **la empanada** = die Empanada / **el jugo** = der Saft / **la arepa** = die Arepa; {price}: **diez** = zehn / **quince** = fünfzehn / **veinte** = zwanzig / **treinta** = dreißig / **cincuenta** = fünfzig
 
 > Zu teuer? **¡Qué caro!** Ein Schnäppchen? **¡Qué barato!**
 
@@ -123,6 +155,10 @@ Im Supermarkt · ✔ Auf dem Markt · In der Apotheke
 💬 **Antworten:** Carmen fragt dich nach deinem Alter. Carmen: **¿Cuántos años tienes?**  
 Gilt als richtig, wenn die Antwort enthält: tengo / años. Zum Beispiel: Tengo cuarenta años.
 
+🗣️ **Erzähl mal:** Am Markt plauderst du mit der Verkäuferin. Sag, wie alt du bist und wie viele Geschwister du hast. Dann frag nach Preisen.  
+Checkliste: Dein Alter (anos); Deine Familie (tengo, hermanos, hijos); Nach dem Preis fragen (cuanto cuesta, cuanto cuestan, cuanto es); Auf den Preis reagieren (que caro, que barato)  
+Beispiel: **Tengo cuarenta años y tengo dos hermanos. ¿Cuánto cuestan los mangos? ¡Qué caro!**
+
 ### Vokabeln
 
 | Spanisch | Deutsch | Hinweis |
@@ -151,7 +187,7 @@ Gilt als richtig, wenn die Antwort enthält: tengo / años. Zum Beispiel: Tengo 
 
 ### Dialog: Am Markt
 
-*Andrés kauft am Markt in Acarigua Obst.*
+*Jetzt nochmal, mit allem, was du gelernt hast. Andrés kauft am Markt in Acarigua Obst.*
 
 | Wer | Spanisch | Deutsch |
 |---|---|---|

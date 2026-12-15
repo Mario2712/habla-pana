@@ -36,9 +36,23 @@ data class Progress(
     fun dueCards(today: Long): List<Card> =
         cards.values.filter { it.due <= today }.sortedWith(compareBy({ it.due }, { it.id }))
 
-    fun withWords(words: List<Word>, today: Long): Progress {
-        val added = words.flatMap { Scheduler.cardsFor(it, today) }.filter { it.id !in cards }
-        return copy(cards = cards + added.associateBy { it.id })
+    /**
+     * Fügt Vokabeln als Karten hinzu (nur neue). Mit [lesson] bekommt jede Karte einen Beispielsatz;
+     * bestehende Karten ohne Beispiel werden ergänzt, ihr Lernstand bleibt erhalten.
+     */
+    fun withWords(words: List<Word>, today: Long, lesson: Lesson? = null): Progress {
+        val merged = cards.toMutableMap()
+        for (w in words) {
+            for (c in Scheduler.cardsFor(w, today, lesson?.exampleFor(w))) {
+                val old = merged[c.id]
+                merged[c.id] = when {
+                    old == null -> c
+                    old.example == null && c.example != null -> old.copy(example = c.example, exampleDe = c.exampleDe)
+                    else -> old
+                }
+            }
+        }
+        return copy(cards = merged)
     }
 
     fun withReview(card: Card, grade: Grade, today: Long): Progress =
