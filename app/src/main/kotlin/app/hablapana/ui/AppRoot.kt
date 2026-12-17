@@ -9,6 +9,14 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.produceState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.Modifier
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import app.hablapana.HablaApp
 import app.hablapana.data.ProgressRepository
 
@@ -26,13 +34,26 @@ sealed interface Screen {
 
 @Composable
 fun AppRoot(app: HablaApp) {
+    // Lektionen werden beim Prozessstart im Hintergrund eingelesen; bis dahin nur ein leerer
+    // Hintergrund, damit der UI-Thread nie auf das Einlesen wartet.
+    val ready by produceState(initialValue = false) {
+        withContext(Dispatchers.Default) { app.progress; app.lessons.all }
+        value = true
+    }
+    if (ready) AppContent(app) else Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background))
+}
+
+@Composable
+private fun AppContent(app: HablaApp) {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     val progress by app.progress.state.collectAsState()
     LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
     LaunchedEffect(Unit) {
         val today = ProgressRepository.today()
-        app.progress.update { p ->
-            app.lessons.all.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
+        withContext(Dispatchers.Default) {
+            app.progress.update { p ->
+                app.lessons.all.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
+            }
         }
     }
     BackHandler(enabled = screen != Screen.Home) { screen = Screen.Home }

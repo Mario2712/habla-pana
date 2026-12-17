@@ -37,6 +37,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -73,8 +74,8 @@ fun HomeScreen(
     val progress by app.progress.state.collectAsState()
     val lessons = app.lessons.all
     val today = ProgressRepository.today()
-    val stats = progress.cardStats(today)
-    val current = lessons.firstOrNull { !progress.isCompleted(it.id) }
+    val stats = remember(progress, today) { progress.cardStats(today) }
+    val current = remember(progress) { lessons.firstOrNull { !progress.isCompleted(it.id) } }
     val run by app.run.state.collectAsState()
 
     Scaffold(
@@ -112,7 +113,7 @@ fun HomeScreen(
                     )
                 }
             }
-            lessons.groupBy { it.chapter }.forEach { (chapter, list) ->
+            app.lessons.byChapter.forEach { (chapter, list) ->
                 if (chapter.isNotBlank()) {
                     item {
                         Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
@@ -120,7 +121,7 @@ fun HomeScreen(
                     }
                 }
                 items(list, key = { it.id }) { lesson ->
-                    val index = lessons.indexOf(lesson)
+                    val index = lessons.indexOfFirst { it.id == lesson.id }
                     LessonRow(
                         lesson = lesson,
                         index = index,

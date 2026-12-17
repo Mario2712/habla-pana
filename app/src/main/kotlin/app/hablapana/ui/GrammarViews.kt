@@ -106,7 +106,7 @@ fun GrammarStep(step: Step.Grammar, speaker: Speaker, onNext: () -> Unit) {
 @Composable
 fun PatternBookScreen(app: HablaApp, onBack: () -> Unit) {
     val progress by app.progress.state.collectAsState()
-    val lessons = app.lessons.all.filterIndexed { i, _ -> progress.isUnlocked(app.lessons.all, i) }
+    val lessons = remember(progress) { app.lessons.all.filterIndexed { i, _ -> progress.isUnlocked(app.lessons.all, i) } }
     val player = rememberPlayer()
 
     Scaffold(

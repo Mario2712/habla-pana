@@ -80,8 +80,8 @@ private fun Setup(app: HablaApp) {
     val progress by app.progress.state.collectAsState()
     val settings = progress.settings
     val all = app.lessons.all
-    val completed = all.filter { progress.isCompleted(it.id) }
-    val unlocked = all.filterIndexed { i, _ -> progress.isUnlocked(all, i) }
+    val completed = remember(progress) { all.filter { progress.isCompleted(it.id) } }
+    val unlocked = remember(progress) { all.filterIndexed { i, _ -> progress.isUnlocked(all, i) } }
     // null = alles gemischt aus abgeschlossenen Lektionen
     var source by remember { mutableStateOf<Lesson?>(if (completed.isEmpty()) unlocked.firstOrNull() else null) }
 

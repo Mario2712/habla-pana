@@ -11,4 +11,11 @@ class HablaApp : Application() {
     val progress by lazy { ProgressRepository(this) }
     val speaker by lazy { Speaker(this) }
     val run by lazy { RunController(this, speaker, progress) }
+
+    override fun onCreate() {
+        super.onCreate()
+        // Lektionen (rund 750 KB JSON) und Fortschritt sofort im Hintergrund einlesen,
+        // während Android noch die Oberfläche aufbaut.
+        Thread({ progress; lessons.all }, "habla-preload").apply { priority = Thread.MAX_PRIORITY }.start()
+    }
 }

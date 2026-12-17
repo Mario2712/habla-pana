@@ -46,7 +46,10 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // R8: entfernt ungenutzten Code, optimiert und verkleinert die App spürbar
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("shared") ?: signingConfigs.getByName("debug")
             resValue("string", "app_name", "Habla Pana")
         }
@@ -86,4 +89,6 @@ dependencies {
     implementation(libs.compose.foundation)
     implementation(libs.compose.material3)
     implementation(libs.compose.icons.core)
+    // Installiert das Baseline-Profil auch bei APKs, die nicht über den Play Store kommen
+    implementation(libs.androidx.profileinstaller)
 }

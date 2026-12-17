@@ -96,6 +96,13 @@ jobs:
           name: habla-pana-${{ steps.ver.outputs.name }}
           path: habla-pana-${{ steps.ver.outputs.name }}.apk
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apks-fuer-test
+          path: |
+            habla-pana-${{ steps.ver.outputs.name }}.apk
+            habla-pana-debug.apk
+
       - name: Release nur mit festem Schlüssel
         if: startsWith(github.ref, 'refs/tags/v') && steps.key.outputs.present != 'true'
         run: |
@@ -109,3 +116,39 @@ jobs:
           name: Habla Pana ${{ steps.ver.outputs.name }}
           files: habla-pana-${{ steps.ver.outputs.name }}.apk
           prerelease: ${{ startsWith(steps.ver.outputs.name, '0.') }}
+
+  # Startet beide APKs im Emulator: misst den Kaltstart und prüft auf Abstürze.
+  # Blockiert keine Veröffentlichung, meldet aber Fehler.
+  emulator-test:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: apks-fuer-test
+          path: apks
+
+      - name: APKs benennen
+        run: |
+          mv apks/habla-pana-debug.apk debug.apk
+          mv apks/habla-pana-*.apk release.apk
+          curl -sfL -o old.apk https://github.com/${{ github.repository }}/releases/download/v1.0.0/habla-pana-1.0.0.apk || true
+
+      - name: KVM aktivieren
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Rauchtest im Emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          script: bash tools/ci/smoke.sh release.apk debug.apk old.apk

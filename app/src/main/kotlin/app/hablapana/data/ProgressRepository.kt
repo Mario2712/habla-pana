@@ -8,6 +8,8 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.io.File
+import java.util.concurrent.Executors
+import java.util.concurrent.atomic.AtomicReference
 import java.time.LocalDate
 
 /** Hält den Lernstand und speichert ihn bei jeder Änderung als JSON-Datei. */
@@ -20,8 +22,12 @@ class ProgressRepository(context: Context) {
         val next = change(_state.value)
         if (next == _state.value) return
         _state.value = next
-        save(next)
+        // Speichern im Hintergrund; bei schnellen Änderungen wird nur der neueste Stand geschrieben
+        if (pending.getAndSet(next) == null) writer.execute { pending.getAndSet(null)?.let(::save) }
     }
+
+    private val pending = AtomicReference<Progress?>(null)
+    private val writer = Executors.newSingleThreadExecutor { Thread(it, "habla-save") }
 
     private fun load(): Progress = runCatching {
         if (file.exists()) Content.json.decodeFromString(Progress.serializer(), file.readText()) else Progress()
