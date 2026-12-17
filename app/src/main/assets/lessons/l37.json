@@ -665,6 +665,142 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Mezcla dos tazas de harina con agua y un poco de sal.",
+   "options": [
+    "Misch zwei Tassen Mehl mit Wasser und etwas Salz.",
+    "Misch zwei Löffel Salz mit Öl.",
+    "Back zwei Arepas mit Käse."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Cuando la arepa suena hueca, está lista.",
+   "options": [
+    "Wenn die Arepa hohl klingt, ist sie fertig.",
+    "Die Arepa muss noch zehn Minuten backen.",
+    "Die Arepa ist innen leer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gib etwas Salz dazu.",
+   "es": "___ un poco de sal.",
+   "options": [
+    "Agrega",
+    "Agrego",
+    "Agregar"
+   ],
+   "answer": 0,
+   "explanation": "Anweisung an eine Person (tú): agrega."
+  },
+  {
+   "type": "gap",
+   "de": "Schneid den Käse!",
+   "es": "___ el queso.",
+   "options": [
+    "Corta",
+    "Corto",
+    "Cortar"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt, ob du beim Kochen hilfst.",
+   "speaker": "Rosa",
+   "prompt": "¿Me ayudas a cocinar?",
+   "accepted": [
+    "claro",
+    "dale",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! ¿Qué hago primero?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind habe ich mit meiner Oma gekocht.",
+   "es": "De niño cocinaba con mi abuela.",
+   "note": "🔁 Lektion 26 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Die Arepas deiner Mama sind die besten.",
+   "es": "Las arepas de tu mamá son las mejores.",
+   "note": "🔁 Lektion 27 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen kochen wir Pabellón.",
+   "es": "Mañana vamos a cocinar pabellón.",
+   "note": "🔁 Lektion 10 + 18 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Probier mal! Ich hoffe, es schmeckt dir.",
+   "es": "¡Prueba! Espero que te guste.",
+   "note": "🔁 Lektion 32 + 37"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Mezclo la harina.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Mezcla la harina.",
+   "de": "Misch das Mehl."
+  },
+  {
+   "type": "transform",
+   "from": "Agrego sal.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Agrega sal.",
+   "de": "Gib Salz dazu."
+  },
+  {
+   "type": "transform",
+   "from": "Corto el queso.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Corta el queso.",
+   "de": "Schneid den Käse."
+  },
+  {
+   "type": "transform",
+   "from": "Caliento el budare.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Calienta el budare.",
+   "de": "Heiz die Platte (Budare) auf."
+  },
+  {
+   "type": "transform",
+   "from": "Pruebo la masa.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Prueba la masa.",
+   "de": "Probier den Teig."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Rosa fragt, ob es schmeckt.",
    "speaker": "Rosa",

@@ -592,6 +592,149 @@
    "explanation": "Der Kolumbianer Gabriel García Márquez, Nobelpreis 1982."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Hacía calor y había mucha gente en la playa.",
+   "options": [
+    "Es war heiß, und am Strand waren viele Leute.",
+    "Es war kalt, und der Strand war leer.",
+    "Morgen wird es am Strand heiß."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Caminaba por el centro cuando de repente vi a Andrés.",
+   "options": [
+    "Ich ging durchs Zentrum, als ich plötzlich Andrés sah.",
+    "Andrés ging mit mir ins Zentrum.",
+    "Ich habe Andrés im Zentrum gesucht."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich war am Strand, als es zu regnen begann.",
+   "es": "___ en la playa cuando empezó a llover.",
+   "options": [
+    "Estaba",
+    "Estuve",
+    "Estoy"
+   ],
+   "answer": 0,
+   "explanation": "Hintergrund (Bühne): estaba."
+  },
+  {
+   "type": "gap",
+   "de": "Plötzlich kam Andrés.",
+   "es": "De repente, ___ Andrés.",
+   "options": [
+    "llegó",
+    "llegaba",
+    "llega"
+   ],
+   "answer": 0,
+   "explanation": "Ereignis (Handlung): llegó."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will wissen, warum du zu spät bist.",
+   "speaker": "Valentina",
+   "prompt": "¿Por qué llegaste tarde?",
+   "accepted": [
+    "porque",
+    "estaba",
+    "perdi",
+    "empezo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Porque estaba en el centro y de repente empezó a llover."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich müde, deshalb bin ich früh schlafen gegangen.",
+   "es": "Ayer estaba cansado, por eso me acosté temprano.",
+   "note": "🔁 Lektion 11 + 29"
+  },
+  {
+   "type": "practice",
+   "de": "Als ich in Mérida war, war es sehr kalt.",
+   "es": "Cuando estuve en Mérida, hacía mucho frío.",
+   "note": "🔁 Lektion 21 + 25 + 29"
+  },
+  {
+   "type": "practice",
+   "de": "Zuerst haben wir Arepas gegessen, danach haben wir getanzt.",
+   "es": "Primero comimos arepas, luego bailamos.",
+   "note": "🔁 Lektion 23 + 29"
+  },
+  {
+   "type": "practice",
+   "de": "Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde.",
+   "es": "Iba al banco cuando me robaron el celular.",
+   "note": "🔁 Lektion 23 + 29"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hace sol.",
+   "task": "Sag es als Hintergrund einer Geschichte",
+   "es": "Hacía sol.",
+   "de": "Die Sonne schien."
+  },
+  {
+   "type": "transform",
+   "from": "Hay mucha gente.",
+   "task": "Sag es als Hintergrund einer Geschichte",
+   "es": "Había mucha gente.",
+   "de": "Es waren viele Leute da."
+  },
+  {
+   "type": "transform",
+   "from": "Llega Andrés.",
+   "task": "Erzähl es als Ereignis in der Vergangenheit",
+   "es": "Llegó Andrés.",
+   "de": "Andrés kam.",
+   "alt": [
+    "Andrés llegó."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Estoy en la playa.",
+   "task": "Sag es als Hintergrund für gestern",
+   "es": "Ayer estaba en la playa.",
+   "de": "Gestern war ich am Strand.",
+   "alt": [
+    "Estaba en la playa."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Empieza a llover.",
+   "task": "Erzähl es mit „plötzlich“, in der Vergangenheit",
+   "es": "De repente, empezó a llover.",
+   "de": "Plötzlich begann es zu regnen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Lukas erzählt dir etwas Unglaubliches.",
    "speaker": "Lukas",

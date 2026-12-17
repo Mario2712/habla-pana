@@ -105,6 +105,42 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 **Frage:** Wer schrieb „Cien años de soledad“?  
 ✔ Gabriel García Márquez · Simón Bolívar · Miguel de Cervantes
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Hacía calor y había mucha gente en la playa.** → Es war heiß, und am Strand waren viele Leute.  (Auswahl: Es war heiß, und am Strand waren viele Leute. / Es war kalt, und der Strand war leer. / Morgen wird es am Strand heiß.)
+
+👂 **Hören:** **Caminaba por el centro cuando de repente vi a Andrés.** → Ich ging durchs Zentrum, als ich plötzlich Andrés sah.  (Auswahl: Ich ging durchs Zentrum, als ich plötzlich Andrés sah. / Andrés ging mit mir ins Zentrum. / Ich habe Andrés im Zentrum gesucht.)
+
+✏️ **Lücke:** Ich war am Strand, als es zu regnen begann. → **___ en la playa cuando empezó a llover.**  (Auswahl: Estaba / Estuve / Estoy; richtig: Estaba)
+
+✏️ **Lücke:** Plötzlich kam Andrés. → **De repente, ___ Andrés.**  (Auswahl: llegó / llegaba / llega; richtig: llegó)
+
+💬 **Antworten:** Valentina will wissen, warum du zu spät bist. Valentina: **¿Por qué llegaste tarde?**  
+Gilt als richtig, wenn die Antwort enthält: porque / estaba / perdi / empezo. Zum Beispiel: Porque estaba en el centro y de repente empezó a llover.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 18 | Gestern war ich müde, deshalb bin ich früh schlafen gegangen. | **Ayer estaba cansado, por eso me acosté temprano.** |  | 🔁 Lektion 11 + 29 |
+| 19 | Als ich in Mérida war, war es sehr kalt. | **Cuando estuve en Mérida, hacía mucho frío.** |  | 🔁 Lektion 21 + 25 + 29 |
+| 20 | Zuerst haben wir Arepas gegessen, danach haben wir getanzt. | **Primero comimos arepas, luego bailamos.** |  | 🔁 Lektion 23 + 29 |
+| 21 | Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde. | **Iba al banco cuando me robaron el celular.** |  | 🔁 Lektion 23 + 29 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es als Hintergrund einer Geschichte: *Hace sol.* → **Hacía sol.** (= Die Sonne schien.)
+
+🔄 **Umbauen:** Sag es als Hintergrund einer Geschichte: *Hay mucha gente.* → **Había mucha gente.** (= Es waren viele Leute da.)
+
+🔄 **Umbauen:** Erzähl es als Ereignis in der Vergangenheit: *Llega Andrés.* → **Llegó Andrés.** (= Andrés kam.)  (auch richtig: Andrés llegó.)
+
+🔄 **Umbauen:** Sag es als Hintergrund für gestern: *Estoy en la playa.* → **Ayer estaba en la playa.** (= Gestern war ich am Strand.)  (auch richtig: Estaba en la playa.)
+
+🔄 **Umbauen:** Erzähl es mit „plötzlich“, in der Vergangenheit: *Empieza a llover.* → **De repente, empezó a llover.** (= Plötzlich begann es zu regnen.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Lukas erzählt dir etwas Unglaubliches. Lukas: **¡No me vas a creer lo que pasó!**  
 Gilt als richtig, wenn die Antwort enthält: que paso / de verdad / cuentame / y. Zum Beispiel: ¿Qué pasó? ¡Cuéntame!
 

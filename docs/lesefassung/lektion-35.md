@@ -97,6 +97,47 @@ Bausteine: {when}: **algún día** = eines Tages / **el próximo año** = nächs
 **Frage:** Was rät Valentina Lukas?  
 ✔ Bald mit seiner Frau wiederzukommen · Mehr zu schlafen · Spanisch zu lernen
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Deberías visitar Mérida, ¡te va a encantar!** → Du solltest Mérida besuchen, es wird dir gefallen!  (Auswahl: Du solltest Mérida besuchen, es wird dir gefallen! / Mérida war sehr schön. / Warum warst du nicht in Mérida?)
+
+👂 **Hören:** **En diez años tendré mi propia posada en la playa.** → In zehn Jahren werde ich meine eigene Posada am Strand haben.  (Auswahl: In zehn Jahren werde ich meine eigene Posada am Strand haben. / Vor zehn Jahren hatte ich eine Posada. / Ich wohne seit zehn Jahren am Strand.)
+
+✏️ **Lücke:** Du solltest mehr Wasser trinken. → **___ tomar más agua.**  (Auswahl: Deberías / Ojalá / Hay; richtig: Deberías)
+
+✏️ **Lücke:** Hoffentlich sehen wir uns bald! → **¡Ojalá nos ___ pronto!**  (Auswahl: veamos / vemos / vimos; richtig: veamos)
+
+✏️ **Lücke:** Nächstes Jahr werde ich nach Venezuela reisen. → **El próximo año ___ a Venezuela.**  (Auswahl: viajaré / viajé / viajaba; richtig: viajaré)
+
+💬 **Antworten:** Deine Frau hat morgen eine Prüfung. Ana: **Mañana tengo el examen y estoy nerviosa.**  
+Gilt als richtig, wenn die Antwort enthält: que te vaya bien / buena suerte / no te preocupes / animo / tranquila. Zum Beispiel: ¡Tranquila! ¡Que te vaya bien!
+
+💬 **Antworten:** Ein Freund plant eine Reise nach Venezuela. Daniel: **¿Qué me recomiendas en Venezuela?**  
+Gilt als richtig, wenn die Antwort enthält: te recomiendo / deberias / por que no. Zum Beispiel: Te recomiendo visitar Mérida y Los Roques.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 9 | Ich empfehle dir, Spanisch zu lernen, es ist nicht so schwer. | **Te recomiendo estudiar español, no es tan difícil.** |  | 🔁 Lektion 27 + 31 |
+| 10 | Letztes Jahr hatte ich keine Zeit, nächstes Jahr werde ich mehr haben. | **El año pasado no tuve tiempo, el próximo año tendré más.** |  | 🔁 Lektion 25 + 34 |
+| 11 | Frohe Weihnachten! Hoffentlich sehen wir uns bald. | **¡Feliz Navidad! Ojalá nos veamos pronto.** |  | 🔁 Lektion 32 + 33 |
+| 12 | Als Kind wollte ich Lehrer werden. | **De niño quería ser profesor.** |  | 🔁 Lektion 26 + 34 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Empfiehl es mit te recomiendo: *Visitas Mérida.* → **Te recomiendo visitar Mérida.** (= Ich empfehle dir, Mérida zu besuchen.)
+
+🔄 **Umbauen:** Wünsch es dir mit ojalá: *Nos vemos pronto.* → **¡Ojalá nos veamos pronto!** (= Hoffentlich sehen wir uns bald!)
+
+🔄 **Umbauen:** Sag es im Futur, mit si Dios quiere: *Viajo a Venezuela.* → **Viajaré a Venezuela, si Dios quiere.** (= Ich werde nach Venezuela reisen, so Gott will.)
+
+🔄 **Umbauen:** Mach einen Wunsch daraus: *Tienes un buen viaje.* → **¡Que tengas un buen viaje!** (= Gute Reise!)  (auch richtig: ¡Buen viaje!)
+
+🔄 **Umbauen:** Sag es im Futur: *Voy a tener tiempo.* → **Tendré tiempo.** (= Ich werde Zeit haben.)
+
+## 💬 Jetzt du
+
 🗣️ **Erzähl mal:** Halte die Abschiedsrede an Lukas' Stelle: Bedank dich, erinnere dich an etwas Schönes, gib einen Rat, wünsch allen etwas, und sag, wann du wiederkommst.  
 Checkliste: Danke (gracias); Erinnerung (fue, fuimos, estuve, comimos, bailamos, era); Rat (deberias, te recomiendo, hay que); Wunsch (ojala, que te vaya, espero que, que tengan); Zukunft (volvere, viajare, el proximo ano, algun dia); Anstoßen (salud)  
 Beispiel: **Muchas gracias por todo. El sábado fuimos a la playa y bailamos toda la noche. ¡Fue increíble! Andrés, deberías visitarme en Viena. Ojalá nos veamos pronto. Volveré el próximo año. ¡Salud!**

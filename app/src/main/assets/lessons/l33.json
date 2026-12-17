@@ -578,6 +578,141 @@
    "explanation": "Am 1. und 2. November."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "En Venezuela, en Navidad se come hallaca y se escuchan gaitas.",
+   "options": [
+    "In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.",
+    "In Venezuela feiert man Weihnachten am Strand.",
+    "Gaitas isst man zu Weihnachten."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Mañana cumplo treinta años y hago una fiesta en casa.",
+   "options": [
+    "Morgen werde ich dreißig und mache eine Party zu Hause.",
+    "Gestern bin ich dreißig geworden.",
+    "Die Party ist bei Andrés."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie sagt man das auf Spanisch?",
+   "es": "¿Cómo ___ dice esto en español?",
+   "options": [
+    "se",
+    "es",
+    "me"
+   ],
+   "answer": 0,
+   "explanation": "man = se."
+  },
+  {
+   "type": "gap",
+   "de": "Wie alt wirst du?",
+   "es": "¿Cuántos años ___?",
+   "options": [
+    "cumples",
+    "cumplo",
+    "cumplir"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen hat Geburtstag.",
+   "speaker": "Carmen",
+   "prompt": "¡Hoy es mi cumpleaños!",
+   "accepted": [
+    "feliz cumpleanos",
+    "felicidades"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Feliz cumpleaños! ¿Cuántos años cumples?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir.",
+   "es": "¡Feliz cumpleaños! Espero que te guste el regalo.",
+   "note": "🔁 Lektion 32 + 33"
+  },
+  {
+   "type": "practice",
+   "de": "Letztes Jahr habe ich Weihnachten in Acarigua gefeiert.",
+   "es": "El año pasado celebré la Navidad en Acarigua.",
+   "note": "🔁 Lektion 13 + 33"
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind habe ich an meinem Geburtstag immer Torte gegessen.",
+   "es": "De niño, en mi cumpleaños siempre comía torta.",
+   "note": "🔁 Lektion 26 + 33"
+  },
+  {
+   "type": "practice",
+   "de": "In Österreich spricht man Deutsch.",
+   "es": "En Austria se habla alemán.",
+   "note": "🔁 Lektion 2 + 33"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hablamos español.",
+   "task": "Sag es allgemein mit se: Hier spricht man Spanisch",
+   "es": "Aquí se habla español.",
+   "de": "Hier spricht man Spanisch."
+  },
+  {
+   "type": "transform",
+   "from": "Comemos hallaca en Navidad.",
+   "task": "Sag es allgemein mit se",
+   "es": "En Navidad se come hallaca.",
+   "de": "Zu Weihnachten isst man Hallaca."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo cuarenta años.",
+   "task": "Sag: Ich werde vierzig",
+   "es": "Cumplo cuarenta años.",
+   "de": "Ich werde vierzig."
+  },
+  {
+   "type": "transform",
+   "from": "¿Cuántos años tienes?",
+   "task": "Frag am Geburtstag: Wie alt wirst du?",
+   "es": "¿Cuántos años cumples?",
+   "de": "Wie alt wirst du?"
+  },
+  {
+   "type": "transform",
+   "from": "¡Feliz cumpleaños!",
+   "task": "Wünsch frohe Weihnachten",
+   "es": "¡Feliz Navidad!",
+   "de": "Frohe Weihnachten!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés hat heute Geburtstag.",
    "speaker": "Andrés",

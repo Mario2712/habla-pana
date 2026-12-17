@@ -608,6 +608,153 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niño, vivía en el campo con mis abuelos.",
+   "options": [
+    "Als Kind wohnte ich mit meinen Großeltern auf dem Land.",
+    "Als Kind besuchte ich oft meine Großeltern.",
+    "Meine Großeltern wohnen jetzt auf dem Land."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Antes trabajaba mucho, pero ahora tengo más tiempo.",
+   "options": [
+    "Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.",
+    "Jetzt arbeite ich mehr als früher.",
+    "Früher hatte ich viel Zeit."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Als Kind war ich sehr schüchtern.",
+   "es": "De niño ___ muy tímido.",
+   "options": [
+    "era",
+    "fui",
+    "soy"
+   ],
+   "answer": 0,
+   "explanation": "Wie jemand früher war: era."
+  },
+  {
+   "type": "gap",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes ___ en Linz.",
+   "options": [
+    "vivía",
+    "viví",
+    "vivo"
+   ],
+   "answer": 0,
+   "explanation": "Früher, über längere Zeit: vivía."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés' Mama fragt nach deiner Kindheit.",
+   "speaker": "Rosa",
+   "prompt": "¿Y dónde vivías de niño?",
+   "accepted": [
+    "vivia",
+    "viviamos"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: De niño vivía en un pueblo cerca de Linz."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind mochte ich Fußball, jetzt mag ich Baseball.",
+   "es": "De niño me gustaba el fútbol, ahora me gusta el béisbol.",
+   "note": "🔁 Lektion 8 + 26"
+  },
+  {
+   "type": "practice",
+   "de": "Früher bin ich früh aufgestanden, jetzt stehe ich spät auf.",
+   "es": "Antes me levantaba temprano, ahora me levanto tarde.",
+   "note": "🔁 Lektion 11 + 26"
+  },
+  {
+   "type": "practice",
+   "de": "Jeden Sonntag fuhren wir an den Strand.",
+   "es": "Todos los domingos íbamos a la playa.",
+   "note": "🔁 Lektion 10 + 26"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Opa hatte einen Hund und eine Katze.",
+   "es": "Mi abuelo tenía un perro y un gato.",
+   "note": "🔁 Lektion 4 + 8 + 26"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en Viena.",
+   "task": "Sag es für früher",
+   "es": "Antes vivía en Viena.",
+   "de": "Früher wohnte ich in Wien.",
+   "alt": [
+    "Vivía en Viena."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Juego fútbol.",
+   "task": "Sag es für deine Kindheit",
+   "es": "De niño jugaba fútbol.",
+   "de": "Als Kind spielte ich Fußball.",
+   "alt": [
+    "Cuando era niño, jugaba fútbol."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Soy tímido.",
+   "task": "Sag es für früher",
+   "es": "Antes era tímido.",
+   "de": "Früher war ich schüchtern.",
+   "alt": [
+    "Era tímido."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un perro.",
+   "task": "Sag es für früher",
+   "es": "Antes tenía un perro.",
+   "de": "Früher hatte ich einen Hund.",
+   "alt": [
+    "Tenía un perro."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Vamos al mar.",
+   "task": "Sag: früher jeden Sommer",
+   "es": "Todos los veranos íbamos al mar.",
+   "de": "Jeden Sommer fuhren wir ans Meer."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Valentina fragt, wo du als Kind gewohnt hast.",
    "speaker": "Valentina",

@@ -102,6 +102,42 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Los Roques
 
 > **🌎 Gut zu wissen** Unterwegs ist der beste Rat oft von Einheimischen. Frag ruhig: **¿Qué me recomiendas?** Die meisten freuen sich und erzählen gern.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Es mejor tomar un taxi, ya es muy tarde.** → Nimm besser ein Taxi, es ist schon sehr spät.  (Auswahl: Nimm besser ein Taxi, es ist schon sehr spät. / Das Taxi ist zu teuer. / Es ist noch früh, geh zu Fuß.)
+
+👂 **Hören:** **Te recomiendo visitar Mérida, hay montañas muy bonitas.** → Ich empfehle dir Mérida, dort gibt es sehr schöne Berge.  (Auswahl: Ich empfehle dir Mérida, dort gibt es sehr schöne Berge. / Mérida ist sehr teuer. / In Mérida gibt es keinen Strand.)
+
+✏️ **Lücke:** Du solltest dich ausruhen. → **___ descansar.**  (Auswahl: Deberías / Debo / Hay; richtig: Deberías)
+
+✏️ **Lücke:** Man muss früh aufstehen. → **___ que levantarse temprano.**  (Auswahl: Hay / Tiene / Es; richtig: Hay)
+
+💬 **Antworten:** Andrés ist gestresst. Andrés: **Estoy muy cansado, trabajo tanto. ¿Qué hago?**  
+Gilt als richtig, wenn die Antwort enthält: deberias / te recomiendo / por que no / es mejor. Zum Beispiel: Deberías descansar. ¿Por qué no vas a la playa?
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 17 | Du hast Fieber, du solltest zum Arzt gehen. | **Tienes fiebre, deberías ir al médico.** |  | 🔁 Lektion 22 + 31 |
+| 18 | Ich empfehle dir den Pabellón, er ist sehr lecker. | **Te recomiendo el pabellón, está muy rico.** |  | 🔁 Lektion 18 + 31 |
+| 19 | Warum rufst du Andrés nicht an? | **¿Por qué no llamas a Andrés?** |  | 🔁 Lektion 24 + 31 |
+| 20 | Früher habe ich so viel gearbeitet, jetzt ruhe ich mich mehr aus. | **Antes trabajaba tanto, ahora descanso más.** |  | 🔁 Lektion 26 + 31 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Mach einen Rat daraus: *Descansas.* → **Deberías descansar.** (= Du solltest dich ausruhen.)
+
+🔄 **Umbauen:** Rat: nicht so viel arbeiten: *Trabajas mucho.* → **No deberías trabajar tanto.** (= Du solltest nicht so viel arbeiten.)
+
+🔄 **Umbauen:** Sag: Es ist besser, ein Taxi zu nehmen: *Tomo un taxi.* → **Es mejor tomar un taxi.** (= Nimm besser ein Taxi.)
+
+🔄 **Umbauen:** Mach einen Vorschlag mit ¿por qué no …?: *Vas al médico.* → **¿Por qué no vas al médico?** (= Warum gehst du nicht zum Arzt?)
+
+🔄 **Umbauen:** Frag einen Freund (tú): *¿Qué me recomienda?* → **¿Qué me recomiendas?** (= Was empfiehlst du mir?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés hat Kopfschmerzen. Andrés: **Me duele la cabeza.**  
 Gilt als richtig, wenn die Antwort enthält: deberias / por que no / tienes que. Zum Beispiel: Deberías descansar. ¿Por qué no tomas una pastilla?
 

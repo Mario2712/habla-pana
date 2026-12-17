@@ -105,6 +105,42 @@ Land der Sonne · ✔ Klein-Venedig · Großer Fluss
 
 > **🌎 Gut zu wissen** In vielen Familien wohnen die Großeltern mit im Haus oder ganz nah. Und sie erzählen gern: **Cuando yo era joven …** Als ich jung war … Jetzt verstehst du's!
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Cuando era niño, vivía en el campo con mis abuelos.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Als Kind besuchte ich oft meine Großeltern. / Meine Großeltern wohnen jetzt auf dem Land.)
+
+👂 **Hören:** **Antes trabajaba mucho, pero ahora tengo más tiempo.** → Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.  (Auswahl: Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit. / Jetzt arbeite ich mehr als früher. / Früher hatte ich viel Zeit.)
+
+✏️ **Lücke:** Als Kind war ich sehr schüchtern. → **De niño ___ muy tímido.**  (Auswahl: era / fui / soy; richtig: era)
+
+✏️ **Lücke:** Früher wohnte ich in Linz. → **Antes ___ en Linz.**  (Auswahl: vivía / viví / vivo; richtig: vivía)
+
+💬 **Antworten:** Andrés' Mama fragt nach deiner Kindheit. Rosa: **¿Y dónde vivías de niño?**  
+Gilt als richtig, wenn die Antwort enthält: vivia / viviamos. Zum Beispiel: De niño vivía en un pueblo cerca de Linz.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 18 | Als Kind mochte ich Fußball, jetzt mag ich Baseball. | **De niño me gustaba el fútbol, ahora me gusta el béisbol.** |  | 🔁 Lektion 8 + 26 |
+| 19 | Früher bin ich früh aufgestanden, jetzt stehe ich spät auf. | **Antes me levantaba temprano, ahora me levanto tarde.** |  | 🔁 Lektion 11 + 26 |
+| 20 | Jeden Sonntag fuhren wir an den Strand. | **Todos los domingos íbamos a la playa.** |  | 🔁 Lektion 10 + 26 |
+| 21 | Mein Opa hatte einen Hund und eine Katze. | **Mi abuelo tenía un perro y un gato.** |  | 🔁 Lektion 4 + 8 + 26 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für früher: *Vivo en Viena.* → **Antes vivía en Viena.** (= Früher wohnte ich in Wien.)  (auch richtig: Vivía en Viena.)
+
+🔄 **Umbauen:** Sag es für deine Kindheit: *Juego fútbol.* → **De niño jugaba fútbol.** (= Als Kind spielte ich Fußball.)  (auch richtig: Cuando era niño, jugaba fútbol.)
+
+🔄 **Umbauen:** Sag es für früher: *Soy tímido.* → **Antes era tímido.** (= Früher war ich schüchtern.)  (auch richtig: Era tímido.)
+
+🔄 **Umbauen:** Sag es für früher: *Tengo un perro.* → **Antes tenía un perro.** (= Früher hatte ich einen Hund.)  (auch richtig: Tenía un perro.)
+
+🔄 **Umbauen:** Sag: früher jeden Sommer: *Vamos al mar.* → **Todos los veranos íbamos al mar.** (= Jeden Sommer fuhren wir ans Meer.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Valentina fragt, wo du als Kind gewohnt hast. Valentina: **¿Dónde vivías de niño?**  
 Gilt als richtig, wenn die Antwort enthält: vivia / vivia en. Zum Beispiel: Vivía en un pueblo pequeño cerca de Salzburgo.
 

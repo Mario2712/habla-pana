@@ -597,6 +597,144 @@
    "explanation": "Erst zustimmen, dann einschränken: Sí, pero …"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Creo que Mérida es más bonita, pero Caracas es más interesante.",
+   "options": [
+    "Ich finde Mérida schöner, aber Caracas interessanter.",
+    "Ich finde Caracas schöner als Mérida.",
+    "Mérida und Caracas sind gleich schön."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "No estoy de acuerdo, porque el bus es más barato.",
+   "options": [
+    "Ich bin nicht einverstanden, weil der Bus billiger ist.",
+    "Ich stimme zu, der Bus ist billiger.",
+    "Der Bus ist teurer als das Taxi."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "___ que es una buena idea.",
+   "options": [
+    "Creo",
+    "Creer",
+    "Cree"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Du hast recht.",
+   "es": "___ razón.",
+   "options": [
+    "Tienes",
+    "Eres",
+    "Estás"
+   ],
+   "answer": 0,
+   "explanation": "Recht haben = tener razón."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Meinung.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué te parece Acarigua?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "para mi"
+   ],
+   "tip": "Zum Beispiel: Me parece muy tranquila, y la gente es muy amable."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, Spanisch ist nicht so schwer wie Russisch.",
+   "es": "Creo que el español no es tan difícil como el ruso.",
+   "note": "🔁 Lektion 27 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Einverstanden, morgen fahren wir an den Strand.",
+   "es": "Estoy de acuerdo, mañana vamos a la playa.",
+   "note": "🔁 Lektion 10 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Ich nehme ein Taxi, weil es regnet.",
+   "es": "Tomo un taxi porque está lloviendo.",
+   "note": "🔁 Lektion 17 + 21 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Früher mochte ich keinen Kaffee, jetzt liebe ich ihn.",
+   "es": "Antes no me gustaba el café, ahora me encanta.",
+   "note": "🔁 Lektion 8 + 26"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Es una buena idea.",
+   "task": "Sag es als Meinung mit creo que",
+   "es": "Creo que es una buena idea.",
+   "de": "Ich glaube, das ist eine gute Idee."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy de acuerdo.",
+   "task": "Verneine den Satz",
+   "es": "No estoy de acuerdo.",
+   "de": "Ich bin nicht einverstanden."
+  },
+  {
+   "type": "transform",
+   "from": "Creo que sí.",
+   "task": "Sag das Gegenteil",
+   "es": "Creo que no.",
+   "de": "Ich glaube nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Es caro.",
+   "task": "Sag es mit me parece",
+   "es": "Me parece caro.",
+   "de": "Ich finde es teuer.",
+   "alt": [
+    "Me parece que es caro."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta Mérida.",
+   "task": "Frag nach der Meinung zu Mérida",
+   "es": "¿Qué te parece Mérida?",
+   "de": "Wie findest du Mérida?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés hat eine Idee.",
    "speaker": "Andrés",

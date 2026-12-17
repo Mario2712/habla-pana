@@ -113,6 +113,42 @@ Bausteine: {react}: **estoy de acuerdo** = ich bin einverstanden / **no estoy de
 **Frage:** Wie widerspricht man höflich?  
 ✔ Sí, pero … · ¡No! · ¡Nada!
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Creo que Mérida es más bonita, pero Caracas es más interesante.** → Ich finde Mérida schöner, aber Caracas interessanter.  (Auswahl: Ich finde Mérida schöner, aber Caracas interessanter. / Ich finde Caracas schöner als Mérida. / Mérida und Caracas sind gleich schön.)
+
+👂 **Hören:** **No estoy de acuerdo, porque el bus es más barato.** → Ich bin nicht einverstanden, weil der Bus billiger ist.  (Auswahl: Ich bin nicht einverstanden, weil der Bus billiger ist. / Ich stimme zu, der Bus ist billiger. / Der Bus ist teurer als das Taxi.)
+
+✏️ **Lücke:** Ich glaube, das ist eine gute Idee. → **___ que es una buena idea.**  (Auswahl: Creo / Creer / Cree; richtig: Creo)
+
+✏️ **Lücke:** Du hast recht. → **___ razón.**  (Auswahl: Tienes / Eres / Estás; richtig: Tienes)
+
+💬 **Antworten:** Andrés fragt nach deiner Meinung. Andrés: **¿Qué te parece Acarigua?**  
+Gilt als richtig, wenn die Antwort enthält: me parece / creo que / para mi. Zum Beispiel: Me parece muy tranquila, y la gente es muy amable.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Ich finde, Spanisch ist nicht so schwer wie Russisch. | **Creo que el español no es tan difícil como el ruso.** |  | 🔁 Lektion 27 + 28 |
+| 23 | Einverstanden, morgen fahren wir an den Strand. | **Estoy de acuerdo, mañana vamos a la playa.** |  | 🔁 Lektion 10 + 28 |
+| 24 | Ich nehme ein Taxi, weil es regnet. | **Tomo un taxi porque está lloviendo.** |  | 🔁 Lektion 17 + 21 + 28 |
+| 25 | Früher mochte ich keinen Kaffee, jetzt liebe ich ihn. | **Antes no me gustaba el café, ahora me encanta.** |  | 🔁 Lektion 8 + 26 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es als Meinung mit creo que: *Es una buena idea.* → **Creo que es una buena idea.** (= Ich glaube, das ist eine gute Idee.)
+
+🔄 **Umbauen:** Verneine den Satz: *Estoy de acuerdo.* → **No estoy de acuerdo.** (= Ich bin nicht einverstanden.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *Creo que sí.* → **Creo que no.** (= Ich glaube nicht.)
+
+🔄 **Umbauen:** Sag es mit me parece: *Es caro.* → **Me parece caro.** (= Ich finde es teuer.)  (auch richtig: Me parece que es caro.)
+
+🔄 **Umbauen:** Frag nach der Meinung zu Mérida: *Me gusta Mérida.* → **¿Qué te parece Mérida?** (= Wie findest du Mérida?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés hat eine Idee. Andrés: **¿Vamos a la playa mañana? ¿Qué te parece?**  
 Gilt als richtig, wenn die Antwort enthält: me parece / creo que / si / no / depende / buena idea. Zum Beispiel: ¡Me parece una buena idea!
 

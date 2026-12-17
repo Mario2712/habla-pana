@@ -120,6 +120,44 @@ Bausteine: {a}: **Caracas** = Caracas / **Bogotá** = Bogotá / **Mérida** = M�
 **Frage:** Woher kommt das Wort „chocolate“?  
 ✔ Aus einer indigenen Sprache Mexikos · Aus dem Arabischen · Aus dem Englischen
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Mi hermana es más alta que yo y muy divertida.** → Meine Schwester ist größer als ich und sehr lustig.  (Auswahl: Meine Schwester ist größer als ich und sehr lustig. / Meine Schwester ist kleiner als ich und ruhig. / Ich bin größer als meine Schwester.)
+
+👂 **Hören:** **Hoy Andrés está cansado, pero normalmente es muy alegre.** → Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.  (Auswahl: Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich. / Andrés ist immer müde. / Heute ist Andrés sehr fröhlich.)
+
+✏️ **Lücke:** Er ist sehr nett. → **___ muy simpático.**  (Auswahl: Es / Está / Tiene; richtig: Es)
+
+✏️ **Lücke:** Sie ist heute müde. → **Hoy ___ cansada.**  (Auswahl: está / es / tiene; richtig: está)
+
+✏️ **Lücke:** Caracas ist größer als Acarigua. → **Caracas es más grande ___ Acarigua.**  (Auswahl: que / como / de; richtig: que)
+
+💬 **Antworten:** Deine Frau fragt nach Andrés. Ana: **¿Y cómo es Andrés?**  
+Gilt als richtig, wenn die Antwort enthält: alto / bajo / simpatico / amable / divertido / tranquilo / alegre. Zum Beispiel: Es alto, muy simpático y divertido.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Als Kind war ich klein, jetzt bin ich groß. | **De niño era bajo, ahora soy alto.** |  | 🔁 Lektion 26 + 27 |
+| 23 | Meine Frau ist lustig und spricht sehr gut Deutsch. | **Mi esposa es divertida y habla muy bien alemán.** |  | 🔁 Lektion 4 + 7 + 27 |
+| 24 | Der Kaffee aus Venezuela ist besser als der aus Wien. | **El café de Venezuela es mejor que el de Viena.** |  | 🔁 Lektion 3 + 27 |
+| 25 | Heute bin ich müde, gestern habe ich viel gearbeitet. | **Hoy estoy cansado, ayer trabajé mucho.** |  | 🔁 Lektion 13 + 27 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es über Carmen: *Andrés es alto.* → **Carmen es alta.** (= Carmen ist groß.)
+
+🔄 **Umbauen:** Sag es für mehrere Personen: *Es simpático.* → **Son simpáticos.** (= Sie sind nett.)
+
+🔄 **Umbauen:** Sag es umgekehrt: Acarigua ist kleiner: *Caracas es más grande que Acarigua.* → **Acarigua es más pequeña que Caracas.** (= Acarigua ist kleiner als Caracas.)  (auch richtig: Acarigua es menos grande que Caracas.)
+
+🔄 **Umbauen:** Sag: Der Kaffee hier ist besser: *El café es bueno.* → **El café aquí es mejor.** (= Der Kaffee hier ist besser.)
+
+🔄 **Umbauen:** Sag: so groß wie ich: *Mi hermano es alto.* → **Mi hermano es tan alto como yo.** (= Mein Bruder ist so groß wie ich.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Lukas' Kollegin fragt nach Andrés. Colega: **¿Cómo es tu amigo Andrés?**  
 Gilt als richtig, wenn die Antwort enthält: es / tiene. Zum Beispiel: Es alto, muy simpático y tiene el pelo negro.
 

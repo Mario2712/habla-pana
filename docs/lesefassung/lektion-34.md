@@ -103,6 +103,42 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 > **🌎 Gut zu wissen** Spanisch wächst. In den USA sprechen über 40 Millionen Menschen zu Hause Spanisch. Damit ist Spanisch dort die zweite Sprache des Landes.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **El próximo año viajaré a Venezuela y conoceré a toda la familia.** → Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.  (Auswahl: Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen. / Letztes Jahr war ich in Venezuela. / Die Familie kommt nächstes Jahr nach Wien.)
+
+👂 **Hören:** **Mañana lloverá en Caracas, pero en Mérida hará sol.** → Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.  (Auswahl: Morgen regnet es in Caracas, aber in Mérida scheint die Sonne. / Heute regnet es in Mérida. / Morgen ist es überall sonnig.)
+
+✏️ **Lücke:** Nächstes Jahr werde ich besser Spanisch sprechen. → **El próximo año ___ mejor español.**  (Auswahl: hablaré / hablé / hablo; richtig: hablaré)
+
+✏️ **Lücke:** Ich werde Zeit haben. → **___ tiempo.**  (Auswahl: Tendré / Teneré / Tuve; richtig: Tendré)
+
+💬 **Antworten:** Andrés fragt nach deinen Plänen. Andrés: **¿Qué harás el próximo año?**  
+Gilt als richtig, wenn die Antwort enthält: viajare / hablare / voy a / estudiare / tendre / hare / visitare. Zum Beispiel: El próximo año viajaré a Venezuela, si Dios quiere.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 18 | Nächstes Jahr werde ich mit meiner Frau nach Mérida reisen. | **El próximo año viajaré a Mérida con mi esposa.** |  | 🔁 Lektion 4 + 34 |
+| 19 | Früher wohnte ich in Linz, eines Tages werde ich am Meer wohnen. | **Antes vivía en Linz, algún día viviré cerca del mar.** |  | 🔁 Lektion 26 + 34 |
+| 20 | Hoffentlich habe ich nächstes Jahr mehr Zeit. | **Ojalá tenga más tiempo el próximo año.** |  | 🔁 Lektion 32 + 34 |
+| 21 | Ich glaube, morgen wird es regnen. | **Creo que mañana lloverá.** |  | 🔁 Lektion 28 + 34 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für nächstes Jahr, im Futur: *Viajo a Venezuela.* → **El próximo año viajaré a Venezuela.** (= Nächstes Jahr werde ich nach Venezuela reisen.)  (auch richtig: Viajaré a Venezuela el próximo año.)
+
+🔄 **Umbauen:** Sag es im Futur: *Voy a hablar mejor español.* → **Hablaré mejor español.** (= Ich werde besser Spanisch sprechen.)
+
+🔄 **Umbauen:** Sag es für in zehn Jahren: *Vivo en Mérida.* → **En diez años viviré en Mérida.** (= In zehn Jahren werde ich in Mérida wohnen.)
+
+🔄 **Umbauen:** Sag es im Futur: *Tengo tiempo.* → **Tendré tiempo.** (= Ich werde Zeit haben.)
+
+🔄 **Umbauen:** Frag im Futur: *¿Qué haces?* → **¿Qué harás?** (= Was wirst du machen?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Lukas fragt, wann du nach Venezuela kommst. Lukas: **¿Cuándo vendrás a Venezuela?**  
 Gilt als richtig, wenn die Antwort enthält: vendre / ire / el proximo ano / algun dia / voy a. Zum Beispiel: Vendré el próximo año, si Dios quiere.
 

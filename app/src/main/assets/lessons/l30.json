@@ -500,6 +500,168 @@
    "explanation": "„¡Muy mal! Pero era muy simpático.“"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.",
+   "options": [
+    "Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.",
+    "Ich will einmal in Acarigua wohnen.",
+    "Als Kind war ich in Wien."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me parece que el bus es mejor, porque es más barato.",
+   "options": [
+    "Ich finde den Bus besser, weil er billiger ist.",
+    "Der Bus ist teurer, aber schneller.",
+    "Ich nehme lieber das Taxi."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Als Kind hatte ich einen Hund.",
+   "es": "De niño ___ un perro.",
+   "options": [
+    "tenía",
+    "tuve",
+    "tengo"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Es ist billiger als das Taxi.",
+   "es": "Es más barato ___ el taxi.",
+   "options": [
+    "que",
+    "como",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich ging nach Hause, als es zu regnen begann.",
+   "es": "Iba a casa cuando ___ a llover.",
+   "options": [
+    "empezó",
+    "empezaba",
+    "empieza"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Kindheit.",
+   "speaker": "Andrés",
+   "prompt": "¿Cómo eras de niño?",
+   "accepted": [
+    "era",
+    "tenia",
+    "jugaba",
+    "me gustaba"
+   ],
+   "tip": "Zum Beispiel: Era muy travieso y jugaba fútbol todos los días."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen macht einen Vorschlag.",
+   "speaker": "Carmen",
+   "prompt": "¿Vamos a Mérida en bus? ¿Qué te parece?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "de acuerdo",
+    "buena idea"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me parece una buena idea."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Früher war ich schüchtern, aber jetzt rede ich mit allen.",
+   "es": "Antes era tímido, pero ahora hablo con todos.",
+   "note": "🔁 Lektion 26"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama ist größer als mein Papa.",
+   "es": "Mi mamá es más alta que mi papá.",
+   "note": "🔁 Lektion 4 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, du hast recht.",
+   "es": "Creo que tienes razón.",
+   "note": "🔁 Lektion 28"
+  },
+  {
+   "type": "practice",
+   "de": "Ich war in der Posada, als Andrés anrief.",
+   "es": "Estaba en la posada cuando llamó Andrés.",
+   "note": "🔁 Lektion 16 + 29"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Juego béisbol.",
+   "task": "Sag es für deine Kindheit",
+   "es": "De niño jugaba béisbol.",
+   "de": "Als Kind spielte ich Baseball."
+  },
+  {
+   "type": "transform",
+   "from": "Mérida es bonita.",
+   "task": "Vergleiche: schöner als Caracas",
+   "es": "Mérida es más bonita que Caracas.",
+   "de": "Mérida ist schöner als Caracas."
+  },
+  {
+   "type": "transform",
+   "from": "Es una buena idea.",
+   "task": "Sag es mit me parece",
+   "es": "Me parece una buena idea.",
+   "de": "Ich finde, das ist eine gute Idee."
+  },
+  {
+   "type": "transform",
+   "from": "Empieza a llover.",
+   "task": "Erzähl es für gestern",
+   "es": "Ayer empezó a llover.",
+   "de": "Gestern begann es zu regnen."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy cansado.",
+   "task": "Sag es als Hintergrund für gestern Abend",
+   "es": "Anoche estaba cansado.",
+   "de": "Gestern Abend war ich müde."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "speak",
    "situation": "Großes Erzählen: Erzähl Rosa dein Leben in ein paar Minuten. Wie war es früher, was hast du erlebt, wie ist es jetzt, und was hast du vor?",
    "checks": [

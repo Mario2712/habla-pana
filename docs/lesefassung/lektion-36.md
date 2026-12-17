@@ -113,6 +113,42 @@ Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el f�
 **Frage:** Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?  
 ✔ Familie und Gemeinschaft · Das Wetter · Der Fußball
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Estoy un poco nervioso porque mañana tengo un examen.** → Ich bin etwas nervös, weil ich morgen eine Prüfung habe.  (Auswahl: Ich bin etwas nervös, weil ich morgen eine Prüfung habe. / Die Prüfung war gestern, ich bin froh. / Ich bin nie nervös.)
+
+👂 **Hören:** **Me alegra mucho verte. ¡Te extrañaba!** → Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!  (Auswahl: Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst! / Ich bin traurig, dass du gehst. / Wir sehen uns morgen.)
+
+✏️ **Lücke:** Ich bin besorgt. → **___ preocupado.**  (Auswahl: Estoy / Soy / Tengo; richtig: Estoy)
+
+✏️ **Lücke:** Musik macht mich glücklich. → **La música me ___ feliz.**  (Auswahl: pone / pongo / hace; richtig: pone)
+
+💬 **Antworten:** Valentina wirkt traurig. Valentina: **Hoy no me siento bien…**  
+Gilt als richtig, wenn die Antwort enthält: que te pasa / no te preocupes / animo / tranquila. Zum Beispiel: ¿Qué te pasa? ¡Ánimo!
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 23 | Ich bin froh, weil ich nächstes Jahr nach Venezuela reise. | **Estoy contento porque el próximo año viajaré a Venezuela.** |  | 🔁 Lektion 34 + 36 |
+| 24 | Mach dir keine Sorgen, du solltest dich ausruhen. | **No te preocupes, deberías descansar.** |  | 🔁 Lektion 31 + 36 |
+| 25 | Als Kind machten mich Prüfungen nervös. | **De niño, los exámenes me ponían nervioso.** |  | 🔁 Lektion 26 + 36 |
+| 26 | Ich vermisse meine Familie, hoffentlich sehen wir uns bald. | **Extraño a mi familia, ojalá nos veamos pronto.** |  | 🔁 Lektion 32 + 36 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es als Frau: *Estoy contento.* → **Estoy contenta.** (= Ich bin froh (als Frau).)
+
+🔄 **Umbauen:** Frag dein Gegenüber, was los ist: *Estoy triste.* → **¿Qué te pasa?** (= Was ist los mit dir?)
+
+🔄 **Umbauen:** Sag es über deine Frau: *Estoy nervioso.* → **Mi esposa está nerviosa.** (= Meine Frau ist nervös.)
+
+🔄 **Umbauen:** Verneine den Satz: *Me siento bien.* → **No me siento bien.** (= Ich fühle mich nicht gut.)
+
+🔄 **Umbauen:** Sag es für Musik, die dich glücklich macht: *La lluvia me pone triste.* → **La música me pone feliz.** (= Musik macht mich glücklich.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés wirkt traurig. Andrés: **Hoy no me siento bien.**  
 Gilt als richtig, wenn die Antwort enthält: que te pasa / por que / no te preocupes / animo. Zum Beispiel: ¿Qué te pasa? ¡Ánimo, pana!
 

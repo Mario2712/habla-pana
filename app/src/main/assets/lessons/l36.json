@@ -625,6 +625,143 @@
    "explanation": "Enge Beziehungen zu Familie und Freunden."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Estoy un poco nervioso porque mañana tengo un examen.",
+   "options": [
+    "Ich bin etwas nervös, weil ich morgen eine Prüfung habe.",
+    "Die Prüfung war gestern, ich bin froh.",
+    "Ich bin nie nervös."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me alegra mucho verte. ¡Te extrañaba!",
+   "options": [
+    "Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!",
+    "Ich bin traurig, dass du gehst.",
+    "Wir sehen uns morgen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin besorgt.",
+   "es": "___ preocupado.",
+   "options": [
+    "Estoy",
+    "Soy",
+    "Tengo"
+   ],
+   "answer": 0,
+   "explanation": "Gefühle → estar."
+  },
+  {
+   "type": "gap",
+   "de": "Musik macht mich glücklich.",
+   "es": "La música me ___ feliz.",
+   "options": [
+    "pone",
+    "pongo",
+    "hace"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina wirkt traurig.",
+   "speaker": "Valentina",
+   "prompt": "Hoy no me siento bien…",
+   "accepted": [
+    "que te pasa",
+    "no te preocupes",
+    "animo",
+    "tranquila"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¿Qué te pasa? ¡Ánimo!"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin froh, weil ich nächstes Jahr nach Venezuela reise.",
+   "es": "Estoy contento porque el próximo año viajaré a Venezuela.",
+   "note": "🔁 Lektion 34 + 36"
+  },
+  {
+   "type": "practice",
+   "de": "Mach dir keine Sorgen, du solltest dich ausruhen.",
+   "es": "No te preocupes, deberías descansar.",
+   "note": "🔁 Lektion 31 + 36"
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind machten mich Prüfungen nervös.",
+   "es": "De niño, los exámenes me ponían nervioso.",
+   "note": "🔁 Lektion 26 + 36"
+  },
+  {
+   "type": "practice",
+   "de": "Ich vermisse meine Familie, hoffentlich sehen wir uns bald.",
+   "es": "Extraño a mi familia, ojalá nos veamos pronto.",
+   "note": "🔁 Lektion 32 + 36"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy contento.",
+   "task": "Sag es als Frau",
+   "es": "Estoy contenta.",
+   "de": "Ich bin froh (als Frau)."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy triste.",
+   "task": "Frag dein Gegenüber, was los ist",
+   "es": "¿Qué te pasa?",
+   "de": "Was ist los mit dir?"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy nervioso.",
+   "task": "Sag es über deine Frau",
+   "es": "Mi esposa está nerviosa.",
+   "de": "Meine Frau ist nervös."
+  },
+  {
+   "type": "transform",
+   "from": "Me siento bien.",
+   "task": "Verneine den Satz",
+   "es": "No me siento bien.",
+   "de": "Ich fühle mich nicht gut."
+  },
+  {
+   "type": "transform",
+   "from": "La lluvia me pone triste.",
+   "task": "Sag es für Musik, die dich glücklich macht",
+   "es": "La música me pone feliz.",
+   "de": "Musik macht mich glücklich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés wirkt traurig.",
    "speaker": "Andrés",

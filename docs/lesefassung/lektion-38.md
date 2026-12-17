@@ -104,6 +104,42 @@ Drei · ✔ Neun · Zwanzig
 
 > **🌎 Gut zu wissen** Ganz anders im Norden Chiles: die Atacama. Eine der trockensten Wüsten der Welt. Manche Orte dort haben jahrelang keinen Regen gesehen.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **El Salto Ángel es la cascada más alta del mundo.** → Der Salto Ángel ist der höchste Wasserfall der Welt.  (Auswahl: Der Salto Ángel ist der höchste Wasserfall der Welt. / Der Salto Ángel ist ein sehr langer Fluss. / Der Salto Ángel ist der größte See.)
+
+👂 **Hören:** **Ayer subimos la montaña y vimos muchos pájaros.** → Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.  (Auswahl: Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen. / Morgen gehen wir in die Berge. / Auf dem Berg gab es keine Vögel.)
+
+✏️ **Lücke:** Der Wasserfall ist superhoch. → **La cascada es ___.**  (Auswahl: altísima / altísimo / más alto; richtig: altísima)
+
+✏️ **Lücke:** Das ist der schönste Ort. → **Es el lugar ___ bonito.**  (Auswahl: más / muy / tan; richtig: más)
+
+💬 **Antworten:** Andrés fragt nach deinem Lieblingsort. Andrés: **¿Cuál es el lugar más bonito que conoces?**  
+Gilt als richtig, wenn die Antwort enthält: mas bonito / el lugar / la playa / la montana / el lago / el mar. Zum Beispiel: Para mí, el lugar más bonito es un lago cerca de Salzburgo.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 17 | Als Kind bin ich jeden Sommer im See geschwommen. | **De niño nadaba en el lago todos los veranos.** |  | 🔁 Lektion 26 + 38 |
+| 18 | Ich finde, Mérida ist der schönste Ort Venezuelas. | **Creo que Mérida es el lugar más bonito de Venezuela.** |  | 🔁 Lektion 28 + 38 |
+| 19 | Nächstes Jahr werden wir eine Insel besuchen. | **El próximo año visitaremos una isla.** |  | 🔁 Lektion 34 + 38 |
+| 20 | Es war heiß, deshalb sind wir im Meer geschwommen. | **Hacía calor, por eso nadamos en el mar.** |  | 🔁 Lektion 29 + 38 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es mit -ísima: *La playa es muy bonita.* → **La playa es bonitísima.** (= Der Strand ist wunderschön.)
+
+🔄 **Umbauen:** Sag es mit -ísimo: *El río es muy largo.* → **El río es larguísimo.** (= Der Fluss ist superlang.)
+
+🔄 **Umbauen:** Sag: die höchste der Welt: *Es una cascada alta.* → **Es la cascada más alta del mundo.** (= Es ist der höchste Wasserfall der Welt.)
+
+🔄 **Umbauen:** Sag es für gestern: *Subimos la montaña.* → **Ayer subimos la montaña.** (= Gestern sind wir auf den Berg gestiegen.)
+
+🔄 **Umbauen:** Sag es für gestern: *Veo muchos pájaros.* → **Ayer vi muchos pájaros.** (= Gestern habe ich viele Vögel gesehen.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Ein Einheimischer zeigt dir einen See. Señor: **¿Le gusta el paisaje?**  
 Gilt als richtig, wenn die Antwort enthält: me gusta / me encanta / bonitisimo / precioso / que paisaje. Zum Beispiel: ¡Me encanta! ¡Qué paisaje tan bonito!
 

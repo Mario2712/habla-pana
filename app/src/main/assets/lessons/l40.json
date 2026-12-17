@@ -562,6 +562,172 @@
    "explanation": "„Hace un año que las quiero probar.“"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.",
+   "options": [
+    "Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.",
+    "Ich war noch nie in Venezuela.",
+    "Ich verstehe immer noch nichts."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Gracias por todo, ojalá vuelvas pronto.",
+   "options": [
+    "Danke für alles, hoffentlich kommst du bald wieder.",
+    "Danke, ich komme nie wieder.",
+    "Wann kommst du zurück?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Nächstes Jahr werden wir nach Venezuela reisen.",
+   "es": "El próximo año ___ a Venezuela.",
+   "options": [
+    "viajaremos",
+    "viajamos",
+    "viajábamos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich finde, die Arepas deiner Mama sind die besten.",
+   "es": "Me parece que las arepas de tu mamá son ___ mejores.",
+   "options": [
+    "las",
+    "los",
+    "más"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich sehen wir uns zu Weihnachten.",
+   "es": "Ojalá nos ___ en Navidad.",
+   "options": [
+    "veamos",
+    "vemos",
+    "vimos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt beim Abschied.",
+   "speaker": "Rosa",
+   "prompt": "¿Cuándo vuelven a Acarigua?",
+   "accepted": [
+    "el proximo",
+    "volveremos",
+    "ojala",
+    "pronto",
+    "navidad"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Ojalá volvamos en Navidad, si Dios quiere."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, wie es mit deinem Spanisch geht.",
+   "speaker": "Andrés",
+   "prompt": "¿Y qué tal tu español ahora?",
+   "accepted": [
+    "entiendo",
+    "hablo",
+    "cada vez",
+    "mejor"
+   ],
+   "tip": "Zum Beispiel: ¡Cada vez mejor! Ahora entiendo casi todo."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Vor einem Jahr sprach ich kein Spanisch, jetzt kann ich mit allen reden.",
+   "es": "Hace un año no hablaba español, ahora puedo hablar con todos.",
+   "note": "🔁 Lektion 12 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hoffe, dir gefällt Wien. Du solltest im Sommer kommen.",
+   "es": "Espero que te guste Viena. Deberías venir en verano.",
+   "note": "🔁 Lektion 31 + 32"
+  },
+  {
+   "type": "practice",
+   "de": "Als ich in Acarigua war, hat Rosa jeden Tag Arepas gemacht.",
+   "es": "Cuando estuve en Acarigua, Rosa cocinaba arepas todos los días.",
+   "note": "🔁 Lektion 26 + 29 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Danke für alles! Ich werde euch vermissen.",
+   "es": "¡Gracias por todo! Los voy a extrañar.",
+   "note": "🔁 Lektion 25 + 36: euch = los (Lateinamerika)"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy en Acarigua.",
+   "task": "Sag es für letztes Jahr",
+   "es": "El año pasado estuve en Acarigua.",
+   "de": "Letztes Jahr war ich in Acarigua."
+  },
+  {
+   "type": "transform",
+   "from": "Viajamos a Venezuela.",
+   "task": "Sag es im Futur, für nächstes Jahr",
+   "es": "El próximo año viajaremos a Venezuela.",
+   "de": "Nächstes Jahr werden wir nach Venezuela reisen."
+  },
+  {
+   "type": "transform",
+   "from": "Nos vemos en Navidad.",
+   "task": "Wünsch es dir mit ojalá",
+   "es": "Ojalá nos veamos en Navidad.",
+   "de": "Hoffentlich sehen wir uns zu Weihnachten."
+  },
+  {
+   "type": "transform",
+   "from": "Vienes a Viena.",
+   "task": "Gib einen Rat mit deberías",
+   "es": "Deberías venir a Viena.",
+   "de": "Du solltest nach Wien kommen."
+  },
+  {
+   "type": "transform",
+   "from": "Hablo español.",
+   "task": "Sag: immer besser",
+   "es": "Cada vez hablo mejor español.",
+   "de": "Ich spreche immer besser Spanisch.",
+   "alt": [
+    "Hablo español cada vez mejor."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "speak",
    "situation": "Das große Finale: Stell dich Andrés' Familie an Weihnachten vor. Erzähl, wer du bist, was du im letzten Jahr erlebt hast, wie es dir geht, was dir an Venezuela gefällt, was du allen wünschst und was du vorhast.",
    "checks": [

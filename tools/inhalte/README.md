@@ -20,5 +20,8 @@ python3 tools/inhalte/lessons6.py $L    # Lektion 20 (Rückblick) bis 25
 python3 tools/inhalte/lessons7.py $L    # Lektion 26 bis 30 (Rückblick)
 python3 tools/inhalte/lessons8.py $L    # Lektion 31 bis 35 (Rückblick)
 python3 tools/inhalte/lessons9.py $L    # Lektion 36 bis 40 (großer Abschluss)
+python3 tools/inhalte/erweiterung1.py   # Lektion 1–13: „Von früher“ und „Umbauen“
+python3 tools/inhalte/erweiterung2.py   # Lektion 14–25: dazu „Noch mehr Übung“
+python3 tools/inhalte/erweiterung3.py   # Lektion 26–40: dazu „Noch mehr Übung“
 python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen
 ```

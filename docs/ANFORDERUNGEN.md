@@ -199,6 +199,7 @@ Abstimmung.
 | AP13 | Teil 2 „Unterwegs“ (Lektion 14–25) | Siehe Roadmap (Abschnitt 11); Ziele, Alltagsaufgaben, Spickzettel, Rückblicke. Stand: Lektion 14–25 erstellt, Gegenlesen offen | MVP+ |
 | AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11). Stand: Lektion 26–40 erstellt, Gegenlesen offen | MVP+ |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm. Stand: umgesetzt (Vordergrunddienst, Kopfhörertasten, Benachrichtigung; ohne Spracherkennung) | V2 |
+| AP15 | Übungen erweitern | Alle Lektionen: „Von früher“ (ältere Muster mit neuem Stoff verbinden), neue Übungsart „Umbauen“; Lektion 14–40 zusätzlich „Noch mehr Übung“ (Hören, Lückentext, Antworten). Stand: umgesetzt, Gegenlesen offen | MVP+ |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 
 ## 11. Roadmap: monatelang lernen, im Urlaub sprechen

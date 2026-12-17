@@ -501,6 +501,171 @@
    "explanation": "„Deberías volver pronto, con tu esposa.“"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Deberías visitar Mérida, ¡te va a encantar!",
+   "options": [
+    "Du solltest Mérida besuchen, es wird dir gefallen!",
+    "Mérida war sehr schön.",
+    "Warum warst du nicht in Mérida?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "En diez años tendré mi propia posada en la playa.",
+   "options": [
+    "In zehn Jahren werde ich meine eigene Posada am Strand haben.",
+    "Vor zehn Jahren hatte ich eine Posada.",
+    "Ich wohne seit zehn Jahren am Strand."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Du solltest mehr Wasser trinken.",
+   "es": "___ tomar más agua.",
+   "options": [
+    "Deberías",
+    "Ojalá",
+    "Hay"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich sehen wir uns bald!",
+   "es": "¡Ojalá nos ___ pronto!",
+   "options": [
+    "veamos",
+    "vemos",
+    "vimos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Nächstes Jahr werde ich nach Venezuela reisen.",
+   "es": "El próximo año ___ a Venezuela.",
+   "options": [
+    "viajaré",
+    "viajé",
+    "viajaba"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau hat morgen eine Prüfung.",
+   "speaker": "Ana",
+   "prompt": "Mañana tengo el examen y estoy nerviosa.",
+   "accepted": [
+    "que te vaya bien",
+    "buena suerte",
+    "no te preocupes",
+    "animo",
+    "tranquila"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Tranquila! ¡Que te vaya bien!"
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Freund plant eine Reise nach Venezuela.",
+   "speaker": "Daniel",
+   "prompt": "¿Qué me recomiendas en Venezuela?",
+   "accepted": [
+    "te recomiendo",
+    "deberias",
+    "por que no"
+   ],
+   "tip": "Zum Beispiel: Te recomiendo visitar Mérida y Los Roques."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich empfehle dir, Spanisch zu lernen, es ist nicht so schwer.",
+   "es": "Te recomiendo estudiar español, no es tan difícil.",
+   "note": "🔁 Lektion 27 + 31"
+  },
+  {
+   "type": "practice",
+   "de": "Letztes Jahr hatte ich keine Zeit, nächstes Jahr werde ich mehr haben.",
+   "es": "El año pasado no tuve tiempo, el próximo año tendré más.",
+   "note": "🔁 Lektion 25 + 34"
+  },
+  {
+   "type": "practice",
+   "de": "Frohe Weihnachten! Hoffentlich sehen wir uns bald.",
+   "es": "¡Feliz Navidad! Ojalá nos veamos pronto.",
+   "note": "🔁 Lektion 32 + 33"
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind wollte ich Lehrer werden.",
+   "es": "De niño quería ser profesor.",
+   "note": "🔁 Lektion 26 + 34"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Visitas Mérida.",
+   "task": "Empfiehl es mit te recomiendo",
+   "es": "Te recomiendo visitar Mérida.",
+   "de": "Ich empfehle dir, Mérida zu besuchen."
+  },
+  {
+   "type": "transform",
+   "from": "Nos vemos pronto.",
+   "task": "Wünsch es dir mit ojalá",
+   "es": "¡Ojalá nos veamos pronto!",
+   "de": "Hoffentlich sehen wir uns bald!"
+  },
+  {
+   "type": "transform",
+   "from": "Viajo a Venezuela.",
+   "task": "Sag es im Futur, mit si Dios quiere",
+   "es": "Viajaré a Venezuela, si Dios quiere.",
+   "de": "Ich werde nach Venezuela reisen, so Gott will."
+  },
+  {
+   "type": "transform",
+   "from": "Tienes un buen viaje.",
+   "task": "Mach einen Wunsch daraus",
+   "es": "¡Que tengas un buen viaje!",
+   "de": "Gute Reise!",
+   "alt": [
+    "¡Buen viaje!"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Voy a tener tiempo.",
+   "task": "Sag es im Futur",
+   "es": "Tendré tiempo.",
+   "de": "Ich werde Zeit haben."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "speak",
    "situation": "Halte die Abschiedsrede an Lukas' Stelle: Bedank dich, erinnere dich an etwas Schönes, gib einen Rat, wünsch allen etwas, und sag, wann du wiederkommst.",
    "checks": [

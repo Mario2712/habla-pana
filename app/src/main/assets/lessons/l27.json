@@ -658,6 +658,161 @@
    "explanation": "Aus dem Nahuatl, der Sprache der Azteken."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Mi hermana es más alta que yo y muy divertida.",
+   "options": [
+    "Meine Schwester ist größer als ich und sehr lustig.",
+    "Meine Schwester ist kleiner als ich und ruhig.",
+    "Ich bin größer als meine Schwester."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hoy Andrés está cansado, pero normalmente es muy alegre.",
+   "options": [
+    "Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.",
+    "Andrés ist immer müde.",
+    "Heute ist Andrés sehr fröhlich."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Er ist sehr nett.",
+   "es": "___ muy simpático.",
+   "options": [
+    "Es",
+    "Está",
+    "Tiene"
+   ],
+   "answer": 0,
+   "explanation": "Charakter → ser."
+  },
+  {
+   "type": "gap",
+   "de": "Sie ist heute müde.",
+   "es": "Hoy ___ cansada.",
+   "options": [
+    "está",
+    "es",
+    "tiene"
+   ],
+   "answer": 0,
+   "explanation": "Zustand → estar."
+  },
+  {
+   "type": "gap",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande ___ Acarigua.",
+   "options": [
+    "que",
+    "como",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau fragt nach Andrés.",
+   "speaker": "Ana",
+   "prompt": "¿Y cómo es Andrés?",
+   "accepted": [
+    "alto",
+    "bajo",
+    "simpatico",
+    "amable",
+    "divertido",
+    "tranquilo",
+    "alegre"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Es alto, muy simpático y divertido."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind war ich klein, jetzt bin ich groß.",
+   "es": "De niño era bajo, ahora soy alto.",
+   "note": "🔁 Lektion 26 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist lustig und spricht sehr gut Deutsch.",
+   "es": "Mi esposa es divertida y habla muy bien alemán.",
+   "note": "🔁 Lektion 4 + 7 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Der Kaffee aus Venezuela ist besser als der aus Wien.",
+   "es": "El café de Venezuela es mejor que el de Viena.",
+   "note": "🔁 Lektion 3 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Heute bin ich müde, gestern habe ich viel gearbeitet.",
+   "es": "Hoy estoy cansado, ayer trabajé mucho.",
+   "note": "🔁 Lektion 13 + 27"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Andrés es alto.",
+   "task": "Sag es über Carmen",
+   "es": "Carmen es alta.",
+   "de": "Carmen ist groß."
+  },
+  {
+   "type": "transform",
+   "from": "Es simpático.",
+   "task": "Sag es für mehrere Personen",
+   "es": "Son simpáticos.",
+   "de": "Sie sind nett."
+  },
+  {
+   "type": "transform",
+   "from": "Caracas es más grande que Acarigua.",
+   "task": "Sag es umgekehrt: Acarigua ist kleiner",
+   "es": "Acarigua es más pequeña que Caracas.",
+   "de": "Acarigua ist kleiner als Caracas.",
+   "alt": [
+    "Acarigua es menos grande que Caracas."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "El café es bueno.",
+   "task": "Sag: Der Kaffee hier ist besser",
+   "es": "El café aquí es mejor.",
+   "de": "Der Kaffee hier ist besser."
+  },
+  {
+   "type": "transform",
+   "from": "Mi hermano es alto.",
+   "task": "Sag: so groß wie ich",
+   "es": "Mi hermano es tan alto como yo.",
+   "de": "Mein Bruder ist so groß wie ich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Lukas' Kollegin fragt nach Andrés.",
    "speaker": "Colega",

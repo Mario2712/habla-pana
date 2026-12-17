@@ -541,6 +541,148 @@
    "explanation": "Rund 80 Prozent, Lateinamerika ist eine der am stärksten verstädterten Regionen der Welt."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Vivo en Viena desde hace diez años, pero todavía extraño Acarigua.",
+   "options": [
+    "Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch.",
+    "Vor zehn Jahren bin ich aus Acarigua weg und vermisse es nicht.",
+    "Ich wohne noch in Acarigua."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hace un año no hablaba español; ahora entiendo casi todo.",
+   "options": [
+    "Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.",
+    "Ich spreche seit einem Jahr kein Spanisch mehr.",
+    "Ich verstehe noch fast nichts."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich rauche nicht mehr.",
+   "es": "___ fumo.",
+   "options": [
+    "Ya no",
+    "Todavía",
+    "Todavía no"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich lerne seit drei Monaten Spanisch.",
+   "es": "Estudio español ___ tres meses.",
+   "options": [
+    "desde hace",
+    "hace",
+    "desde"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, seit wann du Spanisch lernst.",
+   "speaker": "Andrés",
+   "prompt": "¿Desde cuándo estudias español?",
+   "accepted": [
+    "desde hace",
+    "hace",
+    "meses",
+    "ano"
+   ],
+   "tip": "Zum Beispiel: Estudio español desde hace seis meses."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Früher war ich schüchtern, jetzt nicht mehr.",
+   "es": "Antes era tímido, pero ya no.",
+   "alt": [
+    "Antes era tímido, ya no."
+   ],
+   "note": "🔁 Lektion 26 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Wohnst du noch in Acarigua? Hoffentlich besuchen wir dich bald.",
+   "es": "¿Todavía vives en Acarigua? Ojalá te visitemos pronto.",
+   "note": "🔁 Lektion 32 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Seit einem Jahr lerne ich Spanisch und bin sehr glücklich.",
+   "es": "Estudio español desde hace un año y estoy muy feliz.",
+   "note": "🔁 Lektion 36 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Vor zwei Jahren war ich in Mérida, es war wunderschön.",
+   "es": "Hace dos años estuve en Mérida, era bonitísimo.",
+   "alt": [
+    "Hace dos años estuve en Mérida, fue bonitísimo."
+   ],
+   "note": "🔁 Lektion 25 + 38 + 39"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Fumo.",
+   "task": "Sag: nicht mehr",
+   "es": "Ya no fumo.",
+   "de": "Ich rauche nicht mehr."
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en Viena.",
+   "task": "Sag: immer noch",
+   "es": "Todavía vivo en Viena.",
+   "de": "Ich wohne immer noch in Wien."
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Sag: seit drei Monaten",
+   "es": "Estudio español desde hace tres meses.",
+   "de": "Ich lerne seit drei Monaten Spanisch."
+  },
+  {
+   "type": "transform",
+   "from": "No entiendo.",
+   "task": "Sag: noch nicht",
+   "es": "Todavía no entiendo.",
+   "de": "Ich verstehe noch nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Entiendo mucho.",
+   "task": "Sag: immer mehr",
+   "es": "Cada vez entiendo más.",
+   "de": "Ich verstehe immer mehr."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Rosa fragt dich.",
    "speaker": "Rosa",

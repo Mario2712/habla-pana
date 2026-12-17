@@ -107,6 +107,47 @@ Bausteine: {act}: **vivo en Viena** = ich wohne in Wien / **estudio español** =
 **Frage:** Was wollte Lukas schon seit einem Jahr probieren?  
 ✔ Die Hallacas · Den Pabellón · Den Kaffee aus Mérida
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.** → Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.  (Auswahl: Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen. / Ich war noch nie in Venezuela. / Ich verstehe immer noch nichts.)
+
+👂 **Hören:** **Gracias por todo, ojalá vuelvas pronto.** → Danke für alles, hoffentlich kommst du bald wieder.  (Auswahl: Danke für alles, hoffentlich kommst du bald wieder. / Danke, ich komme nie wieder. / Wann kommst du zurück?)
+
+✏️ **Lücke:** Nächstes Jahr werden wir nach Venezuela reisen. → **El próximo año ___ a Venezuela.**  (Auswahl: viajaremos / viajamos / viajábamos; richtig: viajaremos)
+
+✏️ **Lücke:** Ich finde, die Arepas deiner Mama sind die besten. → **Me parece que las arepas de tu mamá son ___ mejores.**  (Auswahl: las / los / más; richtig: las)
+
+✏️ **Lücke:** Hoffentlich sehen wir uns zu Weihnachten. → **Ojalá nos ___ en Navidad.**  (Auswahl: veamos / vemos / vimos; richtig: veamos)
+
+💬 **Antworten:** Rosa fragt beim Abschied. Rosa: **¿Cuándo vuelven a Acarigua?**  
+Gilt als richtig, wenn die Antwort enthält: el proximo / volveremos / ojala / pronto / navidad. Zum Beispiel: Ojalá volvamos en Navidad, si Dios quiere.
+
+💬 **Antworten:** Andrés fragt, wie es mit deinem Spanisch geht. Andrés: **¿Y qué tal tu español ahora?**  
+Gilt als richtig, wenn die Antwort enthält: entiendo / hablo / cada vez / mejor. Zum Beispiel: ¡Cada vez mejor! Ahora entiendo casi todo.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 12 | Vor einem Jahr sprach ich kein Spanisch, jetzt kann ich mit allen reden. | **Hace un año no hablaba español, ahora puedo hablar con todos.** |  | 🔁 Lektion 12 + 39 |
+| 13 | Ich hoffe, dir gefällt Wien. Du solltest im Sommer kommen. | **Espero que te guste Viena. Deberías venir en verano.** |  | 🔁 Lektion 31 + 32 |
+| 14 | Als ich in Acarigua war, hat Rosa jeden Tag Arepas gemacht. | **Cuando estuve en Acarigua, Rosa cocinaba arepas todos los días.** |  | 🔁 Lektion 26 + 29 + 37 |
+| 15 | Danke für alles! Ich werde euch vermissen. | **¡Gracias por todo! Los voy a extrañar.** |  | 🔁 Lektion 25 + 36: euch = los (Lateinamerika) |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für letztes Jahr: *Estoy en Acarigua.* → **El año pasado estuve en Acarigua.** (= Letztes Jahr war ich in Acarigua.)
+
+🔄 **Umbauen:** Sag es im Futur, für nächstes Jahr: *Viajamos a Venezuela.* → **El próximo año viajaremos a Venezuela.** (= Nächstes Jahr werden wir nach Venezuela reisen.)
+
+🔄 **Umbauen:** Wünsch es dir mit ojalá: *Nos vemos en Navidad.* → **Ojalá nos veamos en Navidad.** (= Hoffentlich sehen wir uns zu Weihnachten.)
+
+🔄 **Umbauen:** Gib einen Rat mit deberías: *Vienes a Viena.* → **Deberías venir a Viena.** (= Du solltest nach Wien kommen.)
+
+🔄 **Umbauen:** Sag: immer besser: *Hablo español.* → **Cada vez hablo mejor español.** (= Ich spreche immer besser Spanisch.)  (auch richtig: Hablo español cada vez mejor.)
+
+## 💬 Jetzt du
+
 🗣️ **Erzähl mal:** Das große Finale: Stell dich Andrés' Familie an Weihnachten vor. Erzähl, wer du bist, was du im letzten Jahr erlebt hast, wie es dir geht, was dir an Venezuela gefällt, was du allen wünschst und was du vorhast.  
 Checkliste: Wer du bist (me llamo, soy de, vivo); Familie (mi esposa, mi esposo, tengo); Letztes Jahr (fui, estuve, trabaje, aprendi, estudie); Früher und jetzt (antes, ahora, ya no, todavia, desde hace); Gefühle (estoy, me siento, feliz, contento, contenta); Meinung (me parece, creo que, me encanta, me gusta); Wünsche (ojala, que tengan, feliz navidad, espero que); Pläne (voy a, viajaremos, volveremos, el proximo ano)  
 Beispiel: **¡Hola a todos! Me llamo Lukas, soy de Austria y vivo en Viena con mi esposa. Este año estudié mucho español. Antes no entendía nada, pero ahora entiendo casi todo. Estoy muy feliz de estar aquí. Me encanta Venezuela, y creo que las hallacas de Rosa son las mejores. ¡Ojalá nos veamos cada Navidad! El próximo año volveremos, si Dios quiere. ¡Feliz Navidad y salud!**

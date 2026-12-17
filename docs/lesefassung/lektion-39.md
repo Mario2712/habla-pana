@@ -107,6 +107,42 @@ Bausteine: {x}: **antes fumaba, pero ya no fumo** = früher habe ich geraucht, a
 **Frage:** Wie viele Menschen in Lateinamerika leben heute ungefähr in Städten?  
 Die Hälfte · ✔ Rund 80 Prozent · Ein Fünftel
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Vivo en Viena desde hace diez años, pero todavía extraño Acarigua.** → Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch.  (Auswahl: Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch. / Vor zehn Jahren bin ich aus Acarigua weg und vermisse es nicht. / Ich wohne noch in Acarigua.)
+
+👂 **Hören:** **Hace un año no hablaba español; ahora entiendo casi todo.** → Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.  (Auswahl: Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles. / Ich spreche seit einem Jahr kein Spanisch mehr. / Ich verstehe noch fast nichts.)
+
+✏️ **Lücke:** Ich rauche nicht mehr. → **___ fumo.**  (Auswahl: Ya no / Todavía / Todavía no; richtig: Ya no)
+
+✏️ **Lücke:** Ich lerne seit drei Monaten Spanisch. → **Estudio español ___ tres meses.**  (Auswahl: desde hace / hace / desde; richtig: desde hace)
+
+💬 **Antworten:** Andrés fragt, seit wann du Spanisch lernst. Andrés: **¿Desde cuándo estudias español?**  
+Gilt als richtig, wenn die Antwort enthält: desde hace / hace / meses / ano. Zum Beispiel: Estudio español desde hace seis meses.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 18 | Früher war ich schüchtern, jetzt nicht mehr. | **Antes era tímido, pero ya no.** | Antes era tímido, ya no. | 🔁 Lektion 26 + 39 |
+| 19 | Wohnst du noch in Acarigua? Hoffentlich besuchen wir dich bald. | **¿Todavía vives en Acarigua? Ojalá te visitemos pronto.** |  | 🔁 Lektion 32 + 39 |
+| 20 | Seit einem Jahr lerne ich Spanisch und bin sehr glücklich. | **Estudio español desde hace un año y estoy muy feliz.** |  | 🔁 Lektion 36 + 39 |
+| 21 | Vor zwei Jahren war ich in Mérida, es war wunderschön. | **Hace dos años estuve en Mérida, era bonitísimo.** | Hace dos años estuve en Mérida, fue bonitísimo. | 🔁 Lektion 25 + 38 + 39 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag: nicht mehr: *Fumo.* → **Ya no fumo.** (= Ich rauche nicht mehr.)
+
+🔄 **Umbauen:** Sag: immer noch: *Vivo en Viena.* → **Todavía vivo en Viena.** (= Ich wohne immer noch in Wien.)
+
+🔄 **Umbauen:** Sag: seit drei Monaten: *Estudio español.* → **Estudio español desde hace tres meses.** (= Ich lerne seit drei Monaten Spanisch.)
+
+🔄 **Umbauen:** Sag: noch nicht: *No entiendo.* → **Todavía no entiendo.** (= Ich verstehe noch nicht.)
+
+🔄 **Umbauen:** Sag: immer mehr: *Entiendo mucho.* → **Cada vez entiendo más.** (= Ich verstehe immer mehr.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Rosa fragt dich. Rosa: **¿Y cómo es tu español ahora?**  
 Gilt als richtig, wenn die Antwort enthält: ahora / entiendo / hablo / cada vez / todavia. Zum Beispiel: Cada vez entiendo más. Todavía me cuesta, pero ya no tengo miedo de hablar.
 

@@ -115,6 +115,42 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 > **🌎 Gut zu wissen** Wer hat die Arepa erfunden? Darüber streiten Venezuela und Kolumbien gern. Diplomatischer Tipp: Lob einfach beide!
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Mezcla dos tazas de harina con agua y un poco de sal.** → Misch zwei Tassen Mehl mit Wasser und etwas Salz.  (Auswahl: Misch zwei Tassen Mehl mit Wasser und etwas Salz. / Misch zwei Löffel Salz mit Öl. / Back zwei Arepas mit Käse.)
+
+👂 **Hören:** **Cuando la arepa suena hueca, está lista.** → Wenn die Arepa hohl klingt, ist sie fertig.  (Auswahl: Wenn die Arepa hohl klingt, ist sie fertig. / Die Arepa muss noch zehn Minuten backen. / Die Arepa ist innen leer.)
+
+✏️ **Lücke:** Gib etwas Salz dazu. → **___ un poco de sal.**  (Auswahl: Agrega / Agrego / Agregar; richtig: Agrega)
+
+✏️ **Lücke:** Schneid den Käse! → **___ el queso.**  (Auswahl: Corta / Corto / Cortar; richtig: Corta)
+
+💬 **Antworten:** Rosa fragt, ob du beim Kochen hilfst. Rosa: **¿Me ayudas a cocinar?**  
+Gilt als richtig, wenn die Antwort enthält: claro / dale / si. Zum Beispiel: ¡Claro! ¿Qué hago primero?
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 21 | Als Kind habe ich mit meiner Oma gekocht. | **De niño cocinaba con mi abuela.** |  | 🔁 Lektion 26 + 37 |
+| 22 | Die Arepas deiner Mama sind die besten. | **Las arepas de tu mamá son las mejores.** |  | 🔁 Lektion 27 + 37 |
+| 23 | Morgen kochen wir Pabellón. | **Mañana vamos a cocinar pabellón.** |  | 🔁 Lektion 10 + 18 + 37 |
+| 24 | Probier mal! Ich hoffe, es schmeckt dir. | **¡Prueba! Espero que te guste.** |  | 🔁 Lektion 32 + 37 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Mach eine Anweisung daraus (tú): *Mezclo la harina.* → **Mezcla la harina.** (= Misch das Mehl.)
+
+🔄 **Umbauen:** Mach eine Anweisung daraus (tú): *Agrego sal.* → **Agrega sal.** (= Gib Salz dazu.)
+
+🔄 **Umbauen:** Mach eine Anweisung daraus (tú): *Corto el queso.* → **Corta el queso.** (= Schneid den Käse.)
+
+🔄 **Umbauen:** Mach eine Anweisung daraus (tú): *Caliento el budare.* → **Calienta el budare.** (= Heiz die Platte (Budare) auf.)
+
+🔄 **Umbauen:** Mach eine Anweisung daraus (tú): *Pruebo la masa.* → **Prueba la masa.** (= Probier den Teig.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Rosa fragt, ob es schmeckt. Rosa: **¿Qué tal? ¿Te gusta?**  
 Gilt als richtig, wenn die Antwort enthält: rico / delicioso / me gusta / me encanta / buenisimo. Zum Beispiel: ¡Está buenísima! ¡Me encanta!
 

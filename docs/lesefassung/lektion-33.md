@@ -109,6 +109,42 @@ Bausteine: {when}: **en Navidad** = an Weihnachten / **en año nuevo** = an Neuj
 **Frage:** Wann feiert man in Mexiko den Día de Muertos?  
 ✔ Am 1. und 2. November · Am 24. Dezember · Im Februar
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **En Venezuela, en Navidad se come hallaca y se escuchan gaitas.** → In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.  (Auswahl: In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas. / In Venezuela feiert man Weihnachten am Strand. / Gaitas isst man zu Weihnachten.)
+
+👂 **Hören:** **Mañana cumplo treinta años y hago una fiesta en casa.** → Morgen werde ich dreißig und mache eine Party zu Hause.  (Auswahl: Morgen werde ich dreißig und mache eine Party zu Hause. / Gestern bin ich dreißig geworden. / Die Party ist bei Andrés.)
+
+✏️ **Lücke:** Wie sagt man das auf Spanisch? → **¿Cómo ___ dice esto en español?**  (Auswahl: se / es / me; richtig: se)
+
+✏️ **Lücke:** Wie alt wirst du? → **¿Cuántos años ___?**  (Auswahl: cumples / cumplo / cumplir; richtig: cumples)
+
+💬 **Antworten:** Carmen hat Geburtstag. Carmen: **¡Hoy es mi cumpleaños!**  
+Gilt als richtig, wenn die Antwort enthält: feliz cumpleanos / felicidades. Zum Beispiel: ¡Feliz cumpleaños! ¿Cuántos años cumples?
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 18 | Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir. | **¡Feliz cumpleaños! Espero que te guste el regalo.** |  | 🔁 Lektion 32 + 33 |
+| 19 | Letztes Jahr habe ich Weihnachten in Acarigua gefeiert. | **El año pasado celebré la Navidad en Acarigua.** |  | 🔁 Lektion 13 + 33 |
+| 20 | Als Kind habe ich an meinem Geburtstag immer Torte gegessen. | **De niño, en mi cumpleaños siempre comía torta.** |  | 🔁 Lektion 26 + 33 |
+| 21 | In Österreich spricht man Deutsch. | **En Austria se habla alemán.** |  | 🔁 Lektion 2 + 33 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es allgemein mit se: Hier spricht man Spanisch: *Hablamos español.* → **Aquí se habla español.** (= Hier spricht man Spanisch.)
+
+🔄 **Umbauen:** Sag es allgemein mit se: *Comemos hallaca en Navidad.* → **En Navidad se come hallaca.** (= Zu Weihnachten isst man Hallaca.)
+
+🔄 **Umbauen:** Sag: Ich werde vierzig: *Tengo cuarenta años.* → **Cumplo cuarenta años.** (= Ich werde vierzig.)
+
+🔄 **Umbauen:** Frag am Geburtstag: Wie alt wirst du?: *¿Cuántos años tienes?* → **¿Cuántos años cumples?** (= Wie alt wirst du?)
+
+🔄 **Umbauen:** Wünsch frohe Weihnachten: *¡Feliz cumpleaños!* → **¡Feliz Navidad!** (= Frohe Weihnachten!)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés hat heute Geburtstag. Andrés: **¡Hoy es mi cumpleaños!**  
 Gilt als richtig, wenn die Antwort enthält: feliz cumpleanos / felicidades. Zum Beispiel: ¡Feliz cumpleaños, pana! ¿Cuántos años cumples?
 

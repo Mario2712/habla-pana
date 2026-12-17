@@ -580,6 +580,145 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "El Salto Ángel es la cascada más alta del mundo.",
+   "options": [
+    "Der Salto Ángel ist der höchste Wasserfall der Welt.",
+    "Der Salto Ángel ist ein sehr langer Fluss.",
+    "Der Salto Ángel ist der größte See."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Ayer subimos la montaña y vimos muchos pájaros.",
+   "options": [
+    "Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.",
+    "Morgen gehen wir in die Berge.",
+    "Auf dem Berg gab es keine Vögel."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Der Wasserfall ist superhoch.",
+   "es": "La cascada es ___.",
+   "options": [
+    "altísima",
+    "altísimo",
+    "más alto"
+   ],
+   "answer": 0,
+   "explanation": "la cascada → altísima."
+  },
+  {
+   "type": "gap",
+   "de": "Das ist der schönste Ort.",
+   "es": "Es el lugar ___ bonito.",
+   "options": [
+    "más",
+    "muy",
+    "tan"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinem Lieblingsort.",
+   "speaker": "Andrés",
+   "prompt": "¿Cuál es el lugar más bonito que conoces?",
+   "accepted": [
+    "mas bonito",
+    "el lugar",
+    "la playa",
+    "la montana",
+    "el lago",
+    "el mar"
+   ],
+   "tip": "Zum Beispiel: Para mí, el lugar más bonito es un lago cerca de Salzburgo."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind bin ich jeden Sommer im See geschwommen.",
+   "es": "De niño nadaba en el lago todos los veranos.",
+   "note": "🔁 Lektion 26 + 38"
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, Mérida ist der schönste Ort Venezuelas.",
+   "es": "Creo que Mérida es el lugar más bonito de Venezuela.",
+   "note": "🔁 Lektion 28 + 38"
+  },
+  {
+   "type": "practice",
+   "de": "Nächstes Jahr werden wir eine Insel besuchen.",
+   "es": "El próximo año visitaremos una isla.",
+   "note": "🔁 Lektion 34 + 38"
+  },
+  {
+   "type": "practice",
+   "de": "Es war heiß, deshalb sind wir im Meer geschwommen.",
+   "es": "Hacía calor, por eso nadamos en el mar.",
+   "note": "🔁 Lektion 29 + 38"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "La playa es muy bonita.",
+   "task": "Sag es mit -ísima",
+   "es": "La playa es bonitísima.",
+   "de": "Der Strand ist wunderschön."
+  },
+  {
+   "type": "transform",
+   "from": "El río es muy largo.",
+   "task": "Sag es mit -ísimo",
+   "es": "El río es larguísimo.",
+   "de": "Der Fluss ist superlang.",
+   "hint": "largo → larguísimo"
+  },
+  {
+   "type": "transform",
+   "from": "Es una cascada alta.",
+   "task": "Sag: die höchste der Welt",
+   "es": "Es la cascada más alta del mundo.",
+   "de": "Es ist der höchste Wasserfall der Welt."
+  },
+  {
+   "type": "transform",
+   "from": "Subimos la montaña.",
+   "task": "Sag es für gestern",
+   "es": "Ayer subimos la montaña.",
+   "de": "Gestern sind wir auf den Berg gestiegen."
+  },
+  {
+   "type": "transform",
+   "from": "Veo muchos pájaros.",
+   "task": "Sag es für gestern",
+   "es": "Ayer vi muchos pájaros.",
+   "de": "Gestern habe ich viele Vögel gesehen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Ein Einheimischer zeigt dir einen See.",
    "speaker": "Señor",

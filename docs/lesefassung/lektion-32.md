@@ -107,6 +107,42 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 **Frage:** Woher kommt das Wort „ojalá“?  
 ✔ Aus dem Arabischen · Aus dem Lateinischen · Aus einer indigenen Sprache
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **¡Que te vaya bien en el examen! Ojalá todo salga bien.** → Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.  (Auswahl: Viel Erfolg bei der Prüfung! Hoffentlich klappt alles. / Die Prüfung war gut, gratuliere! / Morgen ist keine Prüfung.)
+
+👂 **Hören:** **Espero que te guste Venezuela.** → Ich hoffe, Venezuela gefällt dir.  (Auswahl: Ich hoffe, Venezuela gefällt dir. / Ich weiß, dass du Venezuela magst. / Gefällt dir Venezuela?)
+
+✏️ **Lücke:** Hoffentlich regnet es nicht! → **¡Ojalá no ___!**  (Auswahl: llueva / llueve / llovió; richtig: llueva)
+
+✏️ **Lücke:** Gute Besserung! → **¡Que te ___!**  (Auswahl: mejores / mejoras / mejor; richtig: mejores)
+
+💬 **Antworten:** Andrés fliegt morgen nach Wien. Andrés: **Mañana viajo a Viena.**  
+Gilt als richtig, wenn die Antwort enthält: buen viaje / que te vaya bien / que disfrutes. Zum Beispiel: ¡Buen viaje! ¡Que disfrutes Viena!
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 20 | Du bist krank? Gute Besserung! | **¿Estás enfermo? ¡Que te mejores!** |  | 🔁 Lektion 22 + 32 |
+| 21 | Hoffentlich ist es morgen sonnig, wir fahren an den Strand. | **Ojalá mañana haga sol, vamos a la playa.** |  | 🔁 Lektion 10 + 21 + 32 |
+| 22 | Ich hoffe, dir schmeckt die Arepa. | **Espero que te guste la arepa.** |  | 🔁 Lektion 8 + 32 |
+| 23 | Du solltest dich ausruhen. Schlaf gut! | **Deberías descansar. ¡Que descanses!** |  | 🔁 Lektion 31 + 32 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Wünsch es dir mit ojalá: *Hace sol.* → **¡Ojalá haga sol!** (= Hoffentlich scheint die Sonne!)
+
+🔄 **Umbauen:** Wünsch es dir mit ojalá: *No llueve.* → **¡Ojalá no llueva!** (= Hoffentlich regnet es nicht!)
+
+🔄 **Umbauen:** Sag: Ich hoffe, dass es dir gut geht: *Estás bien.* → **Espero que estés bien.** (= Ich hoffe, es geht dir gut.)
+
+🔄 **Umbauen:** Sag: Ich will, dass du kommst: *Vienes.* → **Quiero que vengas.** (= Ich will, dass du kommst.)
+
+🔄 **Umbauen:** Mach einen Wunsch daraus: *Tienes un buen día.* → **¡Que tengas un buen día!** (= Hab einen schönen Tag!)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Lukas fliegt morgen. Lukas: **Mañana me voy de viaje.**  
 Gilt als richtig, wenn die Antwort enthält: buen viaje / que te vaya / que disfrutes / ojala. Zum Beispiel: ¡Buen viaje! ¡Que disfrutes mucho!
 

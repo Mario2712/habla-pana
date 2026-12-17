@@ -97,6 +97,47 @@ Bausteine: {bg}: **estaba en la playa** = ich war am Strand / **comíamos** = wi
 **Frage:** Wie tanzte ihr späterer Mann?  
 Sehr gut · ✔ Sehr schlecht, aber er war sympathisch · Gar nicht
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.** → Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.  (Auswahl: Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien. / Ich will einmal in Acarigua wohnen. / Als Kind war ich in Wien.)
+
+👂 **Hören:** **Me parece que el bus es mejor, porque es más barato.** → Ich finde den Bus besser, weil er billiger ist.  (Auswahl: Ich finde den Bus besser, weil er billiger ist. / Der Bus ist teurer, aber schneller. / Ich nehme lieber das Taxi.)
+
+✏️ **Lücke:** Als Kind hatte ich einen Hund. → **De niño ___ un perro.**  (Auswahl: tenía / tuve / tengo; richtig: tenía)
+
+✏️ **Lücke:** Es ist billiger als das Taxi. → **Es más barato ___ el taxi.**  (Auswahl: que / como / de; richtig: que)
+
+✏️ **Lücke:** Ich ging nach Hause, als es zu regnen begann. → **Iba a casa cuando ___ a llover.**  (Auswahl: empezó / empezaba / empieza; richtig: empezó)
+
+💬 **Antworten:** Andrés fragt nach deiner Kindheit. Andrés: **¿Cómo eras de niño?**  
+Gilt als richtig, wenn die Antwort enthält: era / tenia / jugaba / me gustaba. Zum Beispiel: Era muy travieso y jugaba fútbol todos los días.
+
+💬 **Antworten:** Carmen macht einen Vorschlag. Carmen: **¿Vamos a Mérida en bus? ¿Qué te parece?**  
+Gilt als richtig, wenn die Antwort enthält: me parece / creo que / de acuerdo / buena idea. Zum Beispiel: Me parece una buena idea.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 9 | Früher war ich schüchtern, aber jetzt rede ich mit allen. | **Antes era tímido, pero ahora hablo con todos.** |  | 🔁 Lektion 26 |
+| 10 | Meine Mama ist größer als mein Papa. | **Mi mamá es más alta que mi papá.** |  | 🔁 Lektion 4 + 27 |
+| 11 | Ich glaube, du hast recht. | **Creo que tienes razón.** |  | 🔁 Lektion 28 |
+| 12 | Ich war in der Posada, als Andrés anrief. | **Estaba en la posada cuando llamó Andrés.** |  | 🔁 Lektion 16 + 29 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für deine Kindheit: *Juego béisbol.* → **De niño jugaba béisbol.** (= Als Kind spielte ich Baseball.)
+
+🔄 **Umbauen:** Vergleiche: schöner als Caracas: *Mérida es bonita.* → **Mérida es más bonita que Caracas.** (= Mérida ist schöner als Caracas.)
+
+🔄 **Umbauen:** Sag es mit me parece: *Es una buena idea.* → **Me parece una buena idea.** (= Ich finde, das ist eine gute Idee.)
+
+🔄 **Umbauen:** Erzähl es für gestern: *Empieza a llover.* → **Ayer empezó a llover.** (= Gestern begann es zu regnen.)
+
+🔄 **Umbauen:** Sag es als Hintergrund für gestern Abend: *Estoy cansado.* → **Anoche estaba cansado.** (= Gestern Abend war ich müde.)
+
+## 💬 Jetzt du
+
 🗣️ **Erzähl mal:** Großes Erzählen: Erzähl Rosa dein Leben in ein paar Minuten. Wie war es früher, was hast du erlebt, wie ist es jetzt, und was hast du vor?  
 Checkliste: Früher (era, vivia, tenia, jugaba, antes); Ein Erlebnis (fui, conoci, estuve, hice, llegue); Jetzt (ahora, vivo, trabajo, estoy); Meinung (creo que, me parece, para mi); Pläne (voy a, me gustaria)  
 Beispiel: **De niño vivía en un pueblo y era muy tímido. Hace diez años conocí a mi esposa en Viena. Ahora vivo en Viena y estoy estudiando español. Creo que es muy bonito. El próximo año voy a ir a Venezuela.**

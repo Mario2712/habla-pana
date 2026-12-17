@@ -552,6 +552,148 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "El próximo año viajaré a Venezuela y conoceré a toda la familia.",
+   "options": [
+    "Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.",
+    "Letztes Jahr war ich in Venezuela.",
+    "Die Familie kommt nächstes Jahr nach Wien."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Mañana lloverá en Caracas, pero en Mérida hará sol.",
+   "options": [
+    "Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.",
+    "Heute regnet es in Mérida.",
+    "Morgen ist es überall sonnig."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Nächstes Jahr werde ich besser Spanisch sprechen.",
+   "es": "El próximo año ___ mejor español.",
+   "options": [
+    "hablaré",
+    "hablé",
+    "hablo"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich werde Zeit haben.",
+   "es": "___ tiempo.",
+   "options": [
+    "Tendré",
+    "Teneré",
+    "Tuve"
+   ],
+   "answer": 0,
+   "explanation": "tener → tendré (unregelmäßig)."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinen Plänen.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué harás el próximo año?",
+   "accepted": [
+    "viajare",
+    "hablare",
+    "voy a",
+    "estudiare",
+    "tendre",
+    "hare",
+    "visitare"
+   ],
+   "tip": "Zum Beispiel: El próximo año viajaré a Venezuela, si Dios quiere."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Nächstes Jahr werde ich mit meiner Frau nach Mérida reisen.",
+   "es": "El próximo año viajaré a Mérida con mi esposa.",
+   "note": "🔁 Lektion 4 + 34"
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich in Linz, eines Tages werde ich am Meer wohnen.",
+   "es": "Antes vivía en Linz, algún día viviré cerca del mar.",
+   "note": "🔁 Lektion 26 + 34"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich habe ich nächstes Jahr mehr Zeit.",
+   "es": "Ojalá tenga más tiempo el próximo año.",
+   "note": "🔁 Lektion 32 + 34"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, morgen wird es regnen.",
+   "es": "Creo que mañana lloverá.",
+   "note": "🔁 Lektion 28 + 34"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Viajo a Venezuela.",
+   "task": "Sag es für nächstes Jahr, im Futur",
+   "es": "El próximo año viajaré a Venezuela.",
+   "de": "Nächstes Jahr werde ich nach Venezuela reisen.",
+   "alt": [
+    "Viajaré a Venezuela el próximo año."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Voy a hablar mejor español.",
+   "task": "Sag es im Futur",
+   "es": "Hablaré mejor español.",
+   "de": "Ich werde besser Spanisch sprechen."
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en Mérida.",
+   "task": "Sag es für in zehn Jahren",
+   "es": "En diez años viviré en Mérida.",
+   "de": "In zehn Jahren werde ich in Mérida wohnen."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo tiempo.",
+   "task": "Sag es im Futur",
+   "es": "Tendré tiempo.",
+   "de": "Ich werde Zeit haben."
+  },
+  {
+   "type": "transform",
+   "from": "¿Qué haces?",
+   "task": "Frag im Futur",
+   "es": "¿Qué harás?",
+   "de": "Was wirst du machen?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Lukas fragt, wann du nach Venezuela kommst.",
    "speaker": "Lukas",

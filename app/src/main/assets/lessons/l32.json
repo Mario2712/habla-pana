@@ -594,6 +594,141 @@
    "explanation": "Es bedeutete ursprünglich „so Gott will“."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "¡Que te vaya bien en el examen! Ojalá todo salga bien.",
+   "options": [
+    "Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.",
+    "Die Prüfung war gut, gratuliere!",
+    "Morgen ist keine Prüfung."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Espero que te guste Venezuela.",
+   "options": [
+    "Ich hoffe, Venezuela gefällt dir.",
+    "Ich weiß, dass du Venezuela magst.",
+    "Gefällt dir Venezuela?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich regnet es nicht!",
+   "es": "¡Ojalá no ___!",
+   "options": [
+    "llueva",
+    "llueve",
+    "llovió"
+   ],
+   "answer": 0,
+   "explanation": "Nach ojalá: Wunschform llueva."
+  },
+  {
+   "type": "gap",
+   "de": "Gute Besserung!",
+   "es": "¡Que te ___!",
+   "options": [
+    "mejores",
+    "mejoras",
+    "mejor"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fliegt morgen nach Wien.",
+   "speaker": "Andrés",
+   "prompt": "Mañana viajo a Viena.",
+   "accepted": [
+    "buen viaje",
+    "que te vaya bien",
+    "que disfrutes"
+   ],
+   "tip": "Zum Beispiel: ¡Buen viaje! ¡Que disfrutes Viena!"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Du bist krank? Gute Besserung!",
+   "es": "¿Estás enfermo? ¡Que te mejores!",
+   "note": "🔁 Lektion 22 + 32"
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich ist es morgen sonnig, wir fahren an den Strand.",
+   "es": "Ojalá mañana haga sol, vamos a la playa.",
+   "note": "🔁 Lektion 10 + 21 + 32"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hoffe, dir schmeckt die Arepa.",
+   "es": "Espero que te guste la arepa.",
+   "note": "🔁 Lektion 8 + 32"
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen. Schlaf gut!",
+   "es": "Deberías descansar. ¡Que descanses!",
+   "note": "🔁 Lektion 31 + 32"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hace sol.",
+   "task": "Wünsch es dir mit ojalá",
+   "es": "¡Ojalá haga sol!",
+   "de": "Hoffentlich scheint die Sonne!"
+  },
+  {
+   "type": "transform",
+   "from": "No llueve.",
+   "task": "Wünsch es dir mit ojalá",
+   "es": "¡Ojalá no llueva!",
+   "de": "Hoffentlich regnet es nicht!"
+  },
+  {
+   "type": "transform",
+   "from": "Estás bien.",
+   "task": "Sag: Ich hoffe, dass es dir gut geht",
+   "es": "Espero que estés bien.",
+   "de": "Ich hoffe, es geht dir gut."
+  },
+  {
+   "type": "transform",
+   "from": "Vienes.",
+   "task": "Sag: Ich will, dass du kommst",
+   "es": "Quiero que vengas.",
+   "de": "Ich will, dass du kommst."
+  },
+  {
+   "type": "transform",
+   "from": "Tienes un buen día.",
+   "task": "Mach einen Wunsch daraus",
+   "es": "¡Que tengas un buen día!",
+   "de": "Hab einen schönen Tag!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Lukas fliegt morgen.",
    "speaker": "Lukas",
