@@ -650,6 +650,146 @@
    "explanation": "Eine geknüpfte Hängematte, oft von den Wayuu."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "La camisa azul cuesta treinta y el pantalón negro cuarenta.",
+   "options": [
+    "Das blaue Hemd kostet 30, die schwarze Hose 40.",
+    "Das schwarze Hemd kostet 30, die blaue Hose 40.",
+    "Hemd und Hose kosten zusammen 30."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me queda pequeño. ¿Tiene una talla más grande?",
+   "options": [
+    "Es ist mir zu klein. Haben Sie eine Nummer größer?",
+    "Es passt mir gut. Ich nehme es.",
+    "Es ist mir zu groß. Haben Sie es kleiner?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ein weißes Kleid.",
+   "es": "Un vestido ___.",
+   "options": [
+    "blanco",
+    "blanca",
+    "blancos"
+   ],
+   "answer": 0,
+   "explanation": "el vestido → blanco."
+  },
+  {
+   "type": "gap",
+   "de": "Die schwarzen Schuhe.",
+   "es": "Los zapatos ___.",
+   "options": [
+    "negros",
+    "negro",
+    "negras"
+   ],
+   "answer": 0,
+   "explanation": "Mehrzahl, männlich → negros."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Verkäuferin spricht dich im Laden an.",
+   "speaker": "Vendedora",
+   "prompt": "¿Le puedo ayudar en algo?",
+   "accepted": [
+    "busco",
+    "solo estoy mirando",
+    "gracias"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Busco una camisa azul, talla M."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich suche ein weißes Hemd für meinen Bruder.",
+   "es": "Busco una camisa blanca para mi hermano.",
+   "note": "🔁 Lektion 4 + 19"
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich mit Karte zahlen? Ich habe kein Bargeld.",
+   "es": "¿Puedo pagar con tarjeta? No tengo efectivo.",
+   "alt": [
+    "¿Puedo pagar con tarjeta? No tengo real."
+   ],
+   "note": "🔁 Lektion 12 + 19"
+  },
+  {
+   "type": "practice",
+   "de": "Mir gefallen die roten Schuhe, aber sie sind mir zu klein.",
+   "es": "Me gustan los zapatos rojos, pero me quedan pequeños.",
+   "note": "🔁 Lektion 8 + 19: mehrere → gustan, quedan"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen gehe ich mit meiner Frau einkaufen.",
+   "es": "Mañana voy de compras con mi esposa.",
+   "note": "🔁 Lektion 10 + 19"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Una camisa roja.",
+   "task": "Sag es für eine Hose",
+   "es": "Un pantalón rojo.",
+   "de": "Eine rote Hose.",
+   "hint": "el pantalón → rojo"
+  },
+  {
+   "type": "transform",
+   "from": "Un vestido blanco.",
+   "task": "Sag es für zwei Kleider",
+   "es": "Dos vestidos blancos.",
+   "de": "Zwei weiße Kleider."
+  },
+  {
+   "type": "transform",
+   "from": "Me queda grande.",
+   "task": "Sag das Gegenteil",
+   "es": "Me queda pequeño.",
+   "de": "Es ist mir zu klein."
+  },
+  {
+   "type": "transform",
+   "from": "Pago con tarjeta.",
+   "task": "Sag es für Bargeld",
+   "es": "Pago en efectivo.",
+   "de": "Ich zahle bar."
+  },
+  {
+   "type": "transform",
+   "from": "¿Tiene esto en azul?",
+   "task": "Frag nach Grün",
+   "es": "¿Tiene esto en verde?",
+   "de": "Haben Sie das in Grün?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Die Verkäuferin fragt, ob es passt.",
    "speaker": "Vendedora",

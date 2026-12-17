@@ -115,6 +115,42 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 
 > **🌎 Gut zu wissen** Ländervorwahlen: Venezuela +58, Kolumbien +57, Mexiko +52. Österreich ist +43, Deutschland +49.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Se cortó. Te llamo más tarde, ¿okey?** → Die Verbindung ist weg. Ich ruf dich später an, okay?  (Auswahl: Die Verbindung ist weg. Ich ruf dich später an, okay? / Ich höre dich nicht, sprich lauter. / Ruf mich morgen früh an.)
+
+👂 **Hören:** **Mándame la dirección por WhatsApp y te espero a las ocho.** → Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.  (Auswahl: Schick mir die Adresse per WhatsApp, ich warte um acht auf dich. / Schick mir um acht eine Sprachnachricht. / Ich schicke dir die Adresse morgen.)
+
+✏️ **Lücke:** Ruf mich an! → **¡___!**  (Auswahl: Llámame / Me llama / Llamo; richtig: Llámame)
+
+✏️ **Lücke:** Ich höre dich nicht gut. → **No te ___ bien.**  (Auswahl: escucho / escuchas / escucha; richtig: escucho)
+
+💬 **Antworten:** Das Telefon klingelt. Valentina: **¿Aló? ¿Quién habla?**  
+Gilt als richtig, wenn die Antwort enthält: habla / soy. Zum Beispiel: Hola, Valentina, habla Lukas.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 24 | Ruf mich morgen um neun an, heute arbeite ich. | **Llámame mañana a las nueve, hoy trabajo.** |  | 🔁 Lektion 9 + 24 |
+| 25 | Jetzt kann ich nicht, ich esse gerade. Ich ruf dich später an. | **Ahora no puedo, estoy comiendo. Te llamo más tarde.** |  | 🔁 Lektion 21 + 24 |
+| 26 | Schick mir die Adresse der Posada. | **Mándame la dirección de la posada.** |  | 🔁 Lektion 16 + 24 |
+| 27 | Gestern habe ich mit Valentina telefoniert. | **Ayer hablé con Valentina por teléfono.** |  | 🔁 Lektion 13 + 24 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Mach eine Aufforderung daraus: *Me llamas.* → **¡Llámame!** (= Ruf mich an!)
+
+🔄 **Umbauen:** Mach eine Aufforderung daraus: *Me escribes.* → **¡Escríbeme!** (= Schreib mir!)
+
+🔄 **Umbauen:** Mach eine Aufforderung daraus: *Me esperas.* → **¡Espérame!** (= Warte auf mich!)
+
+🔄 **Umbauen:** Sag es für morgen: *¡Llámame!* → **¡Llámame mañana!** (= Ruf mich morgen an!)
+
+🔄 **Umbauen:** Sag: später: *Te llamo.* → **Te llamo más tarde.** (= Ich ruf dich später an.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Valentina will sich verabreden. Valentina: **¿Me llamas mañana?**  
 Gilt als richtig, wenn die Antwort enthält: si / te llamo / claro / dale. Zum Beispiel: ¡Claro! Te llamo mañana a las diez.
 

@@ -590,6 +590,141 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Se cortó. Te llamo más tarde, ¿okey?",
+   "options": [
+    "Die Verbindung ist weg. Ich ruf dich später an, okay?",
+    "Ich höre dich nicht, sprich lauter.",
+    "Ruf mich morgen früh an."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Mándame la dirección por WhatsApp y te espero a las ocho.",
+   "options": [
+    "Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.",
+    "Schick mir um acht eine Sprachnachricht.",
+    "Ich schicke dir die Adresse morgen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ruf mich an!",
+   "es": "¡___!",
+   "options": [
+    "Llámame",
+    "Me llama",
+    "Llamo"
+   ],
+   "answer": 0,
+   "explanation": "Unter Freunden: llama + me = llámame."
+  },
+  {
+   "type": "gap",
+   "de": "Ich höre dich nicht gut.",
+   "es": "No te ___ bien.",
+   "options": [
+    "escucho",
+    "escuchas",
+    "escucha"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Das Telefon klingelt.",
+   "speaker": "Valentina",
+   "prompt": "¿Aló? ¿Quién habla?",
+   "accepted": [
+    "habla",
+    "soy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Hola, Valentina, habla Lukas."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich morgen um neun an, heute arbeite ich.",
+   "es": "Llámame mañana a las nueve, hoy trabajo.",
+   "note": "🔁 Lektion 9 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Jetzt kann ich nicht, ich esse gerade. Ich ruf dich später an.",
+   "es": "Ahora no puedo, estoy comiendo. Te llamo más tarde.",
+   "note": "🔁 Lektion 21 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir die Adresse der Posada.",
+   "es": "Mándame la dirección de la posada.",
+   "note": "🔁 Lektion 16 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich mit Valentina telefoniert.",
+   "es": "Ayer hablé con Valentina por teléfono.",
+   "note": "🔁 Lektion 13 + 24"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me llamas.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Llámame!",
+   "de": "Ruf mich an!"
+  },
+  {
+   "type": "transform",
+   "from": "Me escribes.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Escríbeme!",
+   "de": "Schreib mir!"
+  },
+  {
+   "type": "transform",
+   "from": "Me esperas.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Espérame!",
+   "de": "Warte auf mich!"
+  },
+  {
+   "type": "transform",
+   "from": "¡Llámame!",
+   "task": "Sag es für morgen",
+   "es": "¡Llámame mañana!",
+   "de": "Ruf mich morgen an!"
+  },
+  {
+   "type": "transform",
+   "from": "Te llamo.",
+   "task": "Sag: später",
+   "es": "Te llamo más tarde.",
+   "de": "Ich ruf dich später an."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Valentina will sich verabreden.",
    "speaker": "Valentina",

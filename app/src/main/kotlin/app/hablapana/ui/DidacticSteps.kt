@@ -36,6 +36,7 @@ import app.hablapana.core.Step
 @Composable
 fun DiscoverStep(step: Step.Discover, speaker: Speaker, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     val player = rememberPlayer()
+    val order = remember(step) { step.options.indices.shuffled() }
     var chosen by remember { mutableStateOf<Int?>(null) }
 
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = chosen != null) }) {
@@ -51,7 +52,8 @@ fun DiscoverStep(step: Step.Discover, speaker: Speaker, onResult: (Boolean) -> U
             }
         }
         Text(step.question, style = MaterialTheme.typography.titleLarge)
-        step.options.forEachIndexed { i, o ->
+        order.forEach { i ->
+            val o = step.options[i]
             val state = when { chosen == null -> null; i == step.answer -> true; i == chosen -> false; else -> null }
             ChoiceButton(o, state) {
                 if (chosen == null) {

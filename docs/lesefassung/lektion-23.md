@@ -118,6 +118,42 @@ Bausteine: {who}: **perdí** = ich habe / **perdiste** = du hast / **mi esposa p
 
 > **🌎 Gut zu wissen** Ein Tipp vor jeder Reise: Mach ein Foto von deinem Pass, und nimm eine Papierkopie mit. Geht er verloren, stellt die Botschaft deines Landes einen Ersatz aus, oft in der Hauptstadt.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Perdí mi pasaporte en el bus. ¿Dónde está la embajada?** → Ich habe meinen Pass im Bus verloren. Wo ist die Botschaft?  (Auswahl: Ich habe meinen Pass im Bus verloren. Wo ist die Botschaft? / Mein Pass wurde gestohlen. Wo ist die Polizei? / Ich habe den Bus verpasst.)
+
+👂 **Hören:** **¡Pilas! Aquí roban celulares.** → Pass auf! Hier werden Handys gestohlen.  (Auswahl: Pass auf! Hier werden Handys gestohlen. / Achtung, hier kann man Handys kaufen. / Ruf schnell die Polizei!)
+
+✏️ **Lücke:** Ich habe meine Brieftasche verloren. → **___ mi cartera.**  (Auswahl: Perdí / Pierdo / Perdió; richtig: Perdí)
+
+✏️ **Lücke:** Gestern habe ich Arepas gegessen. → **Ayer ___ arepas.**  (Auswahl: comí / como / comió; richtig: comí)
+
+💬 **Antworten:** Der Polizist fragt, was passiert ist. Policía: **¿Qué le pasó?**  
+Gilt als richtig, wenn die Antwort enthält: me robaron / perdi. Zum Beispiel: Me robaron el celular en el centro.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 23 | Gestern habe ich Pabellón gegessen. Sehr lecker! | **Ayer comí pabellón. ¡Muy rico!** | Ayer comí pabellón. ¡Qué rico! | 🔁 Lektion 18 + 23 |
+| 24 | Mir wurde das Handy gestohlen, ich muss die Polizei anrufen. | **Me robaron el celular, tengo que llamar a la policía.** |  | 🔁 Lektion 12 + 23 |
+| 25 | Können Sie langsamer sprechen? Ich verstehe nicht. | **¿Puede hablar más despacio? No entiendo.** |  | 🔁 Lektion 12 + 16 + 23 |
+| 26 | Andrés hat seinen Schlüssel in der Posada verloren. | **Andrés perdió su llave en la posada.** |  | 🔁 Lektion 16 + 23 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es über Andrés: *Perdí mi pasaporte.* → **Andrés perdió su pasaporte.** (= Andrés hat seinen Pass verloren.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Perdí mi celular.* → **¿Perdiste tu celular?** (= Hast du dein Handy verloren?)
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy como arepas.* → **Ayer comí arepas.** (= Gestern habe ich Arepas gegessen.)
+
+🔄 **Umbauen:** Frag höflich (usted): *¿Hablas inglés?* → **¿Habla inglés?** (= Sprechen Sie Englisch?)
+
+🔄 **Umbauen:** Sag es höflich (usted): *¡Llama a la policía!* → **¡Llame a la policía!** (= Rufen Sie die Polizei!)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Die Polizistin will wissen, wann es passiert ist. Policía: **¿Cuándo pasó?**  
 Gilt als richtig, wenn die Antwort enthält: ayer / hoy / esta manana / anoche. Zum Beispiel: Esta mañana, en el bus.
 

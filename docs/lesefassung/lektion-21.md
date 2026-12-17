@@ -121,6 +121,42 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Viena** = 
 **Frage:** Wovon hängt das Klima in den Anden vor allem ab?  
 Von der Jahreszeit · ✔ Von der Höhe · Vom Wochentag
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **En Mérida hace frío por la noche, necesitas una chaqueta.** → In Mérida ist es nachts kalt, du brauchst eine Jacke.  (Auswahl: In Mérida ist es nachts kalt, du brauchst eine Jacke. / In Mérida ist es heiß, du brauchst Sonnencreme. / In Mérida regnet es immer.)
+
+👂 **Hören:** **No puedo hablar ahora, estoy comiendo.** → Ich kann jetzt nicht reden, ich esse gerade.  (Auswahl: Ich kann jetzt nicht reden, ich esse gerade. / Ich esse jetzt nicht, ich rede. / Ich habe keinen Hunger.)
+
+✏️ **Lücke:** Ich arbeite gerade. → **Estoy ___.**  (Auswahl: trabajando / trabajo / trabajé; richtig: trabajando)
+
+✏️ **Lücke:** Es ist heiß. → **___ calor.**  (Auswahl: Hace / Está / Es; richtig: Hace)
+
+💬 **Antworten:** Andrés ruft dich an. Andrés: **¡Epa! ¿Qué estás haciendo?**  
+Gilt als richtig, wenn die Antwort enthält: estoy. Zum Beispiel: Estoy estudiando español. ¿Y tú?
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 26 | Es ist heiß, ich fahre an den Strand. | **Hace calor, voy a la playa.** |  | 🔁 Lektion 10 + 21 |
+| 27 | Es regnet, ich muss einen Regenschirm kaufen. | **Está lloviendo, tengo que comprar un paraguas.** |  | 🔁 Lektion 12 + 21 |
+| 28 | Ich trage gern Shorts, in Acarigua ist es immer heiß. | **Me gusta llevar pantalones cortos, en Acarigua siempre hace calor.** |  | 🔁 Lektion 8 + 21 |
+| 29 | Meine Schwester lernt gerade Deutsch. | **Mi hermana está estudiando alemán.** |  | 🔁 Lektion 4 + 7 + 21 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag: gerade jetzt: *Trabajo.* → **Estoy trabajando.** (= Ich arbeite gerade.)
+
+🔄 **Umbauen:** Sag: gerade jetzt: *Como.* → **Estoy comiendo.** (= Ich esse gerade.)
+
+🔄 **Umbauen:** Sag es über Andrés: *Estoy estudiando.* → **Andrés está estudiando.** (= Andrés lernt gerade.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *Hace calor.* → **Hace frío.** (= Es ist kalt.)
+
+🔄 **Umbauen:** Frag dein Gegenüber, was es gerade macht: *Estoy trabajando.* → **¿Qué estás haciendo?** (= Was machst du gerade?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés fragt, ob du eine Jacke brauchst. Andrés: **¿Necesitas una chaqueta?**  
 Gilt als richtig, wenn die Antwort enthält: si / no / necesito / hace frio / hace calor. Zum Beispiel: No, hace mucho calor. Necesito agua.
 

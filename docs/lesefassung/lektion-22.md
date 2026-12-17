@@ -114,6 +114,42 @@ Bausteine: {x}: **el dolor de cabeza** = Kopfschmerzen / **la tos** = Husten / *
 **Frage:** Was hilft in den Tropen gegen Mückenstiche?  
 ✔ Mückenschutz und lange Kleidung · Kaltes Wasser · Nichts
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Me duele la garganta y tengo fiebre desde ayer.** → Mir tut der Hals weh und ich habe seit gestern Fieber.  (Auswahl: Mir tut der Hals weh und ich habe seit gestern Fieber. / Mir tut der Kopf weh, aber ich habe kein Fieber. / Ich habe seit einer Woche Husten.)
+
+👂 **Hören:** **Tome una pastilla cada ocho horas.** → Nehmen Sie alle acht Stunden eine Tablette.  (Auswahl: Nehmen Sie alle acht Stunden eine Tablette. / Nehmen Sie acht Tabletten. / Kommen Sie in acht Stunden wieder.)
+
+✏️ **Lücke:** Mir tun die Füße weh. → **Me ___ los pies.**  (Auswahl: duelen / duele / dolor; richtig: duelen)
+
+✏️ **Lücke:** Mir tut der Bauch weh. → **Me duele ___ estómago.**  (Auswahl: el / mi / un; richtig: el)
+
+💬 **Antworten:** Die Ärztin fragt, was los ist. Médica: **¿Qué le pasa?**  
+Gilt als richtig, wenn die Antwort enthält: me duele / tengo / estoy enfermo / estoy enferma. Zum Beispiel: Me duele la cabeza y tengo fiebre.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Es ist kalt, und mir tut der Hals weh. | **Hace frío y me duele la garganta.** |  | 🔁 Lektion 21 + 22 |
+| 23 | Ich bin krank, heute kann ich nicht arbeiten. | **Estoy enfermo, hoy no puedo trabajar.** |  | 🔁 Lektion 12 + 22 |
+| 24 | Gestern habe ich viel getanzt, heute tun mir die Füße weh. | **Ayer bailé mucho, hoy me duelen los pies.** |  | 🔁 Lektion 13 + 22 |
+| 25 | Entschuldigung, wo ist die Apotheke? Mein Sohn hat Fieber. | **Disculpe, ¿dónde está la farmacia? Mi hijo tiene fiebre.** |  | 🔁 Lektion 4 + 6 + 22 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für die Füße: *Me duele la cabeza.* → **Me duelen los pies.** (= Mir tun die Füße weh.)
+
+🔄 **Umbauen:** Frag höflich, was der Person wehtut: *Me duele la espalda.* → **¿Qué le duele?** (= Was tut Ihnen weh?)
+
+🔄 **Umbauen:** Sag es über deine Frau: *Estoy enfermo.* → **Mi esposa está enferma.** (= Meine Frau ist krank.)
+
+🔄 **Umbauen:** Sag: seit gestern: *Tengo fiebre.* → **Tengo fiebre desde ayer.** (= Ich habe seit gestern Fieber.)
+
+🔄 **Umbauen:** Frag nach etwas gegen Kopfweh: *¿Tiene algo para la tos?* → **¿Tiene algo para el dolor de cabeza?** (= Haben Sie etwas gegen Kopfweh?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** In der Apotheke fragt die Apothekerin. Farmacéutica: **¿En qué le puedo ayudar?**  
 Gilt als richtig, wenn die Antwort enthält: tiene algo para / me duele / tengo. Zum Beispiel: Me duele la cabeza. ¿Tiene algo para el dolor de cabeza?
 

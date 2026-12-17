@@ -648,6 +648,147 @@
    "explanation": "In Mexiko „comida corrida“, in Kolumbien „corrientazo“."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Para mí, la sopa, y para mi esposa, el pescado con ensalada.",
+   "options": [
+    "Für mich die Suppe, für meine Frau den Fisch mit Salat.",
+    "Für mich den Fisch, für meine Frau die Suppe.",
+    "Suppe und Salat für alle."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hoy le recomiendo el pabellón, está muy rico.",
+   "options": [
+    "Heute empfehle ich Ihnen den Pabellón, er ist sehr gut.",
+    "Heute gibt es keinen Pabellón.",
+    "Der Pabellón ist heute sehr scharf."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Für mich das Huhn.",
+   "es": "___ mí, el pollo.",
+   "options": [
+    "Para",
+    "Por",
+    "Con"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Bringen Sie mir die Rechnung?",
+   "es": "¿Me ___ la cuenta?",
+   "options": [
+    "trae",
+    "traes",
+    "traigo"
+   ],
+   "answer": 0,
+   "explanation": "Höflich (usted): trae."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Kellner fragt, was du trinken möchtest.",
+   "speaker": "Mesonero",
+   "prompt": "¿Y para tomar?",
+   "accepted": [
+    "jugo",
+    "limonada",
+    "cafe",
+    "agua",
+    "cerveza",
+    "para tomar"
+   ],
+   "tip": "Zum Beispiel: Para tomar, un jugo, por favor."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Fisch sehr gern, aber ohne Scharfes.",
+   "es": "Me gusta mucho el pescado, pero sin picante.",
+   "note": "🔁 Lektion 8 + 18"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich Pabellón essen.",
+   "es": "Mañana voy a comer pabellón.",
+   "note": "🔁 Lektion 10 + 18"
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr isst du zu Abend? Ich lade dich ein.",
+   "es": "¿A qué hora cenas? Te invito.",
+   "note": "🔁 Lektion 11 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Was empfehlen Sie? Ich bin Vegetarier.",
+   "es": "¿Qué me recomienda? Soy vegetariano.",
+   "note": "🔁 Lektion 18"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero el pollo.",
+   "task": "Bestell mit „para mí“",
+   "es": "Para mí, el pollo.",
+   "de": "Für mich das Huhn.",
+   "alt": [
+    "Para mí, el pollo, por favor."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Para mí, el pollo.",
+   "task": "Bestell für deine Frau den Fisch",
+   "es": "Para mi esposa, el pescado.",
+   "de": "Für meine Frau den Fisch."
+  },
+  {
+   "type": "transform",
+   "from": "Como carne.",
+   "task": "Verneine den Satz",
+   "es": "No como carne.",
+   "de": "Ich esse kein Fleisch."
+  },
+  {
+   "type": "transform",
+   "from": "Soy vegetariano.",
+   "task": "Sag es als Frau",
+   "es": "Soy vegetariana.",
+   "de": "Ich bin Vegetarierin."
+  },
+  {
+   "type": "transform",
+   "from": "Está rico.",
+   "task": "Sag es begeistert, mit muy",
+   "es": "¡Está muy rico!",
+   "de": "Das ist sehr lecker!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Der Kellner empfiehlt dir etwas.",
    "speaker": "Mesonero",

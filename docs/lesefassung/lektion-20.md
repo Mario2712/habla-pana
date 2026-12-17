@@ -105,6 +105,47 @@ Mit dem Bus · ✔ Mit dem Taxi · Zu Fuß
 **Frage:** Warum hat Lukas eine Jacke gekauft?  
 Es regnet · ✔ Es ist kalt in Mérida · Sie war billig
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Buenas noches, tengo una reserva a nombre de Lukas para dos noches.** → Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.  (Auswahl: Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte. / Guten Abend, ich möchte zwei Zimmer. / Ich habe keine Reservierung.)
+
+👂 **Hören:** **¿Me lleva al terminal? El bus sale a las seis.** → Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs.  (Auswahl: Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs. / Bringen Sie mich zum Flughafen? Der Flug geht um sechs. / Wo ist die Haltestelle?)
+
+✏️ **Lücke:** Bringen Sie mich ins Zentrum? → **¿Me ___ al centro?**  (Auswahl: lleva / llevo / llevas; richtig: lleva)
+
+✏️ **Lücke:** Es ist mir zu groß. → **Me ___ grande.**  (Auswahl: queda / quedo / quedas; richtig: queda)
+
+✏️ **Lücke:** Ich komme aus Österreich. → **___ de Austria.**  (Auswahl: Vengo / Viene / Voy; richtig: Vengo)
+
+💬 **Antworten:** Die Kellnerin fragt nach deiner Bestellung. Mesonera: **¿Qué le traigo?**  
+Gilt als richtig, wenn die Antwort enthält: para mi / me trae / quiero / pollo / pescado / carne / sopa / ensalada / pabellon. Zum Beispiel: Para mí, el pollo, sin picante.
+
+💬 **Antworten:** Der Rezeptionist fragt nach deinem Aufenthalt. Recepcionista: **¿Cuántas noches se queda?**  
+Gilt als richtig, wenn die Antwort enthält: noche / me quedo. Zum Beispiel: Me quedo tres noches.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 12 | Ich bin aus Wien und bleibe zehn Tage. Ich besuche meine Familie. | **Soy de Viena y me quedo diez días. Visito a mi familia.** |  | 🔁 Lektion 2 + 15 |
+| 13 | Gestern bin ich mit dem Taxi zur Posada gefahren. | **Ayer fui a la posada en taxi.** |  | 🔁 Lektion 13 + 16 + 17 |
+| 14 | Ich mag Fisch, aber heute möchte ich das Huhn. | **Me gusta el pescado, pero hoy quiero el pollo.** |  | 🔁 Lektion 8 + 18 |
+| 15 | Morgen suche ich ein rotes Kleid für meine Frau. | **Mañana voy a buscar un vestido rojo para mi esposa.** |  | 🔁 Lektion 10 + 19 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag höflich (usted): *¿Tienes una habitación?* → **¿Tiene una habitación?** (= Haben Sie ein Zimmer?)
+
+🔄 **Umbauen:** Mach daraus eine Bitte an den Fahrer: *Paro aquí.* → **Pare aquí, por favor.** (= Halten Sie hier, bitte.)  (auch richtig: Pare aquí.)
+
+🔄 **Umbauen:** Sag es für Schuhe: *Una camisa blanca.* → **Unos zapatos blancos.** (= Weiße Schuhe.)  (auch richtig: Los zapatos blancos.)
+
+🔄 **Umbauen:** Sag es über Andrés: *Me quedo dos semanas.* → **Andrés se queda dos semanas.** (= Andrés bleibt zwei Wochen.)  (auch richtig: Se queda dos semanas.)
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy voy al centro.* → **Ayer fui al centro.** (= Gestern war ich im Zentrum.)
+
+## 💬 Jetzt du
+
 🗣️ **Erzähl mal:** Erzähl Valentina von deiner Reise: wie du angekommen bist, wo du wohnst, wie du gefahren bist, was du gegessen und gekauft hast.  
 Checkliste: Ankunft (vengo de, me quedo, llegue); Unterkunft (posada, hotel, habitacion); Fahren (taxi, bus); Essen (comi, pollo, pescado, arepa, sopa, rico, delicioso); Einkaufen (compre, camisa, vestido, chaqueta, talla)  
 Beispiel: **Vengo de Viena y me quedo dos semanas. Estoy en una posada muy bonita. Ayer fui en taxi al centro y comí una arepa muy rica. Compré una chaqueta azul.**

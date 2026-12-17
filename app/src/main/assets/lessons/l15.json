@@ -666,6 +666,146 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Me quedo tres semanas, estoy de vacaciones.",
+   "options": [
+    "Ich bleibe drei Wochen, ich bin im Urlaub.",
+    "Ich bleibe drei Tage, ich arbeite hier.",
+    "Ich komme in drei Wochen zurück."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¿Hay un cajero automático cerca de la salida?",
+   "options": [
+    "Gibt es einen Geldautomaten beim Ausgang?",
+    "Wo ist der Ausgang?",
+    "Gibt es am Ausgang eine Bank?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich komme aus Wien.",
+   "es": "___ de Viena.",
+   "options": [
+    "Vengo",
+    "Viene",
+    "Vienes"
+   ],
+   "answer": 0,
+   "explanation": "Ich → vengo."
+  },
+  {
+   "type": "gap",
+   "de": "Wie lange bleibst du?",
+   "es": "¿Cuánto tiempo te ___?",
+   "options": [
+    "quedas",
+    "quedo",
+    "queda"
+   ],
+   "answer": 0,
+   "explanation": "Du → te quedas."
+  },
+  {
+   "type": "respond",
+   "situation": "Bei der Einreise fragt dich die Beamtin.",
+   "speaker": "Migración",
+   "prompt": "¿Cuánto tiempo se va a quedar?",
+   "accepted": [
+    "semana",
+    "dias",
+    "mes",
+    "me quedo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me quedo dos semanas."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich komme aus Österreich und besuche die Familie meiner Frau.",
+   "es": "Vengo de Austria y visito a la familia de mi esposa.",
+   "note": "🔁 Lektion 2 + 4 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand.",
+   "es": "Me quedo dos semanas. El sábado voy a la playa.",
+   "note": "🔁 Lektion 10 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigung, wo ist der Ausgang? Ist er weit?",
+   "es": "Disculpe, ¿dónde está la salida? ¿Está lejos?",
+   "note": "🔁 Lektion 6 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss einen Chip kaufen.",
+   "es": "Tengo que comprar un chip.",
+   "note": "🔁 Lektion 12 + 15"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Vengo de Viena.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿De dónde vienes?",
+   "de": "Woher kommst du?"
+  },
+  {
+   "type": "transform",
+   "from": "Vengo de Austria.",
+   "task": "Sag es über Andrés aus Caracas",
+   "es": "Andrés viene de Caracas.",
+   "de": "Andrés kommt aus Caracas."
+  },
+  {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Frag: Wie lange bleibst du?",
+   "es": "¿Cuánto tiempo te quedas?",
+   "de": "Wie lange bleibst du?"
+  },
+  {
+   "type": "transform",
+   "from": "Visito a mi hermana.",
+   "task": "Sag es für morgen",
+   "es": "Mañana voy a visitar a mi hermana.",
+   "de": "Morgen besuche ich meine Schwester.",
+   "alt": [
+    "Voy a visitar a mi hermana mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Tengo que comprar un chip.",
+   "task": "Frag, wo du einen Chip kaufen kannst",
+   "es": "¿Dónde puedo comprar un chip?",
+   "de": "Wo kann ich einen Chip kaufen?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Ein Taxifahrer spricht dich am Ausgang an.",
    "speaker": "Taxista",

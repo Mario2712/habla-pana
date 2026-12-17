@@ -117,6 +117,42 @@ Die Gepäckausgabe · ✔ Die Passkontrolle · Der Ausgang
 
 > **🌎 Gut zu wissen** Geld wechseln am Flughafen ist oft teuer. Besser: am Geldautomaten in der Stadt abheben. Und in manchen Ländern ist der US-Dollar ohnehin weit verbreitet.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Me quedo tres semanas, estoy de vacaciones.** → Ich bleibe drei Wochen, ich bin im Urlaub.  (Auswahl: Ich bleibe drei Wochen, ich bin im Urlaub. / Ich bleibe drei Tage, ich arbeite hier. / Ich komme in drei Wochen zurück.)
+
+👂 **Hören:** **¿Hay un cajero automático cerca de la salida?** → Gibt es einen Geldautomaten beim Ausgang?  (Auswahl: Gibt es einen Geldautomaten beim Ausgang? / Wo ist der Ausgang? / Gibt es am Ausgang eine Bank?)
+
+✏️ **Lücke:** Ich komme aus Wien. → **___ de Viena.**  (Auswahl: Vengo / Viene / Vienes; richtig: Vengo)
+
+✏️ **Lücke:** Wie lange bleibst du? → **¿Cuánto tiempo te ___?**  (Auswahl: quedas / quedo / queda; richtig: quedas)
+
+💬 **Antworten:** Bei der Einreise fragt dich die Beamtin. Migración: **¿Cuánto tiempo se va a quedar?**  
+Gilt als richtig, wenn die Antwort enthält: semana / dias / mes / me quedo. Zum Beispiel: Me quedo dos semanas.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 20 | Ich komme aus Österreich und besuche die Familie meiner Frau. | **Vengo de Austria y visito a la familia de mi esposa.** |  | 🔁 Lektion 2 + 4 + 15 |
+| 21 | Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand. | **Me quedo dos semanas. El sábado voy a la playa.** |  | 🔁 Lektion 10 + 15 |
+| 22 | Entschuldigung, wo ist der Ausgang? Ist er weit? | **Disculpe, ¿dónde está la salida? ¿Está lejos?** |  | 🔁 Lektion 6 + 15 |
+| 23 | Ich muss einen Chip kaufen. | **Tengo que comprar un chip.** |  | 🔁 Lektion 12 + 15 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Vengo de Viena.* → **¿De dónde vienes?** (= Woher kommst du?)
+
+🔄 **Umbauen:** Sag es über Andrés aus Caracas: *Vengo de Austria.* → **Andrés viene de Caracas.** (= Andrés kommt aus Caracas.)
+
+🔄 **Umbauen:** Frag: Wie lange bleibst du?: *Me quedo dos semanas.* → **¿Cuánto tiempo te quedas?** (= Wie lange bleibst du?)
+
+🔄 **Umbauen:** Sag es für morgen: *Visito a mi hermana.* → **Mañana voy a visitar a mi hermana.** (= Morgen besuche ich meine Schwester.)  (auch richtig: Voy a visitar a mi hermana mañana.)
+
+🔄 **Umbauen:** Frag, wo du einen Chip kaufen kannst: *Tengo que comprar un chip.* → **¿Dónde puedo comprar un chip?** (= Wo kann ich einen Chip kaufen?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Ein Taxifahrer spricht dich am Ausgang an. Taxista: **¡Bienvenido! ¿De dónde viene?**  
 Gilt als richtig, wenn die Antwort enthält: vengo de / de austria / de viena. Zum Beispiel: Vengo de Viena. ¡Gracias!
 

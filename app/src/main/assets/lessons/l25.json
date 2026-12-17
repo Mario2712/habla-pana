@@ -824,6 +824,150 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Me gustaría conocer Mérida, pero no tengo tiempo.",
+   "options": [
+    "Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.",
+    "Ich kenne Mérida schon gut.",
+    "Ich war gestern in Mérida."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Ayer estuve en la playa e hice muchas fotos.",
+   "options": [
+    "Gestern war ich am Strand und habe viele Fotos gemacht.",
+    "Morgen fahre ich an den Strand.",
+    "Am Strand darf man keine Fotos machen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich würde gern tanzen.",
+   "es": "Me ___ bailar.",
+   "options": [
+    "gustaría",
+    "gusta",
+    "gustan"
+   ],
+   "answer": 0,
+   "explanation": "Höflicher Wunsch: me gustaría."
+  },
+  {
+   "type": "gap",
+   "de": "Gestern war ich in Caracas.",
+   "es": "Ayer ___ en Caracas.",
+   "options": [
+    "estuve",
+    "estoy",
+    "estás"
+   ],
+   "answer": 0,
+   "explanation": "Wo man war: estuve en …"
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa bietet dir Nachschlag an.",
+   "speaker": "Rosa",
+   "prompt": "¿Quieres más hallacas?",
+   "accepted": [
+    "un poquito",
+    "estoy lleno",
+    "estoy llena",
+    "no, gracias",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Un poquito, ¡están deliciosas!"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern Venezuela kennenlernen, ich liebe Arepas.",
+   "es": "Me gustaría conocer Venezuela, me encantan las arepas.",
+   "note": "🔁 Lektion 8 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich krank, heute geht es mir gut.",
+   "es": "Ayer estuve enfermo, hoy estoy bien.",
+   "note": "🔁 Lektion 1 + 22 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Was hast du am Samstag gemacht? Ich war am Strand.",
+   "es": "¿Qué hiciste el sábado? Fui a la playa.",
+   "alt": [
+    "¿Qué hiciste el sábado? Estuve en la playa."
+   ],
+   "note": "🔁 Lektion 13 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hatte keine Zeit, ich musste arbeiten.",
+   "es": "No tuve tiempo, tuve que trabajar.",
+   "note": "🔁 Lektion 12 + 25: tengo que → tuve que"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es höflicher, mit gustaría",
+   "es": "Me gustaría un café.",
+   "de": "Ich hätte gern einen Kaffee."
+  },
+  {
+   "type": "transform",
+   "from": "¿Quieres bailar?",
+   "task": "Frag höflicher, mit gustaría",
+   "es": "¿Te gustaría bailar?",
+   "de": "Würdest du gern tanzen?"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy estoy en Mérida.",
+   "task": "Sag es für gestern",
+   "es": "Ayer estuve en Mérida.",
+   "de": "Gestern war ich in Mérida."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un viaje largo.",
+   "task": "Sag es für gestern",
+   "es": "Ayer tuve un viaje largo.",
+   "de": "Gestern hatte ich eine lange Reise.",
+   "alt": [
+    "Tuve un viaje largo."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Qué haces hoy?",
+   "task": "Frag nach gestern",
+   "es": "¿Qué hiciste ayer?",
+   "de": "Was hast du gestern gemacht?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés' Vater fragt nach deiner Reise.",
    "speaker": "Señor",

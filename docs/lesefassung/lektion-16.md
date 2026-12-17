@@ -119,6 +119,42 @@ Nichts · ✔ Einen Adapter · Ein Verlängerungskabel
 
 > **🌎 Gut zu wissen** Mit usted bist du immer auf der sicheren Seite. Bei Älteren, im Amt, im Hotel. Und wenn jemand sagt: ¡Tutéame!, heißt das: Sag du zu mir!
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **La habitación doble cuesta cuarenta dólares la noche, con desayuno.** → Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.  (Auswahl: Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück. / Das Einzelzimmer kostet 14 Dollar. / Das Frühstück kostet 40 Dollar.)
+
+👂 **Hören:** **El desayuno es de siete a diez.** → Frühstück gibt es von sieben bis zehn.  (Auswahl: Frühstück gibt es von sieben bis zehn. / Frühstück gibt es um zehn nach sieben. / Das Frühstück kostet sieben.)
+
+✏️ **Lücke:** Können Sie mir helfen? → **¿Me ___ ayudar?**  (Auswahl: puede / puedes / puedo; richtig: puede)
+
+✏️ **Lücke:** Haben Sie ein Zimmer? → **¿___ una habitación?**  (Auswahl: Tiene / Tienes / Tengo; richtig: Tiene)
+
+💬 **Antworten:** Du kommst abends in der Posada an. Recepcionista: **Buenas noches, ¿tiene reserva?**  
+Gilt als richtig, wenn die Antwort enthält: tengo una reserva / a nombre de / si. Zum Beispiel: Sí, tengo una reserva a nombre de Lukas.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 20 | Um wie viel Uhr gibt es Frühstück? Ich stehe um sieben auf. | **¿A qué hora es el desayuno? Me levanto a las siete.** |  | 🔁 Lektion 11 + 16 |
+| 21 | Die Dusche funktioniert nicht, und es gibt kein warmes Wasser. | **La ducha no funciona y no hay agua caliente.** |  | 🔁 Lektion 6 + 16 |
+| 22 | Ich bleibe drei Nächte, ich bin im Urlaub. | **Me quedo tres noches, estoy de vacaciones.** |  | 🔁 Lektion 15 + 16 |
+| 23 | Ein Doppelzimmer, bitte. Ich bin mit meiner Frau da. | **Una habitación doble, por favor. Estoy con mi esposa.** |  | 🔁 Lektion 4 + 6 + 16: wo/mit wem → estar |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag höflich (usted): *¿Puedes ayudarme?* → **¿Me puede ayudar?** (= Können Sie mir helfen?)  (auch richtig: ¿Puede ayudarme?)
+
+🔄 **Umbauen:** Frag höflich (usted): *¿Tienes wifi?* → **¿Tiene wifi?** (= Haben Sie WLAN?)
+
+🔄 **Umbauen:** Frag höflich (usted): *¿De dónde vienes?* → **¿De dónde viene?** (= Woher kommen Sie?)
+
+🔄 **Umbauen:** Verneine den Satz: *La ducha funciona.* → **La ducha no funciona.** (= Die Dusche funktioniert nicht.)
+
+🔄 **Umbauen:** Sag es für ein Einzelzimmer: *Quiero una habitación doble.* → **Quiero una habitación sencilla.** (= Ich möchte ein Einzelzimmer.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Du rufst bei der Rezeption an. Recepcionista: **Recepción, buenas noches.**  
 Gilt als richtig, wenn die Antwort enthält: no funciona / no hay / me puede / tengo un problema. Zum Beispiel: Buenas noches. El aire acondicionado no funciona. ¿Me puede ayudar?
 

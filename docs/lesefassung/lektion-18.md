@@ -118,6 +118,42 @@ El mozo · ✔ El mesonero · El camarero
 **Frage:** Wie heißt das günstige Mittagsmenü in Mexiko?  
 ✔ Comida corrida · Pabellón · Tapas
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Para mí, la sopa, y para mi esposa, el pescado con ensalada.** → Für mich die Suppe, für meine Frau den Fisch mit Salat.  (Auswahl: Für mich die Suppe, für meine Frau den Fisch mit Salat. / Für mich den Fisch, für meine Frau die Suppe. / Suppe und Salat für alle.)
+
+👂 **Hören:** **Hoy le recomiendo el pabellón, está muy rico.** → Heute empfehle ich Ihnen den Pabellón, er ist sehr gut.  (Auswahl: Heute empfehle ich Ihnen den Pabellón, er ist sehr gut. / Heute gibt es keinen Pabellón. / Der Pabellón ist heute sehr scharf.)
+
+✏️ **Lücke:** Für mich das Huhn. → **___ mí, el pollo.**  (Auswahl: Para / Por / Con; richtig: Para)
+
+✏️ **Lücke:** Bringen Sie mir die Rechnung? → **¿Me ___ la cuenta?**  (Auswahl: trae / traes / traigo; richtig: trae)
+
+💬 **Antworten:** Der Kellner fragt, was du trinken möchtest. Mesonero: **¿Y para tomar?**  
+Gilt als richtig, wenn die Antwort enthält: jugo / limonada / cafe / agua / cerveza / para tomar. Zum Beispiel: Para tomar, un jugo, por favor.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 21 | Ich mag Fisch sehr gern, aber ohne Scharfes. | **Me gusta mucho el pescado, pero sin picante.** |  | 🔁 Lektion 8 + 18 |
+| 22 | Morgen werde ich Pabellón essen. | **Mañana voy a comer pabellón.** |  | 🔁 Lektion 10 + 18 |
+| 23 | Um wie viel Uhr isst du zu Abend? Ich lade dich ein. | **¿A qué hora cenas? Te invito.** |  | 🔁 Lektion 11 + 12 |
+| 24 | Was empfehlen Sie? Ich bin Vegetarier. | **¿Qué me recomienda? Soy vegetariano.** |  | 🔁 Lektion 18 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Bestell mit „para mí“: *Quiero el pollo.* → **Para mí, el pollo.** (= Für mich das Huhn.)  (auch richtig: Para mí, el pollo, por favor.)
+
+🔄 **Umbauen:** Bestell für deine Frau den Fisch: *Para mí, el pollo.* → **Para mi esposa, el pescado.** (= Für meine Frau den Fisch.)
+
+🔄 **Umbauen:** Verneine den Satz: *Como carne.* → **No como carne.** (= Ich esse kein Fleisch.)
+
+🔄 **Umbauen:** Sag es als Frau: *Soy vegetariano.* → **Soy vegetariana.** (= Ich bin Vegetarierin.)
+
+🔄 **Umbauen:** Sag es begeistert, mit muy: *Está rico.* → **¡Está muy rico!** (= Das ist sehr lecker!)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Der Kellner empfiehlt dir etwas. Mesonero: **Le recomiendo el pescado. ¿Le gusta?**  
 Gilt als richtig, wenn die Antwort enthält: si / no / me gusta / para mi / prefiero. Zum Beispiel: Sí, me gusta. Para mí, el pescado.
 

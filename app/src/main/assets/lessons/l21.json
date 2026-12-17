@@ -679,6 +679,140 @@
    "explanation": "Je höher, desto kühler, das ganze Jahr über."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "En Mérida hace frío por la noche, necesitas una chaqueta.",
+   "options": [
+    "In Mérida ist es nachts kalt, du brauchst eine Jacke.",
+    "In Mérida ist es heiß, du brauchst Sonnencreme.",
+    "In Mérida regnet es immer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "No puedo hablar ahora, estoy comiendo.",
+   "options": [
+    "Ich kann jetzt nicht reden, ich esse gerade.",
+    "Ich esse jetzt nicht, ich rede.",
+    "Ich habe keinen Hunger."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich arbeite gerade.",
+   "es": "Estoy ___.",
+   "options": [
+    "trabajando",
+    "trabajo",
+    "trabajé"
+   ],
+   "answer": 0,
+   "explanation": "estar + -ando."
+  },
+  {
+   "type": "gap",
+   "de": "Es ist heiß.",
+   "es": "___ calor.",
+   "options": [
+    "Hace",
+    "Está",
+    "Es"
+   ],
+   "answer": 0,
+   "explanation": "Wetter mit hacer: hace calor."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés ruft dich an.",
+   "speaker": "Andrés",
+   "prompt": "¡Epa! ¿Qué estás haciendo?",
+   "accepted": [
+    "estoy"
+   ],
+   "tip": "Zum Beispiel: Estoy estudiando español. ¿Y tú?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist heiß, ich fahre an den Strand.",
+   "es": "Hace calor, voy a la playa.",
+   "note": "🔁 Lektion 10 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet, ich muss einen Regenschirm kaufen.",
+   "es": "Está lloviendo, tengo que comprar un paraguas.",
+   "note": "🔁 Lektion 12 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Ich trage gern Shorts, in Acarigua ist es immer heiß.",
+   "es": "Me gusta llevar pantalones cortos, en Acarigua siempre hace calor.",
+   "note": "🔁 Lektion 8 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester lernt gerade Deutsch.",
+   "es": "Mi hermana está estudiando alemán.",
+   "note": "🔁 Lektion 4 + 7 + 21"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag: gerade jetzt",
+   "es": "Estoy trabajando.",
+   "de": "Ich arbeite gerade."
+  },
+  {
+   "type": "transform",
+   "from": "Como.",
+   "task": "Sag: gerade jetzt",
+   "es": "Estoy comiendo.",
+   "de": "Ich esse gerade.",
+   "hint": "-er → -iendo"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy estudiando.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés está estudiando.",
+   "de": "Andrés lernt gerade."
+  },
+  {
+   "type": "transform",
+   "from": "Hace calor.",
+   "task": "Sag das Gegenteil",
+   "es": "Hace frío.",
+   "de": "Es ist kalt."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy trabajando.",
+   "task": "Frag dein Gegenüber, was es gerade macht",
+   "es": "¿Qué estás haciendo?",
+   "de": "Was machst du gerade?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés fragt, ob du eine Jacke brauchst.",
    "speaker": "Andrés",

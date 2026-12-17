@@ -597,6 +597,144 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Perdí mi pasaporte en el bus. ¿Dónde está la embajada?",
+   "options": [
+    "Ich habe meinen Pass im Bus verloren. Wo ist die Botschaft?",
+    "Mein Pass wurde gestohlen. Wo ist die Polizei?",
+    "Ich habe den Bus verpasst."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¡Pilas! Aquí roban celulares.",
+   "options": [
+    "Pass auf! Hier werden Handys gestohlen.",
+    "Achtung, hier kann man Handys kaufen.",
+    "Ruf schnell die Polizei!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich habe meine Brieftasche verloren.",
+   "es": "___ mi cartera.",
+   "options": [
+    "Perdí",
+    "Pierdo",
+    "Perdió"
+   ],
+   "answer": 0,
+   "explanation": "-er-Verben: perdí."
+  },
+  {
+   "type": "gap",
+   "de": "Gestern habe ich Arepas gegessen.",
+   "es": "Ayer ___ arepas.",
+   "options": [
+    "comí",
+    "como",
+    "comió"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Der Polizist fragt, was passiert ist.",
+   "speaker": "Policía",
+   "prompt": "¿Qué le pasó?",
+   "accepted": [
+    "me robaron",
+    "perdi"
+   ],
+   "tip": "Zum Beispiel: Me robaron el celular en el centro."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich Pabellón gegessen. Sehr lecker!",
+   "es": "Ayer comí pabellón. ¡Muy rico!",
+   "alt": [
+    "Ayer comí pabellón. ¡Qué rico!"
+   ],
+   "note": "🔁 Lektion 18 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Mir wurde das Handy gestohlen, ich muss die Polizei anrufen.",
+   "es": "Me robaron el celular, tengo que llamar a la policía.",
+   "note": "🔁 Lektion 12 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie langsamer sprechen? Ich verstehe nicht.",
+   "es": "¿Puede hablar más despacio? No entiendo.",
+   "note": "🔁 Lektion 12 + 16 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat seinen Schlüssel in der Posada verloren.",
+   "es": "Andrés perdió su llave en la posada.",
+   "note": "🔁 Lektion 16 + 23"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Perdí mi pasaporte.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés perdió su pasaporte.",
+   "de": "Andrés hat seinen Pass verloren.",
+   "hint": "mi → su"
+  },
+  {
+   "type": "transform",
+   "from": "Perdí mi celular.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Perdiste tu celular?",
+   "de": "Hast du dein Handy verloren?"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy como arepas.",
+   "task": "Sag es für gestern",
+   "es": "Ayer comí arepas.",
+   "de": "Gestern habe ich Arepas gegessen."
+  },
+  {
+   "type": "transform",
+   "from": "¿Hablas inglés?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Habla inglés?",
+   "de": "Sprechen Sie Englisch?"
+  },
+  {
+   "type": "transform",
+   "from": "¡Llama a la policía!",
+   "task": "Sag es höflich (usted)",
+   "es": "¡Llame a la policía!",
+   "de": "Rufen Sie die Polizei!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Die Polizistin will wissen, wann es passiert ist.",
    "speaker": "Policía",

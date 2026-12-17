@@ -517,6 +517,180 @@
    "explanation": "„¡Aquí hace frío!“ Mérida liegt hoch in den Anden."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Buenas noches, tengo una reserva a nombre de Lukas para dos noches.",
+   "options": [
+    "Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.",
+    "Guten Abend, ich möchte zwei Zimmer.",
+    "Ich habe keine Reservierung."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¿Me lleva al terminal? El bus sale a las seis.",
+   "options": [
+    "Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs.",
+    "Bringen Sie mich zum Flughafen? Der Flug geht um sechs.",
+    "Wo ist die Haltestelle?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Bringen Sie mich ins Zentrum?",
+   "es": "¿Me ___ al centro?",
+   "options": [
+    "lleva",
+    "llevo",
+    "llevas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Es ist mir zu groß.",
+   "es": "Me ___ grande.",
+   "options": [
+    "queda",
+    "quedo",
+    "quedas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich komme aus Österreich.",
+   "es": "___ de Austria.",
+   "options": [
+    "Vengo",
+    "Viene",
+    "Voy"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Die Kellnerin fragt nach deiner Bestellung.",
+   "speaker": "Mesonera",
+   "prompt": "¿Qué le traigo?",
+   "accepted": [
+    "para mi",
+    "me trae",
+    "quiero",
+    "pollo",
+    "pescado",
+    "carne",
+    "sopa",
+    "ensalada",
+    "pabellon"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Para mí, el pollo, sin picante."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Rezeptionist fragt nach deinem Aufenthalt.",
+   "speaker": "Recepcionista",
+   "prompt": "¿Cuántas noches se queda?",
+   "accepted": [
+    "noche",
+    "me quedo"
+   ],
+   "tip": "Zum Beispiel: Me quedo tres noches."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Wien und bleibe zehn Tage. Ich besuche meine Familie.",
+   "es": "Soy de Viena y me quedo diez días. Visito a mi familia.",
+   "note": "🔁 Lektion 2 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern bin ich mit dem Taxi zur Posada gefahren.",
+   "es": "Ayer fui a la posada en taxi.",
+   "note": "🔁 Lektion 13 + 16 + 17"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Fisch, aber heute möchte ich das Huhn.",
+   "es": "Me gusta el pescado, pero hoy quiero el pollo.",
+   "note": "🔁 Lektion 8 + 18"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen suche ich ein rotes Kleid für meine Frau.",
+   "es": "Mañana voy a buscar un vestido rojo para mi esposa.",
+   "note": "🔁 Lektion 10 + 19"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "¿Tienes una habitación?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Tiene una habitación?",
+   "de": "Haben Sie ein Zimmer?"
+  },
+  {
+   "type": "transform",
+   "from": "Paro aquí.",
+   "task": "Mach daraus eine Bitte an den Fahrer",
+   "es": "Pare aquí, por favor.",
+   "de": "Halten Sie hier, bitte.",
+   "alt": [
+    "Pare aquí."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Una camisa blanca.",
+   "task": "Sag es für Schuhe",
+   "es": "Unos zapatos blancos.",
+   "de": "Weiße Schuhe.",
+   "alt": [
+    "Los zapatos blancos."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés se queda dos semanas.",
+   "de": "Andrés bleibt zwei Wochen.",
+   "alt": [
+    "Se queda dos semanas."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Hoy voy al centro.",
+   "task": "Sag es für gestern",
+   "es": "Ayer fui al centro.",
+   "de": "Gestern war ich im Zentrum."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "speak",
    "situation": "Erzähl Valentina von deiner Reise: wie du angekommen bist, wo du wohnst, wie du gefahren bist, was du gegessen und gekauft hast.",
    "checks": [

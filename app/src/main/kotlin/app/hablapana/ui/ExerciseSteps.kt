@@ -260,6 +260,7 @@ private fun PairButton(text: String, matched: Boolean, selected: Boolean, wrong:
 @Composable
 fun ListenStep(step: Step.Listen, speaker: Speaker, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     val player = rememberPlayer()
+    val order = remember(step) { step.options.indices.shuffled() }
     var chosen by remember { mutableStateOf<Int?>(null) }
     LaunchedEffect(Unit) { player.play { speaker.speak(step.es, Lang.ES) } }
 
@@ -269,7 +270,8 @@ fun ListenStep(step: Step.Listen, speaker: Speaker, onResult: (Boolean) -> Unit,
             SmallButton("🔊 Nochmal", { player.play { speaker.speak(step.es, Lang.ES) } }, Modifier.weight(1f))
             SmallButton("🐢 Langsam", { player.play { speaker.speak(step.es, Lang.ES, slow = true) } }, Modifier.weight(1f))
         }
-        step.options.forEachIndexed { i, o ->
+        order.forEach { i ->
+            val o = step.options[i]
             val state = when { chosen == null -> null; i == step.answer -> true; i == chosen -> false; else -> null }
             ChoiceButton(o, state) {
                 if (chosen == null) {
@@ -290,6 +292,7 @@ fun ListenStep(step: Step.Listen, speaker: Speaker, onResult: (Boolean) -> Unit,
 @Composable
 fun GapStep(step: Step.Gap, speaker: Speaker, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     val player = rememberPlayer()
+    val order = remember(step) { step.options.indices.shuffled() }
     var chosen by remember { mutableStateOf<Int?>(null) }
 
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = chosen != null) }) {
@@ -301,7 +304,8 @@ fun GapStep(step: Step.Gap, speaker: Speaker, onResult: (Boolean) -> Unit, onNex
             fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary,
         )
-        step.options.forEachIndexed { i, o ->
+        order.forEach { i ->
+            val o = step.options[i]
             val state = when { chosen == null -> null; i == step.answer -> true; i == chosen -> false; else -> null }
             ChoiceButton(o, state) {
                 if (chosen == null) {

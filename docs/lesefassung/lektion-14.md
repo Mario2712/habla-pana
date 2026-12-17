@@ -135,6 +135,49 @@ Bausteine: {act}: **ir al cine** = ins Kino gehen / **bailar** = tanzen / **ir a
 **Frage:** Was macht Lukas morgen?  
 Er fliegt nach Hause · ✔ Er fährt nach Mérida · Er tanzt
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Ayer fui al mercado y hoy voy a la playa.** → Gestern war ich auf dem Markt, heute fahre ich an den Strand.  (Auswahl: Gestern war ich auf dem Markt, heute fahre ich an den Strand. / Heute gehe ich auf den Markt, morgen an den Strand. / Gestern war ich am Strand, heute auf dem Markt.)
+
+👂 **Hören:** **Mi hermana tiene treinta años y vive en Caracas.** → Meine Schwester ist dreißig und wohnt in Caracas.  (Auswahl: Meine Schwester ist dreißig und wohnt in Caracas. / Meine Schwester ist dreizehn und arbeitet in Caracas. / Mein Bruder ist dreißig und wohnt in Caracas.)
+
+✏️ **Lücke:** Gestern habe ich viel gearbeitet. → **Ayer ___ mucho.**  (Auswahl: trabajé / trabajo / voy a trabajar; richtig: trabajé)
+
+✏️ **Lücke:** Morgen werde ich Spanisch lernen. → **Mañana ___ estudiar español.**  (Auswahl: voy a / fui a / estudio; richtig: voy a)
+
+✏️ **Lücke:** Ich mag Arepas. → **Me ___ las arepas.**  (Auswahl: gustan / gusta / gusto; richtig: gustan)
+
+💬 **Antworten:** Andrés fragt dich nach deinem Wochenende. Andrés: **¿Qué vas a hacer el sábado?**  
+Gilt als richtig, wenn die Antwort enthält: voy a / vamos a. Zum Beispiel: El sábado voy a ir a la playa.
+
+💬 **Antworten:** Im Café spricht dich Carmen an. Carmen: **Hola, ¿de dónde eres?**  
+Gilt als richtig, wenn die Antwort enthält: soy de / austria / viena / vengo de. Zum Beispiel: Soy de Austria, de Viena. ¿Y tú?
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 14 | Ich heiße Lukas, ich bin dreißig und wohne in Wien. | **Me llamo Lukas, tengo treinta años y vivo en Viena.** |  | 🔁 Lektion 1 + 5 + 7 |
+| 15 | Um wie viel Uhr fahren wir an den Strand? | **¿A qué hora vamos a la playa?** |  | 🔁 Lektion 9 + 10 |
+| 16 | Gestern Abend habe ich mit Andrés getanzt. Tanzt du gern? | **Anoche bailé con Andrés. ¿Te gusta bailar?** |  | 🔁 Lektion 8 + 13 |
+| 17 | Meine Mama steht um sechs auf und frühstückt eine Arepa. | **Mi mamá se levanta a las seis y desayuna una arepa.** |  | 🔁 Lektion 4 + 11 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy trabajo mucho.* → **Ayer trabajé mucho.** (= Gestern habe ich viel gearbeitet.)
+
+🔄 **Umbauen:** Sag es für morgen: *Hoy trabajo mucho.* → **Mañana voy a trabajar mucho.** (= Morgen werde ich viel arbeiten.)
+
+🔄 **Umbauen:** Sag es für gestern: *Voy a la playa.* → **Ayer fui a la playa.** (= Gestern war ich am Strand.)  (auch richtig: Fui a la playa.)
+
+🔄 **Umbauen:** Sag es über Andrés: *Me gusta el café.* → **A Andrés le gusta el café.** (= Andrés mag Kaffee.)  (auch richtig: Le gusta el café.)
+
+🔄 **Umbauen:** Sag: Ich will ins Kino gehen: *Puedo ir al cine.* → **Quiero ir al cine.** (= Ich will ins Kino gehen.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Tengo un hermano.* → **¿Tienes hermanos?** (= Hast du Geschwister?)  (auch richtig: ¿Tienes un hermano?)
+
+## 💬 Jetzt du
+
 🗣️ **Erzähl mal:** Großes Finale von Teil 1! Andrés' Mutter Rosa will alles über dich wissen. Erzähl von dir, deiner Familie, deiner Woche und deinen Plänen.  
 Checkliste: Wer du bist (me llamo, soy de, vivo); Familie (tengo, mi esposa, mi esposo, hijo, hija, hermano, hermana); Arbeit (trabajo, soy); Was du magst (me gusta, me encanta); Gestern (ayer, fui, trabaje, baile); Morgen (voy a, manana)  
 Beispiel: **Me llamo Lukas, soy de Austria y vivo en Viena. Estoy casado y tengo una hija. Trabajo en un banco. Me encanta la salsa. Ayer fui al mercado. Mañana voy a ir a Mérida.**

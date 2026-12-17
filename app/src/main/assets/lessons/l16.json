@@ -599,6 +599,145 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "La habitación doble cuesta cuarenta dólares la noche, con desayuno.",
+   "options": [
+    "Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.",
+    "Das Einzelzimmer kostet 14 Dollar.",
+    "Das Frühstück kostet 40 Dollar."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "El desayuno es de siete a diez.",
+   "options": [
+    "Frühstück gibt es von sieben bis zehn.",
+    "Frühstück gibt es um zehn nach sieben.",
+    "Das Frühstück kostet sieben."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Können Sie mir helfen?",
+   "es": "¿Me ___ ayudar?",
+   "options": [
+    "puede",
+    "puedes",
+    "puedo"
+   ],
+   "answer": 0,
+   "explanation": "Höflich (usted) → puede."
+  },
+  {
+   "type": "gap",
+   "de": "Haben Sie ein Zimmer?",
+   "es": "¿___ una habitación?",
+   "options": [
+    "Tiene",
+    "Tienes",
+    "Tengo"
+   ],
+   "answer": 0,
+   "explanation": "usted → tiene."
+  },
+  {
+   "type": "respond",
+   "situation": "Du kommst abends in der Posada an.",
+   "speaker": "Recepcionista",
+   "prompt": "Buenas noches, ¿tiene reserva?",
+   "accepted": [
+    "tengo una reserva",
+    "a nombre de",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, tengo una reserva a nombre de Lukas."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr gibt es Frühstück? Ich stehe um sieben auf.",
+   "es": "¿A qué hora es el desayuno? Me levanto a las siete.",
+   "note": "🔁 Lektion 11 + 16"
+  },
+  {
+   "type": "practice",
+   "de": "Die Dusche funktioniert nicht, und es gibt kein warmes Wasser.",
+   "es": "La ducha no funciona y no hay agua caliente.",
+   "note": "🔁 Lektion 6 + 16"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe drei Nächte, ich bin im Urlaub.",
+   "es": "Me quedo tres noches, estoy de vacaciones.",
+   "note": "🔁 Lektion 15 + 16"
+  },
+  {
+   "type": "practice",
+   "de": "Ein Doppelzimmer, bitte. Ich bin mit meiner Frau da.",
+   "es": "Una habitación doble, por favor. Estoy con mi esposa.",
+   "note": "🔁 Lektion 4 + 6 + 16: wo/mit wem → estar"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "¿Puedes ayudarme?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Me puede ayudar?",
+   "de": "Können Sie mir helfen?",
+   "alt": [
+    "¿Puede ayudarme?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Tienes wifi?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Tiene wifi?",
+   "de": "Haben Sie WLAN?"
+  },
+  {
+   "type": "transform",
+   "from": "¿De dónde vienes?",
+   "task": "Frag höflich (usted)",
+   "es": "¿De dónde viene?",
+   "de": "Woher kommen Sie?"
+  },
+  {
+   "type": "transform",
+   "from": "La ducha funciona.",
+   "task": "Verneine den Satz",
+   "es": "La ducha no funciona.",
+   "de": "Die Dusche funktioniert nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero una habitación doble.",
+   "task": "Sag es für ein Einzelzimmer",
+   "es": "Quiero una habitación sencilla.",
+   "de": "Ich möchte ein Einzelzimmer."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Du rufst bei der Rezeption an.",
    "speaker": "Recepcionista",

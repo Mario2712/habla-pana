@@ -152,6 +152,42 @@ Die Tischdecke · ✔ Das gemütliche Plaudern nach dem Essen · Der Nachtisch
 
 > **🌎 Gut zu wissen** Ein Satz, den du oft hören wirst: **Mi casa es tu casa.** Mein Haus ist dein Haus. Das ist ernst gemeint. Fühl dich wie zu Hause!
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Me gustaría conocer Mérida, pero no tengo tiempo.** → Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.  (Auswahl: Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit. / Ich kenne Mérida schon gut. / Ich war gestern in Mérida.)
+
+👂 **Hören:** **Ayer estuve en la playa e hice muchas fotos.** → Gestern war ich am Strand und habe viele Fotos gemacht.  (Auswahl: Gestern war ich am Strand und habe viele Fotos gemacht. / Morgen fahre ich an den Strand. / Am Strand darf man keine Fotos machen.)
+
+✏️ **Lücke:** Ich würde gern tanzen. → **Me ___ bailar.**  (Auswahl: gustaría / gusta / gustan; richtig: gustaría)
+
+✏️ **Lücke:** Gestern war ich in Caracas. → **Ayer ___ en Caracas.**  (Auswahl: estuve / estoy / estás; richtig: estuve)
+
+💬 **Antworten:** Rosa bietet dir Nachschlag an. Rosa: **¿Quieres más hallacas?**  
+Gilt als richtig, wenn die Antwort enthält: un poquito / estoy lleno / estoy llena / no, gracias / si. Zum Beispiel: Un poquito, ¡están deliciosas!
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 27 | Ich würde gern Venezuela kennenlernen, ich liebe Arepas. | **Me gustaría conocer Venezuela, me encantan las arepas.** |  | 🔁 Lektion 8 + 25 |
+| 28 | Gestern war ich krank, heute geht es mir gut. | **Ayer estuve enfermo, hoy estoy bien.** |  | 🔁 Lektion 1 + 22 + 25 |
+| 29 | Was hast du am Samstag gemacht? Ich war am Strand. | **¿Qué hiciste el sábado? Fui a la playa.** | ¿Qué hiciste el sábado? Estuve en la playa. | 🔁 Lektion 13 + 25 |
+| 30 | Ich hatte keine Zeit, ich musste arbeiten. | **No tuve tiempo, tuve que trabajar.** |  | 🔁 Lektion 12 + 25: tengo que → tuve que |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es höflicher, mit gustaría: *Quiero un café.* → **Me gustaría un café.** (= Ich hätte gern einen Kaffee.)
+
+🔄 **Umbauen:** Frag höflicher, mit gustaría: *¿Quieres bailar?* → **¿Te gustaría bailar?** (= Würdest du gern tanzen?)
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy estoy en Mérida.* → **Ayer estuve en Mérida.** (= Gestern war ich in Mérida.)
+
+🔄 **Umbauen:** Sag es für gestern: *Tengo un viaje largo.* → **Ayer tuve un viaje largo.** (= Gestern hatte ich eine lange Reise.)  (auch richtig: Tuve un viaje largo.)
+
+🔄 **Umbauen:** Frag nach gestern: *¿Qué haces hoy?* → **¿Qué hiciste ayer?** (= Was hast du gestern gemacht?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés' Vater fragt nach deiner Reise. Señor: **¿Qué tal el viaje? ¿Qué hiciste?**  
 Gilt als richtig, wenn die Antwort enthält: estuve / fui / hice / tuve / comi. Zum Beispiel: ¡Muy bien! Estuve en Mérida y hice muchas fotos.
 

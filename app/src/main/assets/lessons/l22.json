@@ -616,6 +616,143 @@
    "explanation": "„Repelente“ und lange Kleidung, vor allem abends."
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Me duele la garganta y tengo fiebre desde ayer.",
+   "options": [
+    "Mir tut der Hals weh und ich habe seit gestern Fieber.",
+    "Mir tut der Kopf weh, aber ich habe kein Fieber.",
+    "Ich habe seit einer Woche Husten."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Tome una pastilla cada ocho horas.",
+   "options": [
+    "Nehmen Sie alle acht Stunden eine Tablette.",
+    "Nehmen Sie acht Tabletten.",
+    "Kommen Sie in acht Stunden wieder."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Mir tun die Füße weh.",
+   "es": "Me ___ los pies.",
+   "options": [
+    "duelen",
+    "duele",
+    "dolor"
+   ],
+   "answer": 0,
+   "explanation": "Mehrere Dinge → duelen, wie gustan."
+  },
+  {
+   "type": "gap",
+   "de": "Mir tut der Bauch weh.",
+   "es": "Me duele ___ estómago.",
+   "options": [
+    "el",
+    "mi",
+    "un"
+   ],
+   "answer": 0,
+   "explanation": "Bei Körperteilen sagt man el, nicht mi."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Ärztin fragt, was los ist.",
+   "speaker": "Médica",
+   "prompt": "¿Qué le pasa?",
+   "accepted": [
+    "me duele",
+    "tengo",
+    "estoy enfermo",
+    "estoy enferma"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me duele la cabeza y tengo fiebre."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist kalt, und mir tut der Hals weh.",
+   "es": "Hace frío y me duele la garganta.",
+   "note": "🔁 Lektion 21 + 22"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin krank, heute kann ich nicht arbeiten.",
+   "es": "Estoy enfermo, hoy no puedo trabajar.",
+   "note": "🔁 Lektion 12 + 22"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich viel getanzt, heute tun mir die Füße weh.",
+   "es": "Ayer bailé mucho, hoy me duelen los pies.",
+   "note": "🔁 Lektion 13 + 22"
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigung, wo ist die Apotheke? Mein Sohn hat Fieber.",
+   "es": "Disculpe, ¿dónde está la farmacia? Mi hijo tiene fiebre.",
+   "note": "🔁 Lektion 4 + 6 + 22"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me duele la cabeza.",
+   "task": "Sag es für die Füße",
+   "es": "Me duelen los pies.",
+   "de": "Mir tun die Füße weh."
+  },
+  {
+   "type": "transform",
+   "from": "Me duele la espalda.",
+   "task": "Frag höflich, was der Person wehtut",
+   "es": "¿Qué le duele?",
+   "de": "Was tut Ihnen weh?"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy enfermo.",
+   "task": "Sag es über deine Frau",
+   "es": "Mi esposa está enferma.",
+   "de": "Meine Frau ist krank."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo fiebre.",
+   "task": "Sag: seit gestern",
+   "es": "Tengo fiebre desde ayer.",
+   "de": "Ich habe seit gestern Fieber."
+  },
+  {
+   "type": "transform",
+   "from": "¿Tiene algo para la tos?",
+   "task": "Frag nach etwas gegen Kopfweh",
+   "es": "¿Tiene algo para el dolor de cabeza?",
+   "de": "Haben Sie etwas gegen Kopfweh?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "In der Apotheke fragt die Apothekerin.",
    "speaker": "Farmacéutica",

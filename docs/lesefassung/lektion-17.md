@@ -113,6 +113,42 @@ Ein Baby · ✔ Der Bus · Ein Getränk
 
 > **🌎 Gut zu wissen** Taxis ohne Taxameter sind in Lateinamerika häufig. Darum: Preis vorher ausmachen! Oder eine Fahrdienst-App benutzen.
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **Siga derecho y en la esquina gire a la derecha.** → Fahren Sie geradeaus und an der Ecke rechts ab.  (Auswahl: Fahren Sie geradeaus und an der Ecke rechts ab. / Halten Sie an der Ecke rechts. / Fahren Sie links und warten Sie.)
+
+👂 **Hören:** **El último bus sale a las diez de la noche.** → Der letzte Bus fährt um zehn Uhr abends.  (Auswahl: Der letzte Bus fährt um zehn Uhr abends. / Der Bus kommt um zehn Uhr früh an. / Der Bus fährt alle zehn Minuten.)
+
+✏️ **Lücke:** Warten Sie einen Moment! → **___ un momento, por favor.**  (Auswahl: Espere / Espera / Espero; richtig: Espere)
+
+🧩 **Satzbau:** Um wie viel Uhr kommt der Bus in Mérida an? → **¿A qué hora llega el bus a Mérida?** (Ablenkwörter: sale, pare)
+
+💬 **Antworten:** Du steigst am Flughafen ins Taxi. Taxista: **¿Para dónde vamos?**  
+Gilt als richtig, wenn die Antwort enthält: al / a la / me lleva. Zum Beispiel: A la posada, en el centro, por favor.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 19 | Bringen Sie mich zur Posada? Ich habe eine Reservierung. | **¿Me lleva a la posada? Tengo una reserva.** |  | 🔁 Lektion 16 + 17 |
+| 20 | Halten Sie hier, bitte. Wie viel macht das? | **Pare aquí, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 17 |
+| 21 | Der Bus fährt um acht. Ich muss früh aufstehen. | **El bus sale a las ocho. Me tengo que levantar temprano.** | El bus sale a las ocho. Tengo que levantarme temprano. | 🔁 Lektion 11 + 12 + 17 |
+| 22 | Gestern bin ich mit dem Bus nach Mérida gefahren. | **Ayer fui a Mérida en bus.** |  | 🔁 Lektion 13 + 17 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Mach daraus eine Bitte an den Fahrer: *Sigo derecho.* → **Siga derecho.** (= Fahren Sie geradeaus.)
+
+🔄 **Umbauen:** Mach daraus eine Bitte (usted): *Espero un momento.* → **Espere un momento.** (= Warten Sie einen Moment.)
+
+🔄 **Umbauen:** Mach daraus eine Bitte (usted): *Paro aquí.* → **Pare aquí.** (= Halten Sie hier.)
+
+🔄 **Umbauen:** Mach daraus eine Bitte (usted): *Giro a la derecha.* → **Gire a la derecha.** (= Biegen Sie rechts ab.)
+
+🔄 **Umbauen:** Frag nach der Abfahrtszeit: *El bus sale a las ocho.* → **¿A qué hora sale el bus?** (= Um wie viel Uhr fährt der Bus?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Im Taxi fragt der Fahrer, wo er halten soll. Taxista: **¿Dónde lo dejo?**  
 Gilt als richtig, wenn die Antwort enthält: aqui / pare / en la esquina / a la derecha. Zum Beispiel: Aquí, en la esquina, por favor.
 

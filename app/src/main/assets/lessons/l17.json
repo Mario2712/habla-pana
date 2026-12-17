@@ -602,6 +602,143 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Siga derecho y en la esquina gire a la derecha.",
+   "options": [
+    "Fahren Sie geradeaus und an der Ecke rechts ab.",
+    "Halten Sie an der Ecke rechts.",
+    "Fahren Sie links und warten Sie."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "El último bus sale a las diez de la noche.",
+   "options": [
+    "Der letzte Bus fährt um zehn Uhr abends.",
+    "Der Bus kommt um zehn Uhr früh an.",
+    "Der Bus fährt alle zehn Minuten."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Warten Sie einen Moment!",
+   "es": "___ un momento, por favor.",
+   "options": [
+    "Espere",
+    "Espera",
+    "Espero"
+   ],
+   "answer": 0,
+   "explanation": "Höflich: espere."
+  },
+  {
+   "type": "build",
+   "de": "Um wie viel Uhr kommt der Bus in Mérida an?",
+   "es": "¿A qué hora llega el bus a Mérida?",
+   "extra": [
+    "sale",
+    "pare"
+   ]
+  },
+  {
+   "type": "respond",
+   "situation": "Du steigst am Flughafen ins Taxi.",
+   "speaker": "Taxista",
+   "prompt": "¿Para dónde vamos?",
+   "accepted": [
+    "al",
+    "a la",
+    "me lleva"
+   ],
+   "tip": "Zum Beispiel: A la posada, en el centro, por favor."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mich zur Posada? Ich habe eine Reservierung.",
+   "es": "¿Me lleva a la posada? Tengo una reserva.",
+   "note": "🔁 Lektion 16 + 17"
+  },
+  {
+   "type": "practice",
+   "de": "Halten Sie hier, bitte. Wie viel macht das?",
+   "es": "Pare aquí, por favor. ¿Cuánto es?",
+   "note": "🔁 Lektion 3 + 17"
+  },
+  {
+   "type": "practice",
+   "de": "Der Bus fährt um acht. Ich muss früh aufstehen.",
+   "es": "El bus sale a las ocho. Me tengo que levantar temprano.",
+   "alt": [
+    "El bus sale a las ocho. Tengo que levantarme temprano."
+   ],
+   "note": "🔁 Lektion 11 + 12 + 17"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern bin ich mit dem Bus nach Mérida gefahren.",
+   "es": "Ayer fui a Mérida en bus.",
+   "note": "🔁 Lektion 13 + 17"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Sigo derecho.",
+   "task": "Mach daraus eine Bitte an den Fahrer",
+   "es": "Siga derecho.",
+   "de": "Fahren Sie geradeaus.",
+   "hint": "Ich-Form nehmen, -o weg, -a oder -e dran: sigo → siga"
+  },
+  {
+   "type": "transform",
+   "from": "Espero un momento.",
+   "task": "Mach daraus eine Bitte (usted)",
+   "es": "Espere un momento.",
+   "de": "Warten Sie einen Moment.",
+   "hint": "-ar-Verben bekommen -e: espero → espere"
+  },
+  {
+   "type": "transform",
+   "from": "Paro aquí.",
+   "task": "Mach daraus eine Bitte (usted)",
+   "es": "Pare aquí.",
+   "de": "Halten Sie hier."
+  },
+  {
+   "type": "transform",
+   "from": "Giro a la derecha.",
+   "task": "Mach daraus eine Bitte (usted)",
+   "es": "Gire a la derecha.",
+   "de": "Biegen Sie rechts ab."
+  },
+  {
+   "type": "transform",
+   "from": "El bus sale a las ocho.",
+   "task": "Frag nach der Abfahrtszeit",
+   "es": "¿A qué hora sale el bus?",
+   "de": "Um wie viel Uhr fährt der Bus?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Im Taxi fragt der Fahrer, wo er halten soll.",
    "speaker": "Taxista",

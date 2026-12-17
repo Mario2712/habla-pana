@@ -124,6 +124,42 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 **Frage:** Was ist ein „chinchorro“?  
 Ein Hut · ✔ Eine geknüpfte Hängematte · Ein Getränk
 
+## 🎯 Noch mehr Übung
+
+👂 **Hören:** **La camisa azul cuesta treinta y el pantalón negro cuarenta.** → Das blaue Hemd kostet 30, die schwarze Hose 40.  (Auswahl: Das blaue Hemd kostet 30, die schwarze Hose 40. / Das schwarze Hemd kostet 30, die blaue Hose 40. / Hemd und Hose kosten zusammen 30.)
+
+👂 **Hören:** **Me queda pequeño. ¿Tiene una talla más grande?** → Es ist mir zu klein. Haben Sie eine Nummer größer?  (Auswahl: Es ist mir zu klein. Haben Sie eine Nummer größer? / Es passt mir gut. Ich nehme es. / Es ist mir zu groß. Haben Sie es kleiner?)
+
+✏️ **Lücke:** Ein weißes Kleid. → **Un vestido ___.**  (Auswahl: blanco / blanca / blancos; richtig: blanco)
+
+✏️ **Lücke:** Die schwarzen Schuhe. → **Los zapatos ___.**  (Auswahl: negros / negro / negras; richtig: negros)
+
+💬 **Antworten:** Die Verkäuferin spricht dich im Laden an. Vendedora: **¿Le puedo ayudar en algo?**  
+Gilt als richtig, wenn die Antwort enthält: busco / solo estoy mirando / gracias. Zum Beispiel: Busco una camisa azul, talla M.
+
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 23 | Ich suche ein weißes Hemd für meinen Bruder. | **Busco una camisa blanca para mi hermano.** |  | 🔁 Lektion 4 + 19 |
+| 24 | Kann ich mit Karte zahlen? Ich habe kein Bargeld. | **¿Puedo pagar con tarjeta? No tengo efectivo.** | ¿Puedo pagar con tarjeta? No tengo real. | 🔁 Lektion 12 + 19 |
+| 25 | Mir gefallen die roten Schuhe, aber sie sind mir zu klein. | **Me gustan los zapatos rojos, pero me quedan pequeños.** |  | 🔁 Lektion 8 + 19: mehrere → gustan, quedan |
+| 26 | Morgen gehe ich mit meiner Frau einkaufen. | **Mañana voy de compras con mi esposa.** |  | 🔁 Lektion 10 + 19 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für eine Hose: *Una camisa roja.* → **Un pantalón rojo.** (= Eine rote Hose.)
+
+🔄 **Umbauen:** Sag es für zwei Kleider: *Un vestido blanco.* → **Dos vestidos blancos.** (= Zwei weiße Kleider.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *Me queda grande.* → **Me queda pequeño.** (= Es ist mir zu klein.)
+
+🔄 **Umbauen:** Sag es für Bargeld: *Pago con tarjeta.* → **Pago en efectivo.** (= Ich zahle bar.)
+
+🔄 **Umbauen:** Frag nach Grün: *¿Tiene esto en azul?* → **¿Tiene esto en verde?** (= Haben Sie das in Grün?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Die Verkäuferin fragt, ob es passt. Vendedora: **¿Cómo le queda?**  
 Gilt als richtig, wenn die Antwort enthält: me queda / bien / grande / pequeno. Zum Beispiel: Me queda un poco grande. ¿Tiene una talla más pequeña?
 

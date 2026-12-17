@@ -625,6 +625,182 @@
    "explanation": "„Mañana voy a ir a Mérida.“"
   },
   {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Ayer fui al mercado y hoy voy a la playa.",
+   "options": [
+    "Gestern war ich auf dem Markt, heute fahre ich an den Strand.",
+    "Heute gehe ich auf den Markt, morgen an den Strand.",
+    "Gestern war ich am Strand, heute auf dem Markt."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Mi hermana tiene treinta años y vive en Caracas.",
+   "options": [
+    "Meine Schwester ist dreißig und wohnt in Caracas.",
+    "Meine Schwester ist dreizehn und arbeitet in Caracas.",
+    "Mein Bruder ist dreißig und wohnt in Caracas."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gestern habe ich viel gearbeitet.",
+   "es": "Ayer ___ mucho.",
+   "options": [
+    "trabajé",
+    "trabajo",
+    "voy a trabajar"
+   ],
+   "answer": 0,
+   "explanation": "Ayer → Vergangenheit: trabajé."
+  },
+  {
+   "type": "gap",
+   "de": "Morgen werde ich Spanisch lernen.",
+   "es": "Mañana ___ estudiar español.",
+   "options": [
+    "voy a",
+    "fui a",
+    "estudio"
+   ],
+   "answer": 0,
+   "explanation": "Pläne: voy a + Verb."
+  },
+  {
+   "type": "gap",
+   "de": "Ich mag Arepas.",
+   "es": "Me ___ las arepas.",
+   "options": [
+    "gustan",
+    "gusta",
+    "gusto"
+   ],
+   "answer": 0,
+   "explanation": "Mehrere Dinge → gustan."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich nach deinem Wochenende.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué vas a hacer el sábado?",
+   "accepted": [
+    "voy a",
+    "vamos a"
+   ],
+   "tip": "Zum Beispiel: El sábado voy a ir a la playa."
+  },
+  {
+   "type": "respond",
+   "situation": "Im Café spricht dich Carmen an.",
+   "speaker": "Carmen",
+   "prompt": "Hola, ¿de dónde eres?",
+   "accepted": [
+    "soy de",
+    "austria",
+    "viena",
+    "vengo de"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Soy de Austria, de Viena. ¿Y tú?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Lukas, ich bin dreißig und wohne in Wien.",
+   "es": "Me llamo Lukas, tengo treinta años y vivo en Viena.",
+   "note": "🔁 Lektion 1 + 5 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr fahren wir an den Strand?",
+   "es": "¿A qué hora vamos a la playa?",
+   "note": "🔁 Lektion 9 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern Abend habe ich mit Andrés getanzt. Tanzt du gern?",
+   "es": "Anoche bailé con Andrés. ¿Te gusta bailar?",
+   "note": "🔁 Lektion 8 + 13"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama steht um sechs auf und frühstückt eine Arepa.",
+   "es": "Mi mamá se levanta a las seis y desayuna una arepa.",
+   "note": "🔁 Lektion 4 + 11"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy trabajo mucho.",
+   "task": "Sag es für gestern",
+   "es": "Ayer trabajé mucho.",
+   "de": "Gestern habe ich viel gearbeitet."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy trabajo mucho.",
+   "task": "Sag es für morgen",
+   "es": "Mañana voy a trabajar mucho.",
+   "de": "Morgen werde ich viel arbeiten."
+  },
+  {
+   "type": "transform",
+   "from": "Voy a la playa.",
+   "task": "Sag es für gestern",
+   "es": "Ayer fui a la playa.",
+   "de": "Gestern war ich am Strand.",
+   "alt": [
+    "Fui a la playa."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta el café.",
+   "task": "Sag es über Andrés",
+   "es": "A Andrés le gusta el café.",
+   "de": "Andrés mag Kaffee.",
+   "alt": [
+    "Le gusta el café."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Puedo ir al cine.",
+   "task": "Sag: Ich will ins Kino gehen",
+   "es": "Quiero ir al cine.",
+   "de": "Ich will ins Kino gehen."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un hermano.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Tienes hermanos?",
+   "de": "Hast du Geschwister?",
+   "alt": [
+    "¿Tienes un hermano?"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "speak",
    "situation": "Großes Finale von Teil 1! Andrés' Mutter Rosa will alles über dich wissen. Erzähl von dir, deiner Familie, deiner Woche und deinen Plänen.",
    "checks": [
