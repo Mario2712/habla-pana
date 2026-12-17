@@ -704,6 +704,81 @@
    "es": "¡La hora loca!"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag tanze ich gern Salsa.",
+   "es": "El sábado me gusta bailar salsa.",
+   "note": "🔁 Lektion 8 + 9"
+  },
+  {
+   "type": "practice",
+   "de": "Montags arbeite ich um acht Uhr früh.",
+   "es": "Los lunes trabajo a las ocho de la mañana.",
+   "note": "🔁 Lektion 7 + 9"
+  },
+  {
+   "type": "practice",
+   "de": "Um drei Uhr nachmittags möchte ich einen Kaffee.",
+   "es": "A las tres de la tarde quiero un café.",
+   "note": "🔁 Lektion 3 + 9"
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag spreche ich mit meiner Mama.",
+   "es": "El domingo hablo con mi mamá.",
+   "note": "🔁 Lektion 4 + 7 + 9"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Son las dos.",
+   "task": "Sag es für ein Uhr",
+   "es": "Es la una.",
+   "de": "Es ist ein Uhr.",
+   "hint": "Bei eins: es la una"
+  },
+  {
+   "type": "transform",
+   "from": "Son las ocho.",
+   "task": "Sag: halb neun",
+   "es": "Son las ocho y media.",
+   "de": "Es ist halb neun."
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo a las nueve.",
+   "task": "Frag: Um wie viel Uhr arbeitest du?",
+   "es": "¿A qué hora trabajas?",
+   "de": "Um wie viel Uhr arbeitest du?"
+  },
+  {
+   "type": "transform",
+   "from": "A las tres de la tarde.",
+   "task": "Sag es für zehn Uhr abends",
+   "es": "A las diez de la noche.",
+   "de": "Um zehn Uhr abends."
+  },
+  {
+   "type": "transform",
+   "from": "El lunes trabajo.",
+   "task": "Sag es für jeden Montag",
+   "es": "Los lunes trabajo.",
+   "de": "Montags arbeite ich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés hat kein Handy dabei.",
    "speaker": "Andrés",

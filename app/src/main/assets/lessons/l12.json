@@ -670,6 +670,92 @@
    "explanation": "„Te invito“ heißt: Ich lade dich ein und zahle."
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Möchtest du am Samstag an den Strand fahren?",
+   "es": "¿Quieres ir a la playa el sábado?",
+   "alt": [
+    "¿El sábado quieres ir a la playa?"
+   ],
+   "note": "🔁 Lektion 9 + 10 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann nicht, ich muss um acht aufstehen.",
+   "es": "No puedo, me tengo que levantar a las ocho.",
+   "alt": [
+    "No puedo, tengo que levantarme a las ocho."
+   ],
+   "note": "🔁 Lektion 11 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Ich lade dich ein: Gehen wir einen Kaffee trinken?",
+   "es": "Te invito: ¿vamos a tomar un café?",
+   "note": "🔁 Lektion 10 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du um halb acht?",
+   "es": "¿Puedes a las siete y media?",
+   "note": "🔁 Lektion 9 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester will Spanisch lernen.",
+   "es": "Mi hermana quiere estudiar español.",
+   "note": "🔁 Lektion 4 + 7 + 12"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Puedo bailar.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Puedes bailar?",
+   "de": "Kannst du tanzen?"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero ir al cine.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés quiere ir al cine.",
+   "de": "Andrés will ins Kino gehen."
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag: Ich muss arbeiten",
+   "es": "Tengo que trabajar.",
+   "de": "Ich muss arbeiten."
+  },
+  {
+   "type": "transform",
+   "from": "Puedo mañana.",
+   "task": "Sag: Heute kann ich nicht",
+   "es": "Hoy no puedo.",
+   "de": "Heute kann ich nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo que ir al banco.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Tienes que ir al banco?",
+   "de": "Musst du zur Bank?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Valentina will sich am Freitag treffen.",
    "speaker": "Valentina",

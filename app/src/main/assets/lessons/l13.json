@@ -646,6 +646,103 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern bin ich um sechs aufgestanden.",
+   "es": "Ayer me levanté a las seis.",
+   "note": "🔁 Lektion 11 + 13: me bleibt, das Verb geht in die Vergangenheit"
+  },
+  {
+   "type": "practice",
+   "de": "Letzte Woche war ich am Strand. Wie toll!",
+   "es": "La semana pasada fui a la playa. ¡Qué fino!",
+   "note": "🔁 Lektion 10 + 13"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich mit meiner Mama gesprochen, heute arbeite ich.",
+   "es": "Ayer hablé con mi mamá, hoy trabajo.",
+   "note": "🔁 Lektion 7 + 13: gestern und heute"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern Abend habe ich Salsa getanzt, ich liebe Salsa.",
+   "es": "Anoche bailé salsa, me encanta la salsa.",
+   "note": "🔁 Lektion 8 + 13"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich auf dem Markt, morgen gehe ich zur Bank.",
+   "es": "Ayer fui al mercado, mañana voy al banco.",
+   "alt": [
+    "Ayer fui al mercado, mañana voy a ir al banco."
+   ],
+   "note": "🔁 Lektion 10 + 13: drei Zeiten"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy trabajo.",
+   "task": "Sag es für gestern",
+   "es": "Ayer trabajé.",
+   "de": "Gestern habe ich gearbeitet."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy hablo con mi mamá.",
+   "task": "Sag es für gestern",
+   "es": "Ayer hablé con mi mamá.",
+   "de": "Gestern habe ich mit meiner Mama gesprochen."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy voy al mercado.",
+   "task": "Sag es für gestern",
+   "es": "Ayer fui al mercado.",
+   "de": "Gestern war ich auf dem Markt."
+  },
+  {
+   "type": "transform",
+   "from": "Ayer bailé.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Bailaste ayer?",
+   "de": "Hast du gestern getanzt?",
+   "alt": [
+    "Ayer, ¿bailaste?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Ayer trabajé.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés trabajó ayer.",
+   "de": "Andrés hat gestern gearbeitet.",
+   "alt": [
+    "Ayer Andrés trabajó.",
+    "Ayer trabajó."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Mañana voy a estudiar.",
+   "task": "Sag es für gestern",
+   "es": "Ayer estudié.",
+   "de": "Gestern habe ich gelernt."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés will wissen, was du gestern gemacht hast.",
    "speaker": "Andrés",

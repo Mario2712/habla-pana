@@ -842,6 +842,80 @@
    "explanation": "Auf Märkten ist Handeln üblich, im Supermarkt nicht."
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe zwei Schwestern und einen Bruder.",
+   "es": "Tengo dos hermanas y un hermano.",
+   "note": "🔁 Lektion 4 + 5"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama heißt Rosa und ist fünfzig.",
+   "es": "Mi mamá se llama Rosa y tiene cincuenta años.",
+   "note": "🔁 Lektion 4 + 5: Alter mit tener"
+  },
+  {
+   "type": "practice",
+   "de": "Zwei Kaffee mit Milch, bitte. Wie viel macht das?",
+   "es": "Dos cafés con leche, por favor. ¿Cuánto es?",
+   "note": "🔁 Lektion 3 + 5"
+  },
+  {
+   "type": "practice",
+   "de": "Wie viel kostet die Käse-Empanada?",
+   "es": "¿Cuánto cuesta la empanada de queso?",
+   "note": "🔁 Lektion 3 + 5"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Cuesta diez pesos.",
+   "task": "Sag es für mehrere Dinge, zwanzig Pesos",
+   "es": "Cuestan veinte pesos.",
+   "de": "Sie kosten zwanzig Pesos."
+  },
+  {
+   "type": "transform",
+   "from": "¿Cuánto cuesta el café?",
+   "task": "Frag nach den Empanadas",
+   "es": "¿Cuánto cuestan las empanadas?",
+   "de": "Wie viel kosten die Empanadas?"
+  },
+  {
+   "type": "transform",
+   "from": "Tengo veinte años.",
+   "task": "Sag es über deine Mama, sechzig",
+   "es": "Mi mamá tiene sesenta años.",
+   "de": "Meine Mama ist sechzig."
+  },
+  {
+   "type": "transform",
+   "from": "Un café, por favor.",
+   "task": "Bestell drei",
+   "es": "Tres cafés, por favor.",
+   "de": "Drei Kaffee, bitte."
+  },
+  {
+   "type": "transform",
+   "from": "¡Qué caro!",
+   "task": "Sag das Gegenteil",
+   "es": "¡Qué barato!",
+   "de": "Wie billig!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Carmen fragt dich nach deinem Alter.",
    "speaker": "Carmen",

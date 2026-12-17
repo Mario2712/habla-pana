@@ -60,7 +60,8 @@ object Exercises {
         }
 
         val patterns = lesson.steps.filterIsInstance<Step.Pattern>().flatMap { Patterns.generate(it, random, 2) }
-        val authored = (lesson.exercises + lesson.steps.filterIsInstance<Step.Speak>()).shuffled(random)
+        val transforms = lesson.steps.filterIsInstance<Step.Transform>().shuffled(random).take(3)
+        val authored = (lesson.exercises + lesson.steps.filterIsInstance<Step.Speak>() + transforms).shuffled(random)
         val generated = (builds + listens + matches + patterns).shuffled(random)
         val picked = (authored + generated).take(maxOf(size, authored.size))
         return picked.shuffled(random)

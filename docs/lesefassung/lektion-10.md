@@ -117,6 +117,30 @@ In Brasilien · ✔ In Venezuela · In Peru
 
 > **🌎 Gut zu wissen** Und zum Baden? Vor der Küste liegt **Los Roques.** Hunderte kleine Inseln, weißer Sand, türkises Wasser. Das ganze Gebiet ist ein Nationalpark.
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Am Samstag fahre ich an den Strand, ich liebe den Strand. | **El sábado voy a la playa, me encanta la playa.** |  | 🔁 Lektion 8 + 9 + 10 |
+| 23 | Um acht gehe ich auf den Markt. | **A las ocho voy al mercado.** |  | 🔁 Lektion 9 + 10 |
+| 24 | Ich gehe zur Bank, ich habe kein Geld. | **Voy al banco, no tengo real.** |  | 🔁 Lektion 5 + 10 |
+| 25 | Heute Abend werde ich mit meiner Schwester sprechen. | **Esta noche voy a hablar con mi hermana.** |  | 🔁 Lektion 4 + 7 + 10 |
+| 26 | Gehen wir ins Café? Ich möchte einen Saft. | **¿Vamos al café? Quiero un jugo.** |  | 🔁 Lektion 3 + 10 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für „wir“: *Voy a la playa.* → **Vamos a la playa.** (= Wir fahren an den Strand.)
+
+🔄 **Umbauen:** Sag es für den Markt: *Voy a la farmacia.* → **Voy al mercado.** (= Ich gehe auf den Markt.)
+
+🔄 **Umbauen:** Sag, dass du es morgen machst: *Trabajo.* → **Mañana voy a trabajar.** (= Morgen werde ich arbeiten.)  (auch richtig: Voy a trabajar mañana.)
+
+🔄 **Umbauen:** Sag, dass du es morgen machst: *Estudio español.* → **Mañana voy a estudiar español.** (= Morgen werde ich Spanisch lernen.)  (auch richtig: Voy a estudiar español mañana.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Andrés va al banco.* → **¿Vas al banco?** (= Gehst du zur Bank?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés will wissen, was du am Wochenende vorhast. Andrés: **¿Qué vas a hacer el fin de semana?**  
 Gilt als richtig, wenn die Antwort enthält: voy a / vamos a. Zum Beispiel: El sábado voy a ir a la playa.
 

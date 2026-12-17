@@ -160,6 +160,20 @@ Frage: Welches Wort steckt in beiden Fragen? Und was heißt es wohl? → cómo: 
 Muster: **¡{greet}, {name}! {q}** = {greet}, {name}! {q}  
 Bausteine: {greet}: **Hola** = Hallo / **Buenos días** = Guten Morgen / **Buenas tardes** = Guten Tag / **Buenas noches** = Guten Abend; {name}: **Carmen** = Carmen / **Andrés** = Andrés / **Ana** = Ana / **Lukas** = Lukas; {q}: **¿Cómo estás?** = Wie geht's dir? / **¿Qué tal?** = Wie läuft's? / **¿Cómo te llamas?** = Wie heißt du?
 
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für den Nachmittag: *Buenos días, Andrés.* → **Buenas tardes, Andrés.** (= Guten Tag, Andrés (nachmittags).)
+
+🔄 **Umbauen:** Sag es für den Abend: *Buenas tardes.* → **Buenas noches.** (= Guten Abend.)
+
+🔄 **Umbauen:** Frag nach dem Namen: *Me llamo Ana.* → **¿Cómo te llamas?** (= Wie heißt du?)
+
+🔄 **Umbauen:** Sag: sehr gut: *Estoy bien.* → **Estoy muy bien.** (= Mir geht es sehr gut.)  (auch richtig: Muy bien.)
+
+🔄 **Umbauen:** Frag lockerer, mit qué tal: *¿Cómo estás?* → **¿Qué tal?** (= Wie geht's?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Carmen begrüßt dich auf der Straße. Antworte ihr! Carmen: **¡Hola! ¿Qué tal? ¿Cómo estás?**  
 Gilt als richtig, wenn die Antwort enthält: bien / muy bien / estoy bien / todo bien. Zum Beispiel: Muy bien, gracias. ¿Y tú?
 

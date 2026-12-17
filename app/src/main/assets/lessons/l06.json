@@ -780,6 +780,88 @@
    "es": "¿Me das la cola?"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigung, gibt es hier einen Supermarkt? Ich möchte Saft.",
+   "es": "Disculpe, ¿hay un supermercado por aquí? Quiero jugo.",
+   "note": "🔁 Lektion 3 + 6"
+  },
+  {
+   "type": "practice",
+   "de": "Die Bank ist zwei Blocks weiter, links.",
+   "es": "El banco está a dos cuadras, a la izquierda.",
+   "note": "🔁 Lektion 5 + 6"
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier eine Bank? Ich habe kein Geld.",
+   "es": "¿Hay un banco por aquí? No tengo real.",
+   "note": "🔁 Lektion 5 + 6"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés ist Venezolaner und er ist hier.",
+   "es": "Andrés es venezolano y está aquí.",
+   "note": "🔁 Lektion 2 + 6: es = wer/woher, está = wo"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "¿Dónde está el baño?",
+   "task": "Frag höflich, mit Entschuldigung",
+   "es": "Disculpe, ¿dónde está el baño?",
+   "de": "Entschuldigung, wo ist das Bad?",
+   "alt": [
+    "Perdón, ¿dónde está el baño?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "La farmacia está a la derecha.",
+   "task": "Sag es für links",
+   "es": "La farmacia está a la izquierda.",
+   "de": "Die Apotheke ist links."
+  },
+  {
+   "type": "transform",
+   "from": "Está cerca.",
+   "task": "Sag das Gegenteil",
+   "es": "Está lejos.",
+   "de": "Es ist weit weg."
+  },
+  {
+   "type": "transform",
+   "from": "Hay un banco.",
+   "task": "Verneine: Hier gibt es keine Bank",
+   "es": "Aquí no hay banco.",
+   "de": "Hier gibt es keine Bank.",
+   "alt": [
+    "No hay banco.",
+    "No hay un banco.",
+    "Aquí no hay un banco."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Dónde está el banco?",
+   "task": "Frag, ob es hier in der Nähe eine Bank gibt",
+   "es": "¿Hay un banco por aquí?",
+   "de": "Gibt es hier eine Bank?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Eine Touristin spricht dich an. Hilf ihr!",
    "speaker": "Turista",

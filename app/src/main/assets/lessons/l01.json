@@ -847,6 +847,54 @@
    "count": 5
   },
   {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Buenos días, Andrés.",
+   "task": "Sag es für den Nachmittag",
+   "es": "Buenas tardes, Andrés.",
+   "de": "Guten Tag, Andrés (nachmittags)."
+  },
+  {
+   "type": "transform",
+   "from": "Buenas tardes.",
+   "task": "Sag es für den Abend",
+   "es": "Buenas noches.",
+   "de": "Guten Abend."
+  },
+  {
+   "type": "transform",
+   "from": "Me llamo Ana.",
+   "task": "Frag nach dem Namen",
+   "es": "¿Cómo te llamas?",
+   "de": "Wie heißt du?"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy bien.",
+   "task": "Sag: sehr gut",
+   "es": "Estoy muy bien.",
+   "de": "Mir geht es sehr gut.",
+   "alt": [
+    "Muy bien."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Cómo estás?",
+   "task": "Frag lockerer, mit qué tal",
+   "es": "¿Qué tal?",
+   "de": "Wie geht's?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Carmen begrüßt dich auf der Straße. Antworte ihr!",
    "speaker": "Carmen",

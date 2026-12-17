@@ -124,6 +124,30 @@ Bausteine: {act}: **trabajar** = arbeiten / **estudiar** = lernen / **ir al banc
 **Frage:** Was bedeutet „Te invito a un café“?  
 ✔ Ich zahle deinen Kaffee · Lass uns getrennt zahlen · Du zahlst
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 25 | Möchtest du am Samstag an den Strand fahren? | **¿Quieres ir a la playa el sábado?** | ¿El sábado quieres ir a la playa? | 🔁 Lektion 9 + 10 + 12 |
+| 26 | Ich kann nicht, ich muss um acht aufstehen. | **No puedo, me tengo que levantar a las ocho.** | No puedo, tengo que levantarme a las ocho. | 🔁 Lektion 11 + 12 |
+| 27 | Ich lade dich ein: Gehen wir einen Kaffee trinken? | **Te invito: ¿vamos a tomar un café?** |  | 🔁 Lektion 10 + 12 |
+| 28 | Kannst du um halb acht? | **¿Puedes a las siete y media?** |  | 🔁 Lektion 9 + 12 |
+| 29 | Meine Schwester will Spanisch lernen. | **Mi hermana quiere estudiar español.** |  | 🔁 Lektion 4 + 7 + 12 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Puedo bailar.* → **¿Puedes bailar?** (= Kannst du tanzen?)
+
+🔄 **Umbauen:** Sag es über Andrés: *Quiero ir al cine.* → **Andrés quiere ir al cine.** (= Andrés will ins Kino gehen.)
+
+🔄 **Umbauen:** Sag: Ich muss arbeiten: *Trabajo.* → **Tengo que trabajar.** (= Ich muss arbeiten.)
+
+🔄 **Umbauen:** Sag: Heute kann ich nicht: *Puedo mañana.* → **Hoy no puedo.** (= Heute kann ich nicht.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Tengo que ir al banco.* → **¿Tienes que ir al banco?** (= Musst du zur Bank?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Valentina will sich am Freitag treffen. Valentina: **¿Puedes el viernes?**  
 Gilt als richtig, wenn die Antwort enthält: puedo / no puedo / si / no / lo siento. Zum Beispiel: Lo siento, el viernes no puedo. ¿El sábado?
 

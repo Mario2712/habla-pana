@@ -177,6 +177,29 @@ Vom Vater · ✔ Von der Mutter · Vom Geburtsort
 **Frage:** Welchen Geburtstag feiern Mädchen in vielen Ländern Lateinamerikas besonders groß?  
 ✔ Den 15. · Den 18. · Den 21.
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 33 | Meine Schwester ist aus Mexiko. | **Mi hermana es de México.** |  | 🔁 Lektion 2 + 4 |
+| 34 | Hast du Geschwister? Ich habe eine Schwester. | **¿Tienes hermanos? Tengo una hermana.** | ¿Tienes hermanos? Yo tengo una hermana. | 🔁 Lektion 4 |
+| 35 | Ich bin verheiratet. Meine Frau heißt Ana und ist aus Venezuela. | **Estoy casado. Mi esposa se llama Ana y es de Venezuela.** |  | 🔁 Lektion 2 + 4 |
+| 36 | Wie heißt deine Mama? Sehr erfreut! | **¿Cómo se llama tu mamá? ¡Mucho gusto!** |  | 🔁 Lektion 1 + 4 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Tengo un hermano.* → **¿Tienes un hermano?** (= Hast du einen Bruder?)  (auch richtig: ¿Tienes hermanos?)
+
+🔄 **Umbauen:** Frag nach dem Namen seines Bruders: *Mi hermano se llama Luis.* → **¿Cómo se llama tu hermano?** (= Wie heißt dein Bruder?)
+
+🔄 **Umbauen:** Sag es für mehrere Schwestern: *Mi hermana es de Viena.* → **Mis hermanas son de Viena.** (= Meine Schwestern sind aus Wien.)
+
+🔄 **Umbauen:** Sag: Ich habe keine Kinder: *Tengo un hijo.* → **No tengo hijos.** (= Ich habe keine Kinder.)
+
+🔄 **Umbauen:** Sag es als Frau: *Estoy casado.* → **Estoy casada.** (= Ich bin verheiratet (als Frau).)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Valentina fragt dich nach deiner Familie. Valentina: **¿Tienes hermanos?**  
 Gilt als richtig, wenn die Antwort enthält: tengo / no tengo / sí / no. Zum Beispiel: Sí, tengo una hermana. ¿Y tú?
 

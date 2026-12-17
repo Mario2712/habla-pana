@@ -889,6 +889,92 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, ich heiße Lukas, ich bin aus Österreich.",
+   "es": "Hola, me llamo Lukas, soy de Austria.",
+   "alt": [
+    "Hola, soy Lukas, soy de Austria."
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Tag! Woher bist du?",
+   "es": "¡Buenas tardes! ¿De dónde eres?",
+   "alt": [
+    "¡Buenos días! ¿De dónde eres?"
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Sehr erfreut. Ich bin Österreicher.",
+   "es": "Mucho gusto. Soy austriaco.",
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Gut, danke. Und du, woher bist du?",
+   "es": "Bien, gracias. ¿Y tú, de dónde eres?",
+   "alt": [
+    "Bien, gracias. ¿Y tú? ¿De dónde eres?"
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Soy de Venezuela.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés es de Venezuela.",
+   "de": "Andrés ist aus Venezuela.",
+   "alt": [
+    "Es de Venezuela."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Soy de México.",
+   "task": "Verneine den Satz",
+   "es": "No soy de México.",
+   "de": "Ich bin nicht aus Mexiko."
+  },
+  {
+   "type": "transform",
+   "from": "Eres de Colombia.",
+   "task": "Mach eine Frage daraus",
+   "es": "¿Eres de Colombia?",
+   "de": "Bist du aus Kolumbien?"
+  },
+  {
+   "type": "transform",
+   "from": "Soy venezolano.",
+   "task": "Sag es als Frau",
+   "es": "Soy venezolana.",
+   "de": "Ich bin Venezolanerin."
+  },
+  {
+   "type": "transform",
+   "from": "Es alemán.",
+   "task": "Sag es über eine Frau",
+   "es": "Es alemana.",
+   "de": "Sie ist Deutsche."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte!",
    "speaker": "Valentina",

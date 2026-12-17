@@ -138,6 +138,29 @@ Bausteine: {day}: **el lunes** = am Montag / **el martes** = am Dienstag / **el 
 |---|---|---|---|---|
 | 27 | Die verrückte Stunde! (Venezuela) | **¡La hora loca!** |  |  |
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 28 | Am Samstag tanze ich gern Salsa. | **El sábado me gusta bailar salsa.** |  | 🔁 Lektion 8 + 9 |
+| 29 | Montags arbeite ich um acht Uhr früh. | **Los lunes trabajo a las ocho de la mañana.** |  | 🔁 Lektion 7 + 9 |
+| 30 | Um drei Uhr nachmittags möchte ich einen Kaffee. | **A las tres de la tarde quiero un café.** |  | 🔁 Lektion 3 + 9 |
+| 31 | Am Sonntag spreche ich mit meiner Mama. | **El domingo hablo con mi mamá.** |  | 🔁 Lektion 4 + 7 + 9 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für ein Uhr: *Son las dos.* → **Es la una.** (= Es ist ein Uhr.)
+
+🔄 **Umbauen:** Sag: halb neun: *Son las ocho.* → **Son las ocho y media.** (= Es ist halb neun.)
+
+🔄 **Umbauen:** Frag: Um wie viel Uhr arbeitest du?: *Trabajo a las nueve.* → **¿A qué hora trabajas?** (= Um wie viel Uhr arbeitest du?)
+
+🔄 **Umbauen:** Sag es für zehn Uhr abends: *A las tres de la tarde.* → **A las diez de la noche.** (= Um zehn Uhr abends.)
+
+🔄 **Umbauen:** Sag es für jeden Montag: *El lunes trabajo.* → **Los lunes trabajo.** (= Montags arbeite ich.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés hat kein Handy dabei. Andrés: **Oye, ¿qué hora es?**  
 Gilt als richtig, wenn die Antwort enthält: es la / son las. Zum Beispiel: Son las cuatro y media.
 

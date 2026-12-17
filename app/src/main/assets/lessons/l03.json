@@ -893,6 +893,89 @@
    "es": "Quiero una arepa de queso."
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, ich bin Lukas. Ich möchte einen Saft, bitte.",
+   "es": "Hola, soy Lukas. Quiero un jugo, por favor.",
+   "alt": [
+    "Hola, me llamo Lukas. Quiero un jugo, por favor."
+   ],
+   "note": "🔁 Lektion 1 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Mexiko? Möchtest du einen Tee?",
+   "es": "¿Eres de México? ¿Quieres un té?",
+   "note": "🔁 Lektion 2 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich und ich möchte eine Arepa.",
+   "es": "Soy de Austria y quiero una arepa.",
+   "note": "🔁 Lektion 2 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Nein danke, ich möchte keinen Saft. Wie viel macht das?",
+   "es": "No, gracias, no quiero jugo. ¿Cuánto es?",
+   "note": "🔁 Lektion 2 + 3: no vor das Verb"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es höflich mit ¿me da …?",
+   "es": "¿Me da un café, por favor?",
+   "de": "Geben Sie mir bitte einen Kaffee?",
+   "alt": [
+    "¿Me da un café?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Un café con leche.",
+   "task": "Sag es ohne Milch",
+   "es": "Un café sin leche.",
+   "de": "Ein Kaffee ohne Milch."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero una empanada de queso.",
+   "task": "Sag es mit Huhn",
+   "es": "Quiero una empanada de pollo.",
+   "de": "Ich möchte eine Hühner-Empanada."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un té.",
+   "task": "Verneine den Satz",
+   "es": "No quiero té.",
+   "de": "Ich möchte keinen Tee.",
+   "alt": [
+    "No quiero un té."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un jugo.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Quieres un jugo?",
+   "de": "Möchtest du einen Saft?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Du stehst im Café. Die Kellnerin fragt, was du möchtest. Bestell etwas!",
    "speaker": "Carmen",

@@ -122,6 +122,30 @@ Bausteine: {a}: **me levanto** = stehe ich auf / **me ducho** = dusche ich / **d
 **Frage:** Was bekommst du in Kolumbien, wenn du „un tinto“ bestellst?  
 Rotwein · ✔ Einen kleinen schwarzen Kaffee · Tee
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Montags stehe ich um sechs auf. | **Los lunes me levanto a las seis.** |  | 🔁 Lektion 9 + 11 |
+| 23 | Ich frühstücke eine Käse-Arepa und einen Kaffee. | **Desayuno una arepa de queso y un café.** |  | 🔁 Lektion 3 + 11 |
+| 24 | Am Samstag stehe ich spät auf und fahre an den Strand. | **El sábado me levanto tarde y voy a la playa.** |  | 🔁 Lektion 10 + 11 |
+| 25 | Morgen werde ich früh aufstehen. | **Mañana me voy a levantar temprano.** | Mañana voy a levantarme temprano. | 🔁 Lektion 10 + 11: me wandert nach vorn oder hängt hinten dran |
+| 26 | Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit. | **Almuerzo a la una, pero hoy tengo mucha chamba.** |  | 🔁 Lektion 7 + 9 + 11 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag dein Gegenüber nach der Uhrzeit: *Me levanto a las seis.* → **¿A qué hora te levantas?** (= Um wie viel Uhr stehst du auf?)
+
+🔄 **Umbauen:** Sag es über Andrés: *Me levanto temprano.* → **Andrés se levanta temprano.** (= Andrés steht früh auf.)  (auch richtig: Se levanta temprano.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *Me levanto temprano.* → **Me levanto tarde.** (= Ich stehe spät auf.)
+
+🔄 **Umbauen:** Sag es fürs Frühstück um sieben: *Ceno a las ocho.* → **Desayuno a las siete.** (= Ich frühstücke um sieben.)
+
+🔄 **Umbauen:** Sag: Zuerst dusche ich, dann frühstücke ich: *Me ducho.* → **Primero me ducho, después desayuno.** (= Zuerst dusche ich, dann frühstücke ich.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Carmen wundert sich, dass du so müde bist. Carmen: **¿A qué hora te levantas?**  
 Gilt als richtig, wenn die Antwort enthält: me levanto / a las. Zum Beispiel: Me levanto a las cinco. ¡Qué temprano!
 

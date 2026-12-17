@@ -34,6 +34,10 @@ def special(st):
             lines += ["| " + " | ".join([""] * len(st["rows"][0])) + " |", "|" + "---|" * len(st["rows"][0])]
         lines += ["| " + " | ".join(cell(c) for c in r) + " |" for r in st["rows"]]
         return lines + ([f"", f"💡 {st['note']}"] if st.get("note") else []) + [""]
+    if t == "transform":
+        x = f" (= {st['de']})" if st.get("de") else ""
+        alt = f"  (auch richtig: {' / '.join(st['alt'])})" if st.get("alt") else ""
+        return [f"🔄 **Umbauen:** {st['task']}: *{st['from']}* → **{st['es']}**{x}{alt}", ""]
     if t == "goals":
         return [f"🎯 **{st['title']}**", ""] + [f"- {g}" for g in st["items"]] + [""]
     if t == "speak":

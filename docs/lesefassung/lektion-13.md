@@ -131,6 +131,32 @@ Bausteine: {who}: **Andrés** = Andrés / **mi hermana** = meine Schwester / **V
 
 > **🌎 Gut zu wissen** Venezuela hat die größten nachgewiesenen Erdölreserven der Welt. Das Öl prägt Wirtschaft und Politik des Landes seit über hundert Jahren.
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 22 | Gestern bin ich um sechs aufgestanden. | **Ayer me levanté a las seis.** |  | 🔁 Lektion 11 + 13: me bleibt, das Verb geht in die Vergangenheit |
+| 23 | Letzte Woche war ich am Strand. Wie toll! | **La semana pasada fui a la playa. ¡Qué fino!** |  | 🔁 Lektion 10 + 13 |
+| 24 | Gestern habe ich mit meiner Mama gesprochen, heute arbeite ich. | **Ayer hablé con mi mamá, hoy trabajo.** |  | 🔁 Lektion 7 + 13: gestern und heute |
+| 25 | Gestern Abend habe ich Salsa getanzt, ich liebe Salsa. | **Anoche bailé salsa, me encanta la salsa.** |  | 🔁 Lektion 8 + 13 |
+| 26 | Gestern war ich auf dem Markt, morgen gehe ich zur Bank. | **Ayer fui al mercado, mañana voy al banco.** | Ayer fui al mercado, mañana voy a ir al banco. | 🔁 Lektion 10 + 13: drei Zeiten |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy trabajo.* → **Ayer trabajé.** (= Gestern habe ich gearbeitet.)
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy hablo con mi mamá.* → **Ayer hablé con mi mamá.** (= Gestern habe ich mit meiner Mama gesprochen.)
+
+🔄 **Umbauen:** Sag es für gestern: *Hoy voy al mercado.* → **Ayer fui al mercado.** (= Gestern war ich auf dem Markt.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Ayer bailé.* → **¿Bailaste ayer?** (= Hast du gestern getanzt?)  (auch richtig: Ayer, ¿bailaste?)
+
+🔄 **Umbauen:** Sag es über Andrés: *Ayer trabajé.* → **Andrés trabajó ayer.** (= Andrés hat gestern gearbeitet.)  (auch richtig: Ayer Andrés trabajó. / Ayer trabajó.)
+
+🔄 **Umbauen:** Sag es für gestern: *Mañana voy a estudiar.* → **Ayer estudié.** (= Gestern habe ich gelernt.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés will wissen, was du gestern gemacht hast. Andrés: **¿Qué hiciste ayer?**  
 Gilt als richtig, wenn die Antwort enthält: ayer / trabaje / fui / baile / estudie / hable. Zum Beispiel: Ayer trabajé mucho y anoche fui al cine.
 

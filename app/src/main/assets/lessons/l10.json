@@ -651,6 +651,93 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag fahre ich an den Strand, ich liebe den Strand.",
+   "es": "El sábado voy a la playa, me encanta la playa.",
+   "note": "🔁 Lektion 8 + 9 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Um acht gehe ich auf den Markt.",
+   "es": "A las ocho voy al mercado.",
+   "note": "🔁 Lektion 9 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe zur Bank, ich habe kein Geld.",
+   "es": "Voy al banco, no tengo real.",
+   "note": "🔁 Lektion 5 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Heute Abend werde ich mit meiner Schwester sprechen.",
+   "es": "Esta noche voy a hablar con mi hermana.",
+   "note": "🔁 Lektion 4 + 7 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Gehen wir ins Café? Ich möchte einen Saft.",
+   "es": "¿Vamos al café? Quiero un jugo.",
+   "note": "🔁 Lektion 3 + 10"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Voy a la playa.",
+   "task": "Sag es für „wir“",
+   "es": "Vamos a la playa.",
+   "de": "Wir fahren an den Strand."
+  },
+  {
+   "type": "transform",
+   "from": "Voy a la farmacia.",
+   "task": "Sag es für den Markt",
+   "es": "Voy al mercado.",
+   "de": "Ich gehe auf den Markt.",
+   "hint": "a + el = al"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag, dass du es morgen machst",
+   "es": "Mañana voy a trabajar.",
+   "de": "Morgen werde ich arbeiten.",
+   "alt": [
+    "Voy a trabajar mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Sag, dass du es morgen machst",
+   "es": "Mañana voy a estudiar español.",
+   "de": "Morgen werde ich Spanisch lernen.",
+   "alt": [
+    "Voy a estudiar español mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Andrés va al banco.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Vas al banco?",
+   "de": "Gehst du zur Bank?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés will wissen, was du am Wochenende vorhast.",
    "speaker": "Andrés",

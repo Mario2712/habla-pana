@@ -87,6 +87,12 @@ object Content {
                         }
                     }
                 }
+                is Step.Transform -> {
+                    if (step.from.isBlank() || step.task.isBlank() || step.es.isBlank()) p += "$at: Umbauen unvollständig"
+                    // Satzzeichen zählen mit: Aus einer Aussage eine Frage machen ist auch ein Umbau
+                    if (step.from.trim().lowercase() == step.es.trim().lowercase()) p += "$at: Umbauen ohne Änderung"
+                    if (step.es.split(" ").size > 16) p += "$at: Umbau-Satz zu lang"
+                }
                 is Step.Goals -> if (step.items.isEmpty()) p += "$at: Ziele-Liste leer"
                 is Step.Grammar -> {
                     if (step.rows.isEmpty()) p += "$at: Grammatik-Tabelle ohne Zeilen"

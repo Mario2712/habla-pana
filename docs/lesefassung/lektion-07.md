@@ -156,6 +156,30 @@ Jeder Zehnte · ✔ Etwa die Hälfte · Fast niemand
 
 > **🌎 Gut zu wissen** Und die Mittagspause? Das Mittagessen, **el almuerzo,** ist oft die Hauptmahlzeit. Mittags warm und reichlich. Abends eher leicht.
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 31 | Ich heiße Lukas, ich bin aus Österreich und wohne in Wien. | **Me llamo Lukas, soy de Austria y vivo en Viena.** |  | 🔁 Lektion 1 + 2 + 7 |
+| 32 | Meine Frau spricht Spanisch und Deutsch. | **Mi esposa habla español y alemán.** |  | 🔁 Lektion 4 + 7 |
+| 33 | Mein Bruder ist Arzt, er arbeitet in Wien. | **Mi hermano es médico, trabaja en Viena.** |  | 🔁 Lektion 4 + 7 |
+| 34 | Wo wohnst du? Ist es weit? | **¿Dónde vives? ¿Está lejos?** |  | 🔁 Lektion 6 + 7 |
+| 35 | Ich arbeite viel, aber ich lerne Spanisch. | **Trabajo mucho, pero estudio español.** |  | 🔁 Lektion 7 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Trabajo en Viena.* → **¿Trabajas en Viena?** (= Arbeitest du in Wien?)
+
+🔄 **Umbauen:** Sag es über Andrés: *Hablo español.* → **Andrés habla español.** (= Andrés spricht Spanisch.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Estudio español.* → **¿Estudias español?** (= Lernst du Spanisch?)
+
+🔄 **Umbauen:** Sag es als Frau: *Soy profesor.* → **Soy profesora.** (= Ich bin Lehrerin.)
+
+🔄 **Umbauen:** Sag: ein bisschen Spanisch: *Hablo alemán.* → **Hablo un poco de español.** (= Ich spreche ein bisschen Spanisch.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Valentina will wissen, was du machst. Valentina: **¿Y tú, qué haces? ¿Trabajas?**  
 Gilt als richtig, wenn die Antwort enthält: trabajo / soy / estudio / sí / no. Zum Beispiel: Sí, trabajo en un banco.
 

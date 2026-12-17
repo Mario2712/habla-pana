@@ -197,6 +197,19 @@ internal fun StepView(
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
         is Step.Quiz -> QuizStep(step, onNext)
+        is Step.Transform -> PracticeStep(
+            step = remember(step) {
+                Step.Practice(de = step.task, es = step.es, alt = step.alt, hint = step.hint,
+                    note = step.de.takeIf { it.isNotBlank() }?.let { "= $it" })
+            },
+            speaker = speaker,
+            listener = listener,
+            autoPlay = settings.autoPlay,
+            onNext = onNext,
+            label = "🔄 Umbauen",
+            from = step.from,
+            onResult = onResult,
+        )
     }
 }
 
@@ -331,6 +344,8 @@ internal fun PracticeStep(
     onNext: () -> Unit,
     label: String = "Sag auf Spanisch",
     onResult: (Boolean) -> Unit = {},
+    /** Beim Umbauen: der spanische Ausgangssatz, der abgewandelt wird */
+    from: String? = null,
 ) {
     val context = LocalContext.current
     val view = LocalView.current
@@ -402,7 +417,12 @@ internal fun PracticeStep(
         if (granted) startListening() else permission.launch(Manifest.permission.RECORD_AUDIO)
     }
 
-    LaunchedEffect(Unit) { if (autoPlay) player.play { speaker.speak(step.de, Lang.DE) } }
+    LaunchedEffect(Unit) {
+        if (autoPlay) player.play {
+            speaker.speak(step.de, Lang.DE)
+            if (from != null) speaker.speak(from, Lang.ES)
+        }
+    }
 
     Column(Modifier.fillMaxSize()) {
         Column(
@@ -419,6 +439,21 @@ internal fun PracticeStep(
                 textAlign = TextAlign.Center,
                 modifier = Modifier.clickable { player.play { speaker.speak(step.de, Lang.DE) } },
             )
+            if (from != null) {
+                Surface(
+                    shape = RoundedCornerShape(16.dp),
+                    color = MaterialTheme.colorScheme.secondaryContainer,
+                    modifier = Modifier.clickable { player.play { speaker.speak(from, Lang.ES) } },
+                ) {
+                    Text(
+                        "🔊 $from",
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.SemiBold,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp),
+                    )
+                }
+            }
             if (showHint && step.hint != null) Text("💡 ${step.hint}", textAlign = TextAlign.Center)
             error?.let { Text(it, color = Feedback.wrong, textAlign = TextAlign.Center) }
         }

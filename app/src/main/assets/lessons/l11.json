@@ -662,6 +662,92 @@
    "explanation": "In Kolumbien ist „tinto“ schwarzer Kaffee."
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Montags stehe ich um sechs auf.",
+   "es": "Los lunes me levanto a las seis.",
+   "note": "🔁 Lektion 9 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Ich frühstücke eine Käse-Arepa und einen Kaffee.",
+   "es": "Desayuno una arepa de queso y un café.",
+   "note": "🔁 Lektion 3 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag stehe ich spät auf und fahre an den Strand.",
+   "es": "El sábado me levanto tarde y voy a la playa.",
+   "note": "🔁 Lektion 10 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich früh aufstehen.",
+   "es": "Mañana me voy a levantar temprano.",
+   "alt": [
+    "Mañana voy a levantarme temprano."
+   ],
+   "note": "🔁 Lektion 10 + 11: me wandert nach vorn oder hängt hinten dran"
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit.",
+   "es": "Almuerzo a la una, pero hoy tengo mucha chamba.",
+   "note": "🔁 Lektion 7 + 9 + 11"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto a las seis.",
+   "task": "Frag dein Gegenüber nach der Uhrzeit",
+   "es": "¿A qué hora te levantas?",
+   "de": "Um wie viel Uhr stehst du auf?"
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto temprano.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés se levanta temprano.",
+   "de": "Andrés steht früh auf.",
+   "alt": [
+    "Se levanta temprano."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto temprano.",
+   "task": "Sag das Gegenteil",
+   "es": "Me levanto tarde.",
+   "de": "Ich stehe spät auf."
+  },
+  {
+   "type": "transform",
+   "from": "Ceno a las ocho.",
+   "task": "Sag es fürs Frühstück um sieben",
+   "es": "Desayuno a las siete.",
+   "de": "Ich frühstücke um sieben."
+  },
+  {
+   "type": "transform",
+   "from": "Me ducho.",
+   "task": "Sag: Zuerst dusche ich, dann frühstücke ich",
+   "es": "Primero me ducho, después desayuno.",
+   "de": "Zuerst dusche ich, dann frühstücke ich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Carmen wundert sich, dass du so müde bist.",
    "speaker": "Carmen",

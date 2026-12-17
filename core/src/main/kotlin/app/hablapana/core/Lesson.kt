@@ -175,6 +175,24 @@ sealed class Step {
     @SerialName("goals")
     data class Goals(val title: String, val items: List<String>) : Step()
 
+    /**
+     * Umbauen: ein spanischer Satz wird nach einer Anweisung abgewandelt,
+     * z. B. „Sag es für gestern“: Hoy como arepa → Ayer comí arepa.
+     * [de] = Bedeutung des Ergebnisses (wird mit der Lösung gezeigt).
+     */
+    @Serializable
+    @SerialName("transform")
+    data class Transform(
+        val from: String,
+        val task: String,
+        val es: String,
+        val de: String = "",
+        val alt: List<String> = emptyList(),
+        val hint: String? = null,
+    ) : Step() {
+        val accepted: List<String> get() = listOf(es) + alt
+    }
+
     /** Verständnisfrage. */
     @Serializable
     @SerialName("quiz")

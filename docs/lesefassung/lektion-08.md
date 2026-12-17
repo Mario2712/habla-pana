@@ -146,6 +146,30 @@ Aus Mexiko · ✔ Aus der Dominikanischen Republik · Aus Chile
 
 > **🌎 Gut zu wissen** Abends läuft in vielen Familien eine Telenovela. Venezuela, Mexiko und Kolumbien produzieren seit Jahrzehnten erfolgreiche Serien. Ideal zum Spanischlernen übrigens!
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 27 | Ich wohne in Wien und mag Fußball. | **Vivo en Viena y me gusta el fútbol.** |  | 🔁 Lektion 7 + 8 |
+| 28 | Meine Schwester tanzt gern Salsa. | **A mi hermana le gusta bailar salsa.** |  | 🔁 Lektion 4 + 8 |
+| 29 | Ich mag Käse-Arepas. | **Me gustan las arepas de queso.** |  | 🔁 Lektion 3 + 8: mehrere → gustan |
+| 30 | Ich arbeite viel, aber ich tanze total gern. | **Trabajo mucho, pero me encanta bailar.** |  | 🔁 Lektion 7 + 8 |
+| 31 | Magst du Kaffee mit Milch? | **¿Te gusta el café con leche?** |  | 🔁 Lektion 3 + 8 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für mehrere: *Me gusta la empanada.* → **Me gustan las empanadas.** (= Ich mag Empanadas.)
+
+🔄 **Umbauen:** Verneine den Satz: *Me gusta el té.* → **No me gusta el té.** (= Ich mag keinen Tee.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Me gusta bailar.* → **¿Te gusta bailar?** (= Tanzt du gern?)
+
+🔄 **Umbauen:** Sag es über Andrés: *Me gusta el béisbol.* → **A Andrés le gusta el béisbol.** (= Andrés mag Baseball.)  (auch richtig: Le gusta el béisbol.)
+
+🔄 **Umbauen:** Sag: Ich liebe Salsa: *Me gusta la salsa.* → **Me encanta la salsa.** (= Ich liebe Salsa.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Andrés fragt dich auf einer Feier. Andrés: **¿Te gusta bailar?**  
 Gilt als richtig, wenn die Antwort enthält: me gusta / no me gusta / sí / no / me encanta. Zum Beispiel: ¡Sí, me encanta bailar!
 

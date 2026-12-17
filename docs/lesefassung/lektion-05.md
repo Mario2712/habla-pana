@@ -158,6 +158,29 @@ Peso · ✔ US-Dollar · Bolívar
 **Frage:** Wo wird in Lateinamerika oft gehandelt?  
 Im Supermarkt · ✔ Auf dem Markt · In der Apotheke
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 32 | Ich habe zwei Schwestern und einen Bruder. | **Tengo dos hermanas y un hermano.** |  | 🔁 Lektion 4 + 5 |
+| 33 | Meine Mama heißt Rosa und ist fünfzig. | **Mi mamá se llama Rosa y tiene cincuenta años.** |  | 🔁 Lektion 4 + 5: Alter mit tener |
+| 34 | Zwei Kaffee mit Milch, bitte. Wie viel macht das? | **Dos cafés con leche, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 5 |
+| 35 | Wie viel kostet die Käse-Empanada? | **¿Cuánto cuesta la empanada de queso?** |  | 🔁 Lektion 3 + 5 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es für mehrere Dinge, zwanzig Pesos: *Cuesta diez pesos.* → **Cuestan veinte pesos.** (= Sie kosten zwanzig Pesos.)
+
+🔄 **Umbauen:** Frag nach den Empanadas: *¿Cuánto cuesta el café?* → **¿Cuánto cuestan las empanadas?** (= Wie viel kosten die Empanadas?)
+
+🔄 **Umbauen:** Sag es über deine Mama, sechzig: *Tengo veinte años.* → **Mi mamá tiene sesenta años.** (= Meine Mama ist sechzig.)
+
+🔄 **Umbauen:** Bestell drei: *Un café, por favor.* → **Tres cafés, por favor.** (= Drei Kaffee, bitte.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *¡Qué caro!* → **¡Qué barato!** (= Wie billig!)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Carmen fragt dich nach deinem Alter. Carmen: **¿Cuántos años tienes?**  
 Gilt als richtig, wenn die Antwort enthält: tengo / años. Zum Beispiel: Tengo cuarenta años.
 

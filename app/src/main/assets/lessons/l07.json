@@ -822,6 +822,86 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Lukas, ich bin aus Österreich und wohne in Wien.",
+   "es": "Me llamo Lukas, soy de Austria y vivo en Viena.",
+   "note": "🔁 Lektion 1 + 2 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau spricht Spanisch und Deutsch.",
+   "es": "Mi esposa habla español y alemán.",
+   "note": "🔁 Lektion 4 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder ist Arzt, er arbeitet in Wien.",
+   "es": "Mi hermano es médico, trabaja en Viena.",
+   "note": "🔁 Lektion 4 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Wo wohnst du? Ist es weit?",
+   "es": "¿Dónde vives? ¿Está lejos?",
+   "note": "🔁 Lektion 6 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite viel, aber ich lerne Spanisch.",
+   "es": "Trabajo mucho, pero estudio español.",
+   "note": "🔁 Lektion 7"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo en Viena.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Trabajas en Viena?",
+   "de": "Arbeitest du in Wien?"
+  },
+  {
+   "type": "transform",
+   "from": "Hablo español.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés habla español.",
+   "de": "Andrés spricht Spanisch."
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Estudias español?",
+   "de": "Lernst du Spanisch?"
+  },
+  {
+   "type": "transform",
+   "from": "Soy profesor.",
+   "task": "Sag es als Frau",
+   "es": "Soy profesora.",
+   "de": "Ich bin Lehrerin."
+  },
+  {
+   "type": "transform",
+   "from": "Hablo alemán.",
+   "task": "Sag: ein bisschen Spanisch",
+   "es": "Hablo un poco de español.",
+   "de": "Ich spreche ein bisschen Spanisch."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Valentina will wissen, was du machst.",
    "speaker": "Valentina",

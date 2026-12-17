@@ -161,6 +161,29 @@ Frage: Was fällt dir auf? → Männer enden auf -o, Frauen auf -a.
 
 > **🌎 Gut zu wissen** Venezuela hat in den letzten Jahren eine schwere wirtschaftliche und politische Krise erlebt. Mehr als sieben Millionen Menschen haben das Land verlassen. Viele leben heute in Kolumbien, Peru oder Spanien. Darum hörst du venezolanisches Spanisch inzwischen fast überall.
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 36 | Hallo, ich heiße Lukas, ich bin aus Österreich. | **Hola, me llamo Lukas, soy de Austria.** | Hola, soy Lukas, soy de Austria. | 🔁 Lektion 1 + 2 |
+| 37 | Guten Tag! Woher bist du? | **¡Buenas tardes! ¿De dónde eres?** | ¡Buenos días! ¿De dónde eres? | 🔁 Lektion 1 + 2 |
+| 38 | Sehr erfreut. Ich bin Österreicher. | **Mucho gusto. Soy austriaco.** |  | 🔁 Lektion 1 + 2 |
+| 39 | Gut, danke. Und du, woher bist du? | **Bien, gracias. ¿Y tú, de dónde eres?** | Bien, gracias. ¿Y tú? ¿De dónde eres? | 🔁 Lektion 1 + 2 |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es über Andrés: *Soy de Venezuela.* → **Andrés es de Venezuela.** (= Andrés ist aus Venezuela.)  (auch richtig: Es de Venezuela.)
+
+🔄 **Umbauen:** Verneine den Satz: *Soy de México.* → **No soy de México.** (= Ich bin nicht aus Mexiko.)
+
+🔄 **Umbauen:** Mach eine Frage daraus: *Eres de Colombia.* → **¿Eres de Colombia?** (= Bist du aus Kolumbien?)
+
+🔄 **Umbauen:** Sag es als Frau: *Soy venezolano.* → **Soy venezolana.** (= Ich bin Venezolanerin.)
+
+🔄 **Umbauen:** Sag es über eine Frau: *Es alemán.* → **Es alemana.** (= Sie ist Deutsche.)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte! Valentina: **¡Buenas! ¿De dónde eres?**  
 Gilt als richtig, wenn die Antwort enthält: soy de austria / soy austriaco / soy austríaco / soy austriaca / soy de alemania / soy alemán / soy alemana / soy de. Zum Beispiel: Soy de Austria. ¿Y tú?
 

@@ -149,6 +149,29 @@ Mit Postleitzahl · ✔ Mit Orientierungspunkten wie einer Kirche · Mit Koordin
 |---|---|---|---|---|
 | 27 | Nimmst du mich mit? (Venezuela) | **¿Me das la cola?** |  |  |
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 28 | Entschuldigung, gibt es hier einen Supermarkt? Ich möchte Saft. | **Disculpe, ¿hay un supermercado por aquí? Quiero jugo.** |  | 🔁 Lektion 3 + 6 |
+| 29 | Die Bank ist zwei Blocks weiter, links. | **El banco está a dos cuadras, a la izquierda.** |  | 🔁 Lektion 5 + 6 |
+| 30 | Gibt es hier eine Bank? Ich habe kein Geld. | **¿Hay un banco por aquí? No tengo real.** |  | 🔁 Lektion 5 + 6 |
+| 31 | Andrés ist Venezolaner und er ist hier. | **Andrés es venezolano y está aquí.** |  | 🔁 Lektion 2 + 6: es = wer/woher, está = wo |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Frag höflich, mit Entschuldigung: *¿Dónde está el baño?* → **Disculpe, ¿dónde está el baño?** (= Entschuldigung, wo ist das Bad?)  (auch richtig: Perdón, ¿dónde está el baño?)
+
+🔄 **Umbauen:** Sag es für links: *La farmacia está a la derecha.* → **La farmacia está a la izquierda.** (= Die Apotheke ist links.)
+
+🔄 **Umbauen:** Sag das Gegenteil: *Está cerca.* → **Está lejos.** (= Es ist weit weg.)
+
+🔄 **Umbauen:** Verneine: Hier gibt es keine Bank: *Hay un banco.* → **Aquí no hay banco.** (= Hier gibt es keine Bank.)  (auch richtig: No hay banco. / No hay un banco. / Aquí no hay un banco.)
+
+🔄 **Umbauen:** Frag, ob es hier in der Nähe eine Bank gibt: *¿Dónde está el banco?* → **¿Hay un banco por aquí?** (= Gibt es hier eine Bank?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Eine Touristin spricht dich an. Hilf ihr! Turista: **Disculpe, ¿dónde está el baño?**  
 Gilt als richtig, wenn die Antwort enthält: a la derecha / a la izquierda / derecho / allá / aquí / está. Zum Beispiel: Está allá, a la izquierda.
 

@@ -738,6 +738,89 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in Wien und mag Fußball.",
+   "es": "Vivo en Viena y me gusta el fútbol.",
+   "note": "🔁 Lektion 7 + 8"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester tanzt gern Salsa.",
+   "es": "A mi hermana le gusta bailar salsa.",
+   "note": "🔁 Lektion 4 + 8"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Käse-Arepas.",
+   "es": "Me gustan las arepas de queso.",
+   "note": "🔁 Lektion 3 + 8: mehrere → gustan"
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite viel, aber ich tanze total gern.",
+   "es": "Trabajo mucho, pero me encanta bailar.",
+   "note": "🔁 Lektion 7 + 8"
+  },
+  {
+   "type": "practice",
+   "de": "Magst du Kaffee mit Milch?",
+   "es": "¿Te gusta el café con leche?",
+   "note": "🔁 Lektion 3 + 8"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta la empanada.",
+   "task": "Sag es für mehrere",
+   "es": "Me gustan las empanadas.",
+   "de": "Ich mag Empanadas."
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta el té.",
+   "task": "Verneine den Satz",
+   "es": "No me gusta el té.",
+   "de": "Ich mag keinen Tee."
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta bailar.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Te gusta bailar?",
+   "de": "Tanzt du gern?"
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta el béisbol.",
+   "task": "Sag es über Andrés",
+   "es": "A Andrés le gusta el béisbol.",
+   "de": "Andrés mag Baseball.",
+   "alt": [
+    "Le gusta el béisbol."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta la salsa.",
+   "task": "Sag: Ich liebe Salsa",
+   "es": "Me encanta la salsa.",
+   "de": "Ich liebe Salsa."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Andrés fragt dich auf einer Feier.",
    "speaker": "Andrés",

@@ -171,6 +171,29 @@ la cuenta · ✔ la propina · el azúcar
 |---|---|---|---|---|
 | 34 | Ich möchte eine Arepa mit Käse. (Venezuela) | **Quiero una arepa de queso.** |  |  |
 
+## 🔁 Von früher
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 35 | Hallo, ich bin Lukas. Ich möchte einen Saft, bitte. | **Hola, soy Lukas. Quiero un jugo, por favor.** | Hola, me llamo Lukas. Quiero un jugo, por favor. | 🔁 Lektion 1 + 3 |
+| 36 | Bist du aus Mexiko? Möchtest du einen Tee? | **¿Eres de México? ¿Quieres un té?** |  | 🔁 Lektion 2 + 3 |
+| 37 | Ich bin aus Österreich und ich möchte eine Arepa. | **Soy de Austria y quiero una arepa.** |  | 🔁 Lektion 2 + 3 |
+| 38 | Nein danke, ich möchte keinen Saft. Wie viel macht das? | **No, gracias, no quiero jugo. ¿Cuánto es?** |  | 🔁 Lektion 2 + 3: no vor das Verb |
+
+## 🔄 Umbauen
+
+🔄 **Umbauen:** Sag es höflich mit ¿me da …?: *Quiero un café.* → **¿Me da un café, por favor?** (= Geben Sie mir bitte einen Kaffee?)  (auch richtig: ¿Me da un café?)
+
+🔄 **Umbauen:** Sag es ohne Milch: *Un café con leche.* → **Un café sin leche.** (= Ein Kaffee ohne Milch.)
+
+🔄 **Umbauen:** Sag es mit Huhn: *Quiero una empanada de queso.* → **Quiero una empanada de pollo.** (= Ich möchte eine Hühner-Empanada.)
+
+🔄 **Umbauen:** Verneine den Satz: *Quiero un té.* → **No quiero té.** (= Ich möchte keinen Tee.)  (auch richtig: No quiero un té.)
+
+🔄 **Umbauen:** Frag dein Gegenüber: *Quiero un jugo.* → **¿Quieres un jugo?** (= Möchtest du einen Saft?)
+
+## 💬 Jetzt du
+
 💬 **Antworten:** Du stehst im Café. Die Kellnerin fragt, was du möchtest. Bestell etwas! Carmen: **¡Buenos días! ¿Qué quieres?**  
 Gilt als richtig, wenn die Antwort enthält: quiero un café / quiero un té / quiero un jugo / quiero una empanada / me da / quiero. Zum Beispiel: Quiero un café con leche y una empanada de queso, por favor.
 

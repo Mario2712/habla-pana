@@ -907,6 +907,87 @@
    "explanation": "Die „quinceañera“ ist oft größer als eine Hochzeit."
   },
   {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester ist aus Mexiko.",
+   "es": "Mi hermana es de México.",
+   "note": "🔁 Lektion 2 + 4"
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Geschwister? Ich habe eine Schwester.",
+   "es": "¿Tienes hermanos? Tengo una hermana.",
+   "alt": [
+    "¿Tienes hermanos? Yo tengo una hermana."
+   ],
+   "note": "🔁 Lektion 4"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin verheiratet. Meine Frau heißt Ana und ist aus Venezuela.",
+   "es": "Estoy casado. Mi esposa se llama Ana y es de Venezuela.",
+   "note": "🔁 Lektion 2 + 4"
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt deine Mama? Sehr erfreut!",
+   "es": "¿Cómo se llama tu mamá? ¡Mucho gusto!",
+   "note": "🔁 Lektion 1 + 4"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un hermano.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Tienes un hermano?",
+   "de": "Hast du einen Bruder?",
+   "alt": [
+    "¿Tienes hermanos?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Mi hermano se llama Luis.",
+   "task": "Frag nach dem Namen seines Bruders",
+   "es": "¿Cómo se llama tu hermano?",
+   "de": "Wie heißt dein Bruder?"
+  },
+  {
+   "type": "transform",
+   "from": "Mi hermana es de Viena.",
+   "task": "Sag es für mehrere Schwestern",
+   "es": "Mis hermanas son de Viena.",
+   "de": "Meine Schwestern sind aus Wien.",
+   "hint": "mi → mis, es → son"
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un hijo.",
+   "task": "Sag: Ich habe keine Kinder",
+   "es": "No tengo hijos.",
+   "de": "Ich habe keine Kinder."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy casado.",
+   "task": "Sag es als Frau",
+   "es": "Estoy casada.",
+   "de": "Ich bin verheiratet (als Frau)."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
    "type": "respond",
    "situation": "Valentina fragt dich nach deiner Familie.",
    "speaker": "Valentina",
