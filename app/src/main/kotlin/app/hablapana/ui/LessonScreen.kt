@@ -702,7 +702,7 @@ private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, 
 }
 
 @Composable
-private fun ChatBubble(speakerName: String, es: String, de: String?, mine: Boolean, active: Boolean, dim: Boolean, onClick: () -> Unit) {
+internal fun ChatBubble(speakerName: String, es: String, de: String?, mine: Boolean, active: Boolean, dim: Boolean, onClick: () -> Unit) {
     val shape = if (mine) RoundedCornerShape(18.dp, 18.dp, 6.dp, 18.dp) else RoundedCornerShape(18.dp, 18.dp, 18.dp, 6.dp)
     val bg = if (mine) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface
     Row(
@@ -730,7 +730,7 @@ private fun ChatBubble(speakerName: String, es: String, de: String?, mine: Boole
 }
 
 @Composable
-private fun ToggleChip(text: String, on: Boolean, onClick: () -> Unit) {
+internal fun ToggleChip(text: String, on: Boolean, onClick: () -> Unit) {
     val shape = RoundedCornerShape(20.dp)
     Box(
         Modifier.clip(shape)

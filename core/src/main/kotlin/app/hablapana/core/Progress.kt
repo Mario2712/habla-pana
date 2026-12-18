@@ -39,7 +39,13 @@ data class Progress(
     /** Täglicher Mix: Lernstand je Aufgabe und Tag, an dem er zuletzt fertig wurde */
     val items: Map<String, ItemStat> = emptyMap(),
     val dailyDone: Long = -1,
+    /** Szene → Tag, an dem sie zuletzt zu Ende gespielt wurde */
+    val scenes: Map<String, Long> = emptyMap(),
 ) {
+    /** Szenen sind nach der angegebenen Lektion freigeschaltet. */
+    fun isSceneUnlocked(scene: Scene, lessons: List<Lesson>): Boolean =
+        settings.unlockAll || lessons.getOrNull(scene.after - 1)?.let { isCompleted(it.id) } == true
+
     fun withItemResult(key: String, ok: Boolean, today: Long): Progress =
         copy(items = items + (key to (items[key] ?: ItemStat()).after(ok, today)))
 

@@ -1,0 +1,165 @@
+{
+ "id": "s08-farmacia",
+ "title": "In der Apotheke",
+ "subtitle": "Beschwerden schildern, Mittel holen",
+ "cover": "💊",
+ "after": 22,
+ "setting": "Dir geht es nicht gut. Du gehst in die Apotheke um die Ecke.",
+ "voices": {
+  "Farmacéutica": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Farmacéutica",
+   "es": "Buenas tardes. ¿En qué le puedo ayudar?",
+   "de": "Guten Tag. Wie kann ich Ihnen helfen?",
+   "task": "Sag, was dir wehtut.",
+   "options": [
+    {
+     "label": "Kopfweh",
+     "keywords": [
+      "cabeza"
+     ],
+     "example": "Me duele mucho la cabeza.",
+     "exampleDe": "Ich habe starke Kopfschmerzen.",
+     "next": "desde"
+    },
+    {
+     "label": "Hals oder Husten",
+     "keywords": [
+      "garganta",
+      "tos"
+     ],
+     "example": "Me duele la garganta y tengo tos.",
+     "exampleDe": "Mir tut der Hals weh und ich habe Husten.",
+     "next": "desde"
+    },
+    {
+     "label": "Bauchweh",
+     "keywords": [
+      "estomago",
+      "barriga"
+     ],
+     "example": "Me duele el estómago.",
+     "exampleDe": "Mir tut der Bauch weh.",
+     "next": "desde"
+    }
+   ]
+  },
+  "desde": {
+   "speaker": "Farmacéutica",
+   "es": "¿Desde cuándo?",
+   "de": "Seit wann?",
+   "task": "Sag, seit wann.",
+   "options": [
+    {
+     "label": "Seit …",
+     "keywords": [
+      "desde",
+      "ayer",
+      "hoy",
+      "dia*",
+      "anoche"
+     ],
+     "example": "Desde ayer.",
+     "exampleDe": "Seit gestern.",
+     "next": "fiebre"
+    }
+   ]
+  },
+  "fiebre": {
+   "speaker": "Farmacéutica",
+   "es": "¿Tiene fiebre?",
+   "de": "Haben Sie Fieber?",
+   "task": "Antworte.",
+   "options": [
+    {
+     "label": "Ja",
+     "keywords": [
+      "si",
+      "tengo fiebre",
+      "un poco"
+     ],
+     "example": "Sí, un poco.",
+     "exampleDe": "Ja, ein bisschen.",
+     "next": "medico"
+    },
+    {
+     "label": "Nein",
+     "keywords": [
+      "no",
+      "no tengo fiebre"
+     ],
+     "example": "No, no tengo fiebre.",
+     "exampleDe": "Nein, ich habe kein Fieber.",
+     "next": "pastillas"
+    }
+   ]
+  },
+  "medico": {
+   "speaker": "Farmacéutica",
+   "es": "Si tiene fiebre, es mejor ir al médico. Pero le puedo dar algo para la fiebre.",
+   "de": "Wenn Sie Fieber haben, gehen Sie besser zum Arzt. Aber ich kann Ihnen etwas gegen das Fieber geben.",
+   "task": "Sag ja und frag, wie oft du es nehmen sollst.",
+   "options": [
+    {
+     "label": "Wie oft?",
+     "keywords": [
+      "como",
+      "cuantas",
+      "cada",
+      "si"
+     ],
+     "example": "Sí, por favor. ¿Cada cuántas horas?",
+     "exampleDe": "Ja, bitte. Alle wie viele Stunden?",
+     "next": "dosis"
+    }
+   ]
+  },
+  "pastillas": {
+   "speaker": "Farmacéutica",
+   "es": "Le recomiendo estas pastillas.",
+   "de": "Ich empfehle Ihnen diese Tabletten.",
+   "task": "Frag, wie oft du sie nehmen sollst.",
+   "options": [
+    {
+     "label": "Wie oft?",
+     "keywords": [
+      "como",
+      "cuantas",
+      "cada"
+     ],
+     "example": "¿Cada cuántas horas las tomo?",
+     "exampleDe": "Alle wie viele Stunden nehme ich sie?",
+     "next": "dosis"
+    }
+   ]
+  },
+  "dosis": {
+   "speaker": "Farmacéutica",
+   "es": "Una pastilla cada ocho horas, después de comer.",
+   "de": "Eine Tablette alle acht Stunden, nach dem Essen.",
+   "task": "Bestätige und frag nach dem Preis.",
+   "options": [
+    {
+     "label": "Preis",
+     "keywords": [
+      "cuanto",
+      "gracias",
+      "perfecto",
+      "entendido"
+     ],
+     "example": "Perfecto. ¿Cuánto es?",
+     "exampleDe": "Perfekt. Was macht das?",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Farmacéutica",
+   "es": "Son doce dólares. ¡Que se mejore!",
+   "de": "Das macht zwölf Dollar. Gute Besserung!"
+  }
+ }
+}

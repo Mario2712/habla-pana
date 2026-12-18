@@ -67,6 +67,7 @@ fun HomeScreen(
     openExercises: (String) -> Unit,
     openPatterns: () -> Unit,
     openDaily: () -> Unit,
+    openScenes: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -108,6 +109,18 @@ fun HomeScreen(
                         Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
                         Tile("🧳", "Spickzettel", Modifier.weight(1f), onClick = openPhrasebook)
                     }
+                    val sceneInfo = remember(progress) {
+                        val all = app.scenes.all
+                        all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
+                    }
+                    Tile(
+                        "🎭",
+                        if (sceneInfo.first == 0) "Szenen · ganze Gespräche durchspielen, ab Lektion ${app.scenes.all.firstOrNull()?.after ?: 1}"
+                        else "Szenen · ganze Gespräche durchspielen · ${sceneInfo.second} von ${app.scenes.all.size} gespielt",
+                        Modifier.fillMaxWidth(),
+                        enabled = sceneInfo.first > 0,
+                        onClick = openScenes,
+                    )
                     Tile(
                         if (run.running) "🏃 läuft …" else "🏃",
                         if (run.running) "Lauf-Modus · ${run.title} · ${(run.index + 1) * 100 / run.total.coerceAtLeast(1)} %" else "Lauf-Modus · Hörlektion oder Satztraining, z. B. beim Joggen",

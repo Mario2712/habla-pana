@@ -1,0 +1,242 @@
+{
+ "id": "s01-cafe",
+ "title": "Im Café",
+ "subtitle": "Bestellen, nachfragen, bezahlen",
+ "cover": "☕",
+ "after": 3,
+ "setting": "Du sitzt in einem kleinen Café in Acarigua. Die Kellnerin kommt an deinen Tisch.",
+ "voices": {
+  "Mesonera": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Mesonera",
+   "es": "¡Buenos días! ¿Qué le provoca?",
+   "de": "Guten Morgen! Worauf haben Sie Lust?",
+   "task": "Bestell etwas zu trinken.",
+   "options": [
+    {
+     "label": "Kaffee bestellen",
+     "keywords": [
+      "cafe*",
+      "marron",
+      "negrito",
+      "guayoyo"
+     ],
+     "example": "Un café, por favor.",
+     "exampleDe": "Einen Kaffee, bitte.",
+     "next": "cafe"
+    },
+    {
+     "label": "Saft bestellen",
+     "keywords": [
+      "jugo*"
+     ],
+     "example": "Un jugo, por favor.",
+     "exampleDe": "Einen Saft, bitte.",
+     "next": "jugo"
+    }
+   ]
+  },
+  "cafe": {
+   "speaker": "Mesonera",
+   "es": "¿Con leche o sin leche?",
+   "de": "Mit oder ohne Milch?",
+   "task": "Sag, wie du den Kaffee willst.",
+   "options": [
+    {
+     "label": "Mit Milch",
+     "keywords": [
+      "con leche",
+      "marron"
+     ],
+     "example": "Con leche, por favor.",
+     "exampleDe": "Mit Milch, bitte.",
+     "next": "comer"
+    },
+    {
+     "label": "Ohne Milch",
+     "keywords": [
+      "sin leche",
+      "negro",
+      "negrito"
+     ],
+     "example": "Sin leche, gracias.",
+     "exampleDe": "Ohne Milch, danke.",
+     "next": "comer"
+    }
+   ]
+  },
+  "jugo": {
+   "speaker": "Mesonera",
+   "es": "Tenemos jugo de naranja y de parchita. ¿Cuál quiere?",
+   "de": "Wir haben Orangen- und Maracujasaft. Welchen möchten Sie?",
+   "task": "Wähl einen Saft – oder frag, was „parchita“ ist.",
+   "options": [
+    {
+     "label": "Fragen, was parchita ist",
+     "keywords": [
+      "que es",
+      "parchita es"
+     ],
+     "example": "¿Qué es parchita?",
+     "exampleDe": "Was ist Parchita?",
+     "next": "parchita"
+    },
+    {
+     "label": "Orange",
+     "keywords": [
+      "naranja"
+     ],
+     "example": "De naranja, por favor.",
+     "exampleDe": "Orange, bitte.",
+     "next": "comer"
+    },
+    {
+     "label": "Maracuja",
+     "keywords": [
+      "parchita"
+     ],
+     "example": "De parchita, por favor.",
+     "exampleDe": "Maracuja, bitte.",
+     "next": "comer"
+    }
+   ]
+  },
+  "parchita": {
+   "speaker": "Mesonera",
+   "es": "Es maracuyá, una fruta muy rica.",
+   "de": "Das ist Maracuja, eine sehr leckere Frucht.",
+   "task": "Entscheide dich.",
+   "options": [
+    {
+     "label": "Maracuja",
+     "keywords": [
+      "parchita",
+      "maracuya"
+     ],
+     "example": "Entonces uno de parchita.",
+     "exampleDe": "Dann einen Maracujasaft.",
+     "next": "comer"
+    },
+    {
+     "label": "Orange",
+     "keywords": [
+      "naranja"
+     ],
+     "example": "Mejor de naranja.",
+     "exampleDe": "Lieber Orange.",
+     "next": "comer"
+    }
+   ]
+  },
+  "comer": {
+   "speaker": "Mesonera",
+   "es": "¿Y para comer? Tenemos empanadas y arepas.",
+   "de": "Und zum Essen? Wir haben Empanadas und Arepas.",
+   "task": "Bestell etwas zu essen – oder sag, dass du nichts willst.",
+   "options": [
+    {
+     "label": "Empanada",
+     "keywords": [
+      "empanada*"
+     ],
+     "example": "Una empanada, por favor.",
+     "exampleDe": "Eine Empanada, bitte.",
+     "next": "relleno"
+    },
+    {
+     "label": "Arepa",
+     "keywords": [
+      "arepa*"
+     ],
+     "example": "Una arepa, por favor.",
+     "exampleDe": "Eine Arepa, bitte.",
+     "next": "relleno"
+    },
+    {
+     "label": "Nichts",
+     "keywords": [
+      "nada",
+      "no gracias"
+     ],
+     "example": "No, gracias, nada más.",
+     "exampleDe": "Nein danke, sonst nichts.",
+     "next": "cuenta"
+    }
+   ]
+  },
+  "relleno": {
+   "speaker": "Mesonera",
+   "es": "¿De qué la quiere? Hay de queso, de pollo y de carne.",
+   "de": "Womit möchten Sie sie? Es gibt Käse, Huhn und Fleisch.",
+   "task": "Wähl die Füllung.",
+   "options": [
+    {
+     "label": "Käse",
+     "keywords": [
+      "queso"
+     ],
+     "example": "De queso, por favor.",
+     "exampleDe": "Mit Käse, bitte.",
+     "next": "cuenta"
+    },
+    {
+     "label": "Huhn",
+     "keywords": [
+      "pollo"
+     ],
+     "example": "De pollo, por favor.",
+     "exampleDe": "Mit Huhn, bitte.",
+     "next": "cuenta"
+    },
+    {
+     "label": "Fleisch",
+     "keywords": [
+      "carne"
+     ],
+     "example": "De carne, por favor.",
+     "exampleDe": "Mit Fleisch, bitte.",
+     "next": "cuenta"
+    }
+   ]
+  },
+  "cuenta": {
+   "speaker": "Mesonera",
+   "es": "¡A la orden! ¿Algo más?",
+   "de": "Gern! Noch etwas?",
+   "task": "Bitte um die Rechnung.",
+   "options": [
+    {
+     "label": "Rechnung",
+     "keywords": [
+      "cuenta",
+      "cuanto es",
+      "cuanto cuesta",
+      "pagar"
+     ],
+     "example": "No, gracias. La cuenta, por favor.",
+     "exampleDe": "Nein danke. Die Rechnung, bitte.",
+     "next": "fin"
+    },
+    {
+     "label": "Noch etwas bestellen",
+     "keywords": [
+      "si",
+      "otro",
+      "otra"
+     ],
+     "example": "Sí, otro café, por favor.",
+     "exampleDe": "Ja, noch einen Kaffee, bitte.",
+     "next": "cuenta"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Mesonera",
+   "es": "Son cuatro dólares. ¡Gracias, que tenga buen día!",
+   "de": "Das macht vier Dollar. Danke, einen schönen Tag!"
+  }
+ }
+}

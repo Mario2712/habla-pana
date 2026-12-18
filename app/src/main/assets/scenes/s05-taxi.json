@@ -1,0 +1,194 @@
+{
+ "id": "s05-taxi",
+ "title": "Mit dem Taxi",
+ "subtitle": "Ziel nennen, Preis verhandeln, plaudern",
+ "cover": "🚕",
+ "after": 17,
+ "setting": "Du steigst am Busbahnhof in ein Taxi. Ein Taxameter gibt es nicht: Den Preis macht man vorher aus.",
+ "voices": {
+  "Taxista": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Taxista",
+   "es": "¡Buenas! ¿Para dónde lo llevo?",
+   "de": "Hallo! Wohin bringe ich Sie?",
+   "task": "Sag, wohin du willst.",
+   "options": [
+    {
+     "label": "Ziel nennen",
+     "keywords": [
+      "posada",
+      "centro",
+      "hotel",
+      "me lleva",
+      "a la",
+      "al"
+     ],
+     "example": "A la Posada El Sol, en el centro, por favor.",
+     "exampleDe": "Zur Posada El Sol im Zentrum, bitte.",
+     "next": "precio"
+    }
+   ]
+  },
+  "precio": {
+   "speaker": "Taxista",
+   "es": "Listo. Son veinte dólares.",
+   "de": "Alles klar. Das macht zwanzig Dollar.",
+   "task": "Sag okay – oder handle.",
+   "options": [
+    {
+     "label": "Einverstanden",
+     "keywords": [
+      "dale",
+      "bueno",
+      "esta bien",
+      "ok",
+      "vamos",
+      "perfecto"
+     ],
+     "example": "Está bien, vamos.",
+     "exampleDe": "In Ordnung, fahren wir.",
+     "next": "camino"
+    },
+    {
+     "label": "Handeln",
+     "keywords": [
+      "caro",
+      "quince",
+      "menos",
+      "descuento"
+     ],
+     "example": "¡Qué caro! ¿Quince dólares?",
+     "exampleDe": "Wie teuer! Fünfzehn Dollar?",
+     "next": "regateo"
+    }
+   ]
+  },
+  "regateo": {
+   "speaker": "Taxista",
+   "es": "Bueno, por ser usted, dieciocho.",
+   "de": "Na gut, weil Sie es sind: achtzehn.",
+   "task": "Nimm an.",
+   "options": [
+    {
+     "label": "Annehmen",
+     "keywords": [
+      "dale",
+      "bueno",
+      "esta bien",
+      "ok",
+      "vamos",
+      "perfecto"
+     ],
+     "example": "¡Dale, vamos!",
+     "exampleDe": "Gut, fahren wir!",
+     "next": "camino"
+    }
+   ]
+  },
+  "camino": {
+   "speaker": "Taxista",
+   "es": "¿Y es primera vez en Venezuela?",
+   "de": "Und sind Sie zum ersten Mal in Venezuela?",
+   "task": "Antworte.",
+   "options": [
+    {
+     "label": "Ja, zum ersten Mal",
+     "keywords": [
+      "si",
+      "primera"
+     ],
+     "example": "Sí, es mi primera vez.",
+     "exampleDe": "Ja, zum ersten Mal.",
+     "next": "consejo"
+    },
+    {
+     "label": "Nein",
+     "keywords": [
+      "no",
+      "segunda"
+     ],
+     "example": "No, es la segunda vez.",
+     "exampleDe": "Nein, zum zweiten Mal.",
+     "next": "pabellon"
+    }
+   ]
+  },
+  "consejo": {
+   "speaker": "Taxista",
+   "es": "¡Bienvenido! Tiene que probar el pabellón criollo.",
+   "de": "Willkommen! Sie müssen den Pabellón criollo probieren.",
+   "task": "Bedank dich und frag, ob es noch weit ist.",
+   "options": [
+    {
+     "label": "Fragen, wie weit",
+     "keywords": [
+      "lejos",
+      "cuanto falta",
+      "gracias"
+     ],
+     "example": "¡Gracias! ¿Está lejos la posada?",
+     "exampleDe": "Danke! Ist die Posada weit?",
+     "next": "llegada"
+    }
+   ]
+  },
+  "pabellon": {
+   "speaker": "Taxista",
+   "es": "¡Qué bueno! Entonces ya conoce el pabellón, ¿no?",
+   "de": "Wie schön! Dann kennen Sie schon den Pabellón, oder?",
+   "task": "Antworte.",
+   "options": [
+    {
+     "label": "Ja, kenne ich",
+     "keywords": [
+      "si",
+      "me encanta",
+      "claro",
+      "rico"
+     ],
+     "example": "¡Sí, me encanta!",
+     "exampleDe": "Ja, ich liebe ihn!",
+     "next": "llegada"
+    },
+    {
+     "label": "Nein, noch nicht",
+     "keywords": [
+      "no",
+      "pero"
+     ],
+     "example": "No, pero quiero probarlo.",
+     "exampleDe": "Nein, aber ich will ihn probieren.",
+     "next": "llegada"
+    }
+   ]
+  },
+  "llegada": {
+   "speaker": "Taxista",
+   "es": "Ya llegamos. ¿Lo dejo aquí en la esquina?",
+   "de": "Wir sind da. Soll ich Sie hier an der Ecke rauslassen?",
+   "task": "Sag, wo er halten soll, und zahl.",
+   "options": [
+    {
+     "label": "Halten und zahlen",
+     "keywords": [
+      "aqui",
+      "pare",
+      "si",
+      "esta bien"
+     ],
+     "example": "Sí, pare aquí, por favor. Aquí tiene.",
+     "exampleDe": "Ja, halten Sie hier, bitte. Bitte schön.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Taxista",
+   "es": "Gracias a usted. ¡Que disfrute Venezuela!",
+   "de": "Ich danke Ihnen. Viel Spaß in Venezuela!"
+  }
+ }
+}

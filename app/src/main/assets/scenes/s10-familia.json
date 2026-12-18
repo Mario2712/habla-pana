@@ -1,0 +1,210 @@
+{
+ "id": "s10-familia",
+ "title": "Abendessen bei der Familie",
+ "subtitle": "Ankommen, essen, erzählen, verabschieden",
+ "cover": "🏡",
+ "after": 25,
+ "setting": "Andrés hat dich zum Abendessen eingeladen. Seine Mama Rosa öffnet die Tür.",
+ "voices": {
+  "Rosa": "f",
+  "Andrés": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Rosa",
+   "es": "¡Bienvenido, mijo! Pasa, pasa. ¡Esta es tu casa!",
+   "de": "Willkommen, mein Lieber! Komm rein, komm rein. Fühl dich wie zu Hause!",
+   "task": "Bedank dich für die Einladung und überreich dein Geschenk.",
+   "options": [
+    {
+     "label": "Danke und Geschenk",
+     "keywords": [
+      "gracias",
+      "invitacion",
+      "para usted",
+      "regalo"
+     ],
+     "example": "¡Muchas gracias por la invitación! Esto es para usted.",
+     "exampleDe": "Vielen Dank für die Einladung! Das ist für Sie.",
+     "next": "casa"
+    }
+   ]
+  },
+  "casa": {
+   "speaker": "Rosa",
+   "es": "¡Ay, qué amable! No tenías que traer nada.",
+   "de": "Ach, wie lieb! Du hättest nichts mitbringen müssen.",
+   "task": "Mach ein Kompliment über das Haus.",
+   "options": [
+    {
+     "label": "Kompliment",
+     "keywords": [
+      "casa",
+      "bonita",
+      "linda"
+     ],
+     "example": "¡Qué casa tan bonita!",
+     "exampleDe": "Was für ein schönes Haus!",
+     "next": "tomar"
+    }
+   ]
+  },
+  "tomar": {
+   "speaker": "Andrés",
+   "es": "¿Qué quieres tomar? ¿Una cerveza, un jugo?",
+   "de": "Was willst du trinken? Ein Bier, einen Saft?",
+   "task": "Sag, was du gern trinken würdest.",
+   "options": [
+    {
+     "label": "Getränk",
+     "keywords": [
+      "cerveza",
+      "jugo",
+      "agua",
+      "cafe*",
+      "me gustaria",
+      "quiero"
+     ],
+     "example": "Me gustaría un jugo, por favor.",
+     "exampleDe": "Ich hätte gern einen Saft, bitte.",
+     "next": "comer"
+    }
+   ]
+  },
+  "comer": {
+   "speaker": "Rosa",
+   "es": "¡A comer! Hice hallacas. ¿Ya probaste las hallacas?",
+   "de": "Essen ist fertig! Ich habe Hallacas gemacht. Hast du schon mal Hallacas probiert?",
+   "task": "Antworte.",
+   "options": [
+    {
+     "label": "Ja",
+     "keywords": [
+      "si",
+      "ya",
+      "probe"
+     ],
+     "example": "Sí, ya las probé. ¡Me encantan!",
+     "exampleDe": "Ja, schon probiert. Ich liebe sie!",
+     "next": "mas"
+    },
+    {
+     "label": "Nein, noch nie",
+     "keywords": [
+      "no",
+      "nunca",
+      "primera"
+     ],
+     "example": "No, nunca. ¡Es la primera vez!",
+     "exampleDe": "Nein, noch nie. Das ist das erste Mal!",
+     "next": "primera"
+    }
+   ]
+  },
+  "primera": {
+   "speaker": "Rosa",
+   "es": "¡Entonces prueba! ¿Qué tal?",
+   "de": "Dann probier! Und?",
+   "task": "Sag, wie es dir schmeckt.",
+   "options": [
+    {
+     "label": "Lob",
+     "keywords": [
+      "rico",
+      "delicioso",
+      "full bueno",
+      "buenisim*",
+      "me encanta"
+     ],
+     "example": "¡Está full bueno!",
+     "exampleDe": "Total lecker!",
+     "next": "mas"
+    }
+   ]
+  },
+  "mas": {
+   "speaker": "Rosa",
+   "es": "¿Quieres más?",
+   "de": "Möchtest du noch mehr?",
+   "task": "Nimm noch ein bisschen – oder sag, dass du satt bist.",
+   "options": [
+    {
+     "label": "Noch etwas",
+     "keywords": [
+      "si",
+      "un poquito",
+      "otra",
+      "mas"
+     ],
+     "example": "Sí, un poquito, por favor.",
+     "exampleDe": "Ja, ein bisschen, bitte.",
+     "next": "historia"
+    },
+    {
+     "label": "Satt",
+     "keywords": [
+      "lleno",
+      "llena",
+      "no gracias",
+      "no quiero"
+     ],
+     "example": "No, gracias, estoy lleno.",
+     "exampleDe": "Nein danke, ich bin satt.",
+     "next": "historia"
+    }
+   ]
+  },
+  "historia": {
+   "speaker": "Andrés",
+   "es": "Oye, cuéntale a mi mamá: ¿qué hiciste ayer?",
+   "de": "Erzähl meiner Mama doch mal: Was hast du gestern gemacht?",
+   "task": "Erzähl, was du gestern gemacht hast.",
+   "options": [
+    {
+     "label": "Erzählen",
+     "keywords": [
+      "fui",
+      "estuve",
+      "comi",
+      "visite",
+      "hice",
+      "bail*",
+      "trabaj*",
+      "conoci"
+     ],
+     "example": "Ayer fui a la playa y comí pescado.",
+     "exampleDe": "Gestern war ich am Strand und habe Fisch gegessen.",
+     "next": "despedida"
+    }
+   ]
+  },
+  "despedida": {
+   "speaker": "Rosa",
+   "es": "¡Qué bueno! ¿Y cuándo vuelves a Acarigua?",
+   "de": "Wie schön! Und wann kommst du wieder nach Acarigua?",
+   "task": "Sag, dass du gern bald wiederkommen würdest.",
+   "options": [
+    {
+     "label": "Wiederkommen",
+     "keywords": [
+      "volver",
+      "pronto",
+      "proximo",
+      "ojala",
+      "si dios quiere",
+      "me gustaria"
+     ],
+     "example": "Me gustaría volver pronto.",
+     "exampleDe": "Ich würde gern bald wiederkommen.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Rosa",
+   "es": "¡Esta es tu casa, mijo! ¡Que Dios te bendiga!",
+   "de": "Hier bist du immer zu Hause, mein Lieber! Gott segne dich!"
+  }
+ }
+}

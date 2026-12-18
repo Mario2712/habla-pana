@@ -1,0 +1,231 @@
+{
+ "id": "s07-tienda",
+ "title": "Ein Hemd kaufen",
+ "subtitle": "Farbe, Größe, anprobieren, zahlen",
+ "cover": "👕",
+ "after": 19,
+ "setting": "Du brauchst ein leichtes Hemd und gehst in einen Laden im Zentrum.",
+ "voices": {
+  "Vendedora": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Vendedora",
+   "es": "¡Buenas! ¿Le puedo ayudar en algo?",
+   "de": "Hallo! Kann ich Ihnen helfen?",
+   "task": "Sag, was du suchst – oder dass du nur schaust.",
+   "options": [
+    {
+     "label": "Etwas suchen",
+     "keywords": [
+      "busco",
+      "camisa",
+      "pantalon",
+      "quiero"
+     ],
+     "example": "Sí, busco una camisa.",
+     "exampleDe": "Ja, ich suche ein Hemd.",
+     "next": "color"
+    },
+    {
+     "label": "Nur schauen",
+     "keywords": [
+      "mirando",
+      "solo"
+     ],
+     "example": "No, gracias, solo estoy mirando.",
+     "exampleDe": "Nein danke, ich schaue nur.",
+     "next": "mirando"
+    }
+   ]
+  },
+  "mirando": {
+   "speaker": "Vendedora",
+   "es": "Tranquilo, cualquier cosa me avisa.",
+   "de": "Kein Problem, sagen Sie einfach Bescheid.",
+   "task": "Ruf sie: Du suchst doch ein Hemd.",
+   "options": [
+    {
+     "label": "Doch etwas suchen",
+     "keywords": [
+      "busco",
+      "disculpe",
+      "perdon",
+      "camisa"
+     ],
+     "example": "Disculpe, busco una camisa.",
+     "exampleDe": "Entschuldigung, ich suche ein Hemd.",
+     "next": "color"
+    }
+   ]
+  },
+  "color": {
+   "speaker": "Vendedora",
+   "es": "¿De qué color la quiere?",
+   "de": "In welcher Farbe möchten Sie es?",
+   "task": "Sag eine Farbe.",
+   "options": [
+    {
+     "label": "Farbe",
+     "keywords": [
+      "azul",
+      "blanc*",
+      "negr*",
+      "roj*",
+      "verde",
+      "amarill*"
+     ],
+     "example": "Azul o blanca.",
+     "exampleDe": "Blau oder weiß.",
+     "next": "talla"
+    }
+   ]
+  },
+  "talla": {
+   "speaker": "Vendedora",
+   "es": "Tenemos esta. ¿Qué talla usa?",
+   "de": "Wir haben dieses. Welche Größe tragen Sie?",
+   "task": "Sag deine Größe.",
+   "options": [
+    {
+     "label": "Größe",
+     "keywords": [
+      "talla",
+      "m",
+      "l",
+      "s",
+      "xl",
+      "eme",
+      "ele",
+      "mediana",
+      "grande"
+     ],
+     "example": "Talla M.",
+     "exampleDe": "Größe M.",
+     "next": "probar"
+    }
+   ]
+  },
+  "probar": {
+   "speaker": "Vendedora",
+   "es": "Aquí tiene. ¿Se la quiere probar?",
+   "de": "Bitte schön. Möchten Sie es anprobieren?",
+   "task": "Sag ja.",
+   "options": [
+    {
+     "label": "Anprobieren",
+     "keywords": [
+      "si",
+      "claro",
+      "probar",
+      "me la puedo"
+     ],
+     "example": "Sí, ¿me la puedo probar?",
+     "exampleDe": "Ja, kann ich es anprobieren?",
+     "next": "queda"
+    }
+   ]
+  },
+  "queda": {
+   "speaker": "Vendedora",
+   "es": "¿Y? ¿Cómo le queda?",
+   "de": "Und? Wie passt es?",
+   "task": "Sag, wie es passt.",
+   "options": [
+    {
+     "label": "Passt",
+     "keywords": [
+      "bien",
+      "perfect*"
+     ],
+     "example": "Me queda bien.",
+     "exampleDe": "Es passt gut.",
+     "next": "llevar"
+    },
+    {
+     "label": "Zu groß oder zu klein",
+     "keywords": [
+      "grande",
+      "pequen*",
+      "no me queda",
+      "no me queda bien"
+     ],
+     "example": "Me queda un poco grande.",
+     "exampleDe": "Es ist mir etwas zu groß.",
+     "next": "otra"
+    }
+   ]
+  },
+  "otra": {
+   "speaker": "Vendedora",
+   "es": "Le traigo otra talla… ¿Y esta?",
+   "de": "Ich bringe Ihnen eine andere Größe … Und dieses?",
+   "task": "Sag, dass es jetzt passt.",
+   "options": [
+    {
+     "label": "Passt jetzt",
+     "keywords": [
+      "bien",
+      "perfect*",
+      "mejor"
+     ],
+     "example": "¡Esta sí me queda bien!",
+     "exampleDe": "Das passt jetzt gut!",
+     "next": "llevar"
+    }
+   ]
+  },
+  "llevar": {
+   "speaker": "Vendedora",
+   "es": "¡Le queda muy bien! ¿Se la lleva?",
+   "de": "Steht Ihnen sehr gut! Nehmen Sie es?",
+   "task": "Sag, dass du es nimmst, und frag nach dem Preis.",
+   "options": [
+    {
+     "label": "Nehmen",
+     "keywords": [
+      "me la llevo",
+      "si",
+      "cuanto"
+     ],
+     "example": "Sí, me la llevo. ¿Cuánto cuesta?",
+     "exampleDe": "Ja, ich nehme es. Was kostet es?",
+     "next": "precio"
+    }
+   ]
+  },
+  "precio": {
+   "speaker": "Vendedora",
+   "es": "Son treinta dólares. ¿Cómo va a pagar?",
+   "de": "Das macht dreißig Dollar. Wie zahlen Sie?",
+   "task": "Zahl mit Karte oder bar.",
+   "options": [
+    {
+     "label": "Karte",
+     "keywords": [
+      "tarjeta"
+     ],
+     "example": "Con tarjeta.",
+     "exampleDe": "Mit Karte.",
+     "next": "fin"
+    },
+    {
+     "label": "Bar",
+     "keywords": [
+      "efectivo",
+      "aqui tiene"
+     ],
+     "example": "En efectivo, aquí tiene.",
+     "exampleDe": "Bar, bitte schön.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Vendedora",
+   "es": "Listo. ¡Que la disfrute!",
+   "de": "Fertig. Viel Freude damit!"
+  }
+ }
+}

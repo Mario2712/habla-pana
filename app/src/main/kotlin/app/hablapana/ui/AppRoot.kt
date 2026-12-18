@@ -26,6 +26,8 @@ sealed interface Screen {
     data class Exercises(val id: String) : Screen
     data object Patterns : Screen
     data object Daily : Screen
+    data object Scenes : Screen
+    data class Scene(val id: String) : Screen
     data object Book : Screen
     data object Phrasebook : Screen
     data object Run : Screen
@@ -57,7 +59,7 @@ private fun AppContent(app: HablaApp) {
             }
         }
     }
-    BackHandler(enabled = screen != Screen.Home) { screen = Screen.Home }
+    BackHandler(enabled = screen != Screen.Home) { screen = if (screen is Screen.Scene) Screen.Scenes else Screen.Home }
     val home = { screen = Screen.Home }
 
     when (val s = screen) {
@@ -67,6 +69,7 @@ private fun AppContent(app: HablaApp) {
             openExercises = { screen = Screen.Exercises(it) },
             openPatterns = { screen = Screen.Patterns },
             openDaily = { screen = Screen.Daily },
+            openScenes = { screen = Screen.Scenes },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -90,6 +93,14 @@ private fun AppContent(app: HablaApp) {
         Screen.Patterns -> {
             StudyTimer(app)
             PatternMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
+        }
+        Screen.Scenes -> ScenesScreen(app, openScene = { screen = Screen.Scene(it) }, onBack = home)
+        is Screen.Scene -> {
+            val scene = app.scenes.byId(s.id)
+            if (scene == null) LaunchedEffect(s) { screen = Screen.Scenes } else {
+                StudyTimer(app)
+                SceneScreen(app, scene, onExit = { screen = Screen.Scenes })
+            }
         }
         Screen.Daily -> {
             StudyTimer(app)

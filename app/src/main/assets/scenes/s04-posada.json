@@ -1,0 +1,195 @@
+{
+ "id": "s04-posada",
+ "title": "Check-in mit Hindernissen",
+ "subtitle": "Einchecken, fragen, ein Problem melden",
+ "cover": "🏨",
+ "after": 16,
+ "setting": "Du kommst abends in der Posada El Sol an. An der Rezeption wartet eine Frau.",
+ "voices": {
+  "Recepcionista": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Recepcionista",
+   "es": "Buenas noches, bienvenido a la Posada El Sol. ¿Tiene reserva?",
+   "de": "Guten Abend, willkommen in der Posada El Sol. Haben Sie reserviert?",
+   "task": "Sag, dass du reserviert hast und auf welchen Namen – oder frag nach einem Zimmer.",
+   "options": [
+    {
+     "label": "Reservierung",
+     "keywords": [
+      "tengo una reserva",
+      "reserva",
+      "a nombre de"
+     ],
+     "example": "Sí, tengo una reserva a nombre de Lukas.",
+     "exampleDe": "Ja, ich habe eine Reservierung auf Lukas.",
+     "next": "noches"
+    },
+    {
+     "label": "Ohne Reservierung",
+     "keywords": [
+      "no tengo",
+      "no tengo reserva",
+      "tiene una habitacion",
+      "habitacion"
+     ],
+     "example": "No, ¿tiene una habitación?",
+     "exampleDe": "Nein, haben Sie ein Zimmer?",
+     "next": "sin_reserva"
+    }
+   ]
+  },
+  "sin_reserva": {
+   "speaker": "Recepcionista",
+   "es": "Sí, tenemos una habitación doble. ¿Para cuántas noches?",
+   "de": "Ja, wir haben ein Doppelzimmer. Für wie viele Nächte?",
+   "task": "Sag, wie lange du bleibst.",
+   "options": [
+    {
+     "label": "Nächte",
+     "keywords": [
+      "noche*",
+      "dia*",
+      "semana*"
+     ],
+     "example": "Para tres noches, por favor.",
+     "exampleDe": "Für drei Nächte, bitte.",
+     "next": "llave"
+    }
+   ]
+  },
+  "noches": {
+   "speaker": "Recepcionista",
+   "es": "Aquí está: tres noches, habitación doble. ¿Correcto?",
+   "de": "Hier ist es: drei Nächte, Doppelzimmer. Richtig?",
+   "task": "Bestätige.",
+   "options": [
+    {
+     "label": "Bestätigen",
+     "keywords": [
+      "si",
+      "correcto",
+      "perfecto",
+      "exacto"
+     ],
+     "example": "Sí, correcto.",
+     "exampleDe": "Ja, richtig.",
+     "next": "llave"
+    }
+   ]
+  },
+  "llave": {
+   "speaker": "Recepcionista",
+   "es": "Perfecto. Aquí tiene la llave. El desayuno es de siete a diez.",
+   "de": "Perfekt. Hier ist der Schlüssel. Frühstück gibt es von sieben bis zehn.",
+   "task": "Frag nach dem WLAN-Passwort.",
+   "options": [
+    {
+     "label": "WLAN",
+     "keywords": [
+      "wifi",
+      "clave",
+      "contrasena",
+      "internet"
+     ],
+     "example": "Gracias. ¿Cuál es la clave del wifi?",
+     "exampleDe": "Danke. Wie ist das WLAN-Passwort?",
+     "next": "wifi"
+    }
+   ]
+  },
+  "wifi": {
+   "speaker": "Recepcionista",
+   "es": "La clave es «solysol», todo junto. ¿Algo más?",
+   "de": "Das Passwort ist „solysol“, zusammengeschrieben. Noch etwas?",
+   "task": "Sag gute Nacht – oder frag, ob es eine Apotheke in der Nähe gibt.",
+   "options": [
+    {
+     "label": "Gute Nacht",
+     "keywords": [
+      "no gracias",
+      "nada mas",
+      "buenas noches",
+      "no"
+     ],
+     "example": "No, gracias. Buenas noches.",
+     "exampleDe": "Nein danke. Gute Nacht.",
+     "next": "manana"
+    },
+    {
+     "label": "Apotheke",
+     "keywords": [
+      "farmacia"
+     ],
+     "example": "¿Hay una farmacia por aquí?",
+     "exampleDe": "Gibt es hier eine Apotheke?",
+     "next": "farmacia"
+    }
+   ]
+  },
+  "farmacia": {
+   "speaker": "Recepcionista",
+   "es": "Sí, a dos cuadras, a la derecha.",
+   "de": "Ja, zwei Blocks weiter, rechts.",
+   "task": "Bedank dich und sag gute Nacht.",
+   "options": [
+    {
+     "label": "Danke",
+     "keywords": [
+      "gracias",
+      "buenas noches"
+     ],
+     "example": "¡Muchas gracias! Buenas noches.",
+     "exampleDe": "Vielen Dank! Gute Nacht.",
+     "next": "manana"
+    }
+   ]
+  },
+  "manana": {
+   "speaker": "Recepcionista",
+   "es": "(Am nächsten Morgen) Buenos días. ¿Durmió bien?",
+   "de": "(Am nächsten Morgen) Guten Morgen. Haben Sie gut geschlafen?",
+   "task": "Sag, dass die Dusche kein warmes Wasser hat.",
+   "options": [
+    {
+     "label": "Problem melden",
+     "keywords": [
+      "ducha",
+      "agua caliente",
+      "no funciona",
+      "no hay"
+     ],
+     "example": "Sí, pero la ducha no funciona. No hay agua caliente.",
+     "exampleDe": "Ja, aber die Dusche geht nicht. Es gibt kein warmes Wasser.",
+     "next": "disculpa"
+    }
+   ]
+  },
+  "disculpa": {
+   "speaker": "Recepcionista",
+   "es": "¡Ay, disculpe! Ahorita mando a alguien.",
+   "de": "Oh, Entschuldigung! Ich schicke gleich jemanden.",
+   "task": "Bedank dich.",
+   "options": [
+    {
+     "label": "Danke",
+     "keywords": [
+      "gracias",
+      "muy amable",
+      "perfecto"
+     ],
+     "example": "Gracias, muy amable.",
+     "exampleDe": "Danke, sehr freundlich.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Recepcionista",
+   "es": "A la orden. ¡Que tenga un buen día!",
+   "de": "Gern geschehen. Einen schönen Tag!"
+  }
+ }
+}

@@ -96,3 +96,21 @@ for f in sorted(src.glob("*.json")):
             md += special(st) or []
     (out / f"lektion-{L['number']:02d}.md").write_text("\n".join(md), encoding="utf-8")
     print("geschrieben:", out / f"lektion-{L['number']:02d}.md")
+
+# Szenen
+scenes = sorted((root / "app/src/main/assets/scenes").glob("*.json"))
+if scenes:
+    md = ["# Szenen", "", "Ganze Gespräche zum Durchspielen. Bitte prüfen: Würde man das in Venezuela so sagen? "
+          "Bei „Stichwörter“ steht, woran die App eine Antwort erkennt.", ""]
+    for f in scenes:
+        S = json.loads(f.read_text(encoding="utf-8"))
+        md += [f"## {S['cover']} {S['title']} (ab Lektion {S['after']})", "", f"*{S['setting']}*", ""]
+        for nid, nd in S["nodes"].items():
+            md += [f"**[{nid}] {nd['speaker']}:** **{nd['es']}**  ", f"{nd['de']}", ""]
+            if nd.get("task"):
+                md += [f"👉 {nd['task']}", ""]
+                md += ["| Antwort | Beispiel | Stichwörter | weiter zu |", "|---|---|---|---|"]
+                md += [f"| {cell(o['label'])} | **{cell(o['example'])}** ({cell(o.get('exampleDe',''))}) | {cell(', '.join(o['keywords']))} | {o['next']} |" for o in nd["options"]]
+                md += [""]
+    (out / "szenen.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / "szenen.md")
