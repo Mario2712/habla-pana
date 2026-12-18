@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.content.ContextCompat
 import app.hablapana.audio.Speaker
+import app.hablapana.core.Cue
 import app.hablapana.core.Lang
 import app.hablapana.core.RunItem
 import app.hablapana.core.RunPlan
@@ -28,7 +29,7 @@ class RunController(
     private val speaker: Speaker,
     private val progress: ProgressRepository,
 ) {
-    enum class Phase { INTRO, PROMPT, THINK, SOLUTION, REPEAT, DONE }
+    enum class Phase { INTRO, NARRATE, PROMPT, THINK, SOLUTION, REPEAT, DONE }
 
     data class State(
         val running: Boolean = false,
@@ -36,7 +37,11 @@ class RunController(
         val title: String = "",
         val index: Int = 0,
         val total: Int = 0,
+        /** Aktueller Übungssatz (bei Abfragen) */
         val item: RunItem? = null,
+        /** Aktuell vorgelesener Text (bei Erklärungen, Dialogen, Ansagen) */
+        val text: String? = null,
+        val textLang: Lang = Lang.DE,
         val phase: Phase = Phase.INTRO,
     )
 
@@ -45,75 +50,57 @@ class RunController(
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var job: Job? = null
-    private var items: List<RunItem> = emptyList()
+    private var cues: List<Cue> = emptyList()
     private var pauseFactor = 1f
     private var repeat = true
-    private var announce = true
-    private var hardStart = Int.MAX_VALUE
     private var startedAt = 0L
 
-    /**
-     * @param hard schwierige Wörter, die nach den normalen Sätzen noch einmal kommen
-     * @param announce alle 10 Sätze eine kurze Zwischenansage
-     */
-    fun start(
-        title: String,
-        items: List<RunItem>,
-        pauseFactor: Float,
-        repeat: Boolean,
-        hard: List<RunItem> = emptyList(),
-        announce: Boolean = true,
-    ) {
-        val extra = hard.filter { h -> items.none { it.es == h.es } }
-        if (items.isEmpty() && extra.isEmpty()) return
-        this.items = items + extra
-        this.hardStart = if (extra.isEmpty()) Int.MAX_VALUE else items.size
+    /** Spielt eine Folge von Bausteinen ab: ein Satztraining oder eine ganze Hörlektion. */
+    fun start(title: String, cues: List<Cue>, pauseFactor: Float, repeat: Boolean) {
+        if (cues.isEmpty()) return
+        this.cues = cues
         this.pauseFactor = pauseFactor
         this.repeat = repeat
-        this.announce = announce
-        val items = this.items
         startedAt = System.currentTimeMillis()
-        _state.value = State(running = true, title = title, total = items.size, item = items.first())
+        _state.value = State(running = true, title = title, total = cues.size)
         ContextCompat.startForegroundService(context, Intent(context, RunService::class.java))
-        play(0, withIntro = true)
+        play(0)
     }
 
-    private fun play(from: Int, withIntro: Boolean = false) {
+    private fun play(from: Int) {
         job?.cancel()
         _state.update { it.copy(paused = false) }
         job = scope.launch {
-            if (withIntro) {
-                _state.update { it.copy(phase = Phase.INTRO) }
-                speaker.speak("Lauf-Modus. Hör den deutschen Satz und sag ihn laut auf Spanisch. Los geht's!", Lang.DE)
-                delay(800)
-            }
-            for (i in from until items.size) {
-                val item = items[i]
-                if (i == hardStart) {
-                    _state.update { it.copy(index = i, item = null, phase = Phase.INTRO) }
-                    speaker.speak("Und jetzt nochmal die schwierigen Wörter aus deinem Wiederholungsstapel.", Lang.DE)
-                    delay(600)
-                } else if (announce && i > from && i % 10 == 0) {
-                    _state.update { it.copy(phase = Phase.INTRO) }
-                    val left = items.size - i
-                    speaker.speak("Noch $left ${if (left == 1) "Satz" else "Sätze"}. Weiter so!", Lang.DE)
-                    delay(500)
+            for (i in from until cues.size) {
+                when (val cue = cues[i]) {
+                    is Cue.Say -> {
+                        _state.update { it.copy(index = i, item = null, text = cue.text, textLang = cue.lang, phase = Phase.NARRATE) }
+                        speaker.speak(cue.text, cue.lang, pitch = cue.pitch)
+                        delay(250)
+                    }
+                    is Cue.Pause -> {
+                        _state.update { it.copy(index = i, phase = if (it.phase == Phase.NARRATE) Phase.THINK else it.phase) }
+                        delay((cue.millis * pauseFactor).toLong())
+                    }
+                    is Cue.Prompt -> {
+                        val item = cue.item
+                        _state.update { it.copy(index = i, item = item, text = null, phase = Phase.PROMPT) }
+                        speaker.speak(item.de, Lang.DE)
+                        item.from?.let { speaker.speak(it, Lang.ES) }
+                        _state.update { it.copy(phase = Phase.THINK) }
+                        delay(RunPlan.pauseMillis(item.es, pauseFactor))
+                        _state.update { it.copy(phase = Phase.SOLUTION) }
+                        speaker.speak(item.es, Lang.ES)
+                        if (repeat) {
+                            delay(900)
+                            speaker.speak(item.es, Lang.ES)
+                        }
+                        _state.update { it.copy(phase = Phase.REPEAT) }
+                        delay(RunPlan.pauseMillis(item.es, pauseFactor * 0.7f))
+                    }
                 }
-                _state.update { it.copy(index = i, item = item, phase = Phase.PROMPT) }
-                speaker.speak(item.de, Lang.DE)
-                _state.update { it.copy(phase = Phase.THINK) }
-                delay(RunPlan.pauseMillis(item.es, pauseFactor))
-                _state.update { it.copy(phase = Phase.SOLUTION) }
-                speaker.speak(item.es, Lang.ES)
-                if (repeat) {
-                    delay(900)
-                    speaker.speak(item.es, Lang.ES)
-                }
-                _state.update { it.copy(phase = Phase.REPEAT) }
-                delay(RunPlan.pauseMillis(item.es, pauseFactor * 0.7f))
             }
-            _state.update { it.copy(phase = Phase.DONE) }
-            speaker.speak("¡Muy bien! Geschafft. Bis zum nächsten Lauf!", Lang.DE)
+            _state.update { it.copy(phase = Phase.DONE, item = null, text = null) }
             stop()
         }
     }
@@ -132,16 +119,22 @@ class RunController(
 
     fun togglePause() = if (_state.value.paused) resume() else pause()
 
-    /** Weiter zum nächsten Satz. */
+    /** Weiter zum nächsten Baustein (Pausen werden übersprungen). */
     fun next() {
         val s = _state.value
-        if (s.running) play((s.index + 1).coerceAtMost(items.lastIndex))
+        if (!s.running) return
+        var i = (s.index + 1).coerceAtMost(cues.lastIndex)
+        while (i < cues.lastIndex && cues[i] is Cue.Pause) i++
+        play(i)
     }
 
-    /** Den aktuellen Satz nochmal. */
+    /** Den aktuellen Satz nochmal (bei einer Pause: das davor). */
     fun again() {
         val s = _state.value
-        if (s.running) play(s.index)
+        if (!s.running) return
+        var i = s.index
+        while (i > 0 && cues[i] is Cue.Pause) i--
+        play(i)
     }
 
     fun stop() {

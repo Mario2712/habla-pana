@@ -52,6 +52,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
 import app.hablapana.core.Lesson
+import app.hablapana.core.Episode
+import app.hablapana.core.Lang
 import app.hablapana.core.RunPlan
 import app.hablapana.run.RunController
 import app.hablapana.ui.theme.Brand
@@ -83,14 +85,25 @@ private fun Setup(app: HablaApp) {
     val completed = remember(progress) { all.filter { progress.isCompleted(it.id) } }
     val unlocked = remember(progress) { all.filterIndexed { i, _ -> progress.isUnlocked(all, i) } }
     // null = alles gemischt aus abgeschlossenen Lektionen
-    var source by remember { mutableStateOf<Lesson?>(if (completed.isEmpty()) unlocked.firstOrNull() else null) }
+    val current = remember(progress) { unlocked.firstOrNull { !progress.isCompleted(it.id) } ?: unlocked.lastOrNull() }
+    var source by remember {
+        mutableStateOf<Lesson?>(if (settings.runEpisode || completed.isEmpty()) current else null)
+    }
+    val episode = settings.runEpisode
+    val episodeCues = remember(source, episode) { source?.takeIf { episode }?.let { Episode.build(it) } }
 
     fun start() {
+        val cues = episodeCues
+        if (cues != null) {
+            val lesson = source ?: return
+            app.run.start("Hörlektion ${lesson.number} · ${lesson.title}", cues, settings.runPause, settings.runRepeat)
+            return
+        }
         val lessons = source?.let { listOf(it) } ?: completed
         val items = RunPlan.items(lessons, RunPlan.itemsForMinutes(settings.runMinutes))
         val title = source?.let { "Lektion ${it.number} · ${it.title}" } ?: "Alles gemischt"
         val hard = if (settings.runHardWords) RunPlan.hardItems(progress.cards.values) else emptyList()
-        app.run.start(title, items, settings.runPause, settings.runRepeat, hard = hard, announce = settings.runAnnounce)
+        app.run.start(title, RunPlan.cues(items, hard, settings.runAnnounce), settings.runPause, settings.runRepeat)
     }
     val notifications = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { start() }
     fun update(change: (app.hablapana.core.Settings) -> app.hablapana.core.Settings) =
@@ -110,9 +123,25 @@ private fun Setup(app: HablaApp) {
                 }
             }
         }
-        item { Text("Dauer", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
+        item { Text("Art", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
         item {
-            ChoiceRow(listOf(10 to "10 Min", 20 to "20 Min", 30 to "30 Min"), settings.runMinutes) { m -> update { it.copy(runMinutes = m) } }
+            ChoiceRow(listOf(true to "🎧 Hörlektion", false to "🔀 Satztraining"), episode) { v ->
+                update { it.copy(runEpisode = v) }
+                if (v && source == null) source = current
+            }
+        }
+        item {
+            Text(
+                if (episode) "Eine ganze Lektion zum Anhören, wie eine Podcast-Folge: Andrés erklärt, du sprichst, er löst auf. Dialoge, Umbauen und „Erzähl mal“ inklusive."
+                else "Nur Sätze: deutsch hören, spanisch sagen. Gemischt aus einer oder allen abgeschlossenen Lektionen.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
+        if (!episode) {
+            item { Text("Dauer", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
+            item {
+                ChoiceRow(listOf(10 to "10 Min", 20 to "20 Min", 30 to "30 Min"), settings.runMinutes) { m -> update { it.copy(runMinutes = m) } }
+            }
         }
         item { Text("Denkpause", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
         item {
@@ -124,7 +153,7 @@ private fun Setup(app: HablaApp) {
                 Switch(checked = settings.runRepeat, onCheckedChange = { v -> update { it.copy(runRepeat = v) } })
             }
         }
-        item {
+        if (!episode) item {
             val hardCount = remember(progress.cards) { RunPlan.hardItems(progress.cards.values).size }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
@@ -138,7 +167,7 @@ private fun Setup(app: HablaApp) {
                 Switch(checked = settings.runHardWords, onCheckedChange = { v -> update { it.copy(runHardWords = v) } })
             }
         }
-        item {
+        if (!episode) item {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Zwischenansagen", fontWeight = FontWeight.Bold)
@@ -147,14 +176,21 @@ private fun Setup(app: HablaApp) {
                 Switch(checked = settings.runAnnounce, onCheckedChange = { v -> update { it.copy(runAnnounce = v) } })
             }
         }
-        item { Text("Was üben?", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
-        if (completed.isNotEmpty()) {
+        item { Text(if (episode) "Welche Lektion?" else "Was üben?", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) }
+        if (!episode && completed.isNotEmpty()) {
             item {
                 SourceRow("🔀 Alles gemischt", "${completed.size} abgeschlossene Lektionen, immer neue Sätze", source == null) { source = null }
             }
         }
         items(unlocked, key = { it.id }) { lesson ->
-            SourceRow("${lesson.cover} ${lesson.number} · ${lesson.title}", lesson.subtitle, source?.id == lesson.id) { source = lesson }
+            val minutes = remember(lesson.id, episode) {
+                if (episode) RunPlan.minutes(Episode.build(lesson), settings.runPause, settings.runRepeat) else 0
+            }
+            SourceRow(
+                "${lesson.cover} ${lesson.number} · ${lesson.title}",
+                if (episode) "${lesson.subtitle} · ca. $minutes Min" else lesson.subtitle,
+                source?.id == lesson.id,
+            ) { source = lesson }
         }
         item {
             Spacer(Modifier.height(4.dp))
@@ -164,7 +200,7 @@ private fun Setup(app: HablaApp) {
                 } else {
                     start()
                 }
-            }, enabled = source != null || completed.isNotEmpty())
+            }, enabled = source != null || (!episode && completed.isNotEmpty()))
         }
     }
 }
@@ -203,6 +239,7 @@ private fun Running(app: HablaApp, s: RunController.State) {
     val item = s.item
     val (label, color) = when (s.phase) {
         RunController.Phase.INTRO -> "Gleich geht's los …" to Brand.navyLight
+        RunController.Phase.NARRATE -> (if (s.textLang == Lang.ES) "🇪🇸 Hör zu" else "🎧 Andrés erklärt") to Brand.navy
         RunController.Phase.PROMPT -> "🇩🇪 Hör zu" to Brand.navyLight
         RunController.Phase.THINK -> "🗣️ Jetzt du! Auf Spanisch" to Brand.sun
         RunController.Phase.SOLUTION -> "🇪🇸 Lösung" to Color(0xFF2E7D4F)
@@ -213,7 +250,7 @@ private fun Running(app: HablaApp, s: RunController.State) {
     Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text(s.title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         LinearProgressIndicator(progress = { (s.index + 1f) / s.total.coerceAtLeast(1) }, modifier = Modifier.fillMaxWidth())
-        Text("${s.index + 1} von ${s.total}${if (s.paused) " · pausiert" else ""}", style = MaterialTheme.typography.labelLarge)
+        Text("${(s.index + 1) * 100 / s.total.coerceAtLeast(1)} %${if (s.paused) " · pausiert" else ""}", style = MaterialTheme.typography.labelLarge)
         Box(
             Modifier.fillMaxWidth().weight(1f).clip(RoundedCornerShape(28.dp))
                 .background(Brush.verticalGradient(listOf(color, color.copy(alpha = 0.75f))))
@@ -222,8 +259,15 @@ private fun Running(app: HablaApp, s: RunController.State) {
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp)) {
                 Text(label, color = Color.White, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)
+                val text = s.text
+                if (item == null && text != null) {
+                    Text(text, color = Color.White, textAlign = TextAlign.Center,
+                        style = if (s.textLang == Lang.ES) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleMedium,
+                        fontWeight = if (s.textLang == Lang.ES) FontWeight.ExtraBold else FontWeight.Normal)
+                }
                 if (item != null) {
                     Text(item.de, color = Color.White, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center)
+                    item.from?.let { Text("🔄 $it", color = Color.White, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center) }
                     Text(if (showSolution) item.es else "…", color = Color.White, style = MaterialTheme.typography.headlineMedium,
                         fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center)
                 }

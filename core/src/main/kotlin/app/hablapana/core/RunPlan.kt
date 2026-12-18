@@ -4,8 +4,21 @@ import kotlin.math.max
 import kotlin.math.roundToInt
 import kotlin.random.Random
 
-/** Ein Satz im Lauf-Modus: deutsch vorgelesen, spanisch beantwortet. */
-data class RunItem(val de: String, val es: String)
+/**
+ * Ein Satz im Lauf-Modus: deutsch vorgelesen, spanisch beantwortet.
+ * Beim Umbauen ist [de] die Anweisung und [from] der spanische Ausgangssatz.
+ */
+data class RunItem(val de: String, val es: String, val from: String? = null)
+
+/** Ein Baustein dessen, was der Lauf-Modus abspielt. */
+sealed interface Cue {
+    /** Etwas vorlesen (Erklärung, Dialogzeile, Ansage). */
+    data class Say(val text: String, val lang: Lang, val pitch: Float = 1f) : Cue
+    /** Satz vorlesen, Denkpause, Lösung. */
+    data class Prompt(val item: RunItem) : Cue
+    /** Stille, z. B. zum freien Sprechen. */
+    data class Pause(val millis: Long) : Cue
+}
 
 /** Stellt die Sätze für den Lauf-Modus zusammen und berechnet die Denkpausen. */
 object RunPlan {
@@ -59,6 +72,43 @@ object RunPlan {
             }
             .distinctBy { it.es }
             .take(max)
+
+    /**
+     * Ablauf für das Satztraining: Begrüßung, Sätze, alle 10 Sätze eine Zwischenansage,
+     * am Ende die schwierigen Wörter, Verabschiedung.
+     */
+    fun cues(items: List<RunItem>, hard: List<RunItem> = emptyList(), announce: Boolean = true): List<Cue> {
+        val extra = hard.filter { h -> items.none { it.es == h.es } }
+        val all = items + extra
+        if (all.isEmpty()) return emptyList()
+        val out = mutableListOf<Cue>(Cue.Say("Lauf-Modus. Hör den deutschen Satz und sag ihn laut auf Spanisch. Los geht's!", Lang.DE))
+        all.forEachIndexed { i, item ->
+            if (extra.isNotEmpty() && i == items.size) {
+                out += Cue.Say("Und jetzt nochmal die schwierigen Wörter aus deinem Wiederholungsstapel.", Lang.DE)
+            } else if (announce && i > 0 && i % 10 == 0) {
+                val left = all.size - i
+                out += Cue.Say("Noch $left ${if (left == 1) "Satz" else "Sätze"}. Weiter so!", Lang.DE)
+            }
+            out += Cue.Prompt(item)
+        }
+        out += Cue.Say("¡Muy bien! Geschafft. Bis zum nächsten Lauf!", Lang.DE)
+        return out
+    }
+
+    /** Geschätzte Dauer in Minuten (Sprechen etwa 13 Zeichen pro Sekunde, dazu die Pausen). */
+    fun minutes(cues: List<Cue>, pauseFactor: Float = 1f, repeat: Boolean = true): Int {
+        fun talk(t: String) = 400 + t.length * 1000L / 13
+        val ms = cues.sumOf { c ->
+            when (c) {
+                is Cue.Say -> talk(c.text) + 300
+                is Cue.Pause -> c.millis
+                is Cue.Prompt -> talk(c.item.de) + (c.item.from?.let(::talk) ?: 0) +
+                    pauseMillis(c.item.es, pauseFactor) + talk(c.item.es) * (if (repeat) 2 else 1) +
+                    pauseMillis(c.item.es, pauseFactor * 0.7f)
+            }
+        }
+        return ((ms + 30_000) / 60_000).toInt().coerceAtLeast(1)
+    }
 
     /** Unter diesem Ease-Wert gilt eine Karte als schwierig (nach „Schwer“ oder „Nochmal“). */
     const val HARD_EASE = 2.4

@@ -49,6 +49,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
+import app.hablapana.core.DailyMix
 import app.hablapana.core.Lesson
 import app.hablapana.core.Progress
 import app.hablapana.data.ProgressRepository
@@ -65,6 +66,7 @@ fun HomeScreen(
     openLesson: (String) -> Unit,
     openExercises: (String) -> Unit,
     openPatterns: () -> Unit,
+    openDaily: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -95,6 +97,7 @@ fun HomeScreen(
         ) {
             item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
             item { WeekStrip(progress, today) }
+            item { DailyCard(progress, today, openDaily) }
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -107,7 +110,7 @@ fun HomeScreen(
                     }
                     Tile(
                         if (run.running) "🏃 läuft …" else "🏃",
-                        if (run.running) "Lauf-Modus · ${run.index + 1} von ${run.total}" else "Lauf-Modus · freihändig lernen, z. B. beim Joggen",
+                        if (run.running) "Lauf-Modus · ${run.title} · ${(run.index + 1) * 100 / run.total.coerceAtLeast(1)} %" else "Lauf-Modus · Hörlektion oder Satztraining, z. B. beim Joggen",
                         Modifier.fillMaxWidth(),
                         onClick = openRun,
                     )
@@ -239,6 +242,40 @@ private fun WeekStrip(progress: Progress, today: Long) {
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
+/** Täglicher Mix: hervorgehoben, weil er das Gelernte aus allen Lektionen frisch hält. */
+@Composable
+private fun DailyCard(progress: Progress, today: Long, onClick: () -> Unit) {
+    val ready = progress.completed.isNotEmpty()
+    val done = progress.dailyDone == today
+    val due = remember(progress, today) { progress.dueItems(today) }
+    Card(
+        onClick = onClick,
+        enabled = ready,
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else Brand.sun.copy(alpha = 0.22f),
+        ),
+    ) {
+        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(if (done) "✅" else "☀️", fontSize = 30.sp)
+            Column(Modifier.padding(start = 14.dp).weight(1f)) {
+                Text("Täglicher Mix", fontWeight = FontWeight.ExtraBold, style = MaterialTheme.typography.titleMedium)
+                Text(
+                    when {
+                        !ready -> "Nach deiner ersten Lektion geht's los."
+                        done -> "Heute geschafft. ¡Chévere! Noch eine Runde geht immer."
+                        due > 0 -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · $due fällig"
+                        else -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · etwa 10 Minuten"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
+            if (ready && !done) Text("▶", fontSize = 22.sp, color = Brand.navy, fontWeight = FontWeight.ExtraBold)
+        }
+    }
+}
+
 @Composable
 private fun Tile(big: String, label: String, modifier: Modifier, enabled: Boolean = true, onClick: () -> Unit) {
     Card(

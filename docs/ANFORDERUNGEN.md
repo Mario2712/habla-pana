@@ -200,6 +200,11 @@ Abstimmung.
 | AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11). Stand: Lektion 26–40 erstellt, Gegenlesen offen | MVP+ |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm. Stand: umgesetzt (Vordergrunddienst, Kopfhörertasten, Benachrichtigung; ohne Spracherkennung) | V2 |
 | AP15 | Übungen erweitern | Alle Lektionen: „Von früher“ (ältere Muster mit neuem Stoff verbinden), neue Übungsart „Umbauen“; Lektion 14–40 zusätzlich „Noch mehr Übung“ (Hören, Lückentext, Antworten). Stand: umgesetzt, Gegenlesen offen | MVP+ |
+| AP16 | Täglicher Mix | 15 Aufgaben aus allen abgeschlossenen Lektionen, Lernkartei mit Fächern (fällige und falsche zuerst, neue aus den letzten Lektionen). Stand: umgesetzt | MVP+ |
+| AP17 | Hörlektionen im Lauf-Modus | Jede Lektion als durchgehende Podcast-Folge (Erklärungen, Dialoge, Abfragen, Umbauen, „Erzähl mal“), 12–21 Minuten. Stand: umgesetzt | MVP+ |
+| AP18 | Szenen | Ganze Gespräche mit Verzweigungen durchspielen (ohne KI). Stand: geplant | V2 |
+| AP19 | Werkzeugkasten-Lektionen | Monate und Datum, Zahlen über 100, lo/la/le, por/para, Wohnen. Stand: geplant | V2 |
+| AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 
 ## 11. Roadmap: monatelang lernen, im Urlaub sprechen

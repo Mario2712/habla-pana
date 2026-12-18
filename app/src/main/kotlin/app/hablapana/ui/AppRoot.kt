@@ -25,6 +25,7 @@ sealed interface Screen {
     data class Lesson(val id: String) : Screen
     data class Exercises(val id: String) : Screen
     data object Patterns : Screen
+    data object Daily : Screen
     data object Book : Screen
     data object Phrasebook : Screen
     data object Run : Screen
@@ -65,6 +66,7 @@ private fun AppContent(app: HablaApp) {
             openLesson = { screen = Screen.Lesson(it) },
             openExercises = { screen = Screen.Exercises(it) },
             openPatterns = { screen = Screen.Patterns },
+            openDaily = { screen = Screen.Daily },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -88,6 +90,8 @@ private fun AppContent(app: HablaApp) {
         Screen.Patterns -> {
             StudyTimer(app)
             PatternMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
+        Screen.Daily ->
+            DailyMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
         }
         Screen.Review -> {
             StudyTimer(app)

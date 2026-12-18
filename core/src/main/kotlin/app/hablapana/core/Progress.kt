@@ -21,6 +21,8 @@ data class Settings(
     /** Lauf-Modus: schwierige Wörter am Ende, Zwischenansagen alle 10 Sätze */
     val runHardWords: Boolean = true,
     val runAnnounce: Boolean = true,
+    /** Lauf-Modus: ganze Lektion als Hörlektion (true) oder gemischtes Satztraining */
+    val runEpisode: Boolean = true,
 )
 
 /** Der gesamte Lernstand; wird als JSON-Datei auf dem Gerät gespeichert. */
@@ -34,7 +36,16 @@ data class Progress(
     /** Tag → Lernzeit in Sekunden */
     val studySeconds: Map<Long, Long> = emptyMap(),
     val settings: Settings = Settings(),
+    /** Täglicher Mix: Lernstand je Aufgabe und Tag, an dem er zuletzt fertig wurde */
+    val items: Map<String, ItemStat> = emptyMap(),
+    val dailyDone: Long = -1,
 ) {
+    fun withItemResult(key: String, ok: Boolean, today: Long): Progress =
+        copy(items = items + (key to (items[key] ?: ItemStat()).after(ok, today)))
+
+    /** Aufgaben im täglichen Mix, die heute dran sind */
+    fun dueItems(today: Long): Int = items.values.count { it.due <= today }
+
     fun isCompleted(lessonId: String) = lessonId in completed
 
     fun isUnlocked(lessons: List<Lesson>, index: Int): Boolean =

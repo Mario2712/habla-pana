@@ -18,6 +18,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -33,6 +34,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
+import app.hablapana.data.ProgressRepository
+import app.hablapana.core.DailyMix
+import app.hablapana.core.DailyTask
 import app.hablapana.core.Exercises
 import app.hablapana.core.Lesson
 import app.hablapana.core.Patterns
@@ -62,9 +66,43 @@ fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
     )
 }
 
+/**
+ * Täglicher Mix: Aufgaben aus allen abgeschlossenen Lektionen, fällige zuerst.
+ * Jedes Ergebnis fließt in die Lernkartei des Mixes ein.
+ */
+@Composable
+fun DailyMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
+    val today = remember { ProgressRepository.today() }
+    val current = remember { mutableListOf<DailyTask>() }
+    TaskScreen(
+        app = app,
+        title = "☀️ Täglicher Mix",
+        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        makeTasks = {
+            val mix = DailyMix.build(lessons, app.progress.state.value.items, today)
+            current.clear()
+            current.addAll(mix)
+            mix.map { it.step }
+        },
+        onTaskResult = { i, ok ->
+            current.getOrNull(i)?.let { t -> app.progress.update { it.withItemResult(t.key, ok, today) } }
+        },
+        onFinished = { app.progress.update { it.copy(dailyDone = today) } },
+        onExit = onExit,
+    )
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun TaskScreen(app: HablaApp, title: String, names: Set<String>, makeTasks: () -> List<Step>, onExit: () -> Unit) {
+private fun TaskScreen(
+    app: HablaApp,
+    title: String,
+    names: Set<String>,
+    makeTasks: () -> List<Step>,
+    onExit: () -> Unit,
+    onTaskResult: (Int, Boolean) -> Unit = { _, _ -> },
+    onFinished: () -> Unit = {},
+) {
     val progress by app.progress.state.collectAsState()
     val context = LocalContext.current
     val listener = remember { Listener(context) }
@@ -73,6 +111,7 @@ private fun TaskScreen(app: HablaApp, title: String, names: Set<String>, makeTas
     var index by remember(round) { mutableIntStateOf(0) }
     val results = remember(round) { mutableStateMapOf<Int, Boolean>() }
     var finished by remember(round) { mutableStateOf(false) }
+    LaunchedEffect(round, finished) { if (finished) onFinished() }
 
     Scaffold(
         topBar = {
@@ -123,7 +162,12 @@ private fun TaskScreen(app: HablaApp, title: String, names: Set<String>, makeTas
                         listener = listener,
                         settings = progress.settings,
                         names = names,
-                        onResult = { ok -> if (index !in results) results[index] = ok },
+                        onResult = { ok ->
+                            if (index !in results) {
+                                results[index] = ok
+                                onTaskResult(index, ok)
+                            }
+                        },
                         onNext = { if (index < tasks.lastIndex) index++ else finished = true },
                     )
                 }

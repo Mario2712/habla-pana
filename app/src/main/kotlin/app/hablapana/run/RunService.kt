@@ -130,12 +130,12 @@ class RunService : Service() {
         val showSolution = s.phase == RunController.Phase.SOLUTION || s.phase == RunController.Phase.REPEAT
         val notification = Notification.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_run)
-            .setContentTitle(item?.de ?: "Lauf-Modus")
+            .setContentTitle(item?.de ?: s.text?.take(80) ?: s.title.ifBlank { "Lauf-Modus" })
             .setContentText(
                 when {
-                    s.paused -> "Pausiert · ${s.index + 1} von ${s.total}"
+                    s.paused -> "Pausiert · ${(s.index + 1) * 100 / s.total.coerceAtLeast(1)} %"
                     showSolution && item != null -> item.es
-                    else -> "${s.index + 1} von ${s.total} · ${s.title}"
+                    else -> "${(s.index + 1) * 100 / s.total.coerceAtLeast(1)} % · ${s.title}"
                 },
             )
             .setContentIntent(open)
