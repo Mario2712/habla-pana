@@ -48,9 +48,10 @@ def special(st):
                 f"Gilt als richtig, wenn die Antwort enthält: {' / '.join(st['accepted'])}. {st.get('tip','')}", ""]
     return None
 
-for f in sorted(src.glob("*.json")):
+for f in sorted(src.glob("*.json")) + sorted((root / "app/src/main/assets/toolbox").glob("*.json")):
     L = json.loads(f.read_text(encoding="utf-8"))
-    md = [f"# Lektion {L['number']}: {L['title']}", "", f"*{L.get('subtitle','')}*", "",
+    name = f"Werkzeugkasten {L['number'] - 100}" if L["number"] > 100 else f"Lektion {L['number']}"
+    md = [f"# {name}: {L['title']}", "", f"*{L.get('subtitle','')}*", "",
           "Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? "
           "Korrekturen einfach direkt in die Spalte schreiben oder als Kommentar notieren.", ""]
     if L.get("goals"):
@@ -94,8 +95,9 @@ for f in sorted(src.glob("*.json")):
         md += ["## Zusatzaufgaben für den Übungsmix", ""]
         for st in L["exercises"]:
             md += special(st) or []
-    (out / f"lektion-{L['number']:02d}.md").write_text("\n".join(md), encoding="utf-8")
-    print("geschrieben:", out / f"lektion-{L['number']:02d}.md")
+    fname = f"werkzeugkasten-{L['number'] - 100}.md" if L["number"] > 100 else f"lektion-{L['number']:02d}.md"
+    (out / fname).write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / fname)
 
 # Szenen
 scenes = sorted((root / "app/src/main/assets/scenes").glob("*.json"))

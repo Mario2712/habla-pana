@@ -38,7 +38,8 @@ import kotlinx.coroutines.delay
 fun PhrasebookScreen(app: HablaApp, onBack: () -> Unit) {
     val progress by app.progress.state.collectAsState()
     val all = app.lessons.all
-    val lessons = all.filterIndexed { i, l -> l.travel.isNotEmpty() && progress.isUnlocked(all, i) }
+    val lessons = all.filterIndexed { i, l -> l.travel.isNotEmpty() && progress.isUnlocked(all, i) } +
+        app.lessons.toolbox.filter { it.travel.isNotEmpty() && progress.isToolboxUnlocked(it, all) }
     val player = rememberPlayer()
 
     Scaffold(

@@ -42,6 +42,10 @@ data class Progress(
     /** Szene → Tag, an dem sie zuletzt zu Ende gespielt wurde */
     val scenes: Map<String, Long> = emptyMap(),
 ) {
+    /** Werkzeugkasten-Lektionen sind nach der angegebenen Lektion freigeschaltet. */
+    fun isToolboxUnlocked(lesson: Lesson, lessons: List<Lesson>): Boolean =
+        settings.unlockAll || lessons.getOrNull(lesson.after - 1)?.let { isCompleted(it.id) } == true
+
     /** Szenen sind nach der angegebenen Lektion freigeschaltet. */
     fun isSceneUnlocked(scene: Scene, lessons: List<Lesson>): Boolean =
         settings.unlockAll || lessons.getOrNull(scene.after - 1)?.let { isCompleted(it.id) } == true

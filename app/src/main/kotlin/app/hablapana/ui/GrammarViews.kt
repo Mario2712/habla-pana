@@ -106,7 +106,10 @@ fun GrammarStep(step: Step.Grammar, speaker: Speaker, onNext: () -> Unit) {
 @Composable
 fun PatternBookScreen(app: HablaApp, onBack: () -> Unit) {
     val progress by app.progress.state.collectAsState()
-    val lessons = remember(progress) { app.lessons.all.filterIndexed { i, _ -> progress.isUnlocked(app.lessons.all, i) } }
+    val lessons = remember(progress) {
+        app.lessons.all.filterIndexed { i, _ -> progress.isUnlocked(app.lessons.all, i) } +
+            app.lessons.toolbox.filter { progress.isToolboxUnlocked(it, app.lessons.all) }
+    }
     val player = rememberPlayer()
 
     Scaffold(
@@ -130,7 +133,7 @@ fun PatternBookScreen(app: HablaApp, onBack: () -> Unit) {
                 val grammar = lesson.steps.filterIsInstance<Step.Grammar>()
                 val patterns = lesson.steps.filterIsInstance<Step.Pattern>()
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Lektion ${lesson.number} · ${lesson.title}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                    Text("${lesson.label} · ${lesson.title}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
                     grammar.forEach { g ->
                         Text(g.title, style = MaterialTheme.typography.titleMedium)
                         GrammarTable(g) { i -> player.play { app.speaker.speak(g.spoken(g.rows[i]), Lang.ES) } }

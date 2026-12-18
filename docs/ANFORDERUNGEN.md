@@ -203,7 +203,7 @@ Abstimmung.
 | AP16 | Täglicher Mix | 15 Aufgaben aus allen abgeschlossenen Lektionen, Lernkartei mit Fächern (fällige und falsche zuerst, neue aus den letzten Lektionen). Stand: umgesetzt | MVP+ |
 | AP17 | Hörlektionen im Lauf-Modus | Jede Lektion als durchgehende Podcast-Folge (Erklärungen, Dialoge, Abfragen, Umbauen, „Erzähl mal“), 12–21 Minuten. Stand: umgesetzt | MVP+ |
 | AP18 | Szenen | Ganze Gespräche mit Verzweigungen durchspielen (ohne KI, Erkennung über Stichwörter). Stand: 10 Szenen umgesetzt (Café bis Familienessen), Gegenlesen offen | V2 |
-| AP19 | Werkzeugkasten-Lektionen | Monate und Datum, Zahlen über 100, lo/la/le, por/para, Wohnen. Stand: geplant | V2 |
+| AP19 | Werkzeugkasten-Lektionen | Monate und Datum (nach L9), große Zahlen und Preise (nach L13), lo/la/le (nach L19), por/para (nach L24), Wohnen (nach L25). Eigene Reihe, Nummern 101–105. Stand: umgesetzt, Gegenlesen offen | V2 |
 | AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 

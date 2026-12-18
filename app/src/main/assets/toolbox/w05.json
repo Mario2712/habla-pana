@@ -1,0 +1,777 @@
+{
+ "id": "w05",
+ "number": 105,
+ "after": 25,
+ "title": "En casa",
+ "subtitle": "Wohnung, Zimmer, mithelfen",
+ "minutes": 20,
+ "cover": "🏠",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich kann meine Wohnung beschreiben.",
+  "Ich kann nach Zimmern und Dingen fragen.",
+  "Ich kann meine Hilfe anbieten und um etwas bitten."
+ ],
+ "homework": "Führ deine Frau auf Spanisch durch eure Wohnung: Esta es la sala, aquí está la cocina …",
+ "travel": [
+  {
+   "es": "¿Dónde está el baño?",
+   "de": "Wo ist das Bad?"
+  },
+  {
+   "es": "¿Me prestas una toalla?",
+   "de": "Leihst du mir ein Handtuch?"
+  },
+  {
+   "es": "¿Te ayudo?",
+   "de": "Soll ich dir helfen?"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung",
+   "text": "Zu Gast bei der Familie, Lektion 25."
+  },
+  {
+   "type": "practice",
+   "de": "Danke für die Einladung.",
+   "es": "Gracias por la invitación."
+  },
+  {
+   "type": "practice",
+   "de": "Was für ein schönes Haus!",
+   "es": "¡Qué casa tan bonita!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "practice",
+   "de": "Nein danke, ich bin satt.",
+   "es": "No, gracias, estoy lleno."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's?"
+  },
+  {
+   "type": "dialog",
+   "title": "Pasa adelante",
+   "intro": "Rosa zeigt Lukas das Haus. Hör erst mal nur zu.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "¡Pasa adelante, mijo! Esta es la sala.",
+     "de": "Komm rein, mein Lieber! Das ist das Wohnzimmer."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué bonita! ¿Y dónde está el baño?",
+     "de": "Wie schön! Und wo ist das Bad?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Al lado de la cocina. Tu cuarto está arriba.",
+     "de": "Neben der Küche. Dein Zimmer ist oben."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Gracias. ¿Me prestas una toalla?",
+     "de": "Danke. Leihst du mir ein Handtuch?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Claro, en el cuarto hay toallas.",
+     "de": "Klar, im Zimmer gibt es Handtücher."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Te ayudo en la cocina?",
+     "de": "Soll ich dir in der Küche helfen?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡No, tranquilo! Tú eres el invitado.",
+     "de": "Nein, lass nur! Du bist der Gast."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Die Zimmer",
+   "text": "Ein Rundgang."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Wohnzimmer:"
+    },
+    {
+     "es": "la sala."
+    },
+    {
+     "de": "Die Küche:"
+    },
+    {
+     "es": "la cocina."
+    },
+    {
+     "de": "Das Schlafzimmer, einfach"
+    },
+    {
+     "es": "el cuarto."
+    },
+    {
+     "de": "Und das Bad kennst du:"
+    },
+    {
+     "es": "el baño."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "das Wohnzimmer",
+   "es": "la sala"
+  },
+  {
+   "type": "practice",
+   "de": "die Küche",
+   "es": "la cocina"
+  },
+  {
+   "type": "practice",
+   "de": "das Zimmer",
+   "es": "el cuarto"
+  },
+  {
+   "type": "practice",
+   "de": "das Bad",
+   "es": "el baño"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Viele Häuser in Venezuela haben"
+    },
+    {
+     "es": "un patio"
+    },
+    {
+     "de": "einen Innenhof, oft mit Pflanzen und einer Hängematte. Und das Esszimmer heißt"
+    },
+    {
+     "es": "el comedor."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "der Innenhof",
+   "es": "el patio"
+  },
+  {
+   "type": "practice",
+   "de": "das Esszimmer",
+   "es": "el comedor"
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in einer Wohnung.",
+   "es": "Vivo en un apartamento."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Wohnung hat zwei Zimmer.",
+   "es": "Mi apartamento tiene dos cuartos."
+  },
+  {
+   "type": "practice",
+   "de": "Das Haus hat einen großen Innenhof.",
+   "es": "La casa tiene un patio grande."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la sala",
+     "de": "das Wohnzimmer"
+    },
+    {
+     "es": "la cocina",
+     "de": "die Küche"
+    },
+    {
+     "es": "el cuarto",
+     "de": "das Zimmer"
+    },
+    {
+     "es": "el comedor",
+     "de": "das Esszimmer"
+    },
+    {
+     "es": "el patio",
+     "de": "der Innenhof"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wo ist was?",
+   "text": "Oben, unten, daneben."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Neben:"
+    },
+    {
+     "es": "al lado de."
+    },
+    {
+     "de": "Oben:"
+    },
+    {
+     "es": "arriba."
+    },
+    {
+     "de": "Unten:"
+    },
+    {
+     "es": "abajo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das Bad ist neben der Küche.",
+   "es": "El baño está al lado de la cocina."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Zimmer ist oben.",
+   "es": "Mi cuarto está arriba."
+  },
+  {
+   "type": "practice",
+   "de": "Die Küche ist unten.",
+   "es": "La cocina está abajo."
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist das Bad?",
+   "es": "¿Dónde está el baño?"
+  },
+  {
+   "type": "pattern",
+   "title": "Wo ist …?",
+   "formula": "¿Dónde está …?",
+   "es": "¿Dónde está {raum}?",
+   "de": "Wo ist {raum}?",
+   "slots": {
+    "raum": [
+     {
+      "es": "el baño",
+      "de": "das Bad"
+     },
+     {
+      "es": "la cocina",
+      "de": "die Küche"
+     },
+     {
+      "es": "mi cuarto",
+      "de": "mein Zimmer"
+     },
+     {
+      "es": "la sala",
+      "de": "das Wohnzimmer"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und die Dinge:"
+    },
+    {
+     "es": "la cama, la mesa, la silla."
+    },
+    {
+     "de": "Bett, Tisch, Stuhl. Der Kühlschrank heißt in Venezuela"
+    },
+    {
+     "es": "la nevera."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "das Bett, der Tisch, der Stuhl",
+   "es": "la cama, la mesa, la silla"
+  },
+  {
+   "type": "practice",
+   "de": "Der Saft ist im Kühlschrank.",
+   "es": "El jugo está en la nevera."
+  },
+  {
+   "type": "section",
+   "title": "Mithelfen und bitten",
+   "text": "Als guter Gast."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hilfe anbieten:"
+    },
+    {
+     "es": "¿Te ayudo?"
+    },
+    {
+     "de": "Soll ich dir helfen? Genauer:"
+    },
+    {
+     "es": "¿Te ayudo a lavar los platos?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Soll ich dir helfen?",
+   "es": "¿Te ayudo?"
+  },
+  {
+   "type": "practice",
+   "de": "Soll ich dir beim Abwaschen helfen?",
+   "es": "¿Te ayudo a lavar los platos?"
+  },
+  {
+   "type": "practice",
+   "de": "Soll ich den Tisch decken?",
+   "es": "¿Pongo la mesa?",
+   "hint": "poner la mesa = den Tisch decken"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Um etwas bitten:"
+    },
+    {
+     "es": "¿Me prestas una toalla?"
+    },
+    {
+     "de": "Leihst du mir ein Handtuch? Prestar heißt leihen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Leihst du mir ein Handtuch?",
+   "es": "¿Me prestas una toalla?"
+  },
+  {
+   "type": "practice",
+   "de": "Leihst du mir ein Ladegerät?",
+   "es": "¿Me prestas un cargador?"
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich die Waschmaschine benutzen?",
+   "es": "¿Puedo usar la lavadora?"
+  },
+  {
+   "type": "pattern",
+   "title": "Leihst du mir …?",
+   "formula": "¿Me prestas …?",
+   "es": "¿Me prestas {cosa}?",
+   "de": "Leihst du mir {cosa}?",
+   "slots": {
+    "cosa": [
+     {
+      "es": "una toalla",
+      "de": "ein Handtuch"
+     },
+     {
+      "es": "un cargador",
+      "de": "ein Ladegerät"
+     },
+     {
+      "es": "una almohada",
+      "de": "ein Kissen"
+     },
+     {
+      "es": "un paraguas",
+      "de": "einen Regenschirm"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela hört man oft"
+    },
+    {
+     "es": "¿Me regalas un vaso de agua?"
+    },
+    {
+     "de": "wörtlich „Schenkst du mir ein Glas Wasser?“. Gemeint ist einfach eine höfliche Bitte, nichts Geschenktes."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "listen",
+   "es": "La casa tiene tres cuartos y un patio muy grande.",
+   "options": [
+    "Das Haus hat drei Zimmer und einen sehr großen Innenhof.",
+    "Das Haus hat zwei Bäder und eine Küche.",
+    "Die Wohnung hat drei Zimmer und keinen Innenhof."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Tu cuarto está arriba, al lado del baño.",
+   "options": [
+    "Dein Zimmer ist oben, neben dem Bad.",
+    "Dein Zimmer ist unten, neben der Küche.",
+    "Das Bad ist oben, dein Zimmer unten."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Soll ich dir beim Abwaschen helfen?",
+   "es": "¿Te ___ a lavar los platos?",
+   "options": [
+    "ayudo",
+    "ayudas",
+    "ayuda"
+   ],
+   "answer": 0,
+   "explanation": "Ich helfe dir: te ayudo."
+  },
+  {
+   "type": "gap",
+   "de": "Ich wohne in einer Wohnung.",
+   "es": "Vivo ___ un apartamento.",
+   "options": [
+    "en",
+    "a",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Das Bad ist neben der Küche.",
+   "es": "El baño está al lado ___ la cocina.",
+   "options": [
+    "de",
+    "a",
+    "en"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "build",
+   "de": "Leihst du mir ein Handtuch?",
+   "es": "¿Me prestas una toalla?",
+   "extra": [
+    "cama"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern die Küche sehen.",
+   "es": "Me gustaría ver la cocina.",
+   "note": "🔁 Lektion 25"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich den ganzen Tag zu Hause.",
+   "es": "Ayer estuve todo el día en casa.",
+   "note": "🔁 Lektion 25"
+  },
+  {
+   "type": "practice",
+   "de": "Das Bad ist oben, links.",
+   "es": "El baño está arriba, a la izquierda.",
+   "note": "🔁 Lektion 6"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist sehr heiß, ich schlafe in der Hängematte.",
+   "es": "Hace mucho calor, duermo en el chinchorro.",
+   "note": "🔁 Lektion 19 + 21"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un cuarto.",
+   "task": "Sag: drei Zimmer",
+   "es": "Tengo tres cuartos.",
+   "de": "Ich habe drei Zimmer."
+  },
+  {
+   "type": "transform",
+   "from": "La cocina está aquí.",
+   "task": "Frag, wo die Küche ist",
+   "es": "¿Dónde está la cocina?",
+   "de": "Wo ist die Küche?"
+  },
+  {
+   "type": "transform",
+   "from": "Lavo los platos.",
+   "task": "Biete es an: Soll ich dir helfen …?",
+   "es": "¿Te ayudo a lavar los platos?",
+   "de": "Soll ich dir beim Abwaschen helfen?"
+  },
+  {
+   "type": "transform",
+   "from": "¿Me das una toalla?",
+   "task": "Frag höflich mit prestar",
+   "es": "¿Me prestas una toalla?",
+   "de": "Leihst du mir ein Handtuch?"
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en una casa.",
+   "task": "Sag: in einer Wohnung",
+   "es": "Vivo en un apartamento.",
+   "de": "Ich wohne in einer Wohnung."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt, ob du etwas brauchst.",
+   "speaker": "Rosa",
+   "prompt": "¿Necesitas algo, mijo?",
+   "accepted": [
+    "me prestas",
+    "necesito",
+    "me regalas",
+    "toalla",
+    "no gracias",
+    "estoy bien"
+   ],
+   "tip": "Zum Beispiel: Sí, ¿me prestas una toalla?",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés ist neugierig.",
+   "speaker": "Andrés",
+   "prompt": "¿Y cómo es tu casa en Viena?",
+   "accepted": [
+    "vivo en",
+    "tiene",
+    "apartamento",
+    "casa",
+    "cuarto"
+   ],
+   "tip": "Zum Beispiel: Vivo en un apartamento. Tiene dos cuartos y un balcón."
+  },
+  {
+   "type": "speak",
+   "situation": "Beschreib deine Wohnung in Wien.",
+   "checks": [
+    {
+     "label": "Wohnung oder Haus",
+     "keywords": [
+      "apartamento",
+      "casa"
+     ]
+    },
+    {
+     "label": "Zimmer",
+     "keywords": [
+      "cuarto",
+      "cocina",
+      "sala",
+      "bano",
+      "balcon",
+      "comedor"
+     ]
+    },
+    {
+     "label": "Wo oder wie",
+     "keywords": [
+      "arriba",
+      "abajo",
+      "al lado",
+      "grande",
+      "pequen",
+      "bonit"
+     ]
+    }
+   ],
+   "example": "Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina pequeña y un balcón. El baño está al lado de la cocina."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "la sala",
+     "de": "das Wohnzimmer"
+    },
+    {
+     "es": "la cocina",
+     "de": "die Küche"
+    },
+    {
+     "es": "el cuarto",
+     "de": "das Zimmer, Schlafzimmer"
+    },
+    {
+     "es": "el comedor",
+     "de": "das Esszimmer"
+    },
+    {
+     "es": "el patio",
+     "de": "der Innenhof"
+    },
+    {
+     "es": "el balcón",
+     "de": "der Balkon"
+    },
+    {
+     "es": "el apartamento",
+     "de": "die Wohnung"
+    },
+    {
+     "es": "arriba / abajo",
+     "de": "oben / unten"
+    },
+    {
+     "es": "al lado de",
+     "de": "neben"
+    },
+    {
+     "es": "la cama, la mesa, la silla",
+     "de": "Bett, Tisch, Stuhl"
+    },
+    {
+     "es": "la nevera",
+     "de": "der Kühlschrank",
+     "note": "Venezuela"
+    },
+    {
+     "es": "¿te ayudo?",
+     "de": "soll ich dir helfen?"
+    },
+    {
+     "es": "lavar los platos",
+     "de": "abwaschen"
+    },
+    {
+     "es": "poner la mesa",
+     "de": "den Tisch decken"
+    },
+    {
+     "es": "¿me prestas …?",
+     "de": "leihst du mir …?"
+    },
+    {
+     "es": "la toalla",
+     "de": "das Handtuch"
+    },
+    {
+     "es": "el cargador",
+     "de": "das Ladegerät"
+    },
+    {
+     "es": "la lavadora",
+     "de": "die Waschmaschine"
+    },
+    {
+     "es": "¿me regalas …?",
+     "de": "gibst du mir bitte …?",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was heißt „¿Me regalas un vaso de agua?“ in Venezuela?",
+   "options": [
+    "Gibst du mir bitte ein Glas Wasser?",
+    "Schenkst du mir ein Glas?",
+    "Kaufst du mir Wasser?"
+   ],
+   "answer": 0,
+   "explanation": "Eine höfliche Bitte, kein Geschenk."
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt der Kühlschrank in Venezuela?",
+   "options": [
+    "la nevera",
+    "la lavadora",
+    "la cocina"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Kann ich die Waschmaschine benutzen?",
+   "es": "¿Puedo ___ la lavadora?",
+   "options": [
+    "usar",
+    "uso",
+    "usa"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Mein Zimmer ist oben.",
+   "es": "Mi cuarto está ___.",
+   "options": [
+    "arriba",
+    "abajo",
+    "al lado"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ]
+}

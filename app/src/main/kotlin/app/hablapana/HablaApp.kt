@@ -18,6 +18,6 @@ class HablaApp : Application() {
         super.onCreate()
         // Lektionen (rund 750 KB JSON) und Fortschritt sofort im Hintergrund einlesen,
         // während Android noch die Oberfläche aufbaut.
-        Thread({ progress; lessons.all }, "habla-preload").apply { priority = Thread.MAX_PRIORITY }.start()
+        Thread({ progress; lessons.all; lessons.toolbox }, "habla-preload").apply { priority = Thread.MAX_PRIORITY }.start()
     }
 }

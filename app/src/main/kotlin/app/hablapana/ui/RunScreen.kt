@@ -82,10 +82,13 @@ private fun Setup(app: HablaApp) {
     val progress by app.progress.state.collectAsState()
     val settings = progress.settings
     val all = app.lessons.all
-    val completed = remember(progress) { all.filter { progress.isCompleted(it.id) } }
-    val unlocked = remember(progress) { all.filterIndexed { i, _ -> progress.isUnlocked(all, i) } }
+    val completed = remember(progress) { app.lessons.everything.filter { progress.isCompleted(it.id) } }
+    val unlocked = remember(progress) {
+        all.filterIndexed { i, _ -> progress.isUnlocked(all, i) } +
+            app.lessons.toolbox.filter { progress.isToolboxUnlocked(it, all) }
+    }
     // null = alles gemischt aus abgeschlossenen Lektionen
-    val current = remember(progress) { unlocked.firstOrNull { !progress.isCompleted(it.id) } ?: unlocked.lastOrNull() }
+    val current = remember(progress) { unlocked.firstOrNull { !it.isToolbox && !progress.isCompleted(it.id) } ?: unlocked.lastOrNull() }
     var source by remember {
         mutableStateOf<Lesson?>(if (settings.runEpisode || completed.isEmpty()) current else null)
     }
@@ -96,12 +99,12 @@ private fun Setup(app: HablaApp) {
         val cues = episodeCues
         if (cues != null) {
             val lesson = source ?: return
-            app.run.start("Hörlektion ${lesson.number} · ${lesson.title}", cues, settings.runPause, settings.runRepeat)
+            app.run.start("Hörlektion · ${lesson.label} · ${lesson.title}", cues, settings.runPause, settings.runRepeat)
             return
         }
         val lessons = source?.let { listOf(it) } ?: completed
         val items = RunPlan.items(lessons, RunPlan.itemsForMinutes(settings.runMinutes))
-        val title = source?.let { "Lektion ${it.number} · ${it.title}" } ?: "Alles gemischt"
+        val title = source?.let { "${it.label} · ${it.title}" } ?: "Alles gemischt"
         val hard = if (settings.runHardWords) RunPlan.hardItems(progress.cards.values) else emptyList()
         app.run.start(title, RunPlan.cues(items, hard, settings.runAnnounce), settings.runPause, settings.runRepeat)
     }
@@ -187,7 +190,7 @@ private fun Setup(app: HablaApp) {
                 if (episode) RunPlan.minutes(Episode.build(lesson), settings.runPause, settings.runRepeat) else 0
             }
             SourceRow(
-                "${lesson.cover} ${lesson.number} · ${lesson.title}",
+                "${lesson.cover} ${lesson.shortLabel} · ${lesson.title}",
                 if (episode) "${lesson.subtitle} · ca. $minutes Min" else lesson.subtitle,
                 source?.id == lesson.id,
             ) { source = lesson }

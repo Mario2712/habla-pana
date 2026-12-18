@@ -47,7 +47,7 @@ import app.hablapana.core.Step
 fun ExerciseScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit) {
     TaskScreen(
         app = app,
-        title = "🎯 Übungsmix · Lektion ${lesson.number}",
+        title = "🎯 Übungsmix · ${lesson.label}",
         names = remember(lesson.id) { Exercises.names(lesson) },
         makeTasks = { Exercises.mix(lesson) },
         onExit = onExit,

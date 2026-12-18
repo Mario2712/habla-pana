@@ -15,5 +15,5 @@ Was als Nächstes ansteht. Erledigtes wird abgehakt und wandert bei Gelegenheit 
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`) und Szenen (`docs/lesefassung/szenen.md`)
 - [ ] Rückmeldung aus dem Test am Pixel: Hörlektion (Tempo, Pausen, Stimmen), täglicher Mix, Szenen (werden Antworten erkannt?)
-- [ ] Werkzeugkasten-Lektionen: Monate und Datum, Zahlen über 100, lo/la/le, por/para, Wohnen (AP19)
+- [x] Werkzeugkasten-Lektionen: Monate und Datum, Zahlen über 100, lo/la/le, por/para, Wohnen (AP19); Gegenlesen: `docs/lesefassung/werkzeugkasten-*.md`
 - [ ] Aufnahmen wichtiger Dialoge durch eine Muttersprachlerin (AP20)

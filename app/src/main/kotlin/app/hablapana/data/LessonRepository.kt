@@ -22,8 +22,18 @@ class LessonRepository(private val context: Context) {
         }.sortedBy { it.number }
     }
 
+    /** Werkzeugkasten: Zusatzlektionen, freigeschaltet nach einer bestimmten Lektion */
+    val toolbox: List<Lesson> by lazy {
+        context.assets.list("toolbox").orEmpty().filter { it.endsWith(".json") }.map { name ->
+            context.assets.open("toolbox/$name").bufferedReader().use { Content.parseLesson(it.readText()) }
+        }.sortedBy { it.number }
+    }
+
+    /** Alle Lektionen: die 40 Hauptlektionen und der Werkzeugkasten */
+    val everything: List<Lesson> get() = all + toolbox
+
     /** Lektionen nach Kapitel gruppiert, einmal berechnet. */
     val byChapter: Map<String, List<Lesson>> by lazy { all.groupBy { it.chapter } }
 
-    fun byId(id: String): Lesson? = all.firstOrNull { it.id == id }
+    fun byId(id: String): Lesson? = all.firstOrNull { it.id == id } ?: toolbox.firstOrNull { it.id == id }
 }

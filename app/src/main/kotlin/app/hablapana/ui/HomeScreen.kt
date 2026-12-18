@@ -148,6 +148,26 @@ fun HomeScreen(
                     )
                 }
             }
+            if (app.lessons.toolbox.isNotEmpty()) {
+                item {
+                    Column(Modifier.padding(top = 6.dp, start = 4.dp)) {
+                        Text("🧰 WERKZEUGKASTEN", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("Zusatzlektionen für den Alltag: Datum, große Zahlen, lo/la/le, por/para, Wohnen.",
+                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+                items(app.lessons.toolbox, key = { it.id }) { lesson ->
+                    LessonRow(
+                        lesson = lesson,
+                        index = lesson.number,
+                        progress = progress,
+                        unlocked = progress.isToolboxUnlocked(lesson, lessons),
+                        onClick = { openLesson(lesson.id) },
+                        onExercises = { openExercises(lesson.id) },
+                    )
+                }
+            }
         }
     }
 }
@@ -333,7 +353,7 @@ private fun LessonRow(
             ) { Text(if (unlocked) lesson.cover else "🔒", fontSize = 28.sp) }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Text("${lesson.number} · ${lesson.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold)
+                Text("${lesson.shortLabel} · ${lesson.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold)
                 Text(lesson.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (unlocked) {
                     LinearProgressIndicator(
@@ -344,7 +364,7 @@ private fun LessonRow(
                         drawStopIndicator = {},
                     )
                 } else {
-                    Text("nach Lektion ${lesson.number - 1}", style = MaterialTheme.typography.labelSmall)
+                    Text("nach Lektion ${if (lesson.isToolbox) lesson.after else lesson.number - 1}", style = MaterialTheme.typography.labelSmall)
                 }
             }
             if (unlocked) {

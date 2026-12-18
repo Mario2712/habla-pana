@@ -1,0 +1,879 @@
+{
+ "id": "w02",
+ "number": 102,
+ "after": 13,
+ "title": "Números grandes",
+ "subtitle": "Hunderter, Tausender, Preise, Jahreszahlen",
+ "minutes": 20,
+ "cover": "💰",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich kann Zahlen bis eine Million sagen.",
+  "Ich kann Preise verstehen und nennen.",
+  "Ich kann Jahreszahlen sagen."
+ ],
+ "homework": "Sag deiner Frau beim Einkaufen die Preise auf Spanisch, z. B.: Cuesta ciento veinte euros.",
+ "travel": [
+  {
+   "es": "¿Cuánto cuesta?",
+   "de": "Was kostet das?"
+  },
+  {
+   "es": "Son trescientos bolívares.",
+   "de": "Das macht 300 Bolívares."
+  },
+  {
+   "es": "¿En dólares o en bolívares?",
+   "de": "In Dollar oder Bolívares?"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung",
+   "text": "Zahlen und Preise aus Lektion 5."
+  },
+  {
+   "type": "practice",
+   "de": "Was kostet der Kaffee?",
+   "es": "¿Cuánto cuesta el café?"
+  },
+  {
+   "type": "practice",
+   "de": "Das kostet zwanzig Pesos.",
+   "es": "Cuesta veinte pesos."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama ist fünfzig.",
+   "es": "Mi mamá tiene cincuenta años."
+  },
+  {
+   "type": "practice",
+   "de": "Wie teuer!",
+   "es": "¡Qué caro!"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's?"
+  },
+  {
+   "type": "dialog",
+   "title": "En el mercado",
+   "intro": "Lukas kauft auf dem Markt ein. Hör erst mal nur zu.",
+   "voices": {
+    "Lukas": "m",
+    "Vendedora": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "¿Cuánto cuesta el queso?",
+     "de": "Was kostet der Käse?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "El kilo, ciento cincuenta bolívares.",
+     "de": "Das Kilo hundertfünfzig Bolívares."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y en dólares?",
+     "de": "Und in Dollar?"
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "Cuatro dólares, mi amor.",
+     "de": "Vier Dollar, Schatz."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Dos kilos, por favor. Aquí tiene trescientos.",
+     "de": "Zwei Kilo, bitte. Hier sind dreihundert."
+    },
+    {
+     "speaker": "Vendedora",
+     "es": "¡Perfecto! ¡A la orden!",
+     "de": "Perfekt! Gern geschehen!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Sechzig bis hundert",
+   "text": "Die fehlenden Zehner."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Sechzig kennst du schon:"
+    },
+    {
+     "es": "sesenta."
+    },
+    {
+     "de": "Dann:"
+    },
+    {
+     "es": "setenta, ochenta, noventa."
+    },
+    {
+     "de": "Und hundert:"
+    },
+    {
+     "es": "cien."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "sechzig, siebzig",
+   "es": "sesenta, setenta"
+  },
+  {
+   "type": "practice",
+   "de": "achtzig, neunzig, hundert",
+   "es": "ochenta, noventa, cien"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Papa ist siebzig.",
+   "es": "Mi papá tiene setenta años."
+  },
+  {
+   "type": "practice",
+   "de": "Fünfundachtzig",
+   "es": "ochenta y cinco"
+  },
+  {
+   "type": "section",
+   "title": "Die Hunderter",
+   "text": "Ab hundert wird es spannend."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Genau hundert ist"
+    },
+    {
+     "es": "cien."
+    },
+    {
+     "de": "Sobald etwas dazukommt, wird es"
+    },
+    {
+     "es": "ciento:"
+    },
+    {
+     "es": "ciento veinte"
+    },
+    {
+     "de": "ist hundertzwanzig."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "hundert",
+   "es": "cien"
+  },
+  {
+   "type": "practice",
+   "de": "hundertzwanzig",
+   "es": "ciento veinte"
+  },
+  {
+   "type": "practice",
+   "de": "hundertfünfzig",
+   "es": "ciento cincuenta"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "doscientos",
+     "de": "200"
+    },
+    {
+     "es": "trescientos",
+     "de": "300"
+    },
+    {
+     "es": "quinientos",
+     "de": "500"
+    },
+    {
+     "es": "setecientos",
+     "de": "700"
+    },
+    {
+     "es": "novecientos",
+     "de": "900"
+    }
+   ],
+   "question": "Welche Hunderter tanzen aus der Reihe?",
+   "options": [
+    "500, 700 und 900",
+    "200 und 300",
+    "Alle sind regelmäßig"
+   ],
+   "answer": 0,
+   "explanation": "Regelmäßig ist Zahl + cientos. Aber 500 = quinientos, 700 = setecientos, 900 = novecientos."
+  },
+  {
+   "type": "practice",
+   "de": "zweihundert",
+   "es": "doscientos"
+  },
+  {
+   "type": "practice",
+   "de": "dreihundert",
+   "es": "trescientos"
+  },
+  {
+   "type": "practice",
+   "de": "vierhundert",
+   "es": "cuatrocientos"
+  },
+  {
+   "type": "practice",
+   "de": "fünfhundert",
+   "es": "quinientos",
+   "hint": "nicht cincocientos!"
+  },
+  {
+   "type": "practice",
+   "de": "sechshundert",
+   "es": "seiscientos"
+  },
+  {
+   "type": "practice",
+   "de": "siebenhundert",
+   "es": "setecientos"
+  },
+  {
+   "type": "practice",
+   "de": "achthundert",
+   "es": "ochocientos"
+  },
+  {
+   "type": "practice",
+   "de": "neunhundert",
+   "es": "novecientos"
+  },
+  {
+   "type": "section",
+   "title": "Tausend und mehr",
+   "text": "Mil, ohne „un“."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Tausend heißt einfach"
+    },
+    {
+     "es": "mil."
+    },
+    {
+     "de": "Nicht un mil! Zweitausend:"
+    },
+    {
+     "es": "dos mil."
+    },
+    {
+     "de": "Eine Million:"
+    },
+    {
+     "es": "un millón."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "tausend",
+   "es": "mil"
+  },
+  {
+   "type": "practice",
+   "de": "zweitausend",
+   "es": "dos mil"
+  },
+  {
+   "type": "practice",
+   "de": "zehntausend",
+   "es": "diez mil"
+  },
+  {
+   "type": "practice",
+   "de": "eine Million",
+   "es": "un millón"
+  },
+  {
+   "type": "grammar",
+   "title": "Große Zahlen",
+   "header": [
+    "Zahl",
+    "Spanisch"
+   ],
+   "rows": [
+    [
+     "100",
+     "cien"
+    ],
+    [
+     "120",
+     "ciento veinte"
+    ],
+    [
+     "200",
+     "doscientos"
+    ],
+    [
+     "500",
+     "quinientos"
+    ],
+    [
+     "700",
+     "setecientos"
+    ],
+    [
+     "900",
+     "novecientos"
+    ],
+    [
+     "1000",
+     "mil"
+    ],
+    [
+     "2000",
+     "dos mil"
+    ],
+    [
+     "1 000 000",
+     "un millón"
+    ]
+   ],
+   "note": "Genau 100 = cien, darüber ciento. Tausend ohne un: mil.",
+   "speak": [
+    1
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Preise",
+   "text": "Auf dem Markt und im Laden."
+  },
+  {
+   "type": "practice",
+   "de": "Das kostet hundertfünfzig Bolívares.",
+   "es": "Cuesta ciento cincuenta bolívares."
+  },
+  {
+   "type": "practice",
+   "de": "Das macht dreihundert Dollar.",
+   "es": "Son trescientos dólares."
+  },
+  {
+   "type": "practice",
+   "de": "Was kosten zwei Kilo?",
+   "es": "¿Cuánto cuestan dos kilos?"
+  },
+  {
+   "type": "practice",
+   "de": "In Dollar oder in Bolívares?",
+   "es": "¿En dólares o en bolívares?"
+  },
+  {
+   "type": "pattern",
+   "title": "Preise",
+   "formula": "Cuesta … dólares / bolívares",
+   "es": "Cuesta {num} {moneda}.",
+   "de": "Das kostet {num} {moneda}.",
+   "slots": {
+    "num": [
+     {
+      "es": "ciento veinte",
+      "de": "120"
+     },
+     {
+      "es": "doscientos",
+      "de": "200"
+     },
+     {
+      "es": "quinientos",
+      "de": "500"
+     },
+     {
+      "es": "mil",
+      "de": "1000"
+     },
+     {
+      "es": "dos mil",
+      "de": "2000"
+     }
+    ],
+    "moneda": [
+     {
+      "es": "dólares",
+      "de": "Dollar"
+     },
+     {
+      "es": "bolívares",
+      "de": "Bolívares"
+     },
+     {
+      "es": "pesos",
+      "de": "Pesos"
+     },
+     {
+      "es": "euros",
+      "de": "Euro"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela zahlt man mit Dollar und mit Bolívares, oft nebeneinander. Preise stehen manchmal in beiden."
+    },
+    {
+     "de": "Umgangssprachlich heißen tausend Bolívares"
+    },
+    {
+     "es": "una luca,"
+    },
+    {
+     "de": "und Dollar nennt man auch"
+    },
+    {
+     "es": "verdes."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "section",
+   "title": "Jahreszahlen",
+   "text": "Wie im Englischen: alles ausgesprochen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Jahr 2020 sagt man"
+    },
+    {
+     "es": "dos mil veinte."
+    },
+    {
+     "de": "1990:"
+    },
+    {
+     "es": "mil novecientos noventa."
+    },
+    {
+     "de": "Und: „Ich bin 1990 geboren“ heißt"
+    },
+    {
+     "es": "Nací en mil novecientos noventa."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "zweitausendzwanzig",
+   "es": "dos mil veinte"
+  },
+  {
+   "type": "practice",
+   "de": "neunzehnhundertneunzig",
+   "es": "mil novecientos noventa"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin 1985 geboren.",
+   "es": "Nací en mil novecientos ochenta y cinco."
+  },
+  {
+   "type": "practice",
+   "de": "2020 war ich in Caracas.",
+   "es": "En dos mil veinte fui a Caracas."
+  },
+  {
+   "type": "pattern",
+   "title": "Wann war das?",
+   "formula": "En … fui a …",
+   "es": "En {ano} fui a {lugar}.",
+   "de": "{ano} war ich in {lugar}.",
+   "slots": {
+    "ano": [
+     {
+      "es": "dos mil veinte",
+      "de": "2020"
+     },
+     {
+      "es": "dos mil quince",
+      "de": "2015"
+     },
+     {
+      "es": "mil novecientos noventa",
+      "de": "1990"
+     },
+     {
+      "es": "dos mil",
+      "de": "2000"
+     }
+    ],
+    "lugar": [
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "listen",
+   "es": "El queso cuesta ciento cincuenta bolívares el kilo.",
+   "options": [
+    "Der Käse kostet 150 Bolívares das Kilo.",
+    "Der Käse kostet 115 Bolívares.",
+    "Der Käse kostet 500 Bolívares."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Nací en mil novecientos noventa y dos.",
+   "options": [
+    "Ich bin 1992 geboren.",
+    "Ich bin 1982 geboren.",
+    "Ich bin 92 Jahre alt."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das kostet 500 Dollar.",
+   "es": "Cuesta ___ dólares.",
+   "options": [
+    "quinientos",
+    "cincocientos",
+    "cinco cien"
+   ],
+   "answer": 0,
+   "explanation": "500 ist unregelmäßig: quinientos."
+  },
+  {
+   "type": "gap",
+   "de": "Genau hundert Pesos.",
+   "es": "___ pesos.",
+   "options": [
+    "Cien",
+    "Ciento",
+    "Un cien"
+   ],
+   "answer": 0,
+   "explanation": "Genau 100: cien."
+  },
+  {
+   "type": "gap",
+   "de": "Tausend Bolívares.",
+   "es": "___ bolívares.",
+   "options": [
+    "Mil",
+    "Un mil",
+    "Miles"
+   ],
+   "answer": 0,
+   "explanation": "Ohne un: mil."
+  },
+  {
+   "type": "build",
+   "de": "Das macht dreihundert Dollar.",
+   "es": "Son trescientos dólares",
+   "extra": [
+    "cuesta",
+    "mil"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "cien",
+     "de": "100"
+    },
+    {
+     "es": "quinientos",
+     "de": "500"
+    },
+    {
+     "es": "setecientos",
+     "de": "700"
+    },
+    {
+     "es": "mil",
+     "de": "1000"
+    },
+    {
+     "es": "un millón",
+     "de": "1 000 000"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe zwei Brüder, und mein Papa ist siebzig.",
+   "es": "Tengo dos hermanos y mi papá tiene setenta años.",
+   "note": "🔁 Lektion 4 + 5"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich dreihundert Dollar bezahlt.",
+   "es": "Ayer pagué trescientos dólares.",
+   "note": "🔁 Lektion 13: pagar → pagué, mit u"
+  },
+  {
+   "type": "practice",
+   "de": "Wie viel kosten die Empanadas? Zweihundert Bolívares.",
+   "es": "¿Cuánto cuestan las empanadas? Doscientos bolívares.",
+   "note": "🔁 Lektion 3 + 5"
+  },
+  {
+   "type": "practice",
+   "de": "2015 war ich in Wien.",
+   "es": "En dos mil quince fui a Viena.",
+   "note": "🔁 Lektion 13"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung."
+  },
+  {
+   "type": "transform",
+   "from": "Cuesta cien dólares.",
+   "task": "Sag es für 150",
+   "es": "Cuesta ciento cincuenta dólares.",
+   "de": "Das kostet 150 Dollar."
+  },
+  {
+   "type": "transform",
+   "from": "Son quinientos.",
+   "task": "Sag es für 700",
+   "es": "Son setecientos.",
+   "de": "Das macht 700."
+  },
+  {
+   "type": "transform",
+   "from": "Cuesta mil bolívares.",
+   "task": "Sag es für 2000",
+   "es": "Cuesta dos mil bolívares.",
+   "de": "Das kostet 2000 Bolívares."
+  },
+  {
+   "type": "transform",
+   "from": "Fui a Caracas.",
+   "task": "Sag dazu: im Jahr 2020",
+   "es": "En dos mil veinte fui a Caracas.",
+   "de": "2020 war ich in Caracas."
+  },
+  {
+   "type": "transform",
+   "from": "Cuesta veinte dólares.",
+   "task": "Frag nach dem Preis",
+   "es": "¿Cuánto cuesta?",
+   "de": "Was kostet das?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Taxifahrer nennt den Preis.",
+   "speaker": "Taxista",
+   "prompt": "Son doscientos bolívares.",
+   "accepted": [
+    "caro",
+    "ciento",
+    "cien",
+    "menos",
+    "esta bien",
+    "dale"
+   ],
+   "tip": "Zum Beispiel: ¡Qué caro! ¿Ciento cincuenta?"
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl: Wann bist du geboren, und was kostet ein Kaffee in Wien?",
+   "checks": [
+    {
+     "label": "Ein Jahr",
+     "keywords": [
+      "mil",
+      "dos mil"
+     ]
+    },
+    {
+     "label": "Ein Preis",
+     "keywords": [
+      "cuesta",
+      "cuestan",
+      "euros",
+      "dolares"
+     ]
+    }
+   ],
+   "example": "Nací en mil novecientos noventa. En Viena un café cuesta cuatro euros."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "sesenta, setenta",
+     "de": "sechzig, siebzig"
+    },
+    {
+     "es": "ochenta, noventa",
+     "de": "achtzig, neunzig"
+    },
+    {
+     "es": "cien",
+     "de": "hundert (genau)"
+    },
+    {
+     "es": "ciento veinte",
+     "de": "hundertzwanzig"
+    },
+    {
+     "es": "doscientos, trescientos",
+     "de": "zweihundert, dreihundert"
+    },
+    {
+     "es": "quinientos",
+     "de": "fünfhundert"
+    },
+    {
+     "es": "setecientos",
+     "de": "siebenhundert"
+    },
+    {
+     "es": "novecientos",
+     "de": "neunhundert"
+    },
+    {
+     "es": "mil",
+     "de": "tausend"
+    },
+    {
+     "es": "dos mil",
+     "de": "zweitausend"
+    },
+    {
+     "es": "un millón",
+     "de": "eine Million"
+    },
+    {
+     "es": "el kilo",
+     "de": "das Kilo"
+    },
+    {
+     "es": "el bolívar",
+     "de": "der Bolívar (Währung)"
+    },
+    {
+     "es": "el euro",
+     "de": "der Euro"
+    },
+    {
+     "es": "nací en …",
+     "de": "ich bin … geboren"
+    },
+    {
+     "es": "una luca",
+     "de": "tausend (Bolívares)",
+     "note": "Venezuela"
+    },
+    {
+     "es": "los verdes",
+     "de": "die Dollar (Scheine)",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist richtig für 500?",
+   "options": [
+    "quinientos",
+    "cincocientos",
+    "cinco cientos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "quiz",
+   "question": "Wie sagt man 2020?",
+   "options": [
+    "dos mil veinte",
+    "veinte veinte",
+    "dos mil y veinte"
+   ],
+   "answer": 0,
+   "explanation": "Ohne y zwischen Tausendern und Zehnern."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Hundertzwanzig.",
+   "es": "___ veinte.",
+   "options": [
+    "Ciento",
+    "Cien",
+    "Cientos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "listen",
+   "es": "Son setecientos dólares.",
+   "options": [
+    "Das macht 700 Dollar.",
+    "Das macht 70 Dollar.",
+    "Das macht 600 Dollar."
+   ],
+   "answer": 0
+  }
+ ]
+}

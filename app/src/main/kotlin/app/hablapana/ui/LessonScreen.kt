@@ -140,7 +140,7 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                 },
                 title = {
                     Column {
-                        Text("Lektion ${lesson.number} · ${lesson.title}", style = MaterialTheme.typography.titleMedium)
+                        Text("${lesson.label} · ${lesson.title}", style = MaterialTheme.typography.titleMedium)
                         LinearProgressIndicator(
                             progress = { if (finished) 1f else (index + 1f) / lesson.steps.size },
                             modifier = Modifier.fillMaxWidth().padding(top = 6.dp, end = 16.dp),
@@ -791,7 +791,7 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         Spacer(Modifier.height(24.dp))
         Text("¡Muy bien!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
-        Text("Lektion ${lesson.number} geschafft.", style = MaterialTheme.typography.titleLarge,
+        Text("${lesson.label} geschafft.", style = MaterialTheme.typography.titleLarge,
             textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         if (lesson.goals.isNotEmpty()) {
             Card(colors = CardDefaults.cardColors(containerColor = Feedback.good.copy(alpha = 0.12f)), modifier = Modifier.fillMaxWidth()) {

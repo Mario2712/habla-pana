@@ -24,7 +24,7 @@ object Episode {
             if (ex.isNotEmpty()) { de("Zum Beispiel:"); es(ex) }
         }
 
-        de("Hörlektion ${lesson.number}.")
+        de(if (lesson.isToolbox) "${lesson.label}." else "Hörlektion ${lesson.number}.")
         es(lesson.title)
         de(lesson.subtitle)
         out += Cue.Pause(600)
@@ -82,7 +82,7 @@ object Episode {
                 is Step.Quiz, is Step.Match, is Step.Goals -> Unit
             }
         }
-        de("Das war Hörlektion ${lesson.number}. ¡Muy bien!")
+        de("Das war ${if (lesson.isToolbox) lesson.label else "Hörlektion ${lesson.number}"}. ¡Muy bien!")
         return out
     }
 

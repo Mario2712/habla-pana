@@ -40,7 +40,7 @@ fun AppRoot(app: HablaApp) {
     // Lektionen werden beim Prozessstart im Hintergrund eingelesen; bis dahin nur ein leerer
     // Hintergrund, damit der UI-Thread nie auf das Einlesen wartet.
     val ready by produceState(initialValue = false) {
-        withContext(Dispatchers.Default) { app.progress; app.lessons.all }
+        withContext(Dispatchers.Default) { app.progress; app.lessons.all; app.lessons.toolbox }
         value = true
     }
     if (ready) AppContent(app) else Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background))
@@ -55,7 +55,7 @@ private fun AppContent(app: HablaApp) {
         val today = ProgressRepository.today()
         withContext(Dispatchers.Default) {
             app.progress.update { p ->
-                app.lessons.all.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
+                app.lessons.everything.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
             }
         }
     }
@@ -92,7 +92,7 @@ private fun AppContent(app: HablaApp) {
         }
         Screen.Patterns -> {
             StudyTimer(app)
-            PatternMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
+            PatternMixScreen(app, app.lessons.everything.filter { progress.isCompleted(it.id) }, onExit = home)
         }
         Screen.Scenes -> ScenesScreen(app, openScene = { screen = Screen.Scene(it) }, onBack = home)
         is Screen.Scene -> {
@@ -104,7 +104,7 @@ private fun AppContent(app: HablaApp) {
         }
         Screen.Daily -> {
             StudyTimer(app)
-            DailyMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
+            DailyMixScreen(app, app.lessons.everything.filter { progress.isCompleted(it.id) }, onExit = home)
         }
         Screen.Review -> {
             StudyTimer(app)

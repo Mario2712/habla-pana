@@ -23,7 +23,18 @@ data class Lesson(
     val steps: List<Step>,
     /** Zusätzliche, von Hand geschriebene Aufgaben für den Übungsmix */
     val exercises: List<Step> = emptyList(),
+    /** Werkzeugkasten-Lektion: freigeschaltet nach dieser Lektion (0 = normale Lektion) */
+    val after: Int = 0,
 ) {
+    /** Werkzeugkasten-Lektionen haben die Nummern 101, 102, … */
+    val isToolbox: Boolean get() = number > TOOLBOX_OFFSET
+
+    /** „Lektion 7“ oder „Werkzeugkasten 2“ */
+    val label: String get() = if (isToolbox) "Werkzeugkasten ${number - TOOLBOX_OFFSET}" else "Lektion $number"
+
+    /** Kurz für Listen: „7“ oder „W2“ */
+    val shortLabel: String get() = if (isToolbox) "W${number - TOOLBOX_OFFSET}" else "$number"
+
     val words: List<Word> get() = steps.filterIsInstance<Step.Vocab>().flatMap { it.words }
 
     /** Erster Übungssatz der Lektion, in dem die Vokabel vorkommt: für das Lernen im Zusammenhang. */
@@ -212,6 +223,8 @@ data class Segment(val de: String? = null, val es: String? = null) {
 }
 
 const val GAP = "___"
+
+const val TOOLBOX_OFFSET = 100
 
 /** Abzeichen für Wissenswertes (Gesellschaft, Geschichte, Gepflogenheiten); zählt nicht als Lernstoff. */
 const val CULTURE_BADGE = "🌎 Gut zu wissen"

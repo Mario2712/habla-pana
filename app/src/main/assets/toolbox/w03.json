@@ -1,0 +1,747 @@
+{
+ "id": "w03",
+ "number": 103,
+ "after": 19,
+ "title": "Lo, la, le",
+ "subtitle": "Kurze Wörter für Dinge und Personen",
+ "minutes": 20,
+ "cover": "🧩",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich kann sagen „ich habe es / ich nehme sie“: lo tengo, la compro.",
+  "Ich kann „ihm / ihr“ sagen: le escribo.",
+  "Ich verstehe me lo llevo und se lo doy."
+ ],
+ "homework": "Frag deine Frau nach Dingen und antworte mit lo / la: ¿Tienes la llave? – Sí, la tengo.",
+ "travel": [
+  {
+   "es": "¿Me lo puedo probar?",
+   "de": "Kann ich es anprobieren?"
+  },
+  {
+   "es": "Me lo llevo.",
+   "de": "Ich nehme es."
+  },
+  {
+   "es": "No lo encuentro.",
+   "de": "Ich finde es nicht."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung",
+   "text": "Einkaufen aus Lektion 19."
+  },
+  {
+   "type": "practice",
+   "de": "Ich suche ein Hemd.",
+   "es": "Busco una camisa."
+  },
+  {
+   "type": "practice",
+   "de": "Es passt mir gut.",
+   "es": "Me queda bien."
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich es anprobieren?",
+   "es": "¿Me lo puedo probar?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich nehme es.",
+   "es": "Me lo llevo."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's?"
+  },
+  {
+   "type": "dialog",
+   "title": "¿Dónde está?",
+   "intro": "Lukas und Andrés packen für einen Ausflug. Hör erst mal nur zu.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Tienes el pasaporte?",
+     "de": "Hast du den Pass?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, lo tengo aquí.",
+     "de": "Ja, ich habe ihn hier."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y la llave de la posada?",
+     "de": "Und den Schlüssel der Posada?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Mmm… no la encuentro.",
+     "de": "Hmm … ich finde ihn nicht."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Ja! La tengo yo. ¿Le escribo a Valentina?",
+     "de": "Ha! Ich hab ihn. Soll ich Valentina schreiben?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, escríbele que vamos a las diez.",
+     "de": "Ja, schreib ihr, dass wir um zehn kommen."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ich habe ihn: lo, la",
+   "text": "Statt das Ding nochmal zu sagen."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿El pasaporte? Lo tengo.",
+     "de": "Der Pass? Ich habe ihn."
+    },
+    {
+     "es": "¿La camisa? La compro.",
+     "de": "Das Hemd? Ich kaufe es."
+    },
+    {
+     "es": "¿Los boletos? Los tengo.",
+     "de": "Die Tickets? Ich habe sie."
+    },
+    {
+     "es": "¿Las fotos? Las tengo.",
+     "de": "Die Fotos? Ich habe sie."
+    }
+   ],
+   "question": "Wann sagt man lo, la, los, las?",
+   "options": [
+    "Wie der Artikel: el → lo, la → la, los → los, las → las",
+    "Immer lo",
+    "Je nach Person"
+   ],
+   "answer": 0,
+   "explanation": "lo, la, los, las ersetzen das Ding und richten sich nach seinem Artikel."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Wörtchen steht vor dem Verb:"
+    },
+    {
+     "es": "Lo tengo."
+    },
+    {
+     "de": "Verneint:"
+    },
+    {
+     "es": "No lo tengo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der Pass? Ich habe ihn.",
+   "es": "¿El pasaporte? Lo tengo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe ihn nicht.",
+   "es": "No lo tengo."
+  },
+  {
+   "type": "practice",
+   "de": "Die Rechnung? Ich zahle sie.",
+   "es": "¿La cuenta? La pago."
+  },
+  {
+   "type": "practice",
+   "de": "Den Schlüssel finde ich nicht.",
+   "es": "No encuentro la llave.",
+   "hint": "encontrar → encuentro"
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde ihn nicht.",
+   "es": "No la encuentro.",
+   "hint": "la llave → la"
+  },
+  {
+   "type": "practice",
+   "de": "Die Schuhe? Ich nehme sie.",
+   "es": "¿Los zapatos? Me los llevo."
+  },
+  {
+   "type": "practice",
+   "de": "Die Fotos? Ich habe sie hier.",
+   "es": "¿Las fotos? Las tengo aquí."
+  },
+  {
+   "type": "grammar",
+   "title": "lo, la, los, las",
+   "header": [
+    "Ding",
+    "ersetzt durch",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "el pasaporte",
+     "lo",
+     "Lo tengo."
+    ],
+    [
+     "la llave",
+     "la",
+     "La tengo."
+    ],
+    [
+     "los boletos",
+     "los",
+     "Los tengo."
+    ],
+    [
+     "las fotos",
+     "las",
+     "Las tengo."
+    ]
+   ],
+   "note": "Vor dem Verb. Mit Infinitiv auch hinten dran: quiero comprarla.",
+   "speak": [
+    2
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Me lo llevo",
+   "text": "Das kennst du schon!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In"
+    },
+    {
+     "es": "Me lo llevo"
+    },
+    {
+     "de": "steckt lo: Ich nehme es mir mit. Bei einem Hemd, la camisa:"
+    },
+    {
+     "es": "Me la llevo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das Hemd? Ich nehme es.",
+   "es": "¿La camisa? Me la llevo."
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich sie anprobieren? (die Hose)",
+   "es": "¿Me lo puedo probar?",
+   "hint": "el pantalón → lo"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mit Infinitiv darf das Wörtchen auch hinten dran:"
+    },
+    {
+     "es": "Quiero comprarla."
+    },
+    {
+     "de": "Beides ist richtig:"
+    },
+    {
+     "es": "La quiero comprar."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich will es kaufen. (das Hemd)",
+   "es": "Quiero comprarla.",
+   "alt": [
+    "La quiero comprar."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann es nicht bezahlen. (das Hemd)",
+   "es": "No la puedo pagar.",
+   "alt": [
+    "No puedo pagarla."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Hast du es?",
+   "formula": "¿Tienes …? Sí, lo / la tengo.",
+   "es": "¿Tienes {cosa}?",
+   "de": "Hast du {cosa}?",
+   "slots": {
+    "cosa": [
+     {
+      "es": "el pasaporte",
+      "de": "den Pass"
+     },
+     {
+      "es": "la llave",
+      "de": "den Schlüssel"
+     },
+     {
+      "es": "los boletos",
+      "de": "die Tickets"
+     },
+     {
+      "es": "las fotos",
+      "de": "die Fotos"
+     },
+     {
+      "es": "la tarjeta",
+      "de": "die Karte"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "section",
+   "title": "Ihm, ihr: le",
+   "text": "Für Personen."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Le escribo a Andrés.",
+     "de": "Ich schreibe Andrés."
+    },
+    {
+     "es": "Le escribo a Valentina.",
+     "de": "Ich schreibe Valentina."
+    },
+    {
+     "es": "Les escribo a mis padres.",
+     "de": "Ich schreibe meinen Eltern."
+    }
+   ],
+   "question": "Was fällt dir an le auf?",
+   "options": [
+    "le gilt für ihm und ihr gleich, les für mehrere",
+    "le nur für Männer",
+    "le nur für Dinge"
+   ],
+   "answer": 0,
+   "explanation": "le = ihm oder ihr, les = ihnen. Die Person sagt man oft zusätzlich: a Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ich schreibe Andrés.",
+   "es": "Le escribo a Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ich schreibe meiner Mama.",
+   "es": "Le escribo a mi mamá."
+  },
+  {
+   "type": "practice",
+   "de": "Ich gebe ihm das Geld.",
+   "es": "Le doy el dinero.",
+   "hint": "dar → doy"
+  },
+  {
+   "type": "practice",
+   "de": "Was ist mit ihr los?",
+   "es": "¿Qué le pasa?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich schreibe meinen Eltern.",
+   "es": "Les escribo a mis padres."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Treffen le und lo aufeinander, wird aus le ein se:"
+    },
+    {
+     "es": "Se lo doy."
+    },
+    {
+     "de": "Ich gebe es ihm. Das musst du nicht selbst bauen, nur verstehen."
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Wem schreibst du?",
+   "formula": "Le escribo a … por …",
+   "es": "Le escribo a {persona} por {medio}.",
+   "de": "Ich schreibe {persona} per {medio}.",
+   "slots": {
+    "persona": [
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     },
+     {
+      "es": "mi mamá",
+      "de": "meiner Mama"
+     },
+     {
+      "es": "Valentina",
+      "de": "Valentina"
+     },
+     {
+      "es": "mi hermano",
+      "de": "meinem Bruder"
+     }
+    ],
+    "medio": [
+     {
+      "es": "WhatsApp",
+      "de": "WhatsApp"
+     },
+     {
+      "es": "correo",
+      "de": "E-Mail"
+     },
+     {
+      "es": "mensaje",
+      "de": "SMS"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "listen",
+   "es": "¿La llave? No la tengo, la tiene Andrés.",
+   "options": [
+    "Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.",
+    "Der Schlüssel? Ich habe ihn hier.",
+    "Andrés sucht den Schlüssel."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Le escribo a mi mamá todos los días.",
+   "options": [
+    "Ich schreibe meiner Mama jeden Tag.",
+    "Meine Mama schreibt mir jeden Tag.",
+    "Ich rufe meine Mama jeden Tag an."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das Handy? Ich finde es nicht.",
+   "es": "¿El celular? No ___ encuentro.",
+   "options": [
+    "lo",
+    "la",
+    "le"
+   ],
+   "answer": 0,
+   "explanation": "el celular → lo."
+  },
+  {
+   "type": "gap",
+   "de": "Die Fotos? Ich habe sie hier.",
+   "es": "¿Las fotos? ___ tengo aquí.",
+   "options": [
+    "Las",
+    "Los",
+    "Les"
+   ],
+   "answer": 0,
+   "explanation": "las fotos → las."
+  },
+  {
+   "type": "gap",
+   "de": "Ich schreibe meiner Mama.",
+   "es": "___ escribo a mi mamá.",
+   "options": [
+    "Le",
+    "La",
+    "Lo"
+   ],
+   "answer": 0,
+   "explanation": "Für Personen (ihm / ihr): le."
+  },
+  {
+   "type": "build",
+   "de": "Ja, ich habe ihn hier.",
+   "es": "Sí, lo tengo aquí",
+   "extra": [
+    "la",
+    "le"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du die Rechnung? Nein, ich habe sie nicht.",
+   "es": "¿Tienes la cuenta? No, no la tengo.",
+   "note": "🔁 Lektion 3 + 4"
+  },
+  {
+   "type": "practice",
+   "de": "Den Kaffee? Ich trinke ihn ohne Zucker.",
+   "es": "¿El café? Lo tomo sin azúcar.",
+   "note": "🔁 Lektion 3 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Das blaue Hemd? Ich nehme es.",
+   "es": "¿La camisa azul? Me la llevo.",
+   "note": "🔁 Lektion 19"
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag schreibe ich meiner Mama.",
+   "es": "El domingo le escribo a mi mamá.",
+   "note": "🔁 Lektion 9"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ersetze das Ding oder die Person durch das kurze Wort."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo el pasaporte.",
+   "task": "Ersetze „el pasaporte“",
+   "es": "Lo tengo.",
+   "de": "Ich habe ihn."
+  },
+  {
+   "type": "transform",
+   "from": "Compro la camisa.",
+   "task": "Ersetze „la camisa“",
+   "es": "La compro.",
+   "de": "Ich kaufe es."
+  },
+  {
+   "type": "transform",
+   "from": "No tengo las llaves.",
+   "task": "Ersetze „las llaves“",
+   "es": "No las tengo.",
+   "de": "Ich habe sie nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Escribo a Andrés.",
+   "task": "Sag es mit le",
+   "es": "Le escribo a Andrés.",
+   "de": "Ich schreibe Andrés."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero probar la camisa.",
+   "task": "Ersetze „la camisa“, hinten angehängt",
+   "es": "Quiero probarla.",
+   "de": "Ich will es anprobieren.",
+   "alt": [
+    "La quiero probar."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "An der Rezeption.",
+   "speaker": "Recepcionista",
+   "prompt": "¿Tiene su pasaporte?",
+   "accepted": [
+    "lo tengo",
+    "aqui esta",
+    "aqui lo tiene",
+    "si"
+   ],
+   "tip": "Zum Beispiel: Sí, aquí lo tiene.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Im Schuhgeschäft.",
+   "speaker": "Vendedora",
+   "prompt": "¿Se lleva los zapatos?",
+   "accepted": [
+    "me los llevo",
+    "los llevo",
+    "si",
+    "no gracias"
+   ],
+   "tip": "Zum Beispiel: Sí, me los llevo.",
+   "female": true
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl: Was nimmst du auf eine Reise mit, und wo hast du es?",
+   "checks": [
+    {
+     "label": "lo / la",
+     "keywords": [
+      "lo tengo",
+      "la tengo",
+      "los tengo",
+      "las tengo",
+      "lo llevo",
+      "la llevo",
+      "los llevo",
+      "las llevo"
+     ]
+    },
+    {
+     "label": "Etwas für die Reise",
+     "keywords": [
+      "pasaporte",
+      "llave",
+      "celular",
+      "maleta",
+      "tarjeta",
+      "boleto"
+     ]
+    }
+   ],
+   "example": "¿El pasaporte? Lo tengo en la maleta. ¿La tarjeta? La llevo siempre conmigo."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "lo / la",
+     "de": "ihn, es / sie (Ding)"
+    },
+    {
+     "es": "los / las",
+     "de": "sie (mehrere Dinge)"
+    },
+    {
+     "es": "lo tengo",
+     "de": "ich habe ihn / es"
+    },
+    {
+     "es": "no lo encuentro",
+     "de": "ich finde es nicht"
+    },
+    {
+     "es": "encontrar",
+     "de": "finden"
+    },
+    {
+     "es": "me lo llevo",
+     "de": "ich nehme es"
+    },
+    {
+     "es": "quiero comprarla",
+     "de": "ich will es kaufen"
+    },
+    {
+     "es": "le",
+     "de": "ihm, ihr"
+    },
+    {
+     "es": "les",
+     "de": "ihnen"
+    },
+    {
+     "es": "le escribo a …",
+     "de": "ich schreibe …"
+    },
+    {
+     "es": "doy (dar)",
+     "de": "ich gebe (geben)"
+    },
+    {
+     "es": "se lo doy",
+     "de": "ich gebe es ihm / ihr",
+     "note": "nur verstehen"
+    },
+    {
+     "es": "el boleto",
+     "de": "das Ticket"
+    },
+    {
+     "es": "las fotos",
+     "de": "die Fotos"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "„¿La maleta? ___ tengo.“ Was passt?",
+   "options": [
+    "La",
+    "Lo",
+    "Le"
+   ],
+   "answer": 0,
+   "explanation": "la maleta → la."
+  },
+  {
+   "type": "quiz",
+   "question": "Was heißt „Se lo doy“?",
+   "options": [
+    "Ich gebe es ihm / ihr.",
+    "Ich nehme es mir.",
+    "Er gibt es mir."
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich gebe ihm das Geld.",
+   "es": "___ doy el dinero.",
+   "options": [
+    "Le",
+    "Lo",
+    "La"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Die Tickets? Ich habe sie.",
+   "es": "¿Los boletos? ___ tengo.",
+   "options": [
+    "Los",
+    "Las",
+    "Les"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ]
+}
