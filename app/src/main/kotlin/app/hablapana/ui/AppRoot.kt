@@ -90,7 +90,9 @@ private fun AppContent(app: HablaApp) {
         Screen.Patterns -> {
             StudyTimer(app)
             PatternMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
-        Screen.Daily ->
+        }
+        Screen.Daily -> {
+            StudyTimer(app)
             DailyMixScreen(app, app.lessons.all.filter { progress.isCompleted(it.id) }, onExit = home)
         }
         Screen.Review -> {
