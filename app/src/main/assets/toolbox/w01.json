@@ -1,0 +1,843 @@
+{
+ "id": "w01",
+ "number": 101,
+ "after": 9,
+ "title": "Los meses",
+ "subtitle": "Monate, Datum, Geburtstag",
+ "minutes": 20,
+ "cover": "📅",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich kann die zwölf Monate sagen.",
+  "Ich kann ein Datum sagen und danach fragen.",
+  "Ich kann sagen, wann ich Geburtstag habe."
+ ],
+ "homework": "Frag deine Frau auf Spanisch, wann ihre Eltern Geburtstag haben, und sag ihr deinen: Mi cumpleaños es el …",
+ "travel": [
+  {
+   "es": "¿Qué fecha es hoy?",
+   "de": "Welches Datum ist heute?"
+  },
+  {
+   "es": "Llego el cinco de julio.",
+   "de": "Ich komme am 5. Juli an."
+  },
+  {
+   "es": "Me voy el veinte de julio.",
+   "de": "Ich reise am 20. Juli ab."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung",
+   "text": "Uhrzeit und Wochentage aus Lektion 9."
+  },
+  {
+   "type": "practice",
+   "de": "Wie spät ist es?",
+   "es": "¿Qué hora es?"
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist Montag.",
+   "es": "Hoy es lunes."
+  },
+  {
+   "type": "practice",
+   "de": "Um acht Uhr früh.",
+   "es": "A las ocho de la mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag tanze ich gern.",
+   "es": "El domingo me gusta bailar."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's?"
+  },
+  {
+   "type": "dialog",
+   "title": "¿Cuándo es tu cumpleaños?",
+   "intro": "Andrés und Lukas reden über Geburtstage. Hör erst mal nur zu.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Oye, Lukas, ¿cuándo es tu cumpleaños?",
+     "de": "Sag mal, Lukas, wann hast du Geburtstag?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es el doce de marzo. ¿Y el tuyo?",
+     "de": "Am zwölften März. Und deiner?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "El mío es el treinta de diciembre.",
+     "de": "Meiner ist am dreißigsten Dezember."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡En diciembre, con la Navidad!",
+     "de": "Im Dezember, mitten in der Weihnachtszeit!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, ¡doble fiesta! ¿Qué fecha es hoy?",
+     "de": "Ja, doppelt feiern! Welches Datum ist heute?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Hoy es el quince de julio.",
+     "de": "Heute ist der fünfzehnte Juli."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Die zwölf Monate",
+   "text": "Gute Nachricht: Sie klingen fast wie auf Deutsch."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die ersten drei:"
+    },
+    {
+     "es": "enero, febrero, marzo."
+    },
+    {
+     "de": "Jänner, Februar, März. Und: Man schreibt sie klein!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Jänner, Februar, März",
+   "es": "enero, febrero, marzo"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Weiter geht's:"
+    },
+    {
+     "es": "abril, mayo, junio."
+    },
+    {
+     "de": "Mayo ist der Mai, junio der Juni."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "April, Mai, Juni",
+   "es": "abril, mayo, junio"
+  },
+  {
+   "type": "practice",
+   "de": "Juli, August",
+   "es": "julio, agosto"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der Herbst:"
+    },
+    {
+     "es": "septiembre, octubre, noviembre, diciembre."
+    },
+    {
+     "de": "Septiembre schreibt man in Lateinamerika fast immer mit p."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "September, Oktober",
+   "es": "septiembre, octubre"
+  },
+  {
+   "type": "practice",
+   "de": "November, Dezember",
+   "es": "noviembre, diciembre"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Im Mai heißt einfach:"
+    },
+    {
+     "es": "en mayo."
+    },
+    {
+     "de": "Ohne Artikel."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "im Mai",
+   "es": "en mayo"
+  },
+  {
+   "type": "practice",
+   "de": "im Dezember",
+   "es": "en diciembre"
+  },
+  {
+   "type": "practice",
+   "de": "Im Juli sind Ferien.",
+   "es": "En julio hay vacaciones.",
+   "hint": "hay = es gibt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "enero",
+     "de": "Jänner"
+    },
+    {
+     "es": "mayo",
+     "de": "Mai"
+    },
+    {
+     "es": "junio",
+     "de": "Juni"
+    },
+    {
+     "es": "agosto",
+     "de": "August"
+    },
+    {
+     "es": "diciembre",
+     "de": "Dezember"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Das Datum",
+   "text": "Welcher Tag ist heute?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "el cinco de mayo",
+     "de": "der 5. Mai"
+    },
+    {
+     "es": "el doce de marzo",
+     "de": "der 12. März"
+    },
+    {
+     "es": "el veinte de julio",
+     "de": "der 20. Juli"
+    }
+   ],
+   "question": "Wie baut man ein Datum?",
+   "options": [
+    "el + normale Zahl + de + Monat",
+    "Ordnungszahl wie im Deutschen",
+    "Zahl + Monat, ohne de"
+   ],
+   "answer": 0,
+   "explanation": "Ganz einfach: el + Zahl + de + Monat. Keine Ordnungszahlen wie „fünfter“!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Nach dem Datum fragt man:"
+    },
+    {
+     "es": "¿Qué fecha es hoy?"
+    },
+    {
+     "de": "Antwort:"
+    },
+    {
+     "es": "Hoy es el cinco de mayo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Welches Datum ist heute?",
+   "es": "¿Qué fecha es hoy?"
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist der 5. Mai.",
+   "es": "Hoy es el cinco de mayo."
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist der 12. März.",
+   "es": "Hoy es el doce de marzo."
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist der 20. Juli.",
+   "es": "Hoy es el veinte de julio."
+  },
+  {
+   "type": "practice",
+   "de": "Am 3. Juni.",
+   "es": "El tres de junio.",
+   "hint": "„am“ = el, ohne extra Wort"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Nur beim Ersten sagt man in Lateinamerika meistens:"
+    },
+    {
+     "es": "el primero de enero."
+    },
+    {
+     "de": "Also „der Erste“. El uno de enero versteht man aber auch."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der 1. Jänner.",
+   "es": "El primero de enero.",
+   "alt": [
+    "El uno de enero."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Am 1. Mai arbeite ich nicht.",
+   "es": "El primero de mayo no trabajo.",
+   "alt": [
+    "El uno de mayo no trabajo."
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Das Datum",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "el primero de enero",
+     "1. Jänner"
+    ],
+    [
+     "el dos de febrero",
+     "2. Februar"
+    ],
+    [
+     "el quince de julio",
+     "15. Juli"
+    ],
+    [
+     "el veinticuatro de diciembre",
+     "24. Dezember"
+    ]
+   ],
+   "note": "el + Zahl + de + Monat. Nur der Erste: el primero."
+  },
+  {
+   "type": "gap",
+   "de": "Heute ist der 12. März.",
+   "es": "Hoy es ___ doce de marzo.",
+   "options": [
+    "el",
+    "en",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": "Vor dem Datum steht el."
+  },
+  {
+   "type": "gap",
+   "de": "Im Dezember ist Weihnachten.",
+   "es": "La Navidad es ___ diciembre.",
+   "options": [
+    "en",
+    "el",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": "Im Monat: en."
+  },
+  {
+   "type": "section",
+   "title": "Geburtstag",
+   "text": "¿Cuándo es tu cumpleaños?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wann hast du Geburtstag?"
+    },
+    {
+     "es": "¿Cuándo es tu cumpleaños?"
+    },
+    {
+     "de": "Antwort:"
+    },
+    {
+     "es": "Mi cumpleaños es el doce de marzo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wann hast du Geburtstag?",
+   "es": "¿Cuándo es tu cumpleaños?"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Geburtstag ist am 12. März.",
+   "es": "Mi cumpleaños es el doce de marzo."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Geburtstag ist im Mai.",
+   "es": "Mi cumpleaños es en mayo."
+  },
+  {
+   "type": "practice",
+   "de": "Der Geburtstag meiner Frau ist am 5. August.",
+   "es": "El cumpleaños de mi esposa es el cinco de agosto."
+  },
+  {
+   "type": "practice",
+   "de": "Wann hat deine Mama Geburtstag?",
+   "es": "¿Cuándo es el cumpleaños de tu mamá?"
+  },
+  {
+   "type": "pattern",
+   "title": "Mein Geburtstag",
+   "formula": "Mi cumpleaños es el … de …",
+   "es": "Mi cumpleaños es el {dia} de {mes}.",
+   "de": "Mein Geburtstag ist am {dia} {mes}.",
+   "slots": {
+    "dia": [
+     {
+      "es": "tres",
+      "de": "dritten"
+     },
+     {
+      "es": "doce",
+      "de": "zwölften"
+     },
+     {
+      "es": "quince",
+      "de": "fünfzehnten"
+     },
+     {
+      "es": "veinte",
+      "de": "zwanzigsten"
+     },
+     {
+      "es": "treinta",
+      "de": "dreißigsten"
+     }
+    ],
+    "mes": [
+     {
+      "es": "enero",
+      "de": "Jänner"
+     },
+     {
+      "es": "febrero",
+      "de": "Februar"
+     },
+     {
+      "es": "marzo",
+      "de": "März"
+     },
+     {
+      "es": "abril",
+      "de": "April"
+     },
+     {
+      "es": "mayo",
+      "de": "Mai"
+     },
+     {
+      "es": "junio",
+      "de": "Juni"
+     },
+     {
+      "es": "julio",
+      "de": "Juli"
+     },
+     {
+      "es": "agosto",
+      "de": "August"
+     },
+     {
+      "es": "septiembre",
+      "de": "September"
+     },
+     {
+      "es": "octubre",
+      "de": "Oktober"
+     },
+     {
+      "es": "noviembre",
+      "de": "November"
+     },
+     {
+      "es": "diciembre",
+      "de": "Dezember"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "listen",
+   "es": "Mi cumpleaños es el veinte de octubre.",
+   "options": [
+    "Mein Geburtstag ist am 20. Oktober.",
+    "Mein Geburtstag ist am 12. August.",
+    "Heute ist der 20. Oktober."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hoy es lunes, primero de junio.",
+   "options": [
+    "Heute ist Montag, der 1. Juni.",
+    "Heute ist Sonntag, der 1. Juli.",
+    "Am Montag ist der 1. Jänner."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Heute ist der 5. Mai.",
+   "es": "Hoy es el cinco de mayo",
+   "extra": [
+    "en",
+    "junio"
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela gibt es keine vier Jahreszeiten. Es ist das ganze Jahr warm."
+    },
+    {
+     "de": "Man sagt aber trotzdem"
+    },
+    {
+     "es": "invierno"
+    },
+    {
+     "de": "für die Regenzeit, etwa Mai bis November, und"
+    },
+    {
+     "es": "verano"
+    },
+    {
+     "de": "für die Trockenzeit. Wer im Juli sagt „estamos en invierno“, meint also: Es regnet viel."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Am Montag, dem 3. Juni, arbeite ich um acht.",
+   "es": "El lunes tres de junio trabajo a las ocho.",
+   "note": "🔁 Lektion 7 + 9"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder hat im August Geburtstag und wohnt in Wien.",
+   "es": "El cumpleaños de mi hermano es en agosto. Vive en Viena.",
+   "note": "🔁 Lektion 4 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama ist sechzig, ihr Geburtstag ist am 2. April.",
+   "es": "Mi mamá tiene sesenta años, su cumpleaños es el dos de abril.",
+   "note": "🔁 Lektion 5"
+  },
+  {
+   "type": "practice",
+   "de": "Im Dezember tanzen wir viel.",
+   "es": "En diciembre bailamos mucho.",
+   "note": "🔁 Lektion 8"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy es el cinco de mayo.",
+   "task": "Sag es für morgen, den sechsten",
+   "es": "Mañana es el seis de mayo.",
+   "de": "Morgen ist der 6. Mai."
+  },
+  {
+   "type": "transform",
+   "from": "Mi cumpleaños es en marzo.",
+   "task": "Sag das genaue Datum: am zwölften",
+   "es": "Mi cumpleaños es el doce de marzo.",
+   "de": "Mein Geburtstag ist am 12. März."
+  },
+  {
+   "type": "transform",
+   "from": "¿Qué hora es?",
+   "task": "Frag nach dem Datum",
+   "es": "¿Qué fecha es hoy?",
+   "de": "Welches Datum ist heute?"
+  },
+  {
+   "type": "transform",
+   "from": "Mi cumpleaños es el dos de abril.",
+   "task": "Sag es über deine Frau",
+   "es": "El cumpleaños de mi esposa es el dos de abril.",
+   "de": "Der Geburtstag meiner Frau ist am 2. April."
+  },
+  {
+   "type": "transform",
+   "from": "Es el uno de enero.",
+   "task": "Sag es, wie man es in Lateinamerika meist sagt",
+   "es": "Es el primero de enero.",
+   "de": "Es ist der 1. Jänner."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich.",
+   "speaker": "Andrés",
+   "prompt": "¿Cuándo es tu cumpleaños?",
+   "accepted": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+    "mi cumpleanos"
+   ],
+   "tip": "Zum Beispiel: Mi cumpleaños es el doce de marzo."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl: Wann haben du und deine Familie Geburtstag?",
+   "checks": [
+    {
+     "label": "Dein Geburtstag",
+     "keywords": [
+      "mi cumpleanos"
+     ]
+    },
+    {
+     "label": "Ein Datum",
+     "keywords": [
+      "enero",
+      "febrero",
+      "marzo",
+      "abril",
+      "mayo",
+      "junio",
+      "julio",
+      "agosto",
+      "septiembre",
+      "octubre",
+      "noviembre",
+      "diciembre"
+     ]
+    },
+    {
+     "label": "Jemand aus der Familie",
+     "keywords": [
+      "mi esposa",
+      "mi mama",
+      "mi papa",
+      "mi hermano",
+      "mi hermana",
+      "mi hijo",
+      "mi hija"
+     ]
+    }
+   ],
+   "example": "Mi cumpleaños es el doce de marzo. El cumpleaños de mi esposa es el cinco de agosto."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "enero, febrero, marzo",
+     "de": "Jänner, Februar, März"
+    },
+    {
+     "es": "abril, mayo, junio",
+     "de": "April, Mai, Juni"
+    },
+    {
+     "es": "julio, agosto",
+     "de": "Juli, August"
+    },
+    {
+     "es": "septiembre, octubre",
+     "de": "September, Oktober"
+    },
+    {
+     "es": "noviembre, diciembre",
+     "de": "November, Dezember"
+    },
+    {
+     "es": "el mes",
+     "de": "der Monat"
+    },
+    {
+     "es": "en mayo",
+     "de": "im Mai"
+    },
+    {
+     "es": "la fecha",
+     "de": "das Datum"
+    },
+    {
+     "es": "¿qué fecha es hoy?",
+     "de": "welches Datum ist heute?"
+    },
+    {
+     "es": "el cinco de mayo",
+     "de": "der / am 5. Mai"
+    },
+    {
+     "es": "el primero de enero",
+     "de": "der 1. Jänner"
+    },
+    {
+     "es": "el cumpleaños",
+     "de": "der Geburtstag"
+    },
+    {
+     "es": "¿cuándo es tu cumpleaños?",
+     "de": "wann hast du Geburtstag?"
+    },
+    {
+     "es": "el invierno",
+     "de": "der Winter; in Venezuela: die Regenzeit",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el verano",
+     "de": "der Sommer; in Venezuela: die Trockenzeit",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie sagt man „am 5. Mai“?",
+   "options": [
+    "el cinco de mayo",
+    "en cinco mayo",
+    "el quinto de mayo"
+   ],
+   "answer": 0,
+   "explanation": "el + Zahl + de + Monat."
+  },
+  {
+   "type": "quiz",
+   "question": "Was meint ein Venezolaner im Juli mit „invierno“?",
+   "options": [
+    "Die Regenzeit",
+    "Den kalten Winter",
+    "Den Herbst"
+   ],
+   "answer": 0,
+   "explanation": "Kalt wird es in Venezuela nur in den Bergen."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Am 1. Jänner.",
+   "es": "El ___ de enero.",
+   "options": [
+    "primero",
+    "primer",
+    "uno primero"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Im August.",
+   "es": "___ agosto.",
+   "options": [
+    "En",
+    "El",
+    "De"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina plant eine Feier.",
+   "speaker": "Valentina",
+   "prompt": "¿Qué fecha es hoy?",
+   "accepted": [
+    "hoy es",
+    "es el",
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+   ],
+   "tip": "Zum Beispiel: Hoy es el quince de julio.",
+   "female": true
+  }
+ ]
+}

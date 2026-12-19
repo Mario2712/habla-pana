@@ -1,0 +1,135 @@
+{
+ "id": "g8-un-ano",
+ "title": "Un año después",
+ "subtitle": "Was sich verändert hat",
+ "cover": "🌅",
+ "after": 40,
+ "intro": "Ein Jahr ist vergangen. Was hat sich für Lukas verändert?",
+ "voices": {
+  "Erzähler": "m",
+  "Rosa": "f",
+  "Lukas": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Hace un año, Lukas no hablaba español.",
+   "de": "Vor einem Jahr sprach Lukas kein Spanisch."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Entendía «hola» y «gracias», y nada más.",
+   "de": "Er verstand „hola“ und „gracias“, sonst nichts."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Ahora practica todos los días: en el tren, en casa y cuando corre.",
+   "de": "Jetzt übt er jeden Tag: im Zug, zu Hause und beim Laufen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Ya no tiene miedo de hablar.",
+   "de": "Er hat keine Angst mehr zu sprechen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Todavía comete errores, pero no le importa.",
+   "de": "Er macht noch Fehler, aber das ist ihm egal."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "La semana pasada, llamó a Rosa por teléfono, solo, sin ayuda.",
+   "de": "Letzte Woche rief er Rosa an, allein, ohne Hilfe."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Hablaron media hora sobre la familia, el trabajo y la comida.",
+   "de": "Sie redeten eine halbe Stunde über die Familie, die Arbeit und das Essen."
+  },
+  {
+   "speaker": "Rosa",
+   "es": "¡Mijo, hablas como un venezolano!",
+   "de": "Mein Lieber, du sprichst wie ein Venezolaner!"
+  },
+  {
+   "speaker": "Lukas",
+   "es": "Bueno… como un venezolano de Viena.",
+   "de": "Na ja … wie ein Venezolaner aus Wien."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Ana dice que ahora Lukas entiende casi todo cuando ella habla con su mamá.",
+   "de": "Ana sagt, dass Lukas jetzt fast alles versteht, wenn sie mit ihrer Mama spricht."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "¿Y el próximo paso? Lukas quiere leer un libro en español.",
+   "de": "Und der nächste Schritt? Lukas will ein Buch auf Spanisch lesen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Hace un año era un sueño. Hoy es su vida.",
+   "de": "Vor einem Jahr war es ein Traum. Heute ist es sein Leben."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Was verstand Lukas vor einem Jahr?",
+   "options": [
+    "Nur hola und gracias",
+    "Fast alles",
+    "Gar nichts"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wann übt er?",
+   "options": [
+    "Im Zug, zu Hause und beim Laufen",
+    "Nur am Wochenende",
+    "Nur mit Ana"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Worüber sprach er mit Rosa?",
+   "options": [
+    "Familie, Arbeit und Essen",
+    "Das Wetter",
+    "Politik"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was ist sein nächstes Ziel?",
+   "options": [
+    "Ein Buch auf Spanisch lesen",
+    "Nach Venezuela ziehen",
+    "Eine Prüfung machen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "comete errores",
+   "de": "er macht Fehler"
+  },
+  {
+   "es": "no le importa",
+   "de": "es ist ihm egal"
+  },
+  {
+   "es": "solo",
+   "de": "allein"
+  },
+  {
+   "es": "el próximo paso",
+   "de": "der nächste Schritt"
+  }
+ ]
+}

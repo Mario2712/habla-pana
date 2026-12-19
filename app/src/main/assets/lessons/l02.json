@@ -1,0 +1,1178 @@
+{
+ "id": "l02",
+ "number": 2,
+ "title": "¿De dónde eres?",
+ "subtitle": "Herkunft, ja und nein",
+ "minutes": 15,
+ "cover": "🌎",
+ "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann sagen, woher ich komme.",
+  "Ich kann nach der Herkunft fragen.",
+  "Ich kann verneinen: No, no soy de …"
+ ],
+ "homework": "Frag deine Frau auf Spanisch, woher ihre Eltern sind. Erzähl ihr, woher deine kommen.",
+ "travel": [
+  {
+   "es": "Soy de Austria.",
+   "de": "Ich bin aus Österreich."
+  },
+  {
+   "es": "¿De dónde eres?",
+   "de": "Woher bist du?"
+  },
+  {
+   "es": "Soy austriaco / austriaca.",
+   "de": "Ich bin Österreicher / Österreicherin."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich bin aus Acarigua.",
+   "es": "Soy ___ Acarigua.",
+   "options": [
+    "de",
+    "es",
+    "no"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Bist du aus Lima?",
+   "es": "¿___ de Lima?",
+   "options": [
+    "Soy",
+    "Eres",
+    "Es"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin Österreicherin.",
+   "es": "Soy ___.",
+   "options": [
+    "austriaco",
+    "austriaca"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du aus Bogotá bist.",
+   "speaker": "Andrés",
+   "prompt": "¿Eres de Bogotá?",
+   "accepted": [
+    "no soy de bogotá",
+    "no",
+    "soy de austria",
+    "soy de alemania"
+   ],
+   "tip": "Zum Beispiel: No, no soy de Bogotá. Soy de Austria."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach Andrés.",
+   "speaker": "Valentina",
+   "prompt": "¿De dónde es Andrés?",
+   "accepted": [
+    "es de acarigua",
+    "de acarigua",
+    "de venezuela",
+    "es venezolano"
+   ],
+   "female": true,
+   "tip": "Er ist aus Acarigua: Es de Acarigua."
+  },
+  {
+   "type": "respond",
+   "situation": "Jemand fragt, ob du Mexikaner bist.",
+   "speaker": "Carmen",
+   "prompt": "¿Eres mexicano?",
+   "accepted": [
+    "no soy mexicano",
+    "no",
+    "soy austriaco",
+    "soy austríaco",
+    "soy alemán"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: No, soy austriaco."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung",
+   "text": "Erst ein paar Sätze aus Lektion 1."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo! Wie läuft's?",
+   "es": "¡Hola! ¿Qué tal?"
+  },
+  {
+   "type": "practice",
+   "de": "Sehr gut, danke. Und du?",
+   "es": "Muy bien, gracias, ¿y tú?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Ana. Freut mich.",
+   "es": "Me llamo Ana, mucho gusto."
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt du?",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Busbahnhof",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Buenas! ¿Eres de aquí?",
+     "de": "Hallo! Bist du von hier?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy de Acarigua. ¿Y tú? ¿De dónde eres?",
+     "de": "Ja, ich bin aus Acarigua. Und du? Woher bist du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Soy de Bogotá. Me llamo Valentina.",
+     "de": "Ich bin aus Bogotá. Ich heiße Valentina."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Mucho gusto, Valentina. Yo soy Andrés.",
+     "de": "Freut mich, Valentina. Ich bin Andrés."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Igualmente. ¿Y tu amigo? ¿Es venezolano?",
+     "de": "Gleichfalls. Und dein Freund? Ist er Venezolaner?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, no es venezolano. Es austriaco.",
+     "de": "Nein, er ist kein Venezolaner. Er ist Österreicher."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Woher kommst du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Erinnerst du dich?"
+    },
+    {
+     "es": "Soy Andrés."
+    },
+    {
+     "de": "Ich bin Andrés."
+    },
+    {
+     "de": "Mit"
+    },
+    {
+     "es": "soy"
+    },
+    {
+     "de": "sagst du auch, woher du kommst. Du brauchst nur ein kleines Wort:"
+    },
+    {
+     "es": "de."
+    },
+    {
+     "de": "Das heißt: aus."
+    },
+    {
+     "de": "Andrés sagt stolz:"
+    },
+    {
+     "es": "Soy de Venezuela."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Venezuela.",
+   "es": "Soy de Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Mexiko.",
+   "es": "Soy de México."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich.",
+   "es": "Soy de Austria."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Deutschland.",
+   "es": "Soy de Alemania."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Andrés, ich bin aus Venezuela.",
+   "es": "Soy Andrés, soy de Venezuela."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und du bist?"
+    },
+    {
+     "es": "Eres."
+    },
+    {
+     "de": "Du bist aus Kolumbien:"
+    },
+    {
+     "es": "Eres de Colombia."
+    },
+    {
+     "de": "Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch:"
+    },
+    {
+     "es": "¿Eres de Colombia?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Du bist aus Kolumbien.",
+   "es": "Eres de Colombia."
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Kolumbien?",
+   "es": "¿Eres de Colombia?"
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Argentinien?",
+   "es": "¿Eres de Argentina?"
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Österreich?",
+   "es": "¿Eres de Austria?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Woher bist du?"
+    },
+    {
+     "es": "¿De dónde eres?"
+    },
+    {
+     "de": "Wörtlich: Von wo bist du?"
+    },
+    {
+     "es": "Dónde"
+    },
+    {
+     "de": "heißt: wo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, woher bist du?",
+   "es": "Hola, ¿de dónde eres?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich. Und du?",
+   "es": "Soy de Austria, ¿y tú?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In 18 Ländern Lateinamerikas ist Spanisch Amtssprache."
+    },
+    {
+     "de": "Aber Achtung: Im größten Land, in Brasilien, spricht man Portugiesisch!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Welche Sprache spricht man in Brasilien?",
+   "options": [
+    "Spanisch",
+    "Portugiesisch",
+    "Englisch"
+   ],
+   "answer": 1,
+   "explanation": "In Brasilien spricht man Portugiesisch. Viele Brasilianer verstehen aber recht gut Spanisch."
+  },
+  {
+   "type": "build",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?",
+   "extra": [
+    "soy"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Er und sie"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Soy de Austria.",
+     "de": "Ich bin aus Österreich."
+    },
+    {
+     "es": "Eres de México.",
+     "de": "Du bist aus Mexiko."
+    },
+    {
+     "es": "Es de Lima.",
+     "de": "Er ist aus Lima."
+    }
+   ],
+   "question": "Was ändert sich von Satz zu Satz?",
+   "options": [
+    "Nur das Verb: soy, eres, es",
+    "Das Wort de",
+    "Gar nichts"
+   ],
+   "answer": 0,
+   "explanation": "Das Muster bleibt gleich: Verb + de + Ort. Nur das Verb passt sich an: soy (ich), eres (du), es (er, sie)."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Er ist? Sie ist? Ganz einfach:"
+    },
+    {
+     "es": "es."
+    },
+    {
+     "de": "Andrés ist aus Venezuela:"
+    },
+    {
+     "es": "Andrés es de Venezuela."
+    },
+    {
+     "de": "Er und sie lässt man meist weg."
+    },
+    {
+     "es": "Es"
+    },
+    {
+     "de": "sagt schon alles."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Andrés ist aus Venezuela.",
+   "es": "Andrés es de Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Er ist aus Acarigua.",
+   "es": "Es de Acarigua.",
+   "alt": [
+    "Él es de Acarigua."
+   ],
+   "note": "Acarigua ist die Heimatstadt von Andrés, in den Llanos von Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist aus Lima.",
+   "es": "Es de Lima.",
+   "alt": [
+    "Ella es de Lima."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Carmen ist aus Bogotá.",
+   "es": "Carmen es de Bogotá."
+  },
+  {
+   "type": "practice",
+   "de": "Woher ist er?",
+   "es": "¿De dónde es?",
+   "alt": [
+    "¿De dónde es él?"
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Das Verb ser (sein)",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "soy",
+     "ich bin"
+    ],
+    [
+     "eres",
+     "du bist"
+    ],
+    [
+     "es",
+     "er, sie ist"
+    ],
+    [
+     "somos",
+     "wir sind"
+    ],
+    [
+     "son",
+     "sie sind"
+    ]
+   ],
+   "note": "Mit ser sagst du, wer du bist und woher du kommst: Soy de Austria. Soy austriaco."
+  },
+  {
+   "type": "pattern",
+   "title": "Wer kommt woher?",
+   "formula": "soy / eres / es + de + Ort",
+   "es": "{subj} de {place}.",
+   "de": "{subj} aus {place}.",
+   "slots": {
+    "subj": [
+     {
+      "es": "Soy",
+      "de": "Ich bin"
+     },
+     {
+      "es": "Eres",
+      "de": "Du bist"
+     },
+     {
+      "es": "Andrés es",
+      "de": "Andrés ist"
+     },
+     {
+      "es": "Carmen es",
+      "de": "Carmen ist"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Nein und ja"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt sagen wir mal nein!"
+    },
+    {
+     "de": "Ganz leicht:"
+    },
+    {
+     "es": "no"
+    },
+    {
+     "de": "kommt einfach vors Verb."
+    },
+    {
+     "es": "No soy de Colombia."
+    },
+    {
+     "de": "Und als Antwort? Gleich zweimal!"
+    },
+    {
+     "es": "No, no soy de Colombia."
+    },
+    {
+     "de": "Einmal heißt's nein. Einmal nicht."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin nicht aus Kolumbien.",
+   "es": "No soy de Colombia."
+  },
+  {
+   "type": "practice",
+   "de": "Nein, ich bin nicht aus Kolumbien.",
+   "es": "No, no soy de Colombia."
+  },
+  {
+   "type": "practice",
+   "de": "Er ist nicht aus Mexiko.",
+   "es": "No es de México."
+  },
+  {
+   "type": "practice",
+   "de": "Du bist nicht aus Argentinien.",
+   "es": "No eres de Argentina."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und ja?"
+    },
+    {
+     "es": "¡Sí!"
+    },
+    {
+     "de": "Mit Akzent auf dem i."
+    },
+    {
+     "es": "Sí, soy de Austria."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ja.",
+   "es": "Sí."
+  },
+  {
+   "type": "practice",
+   "de": "Ja, ich bin aus Österreich.",
+   "es": "Sí, soy de Austria."
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Mexiko? Nein, ich bin aus Venezuela.",
+   "es": "¿Eres de México? No, soy de Venezuela."
+  },
+  {
+   "type": "pattern",
+   "title": "Nein sagen",
+   "formula": "no + Verb + de + Ort",
+   "es": "{subj} de {place}.",
+   "de": "{subj} aus {place}.",
+   "slots": {
+    "subj": [
+     {
+      "es": "No soy",
+      "de": "Ich bin nicht"
+     },
+     {
+      "es": "No eres",
+      "de": "Du bist nicht"
+     },
+     {
+      "es": "Andrés no es",
+      "de": "Andrés ist nicht"
+     },
+     {
+      "es": "Valentina no es",
+      "de": "Valentina ist nicht"
+     }
+    ],
+    "place": [
+     {
+      "es": "México",
+      "de": "Mexiko"
+     },
+     {
+      "es": "Colombia",
+      "de": "Kolumbien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Alemania",
+      "de": "Deutschland"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "listen",
+   "es": "No, no soy de México.",
+   "options": [
+    "Ja, ich bin aus Mexiko.",
+    "Nein, ich bin nicht aus Mexiko.",
+    "Bist du aus Mexiko?"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Er ist nicht aus Lima.",
+   "es": "___ es de Lima.",
+   "options": [
+    "Sí",
+    "No",
+    "De"
+   ],
+   "answer": 1,
+   "explanation": "Verneint wird mit „no“ vor dem Verb."
+  },
+  {
+   "type": "section",
+   "title": "Mexikaner, Mexikanerin"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Name, den du in Venezuela überall hörst: Simón Bolívar."
+    },
+    {
+     "de": "Er wurde 1783 in Caracas geboren."
+    },
+    {
+     "de": "Im 19. Jahrhundert führte er mehrere Länder in die Unabhängigkeit von Spanien."
+    },
+    {
+     "de": "Venezuela, Kolumbien, Ecuador, Peru und Bolivien."
+    },
+    {
+     "de": "Bolivien trägt sogar seinen Namen. Und Venezuelas Geld heißt:"
+    },
+    {
+     "es": "el bolívar."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Nach wem ist Bolivien benannt?",
+   "options": [
+    "Nach einem Fluss",
+    "Nach Simón Bolívar",
+    "Nach einer Königin"
+   ],
+   "answer": 1,
+   "explanation": "Simón Bolívar, genannt „el Libertador“, der Befreier."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Andrés: Soy venezolano.",
+     "de": "Andrés: Ich bin Venezolaner."
+    },
+    {
+     "es": "Daniela: Soy venezolana.",
+     "de": "Daniela: Ich bin Venezolanerin."
+    },
+    {
+     "es": "Lukas: Soy austriaco.",
+     "de": "Lukas: Ich bin Österreicher."
+    },
+    {
+     "es": "Ana: Soy austriaca.",
+     "de": "Ana: Ich bin Österreicherin."
+    }
+   ],
+   "question": "Was fällt dir auf?",
+   "options": [
+    "Männer enden auf -o, Frauen auf -a",
+    "Frauen enden auf -o",
+    "Das hängt vom Land ab"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Andrés sagt auch:"
+    },
+    {
+     "es": "Soy venezolano."
+    },
+    {
+     "de": "Und seine Schwester Daniela?"
+    },
+    {
+     "es": "Soy venezolana."
+    },
+    {
+     "de": "Merkst du's? O für Männer. A für Frauen. Das klappt bei vielen Wörtern!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Venezolaner.",
+   "es": "Soy venezolano."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Mexikanerin.",
+   "es": "Soy mexicana."
+  },
+  {
+   "type": "practice",
+   "de": "Bist du Kolumbianer?",
+   "es": "¿Eres colombiano?"
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist Argentinierin.",
+   "es": "Es argentina.",
+   "alt": [
+    "Ella es argentina."
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und bei uns?"
+    },
+    {
+     "de": "Österreicher und Österreicherin:"
+    },
+    {
+     "es": "austriaco, austriaca."
+    },
+    {
+     "de": "Deutscher und Deutsche:"
+    },
+    {
+     "es": "alemán, alemana."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Österreicher.",
+   "es": "Soy austriaco.",
+   "alt": [
+    "Soy austríaco."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Deutsche.",
+   "es": "Soy alemana."
+  },
+  {
+   "type": "practice",
+   "de": "Er ist nicht Deutscher, er ist Österreicher.",
+   "es": "No es alemán, es austriaco.",
+   "alt": [
+    "No es alemán, es austríaco."
+   ]
+  },
+  {
+   "type": "gap",
+   "de": "Daniela ist Venezolanerin.",
+   "es": "Daniela es ___.",
+   "options": [
+    "venezolano",
+    "venezolana"
+   ],
+   "answer": 1,
+   "explanation": "Daniela ist eine Frau, also mit A am Ende."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Wort, das du in Venezuela hören könntest:"
+    },
+    {
+     "es": "musiú."
+    },
+    {
+     "de": "So nennt man dort liebevoll Ausländer, vor allem hellhäutige."
+    },
+    {
+     "de": "Es kommt vom französischen Monsieur."
+    },
+    {
+     "de": "Also nicht wundern, wenn Andrés' Tante sagt:"
+    },
+    {
+     "es": "¡Hola, musiú!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezuela hat in den letzten Jahren eine schwere wirtschaftliche und politische Krise erlebt."
+    },
+    {
+     "de": "Mehr als sieben Millionen Menschen haben das Land verlassen."
+    },
+    {
+     "de": "Viele leben heute in Kolumbien, Peru oder Spanien."
+    },
+    {
+     "de": "Darum hörst du venezolanisches Spanisch inzwischen fast überall."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, ich heiße Lukas, ich bin aus Österreich.",
+   "es": "Hola, me llamo Lukas, soy de Austria.",
+   "alt": [
+    "Hola, soy Lukas, soy de Austria."
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Tag! Woher bist du?",
+   "es": "¡Buenas tardes! ¿De dónde eres?",
+   "alt": [
+    "¡Buenos días! ¿De dónde eres?"
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Sehr erfreut. Ich bin Österreicher.",
+   "es": "Mucho gusto. Soy austriaco.",
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "practice",
+   "de": "Gut, danke. Und du, woher bist du?",
+   "es": "Bien, gracias. ¿Y tú, de dónde eres?",
+   "alt": [
+    "Bien, gracias. ¿Y tú? ¿De dónde eres?"
+   ],
+   "note": "🔁 Lektion 1 + 2"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Soy de Venezuela.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés es de Venezuela.",
+   "de": "Andrés ist aus Venezuela.",
+   "alt": [
+    "Es de Venezuela."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Soy de México.",
+   "task": "Verneine den Satz",
+   "es": "No soy de México.",
+   "de": "Ich bin nicht aus Mexiko."
+  },
+  {
+   "type": "transform",
+   "from": "Eres de Colombia.",
+   "task": "Mach eine Frage daraus",
+   "es": "¿Eres de Colombia?",
+   "de": "Bist du aus Kolumbien?"
+  },
+  {
+   "type": "transform",
+   "from": "Soy venezolano.",
+   "task": "Sag es als Frau",
+   "es": "Soy venezolana.",
+   "de": "Ich bin Venezolanerin."
+  },
+  {
+   "type": "transform",
+   "from": "Es alemán.",
+   "task": "Sag es über eine Frau",
+   "es": "Es alemana.",
+   "de": "Sie ist Deutsche."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Am Busbahnhof fragt dich eine Frau, woher du kommst. Antworte!",
+   "speaker": "Valentina",
+   "prompt": "¡Buenas! ¿De dónde eres?",
+   "accepted": [
+    "soy de austria",
+    "soy austriaco",
+    "soy austríaco",
+    "soy austriaca",
+    "soy de alemania",
+    "soy alemán",
+    "soy alemana",
+    "soy de"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Soy de Austria. ¿Y tú?"
+  },
+  {
+   "type": "speak",
+   "situation": "Du sitzt im Bus neben Valentina. Stell dich vor, sag woher du kommst und frag sie dasselbe.",
+   "checks": [
+    {
+     "label": "Name",
+     "keywords": [
+      "me llamo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "soy de"
+     ]
+    },
+    {
+     "label": "Nationalität",
+     "keywords": [
+      "austriaco",
+      "austriaca",
+      "aleman",
+      "alemana",
+      "venezolano",
+      "venezolana"
+     ]
+    },
+    {
+     "label": "Zurückfragen",
+     "keywords": [
+      "de donde eres",
+      "y tu",
+      "eres de"
+     ]
+    }
+   ],
+   "example": "Hola, me llamo Lukas. Soy de Austria, soy austriaco. ¿Y tú? ¿De dónde eres?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "soy",
+     "de": "ich bin"
+    },
+    {
+     "es": "eres",
+     "de": "du bist"
+    },
+    {
+     "es": "es",
+     "de": "er/sie ist"
+    },
+    {
+     "es": "de",
+     "de": "aus, von"
+    },
+    {
+     "es": "¿de dónde eres?",
+     "de": "woher bist du?"
+    },
+    {
+     "es": "dónde",
+     "de": "wo"
+    },
+    {
+     "es": "no",
+     "de": "nein; nicht"
+    },
+    {
+     "es": "sí",
+     "de": "ja"
+    },
+    {
+     "es": "venezolano / venezolana",
+     "de": "Venezolaner / Venezolanerin"
+    },
+    {
+     "es": "mexicano / mexicana",
+     "de": "Mexikaner / Mexikanerin"
+    },
+    {
+     "es": "austriaco / austriaca",
+     "de": "Österreicher / Österreicherin"
+    },
+    {
+     "es": "alemán / alemana",
+     "de": "Deutscher / Deutsche"
+    },
+    {
+     "es": "Austria",
+     "de": "Österreich"
+    },
+    {
+     "es": "Alemania",
+     "de": "Deutschland"
+    },
+    {
+     "es": "musiú",
+     "de": "Ausländer (liebevoll)",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Am Busbahnhof",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés wartet am Busbahnhof. Eine junge Frau setzt sich neben ihn.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Buenas! ¿Eres de aquí?",
+     "de": "Hallo! Bist du von hier?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy de Acarigua. ¿Y tú? ¿De dónde eres?",
+     "de": "Ja, ich bin aus Acarigua. Und du? Woher bist du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Soy de Bogotá. Me llamo Valentina.",
+     "de": "Ich bin aus Bogotá. Ich heiße Valentina."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Mucho gusto, Valentina. Yo soy Andrés.",
+     "de": "Freut mich, Valentina. Ich bin Andrés."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Igualmente. ¿Y tu amigo? ¿Es venezolano?",
+     "de": "Gleichfalls. Und dein Freund? Ist er Venezolaner?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, no es venezolano. Es austriaco.",
+     "de": "Nein, er ist kein Venezolaner. Er ist Österreicher."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt Valentina?",
+   "options": [
+    "Aus Acarigua",
+    "Aus Bogotá",
+    "Aus Lima"
+   ],
+   "answer": 1,
+   "explanation": "„Soy de Bogotá“: Ich bin aus Bogotá."
+  },
+  {
+   "type": "quiz",
+   "question": "Was sagt Andrés über seinen Freund?",
+   "options": [
+    "Er ist Venezolaner.",
+    "Er ist Deutscher.",
+    "Er ist Österreicher."
+   ],
+   "answer": 2,
+   "explanation": "„No es venezolano. Es austriaco.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 2 sitzt!"
+    },
+    {
+     "de": "Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen."
+    },
+    {
+     "de": "Hunger? In Lektion 3 gehen wir mit Andrés ins Café!"
+    }
+   ]
+  }
+ ]
+}

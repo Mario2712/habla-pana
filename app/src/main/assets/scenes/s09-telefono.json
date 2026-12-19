@@ -1,0 +1,190 @@
+{
+ "id": "s09-telefono",
+ "title": "Verabredung am Telefon",
+ "subtitle": "Anrufen, Pläne machen, Uhrzeit ausmachen",
+ "cover": "📱",
+ "after": 24,
+ "setting": "Du rufst Valentina an, eine Freundin von Andrés.",
+ "voices": {
+  "Valentina": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Valentina",
+   "es": "¿Aló?",
+   "de": "Hallo?",
+   "task": "Grüß und sag, wer dran ist.",
+   "options": [
+    {
+     "label": "Melden",
+     "keywords": [
+      "habla",
+      "soy",
+      "hola"
+     ],
+     "example": "Hola, Valentina. Habla Lukas.",
+     "exampleDe": "Hallo, Valentina. Hier ist Lukas.",
+     "next": "hola"
+    }
+   ]
+  },
+  "hola": {
+   "speaker": "Valentina",
+   "es": "¡Lukas! ¿Qué más? ¿Cómo estás?",
+   "de": "Lukas! Was geht? Wie geht's dir?",
+   "task": "Antworte und frag zurück.",
+   "options": [
+    {
+     "label": "Gut",
+     "keywords": [
+      "bien",
+      "chevere",
+      "todo bien"
+     ],
+     "example": "Muy bien, gracias. ¿Y tú?",
+     "exampleDe": "Sehr gut, danke. Und dir?",
+     "next": "plan"
+    }
+   ]
+  },
+  "plan": {
+   "speaker": "Valentina",
+   "es": "¡Bien, bien! Oye, ¿qué vas a hacer el sábado?",
+   "de": "Gut, gut! Sag mal, was machst du am Samstag?",
+   "task": "Sag, dass du nichts vorhast – oder was du vorhast.",
+   "options": [
+    {
+     "label": "Nichts",
+     "keywords": [
+      "nada",
+      "libre",
+      "no tengo planes"
+     ],
+     "example": "Nada. ¿Por qué?",
+     "exampleDe": "Nichts. Warum?",
+     "next": "invitar"
+    },
+    {
+     "label": "Etwas vor",
+     "keywords": [
+      "voy a",
+      "tengo que"
+     ],
+     "example": "Voy a ir a la playa con mi esposa.",
+     "exampleDe": "Ich fahre mit meiner Frau an den Strand.",
+     "next": "otro_dia"
+    }
+   ]
+  },
+  "invitar": {
+   "speaker": "Valentina",
+   "es": "¿Quieres venir a la playa con nosotros?",
+   "de": "Willst du mit uns an den Strand kommen?",
+   "task": "Sag zu – oder sag ab.",
+   "options": [
+    {
+     "label": "Zusagen",
+     "keywords": [
+      "si",
+      "claro",
+      "dale",
+      "me encanta",
+      "vamos"
+     ],
+     "example": "¡Claro, me encanta! ¿A qué hora?",
+     "exampleDe": "Klar, sehr gern! Um wie viel Uhr?",
+     "next": "hora"
+    },
+    {
+     "label": "Absagen",
+     "keywords": [
+      "no puedo",
+      "lo siento"
+     ],
+     "example": "Lo siento, no puedo. Tengo que trabajar.",
+     "exampleDe": "Tut mir leid, ich kann nicht. Ich muss arbeiten.",
+     "next": "otro_dia"
+    }
+   ]
+  },
+  "otro_dia": {
+   "speaker": "Valentina",
+   "es": "¡Qué lástima! ¿Y el domingo?",
+   "de": "Wie schade! Und am Sonntag?",
+   "task": "Sag zu.",
+   "options": [
+    {
+     "label": "Zusagen",
+     "keywords": [
+      "si",
+      "dale",
+      "claro",
+      "perfecto",
+      "puedo"
+     ],
+     "example": "¡El domingo sí puedo! ¿A qué hora?",
+     "exampleDe": "Am Sonntag kann ich! Um wie viel Uhr?",
+     "next": "hora"
+    }
+   ]
+  },
+  "hora": {
+   "speaker": "Valentina",
+   "es": "Te busco a las nueve en la posada, ¿te parece?",
+   "de": "Ich hol dich um neun bei der Posada ab, passt das?",
+   "task": "Sag okay – oder schlag eine spätere Uhrzeit vor.",
+   "options": [
+    {
+     "label": "Passt",
+     "keywords": [
+      "dale",
+      "perfecto",
+      "esta bien",
+      "me parece bien"
+     ],
+     "example": "¡Perfecto! Escríbeme por WhatsApp.",
+     "exampleDe": "Perfekt! Schreib mir auf WhatsApp.",
+     "next": "fin"
+    },
+    {
+     "label": "Später",
+     "keywords": [
+      "temprano",
+      "mas tarde",
+      "diez",
+      "once"
+     ],
+     "example": "¿A las nueve? Es muy temprano. ¿A las diez?",
+     "exampleDe": "Um neun? Das ist sehr früh. Um zehn?",
+     "next": "diez"
+    }
+   ]
+  },
+  "diez": {
+   "speaker": "Valentina",
+   "es": "Jaja, ¡dale, a las diez! Te mando un audio.",
+   "de": "Haha, okay, um zehn! Ich schick dir eine Sprachnachricht.",
+   "task": "Verabschiede dich.",
+   "options": [
+    {
+     "label": "Tschüss",
+     "keywords": [
+      "chao",
+      "nos vemos",
+      "hasta",
+      "adios"
+     ],
+     "example": "¡Dale! Nos vemos. ¡Chao!",
+     "exampleDe": "Super! Bis dann. Tschüss!",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Valentina",
+   "es": "¡Chévere! Nos vemos. ¡Chao!",
+   "de": "Super! Bis dann. Tschüss!"
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "s16-futuro",
+ "title": "Pläne fürs nächste Jahr",
+ "subtitle": "Über Zukunft und Träume reden",
+ "cover": "🔭",
+ "after": 34,
+ "setting": "Du sitzt mit Valentina am Abend auf der Terrasse. Ihr redet über die Zukunft.",
+ "voices": {
+  "Valentina": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Valentina",
+   "es": "Oye, ¿qué vas a hacer el próximo año?",
+   "de": "Sag mal, was machst du nächstes Jahr?",
+   "task": "Erzähl einen Plan, im Futur.",
+   "options": [
+    {
+     "label": "Plan",
+     "keywords": [
+      "viajare",
+      "volvere",
+      "estudiare",
+      "hablare",
+      "ire",
+      "hare",
+      "voy a",
+      "quiero"
+     ],
+     "example": "El próximo año volveré a Venezuela.",
+     "exampleDe": "Nächstes Jahr komme ich wieder nach Venezuela.",
+     "next": "donde"
+    }
+   ]
+  },
+  "donde": {
+   "speaker": "Valentina",
+   "es": "¡Qué bien! ¿Y adónde irás?",
+   "de": "Wie schön! Und wohin wirst du fahren?",
+   "task": "Sag, wohin du reisen wirst.",
+   "options": [
+    {
+     "label": "Ziel",
+     "keywords": [
+      "ire",
+      "viajare",
+      "merida",
+      "playa",
+      "los roques",
+      "caracas",
+      "acarigua"
+     ],
+     "example": "Iré a Mérida y a Los Roques.",
+     "exampleDe": "Ich fahre nach Mérida und auf die Los Roques.",
+     "next": "cuando"
+    }
+   ]
+  },
+  "cuando": {
+   "speaker": "Valentina",
+   "es": "¿Y cuándo será?",
+   "de": "Und wann wird das sein?",
+   "task": "Sag den Monat.",
+   "options": [
+    {
+     "label": "Monat",
+     "keywords": [
+      "enero",
+      "febrero",
+      "marzo",
+      "abril",
+      "mayo",
+      "junio",
+      "julio",
+      "agosto",
+      "septiembre",
+      "octubre",
+      "noviembre",
+      "diciembre"
+     ],
+     "example": "Será en diciembre, para la Navidad.",
+     "exampleDe": "Im Dezember, zu Weihnachten.",
+     "next": "sueno"
+    }
+   ]
+  },
+  "sueno": {
+   "speaker": "Valentina",
+   "es": "¡Qué chévere! ¿Y cuál es tu gran sueño?",
+   "de": "Super! Und was ist dein großer Traum?",
+   "task": "Erzähl deinen Traum.",
+   "options": [
+    {
+     "label": "Traum",
+     "keywords": [
+      "mi sueno",
+      "quiero",
+      "algun dia",
+      "sere",
+      "tendre",
+      "vivire",
+      "me gustaria"
+     ],
+     "example": "Mi sueño es hablar español perfectamente.",
+     "exampleDe": "Mein Traum ist es, perfekt Spanisch zu sprechen.",
+     "next": "europa_q"
+    }
+   ]
+  },
+  "europa_q": {
+   "speaker": "Valentina",
+   "es": "¡Lo vas a lograr! Yo algún día viviré en Europa.",
+   "de": "Das schaffst du! Ich werde eines Tages in Europa leben.",
+   "task": "Frag, wo in Europa – oder lade sie ein.",
+   "options": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "donde",
+      "que pais",
+      "en que"
+     ],
+     "example": "¿Dónde vivirás?",
+     "exampleDe": "Wo wirst du wohnen?",
+     "next": "europa"
+    },
+    {
+     "label": "Einladen",
+     "keywords": [
+      "ojala",
+      "visitarnos",
+      "viena",
+      "ven"
+     ],
+     "example": "¡Ojalá! Puedes visitarnos en Viena.",
+     "exampleDe": "Hoffentlich! Du kannst uns in Wien besuchen.",
+     "next": "fin"
+    }
+   ]
+  },
+  "europa": {
+   "speaker": "Valentina",
+   "es": "Quizás en España… o en Viena, ¡ya veremos!",
+   "de": "Vielleicht in Spanien … oder in Wien, mal sehen!",
+   "task": "Lade sie nach Wien ein.",
+   "options": [
+    {
+     "label": "Einladen",
+     "keywords": [
+      "viena",
+      "visitar",
+      "ven",
+      "bienvenida",
+      "casa",
+      "esperamos"
+     ],
+     "example": "¡Ven a Viena! Te esperamos en casa.",
+     "exampleDe": "Komm nach Wien! Wir warten auf dich.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Valentina",
+   "es": "¡Dale! Si Dios quiere, nos vemos allá.",
+   "de": "Abgemacht! So Gott will, sehen wir uns dort."
+  }
+ }
+}

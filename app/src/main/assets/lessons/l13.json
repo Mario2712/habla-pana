@@ -1,0 +1,942 @@
+{
+ "id": "l13",
+ "number": 13,
+ "title": "¿Qué hiciste ayer?",
+ "subtitle": "Von gestern erzählen",
+ "minutes": 20,
+ "cover": "📖",
+ "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann erzählen, was ich gestern gemacht habe.",
+  "Ich kann fragen, was jemand gemacht hat.",
+  "Ich kann von gestern, heute und morgen erzählen."
+ ],
+ "homework": "Erzähl deiner Frau heute Abend auf Spanisch drei Dinge, die du heute gemacht hast: Hoy trabajé …",
+ "travel": [
+  {
+   "es": "Ayer fui a la playa.",
+   "de": "Gestern war ich am Strand."
+  },
+  {
+   "es": "¡Qué fino! / ¡Qué bien!",
+   "de": "Wie toll!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Gestern habe ich gearbeitet.",
+   "es": "Ayer ___.",
+   "options": [
+    "trabajo",
+    "trabajé",
+    "trabajó"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Andrés ist zur Bank gegangen.",
+   "es": "Andrés ___ al banco.",
+   "options": [
+    "fue",
+    "fui",
+    "va"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hast du getanzt?",
+   "es": "¿___?",
+   "options": [
+    "Bailaste",
+    "Bailé",
+    "Bailó"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Valentina hat Medizin studiert.",
+   "es": "Valentina ___ medicina.",
+   "options": [
+    "estudió",
+    "estudio",
+    "estudié"
+   ],
+   "answer": 0,
+   "explanation": "Er oder sie: -ó mit Akzent."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinem Wochenende.",
+   "speaker": "Andrés",
+   "prompt": "¿Adónde fuiste el sábado?",
+   "accepted": [
+    "fui"
+   ],
+   "tip": "Zum Beispiel: Fui a la playa con mi familia."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt nach gestern.",
+   "speaker": "Carmen",
+   "prompt": "¿Trabajaste ayer?",
+   "accepted": [
+    "si",
+    "no",
+    "trabaje",
+    "no trabaje"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, trabajé mucho."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Willst du ins Kino gehen?",
+   "es": "¿Quieres ir al cine?"
+  },
+  {
+   "type": "practice",
+   "de": "Tut mir leid, ich kann nicht.",
+   "es": "Lo siento, no puedo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss arbeiten.",
+   "es": "Tengo que trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich tanzen.",
+   "es": "Mañana voy a bailar."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Der Montag danach",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Hola, Andrés! ¿Qué tal el fin de semana?",
+     "de": "Hallo, Andrés! Wie war das Wochenende?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Muy bien! El sábado fui a la playa con mi hermana.",
+     "de": "Sehr gut! Am Samstag war ich mit meiner Schwester am Strand."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué fino! ¿Y el domingo?",
+     "de": "Wie toll! Und am Sonntag?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "El domingo trabajé en el taller. ¿Y tú? ¿Qué hiciste?",
+     "de": "Am Sonntag habe ich in der Werkstatt gearbeitet. Und du? Was hast du gemacht?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Estudié mucho. Y anoche bailé salsa con mis amigas.",
+     "de": "Ich habe viel gelernt. Und gestern Abend habe ich mit meinen Freundinnen Salsa getanzt."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Bailaste? ¡Y no me invitaste!",
+     "de": "Du hast getanzt? Und mich nicht eingeladen!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "La próxima vez, ¡te invito!",
+     "de": "Nächstes Mal lade ich dich ein!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Was hast du gemacht?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Hoy trabajo.",
+     "de": "Heute arbeite ich."
+    },
+    {
+     "es": "Ayer trabajé.",
+     "de": "Gestern habe ich gearbeitet."
+    },
+    {
+     "es": "Hoy bailo.",
+     "de": "Heute tanze ich."
+    },
+    {
+     "es": "Ayer bailé.",
+     "de": "Gestern habe ich getanzt."
+    }
+   ],
+   "question": "Woran erkennst du die Vergangenheit?",
+   "options": [
+    "An der Endung -é mit Akzent",
+    "Am Wort hoy",
+    "Gar nicht"
+   ],
+   "answer": 0,
+   "explanation": "Bei ich wird aus -o ein betontes -é: trabajo, trabajé. Der Akzent ist wichtig!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gestern:"
+    },
+    {
+     "es": "ayer."
+    },
+    {
+     "de": "Ich habe gearbeitet:"
+    },
+    {
+     "es": "trabajé."
+    },
+    {
+     "de": "Die Betonung liegt ganz am Ende!"
+    },
+    {
+     "es": "Ayer trabajé mucho."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich gearbeitet.",
+   "es": "Ayer trabajé."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich viel gearbeitet.",
+   "es": "Ayer trabajé mucho."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich Salsa getanzt.",
+   "es": "Ayer bailé salsa."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe mit meiner Mama gesprochen.",
+   "es": "Hablé con mi mamá."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gestern Abend:"
+    },
+    {
+     "es": "anoche."
+    },
+    {
+     "de": "Letzte Woche:"
+    },
+    {
+     "es": "la semana pasada."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gestern Abend habe ich Spanisch gelernt.",
+   "es": "Anoche estudié español."
+  },
+  {
+   "type": "practice",
+   "de": "Letzte Woche habe ich viel gearbeitet.",
+   "es": "La semana pasada trabajé mucho."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und du?"
+    },
+    {
+     "es": "trabajaste."
+    },
+    {
+     "de": "Er oder sie:"
+    },
+    {
+     "es": "trabajó."
+    },
+    {
+     "es": "¿Bailaste?"
+    },
+    {
+     "de": "Hast du getanzt?"
+    },
+    {
+     "es": "Andrés bailó."
+    },
+    {
+     "de": "Andrés hat getanzt."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hast du gestern gearbeitet?",
+   "es": "¿Trabajaste ayer?"
+  },
+  {
+   "type": "practice",
+   "de": "Hast du getanzt?",
+   "es": "¿Bailaste?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat viel getanzt.",
+   "es": "Andrés bailó mucho."
+  },
+  {
+   "type": "practice",
+   "de": "Valentina hat Medizin studiert.",
+   "es": "Valentina estudió medicina."
+  },
+  {
+   "type": "practice",
+   "de": "Mit wem hast du gesprochen?",
+   "es": "¿Con quién hablaste?"
+  },
+  {
+   "type": "grammar",
+   "title": "Die Vergangenheit auf -ar",
+   "header": [
+    "hablar",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "hablé",
+     "ich habe gesprochen"
+    ],
+    [
+     "hablaste",
+     "du hast gesprochen"
+    ],
+    [
+     "habló",
+     "er, sie hat gesprochen"
+    ],
+    [
+     "hablamos",
+     "wir haben gesprochen"
+    ],
+    [
+     "hablaron",
+     "sie haben gesprochen"
+    ]
+   ],
+   "note": "Achtung, Akzent: hablo heißt ich spreche, habló heißt er hat gesprochen. Genauso: trabajé, bailé, estudié."
+  },
+  {
+   "type": "gap",
+   "de": "Gestern habe ich gearbeitet.",
+   "es": "Ayer ___.",
+   "options": [
+    "trabajo",
+    "trabajé",
+    "trabajó"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "section",
+   "title": "Wo warst du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und gehen in der Vergangenheit? Ganz unregelmäßig:"
+    },
+    {
+     "es": "fui, fuiste, fue."
+    },
+    {
+     "es": "Ayer fui al mercado."
+    },
+    {
+     "de": "Gestern war ich am Markt."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich am Markt.",
+   "es": "Ayer fui al mercado."
+  },
+  {
+   "type": "practice",
+   "de": "Ich war am Strand.",
+   "es": "Fui a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Wohin bist du gegangen?",
+   "es": "¿Adónde fuiste?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés ist zur Bank gegangen.",
+   "es": "Andrés fue al banco."
+  },
+  {
+   "type": "practice",
+   "de": "Letzte Woche war ich in Caracas.",
+   "es": "La semana pasada fui a Caracas."
+  },
+  {
+   "type": "grammar",
+   "title": "Gehen und sein in der Vergangenheit",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "fui",
+     "ich ging / ich war"
+    ],
+    [
+     "fuiste",
+     "du gingst / du warst"
+    ],
+    [
+     "fue",
+     "er, sie ging / war"
+    ],
+    [
+     "fuimos",
+     "wir gingen / waren"
+    ],
+    [
+     "fueron",
+     "sie gingen / waren"
+    ]
+   ],
+   "note": "ir (gehen) und ser (sein) haben in der Vergangenheit dieselben Formen. Der Zusammenhang zeigt, was gemeint ist."
+  },
+  {
+   "type": "build",
+   "de": "Gestern habe ich viel gearbeitet.",
+   "es": "Ayer trabajé mucho.",
+   "extra": [
+    "trabajo"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Anoche bailé con mi esposa.",
+   "options": [
+    "Heute Abend tanze ich mit meiner Frau.",
+    "Gestern Abend habe ich mit meiner Frau getanzt.",
+    "Meine Frau hat gestern gearbeitet."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "ayer",
+     "de": "gestern"
+    },
+    {
+     "es": "anoche",
+     "de": "gestern Abend"
+    },
+    {
+     "es": "la semana pasada",
+     "de": "letzte Woche"
+    },
+    {
+     "es": "fui",
+     "de": "ich war, ich ging"
+    },
+    {
+     "es": "trabajé",
+     "de": "ich habe gearbeitet"
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Gestern …",
+   "formula": "Zeit + Vergangenheit (Orte aus Lektion 10)",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "ayer",
+      "de": "gestern"
+     },
+     {
+      "es": "anoche",
+      "de": "gestern Abend"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "la semana pasada",
+      "de": "letzte Woche"
+     }
+    ],
+    "act": [
+     {
+      "es": "trabajé mucho",
+      "de": "habe ich viel gearbeitet"
+     },
+     {
+      "es": "bailé salsa",
+      "de": "habe ich Salsa getanzt"
+     },
+     {
+      "es": "estudié español",
+      "de": "habe ich Spanisch gelernt"
+     },
+     {
+      "es": "hablé con mi familia",
+      "de": "habe ich mit meiner Familie gesprochen"
+     },
+     {
+      "es": "fui al mercado",
+      "de": "war ich am Markt"
+     },
+     {
+      "es": "fui a la playa",
+      "de": "war ich am Strand"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Wer hat was gemacht?",
+   "formula": "Person + -ó / fue",
+   "es": "{who} {act}.",
+   "de": "{who} {act}.",
+   "slots": {
+    "who": [
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     },
+     {
+      "es": "mi hermana",
+      "de": "meine Schwester"
+     },
+     {
+      "es": "Valentina",
+      "de": "Valentina"
+     }
+    ],
+    "act": [
+     {
+      "es": "bailó mucho",
+      "de": "hat viel getanzt"
+     },
+     {
+      "es": "trabajó el sábado",
+      "de": "hat am Samstag gearbeitet"
+     },
+     {
+      "es": "fue a Caracas",
+      "de": "ist nach Caracas gefahren"
+     },
+     {
+      "es": "estudió toda la noche",
+      "de": "hat die ganze Nacht gelernt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Etwas war richtig gut? In Venezuela sagt man:"
+    },
+    {
+     "es": "¡Fino!"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "¡Qué fino!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Wie toll! (Venezuela)",
+   "es": "¡Qué fino!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Blick in die Geschichte:"
+    },
+    {
+     "de": "Am 5. Juli 1811 erklärte Venezuela seine Unabhängigkeit von Spanien."
+    },
+    {
+     "de": "Darum ist der 5. Juli Nationalfeiertag."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wann feiert Venezuela seinen Unabhängigkeitstag?",
+   "options": [
+    "Am 5. Juli",
+    "Am 24. Dezember",
+    "Am 1. Mai"
+   ],
+   "answer": 0,
+   "explanation": "Am 5. Juli 1811 wurde die Unabhängigkeit erklärt."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezuela hat die größten nachgewiesenen Erdölreserven der Welt."
+    },
+    {
+     "de": "Das Öl prägt Wirtschaft und Politik des Landes seit über hundert Jahren."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern bin ich um sechs aufgestanden.",
+   "es": "Ayer me levanté a las seis.",
+   "note": "🔁 Lektion 11 + 13: me bleibt, das Verb geht in die Vergangenheit"
+  },
+  {
+   "type": "practice",
+   "de": "Letzte Woche war ich am Strand. Wie toll!",
+   "es": "La semana pasada fui a la playa. ¡Qué fino!",
+   "note": "🔁 Lektion 10 + 13"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich mit meiner Mama gesprochen, heute arbeite ich.",
+   "es": "Ayer hablé con mi mamá, hoy trabajo.",
+   "note": "🔁 Lektion 7 + 13: gestern und heute"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern Abend habe ich Salsa getanzt, ich liebe Salsa.",
+   "es": "Anoche bailé salsa, me encanta la salsa.",
+   "note": "🔁 Lektion 8 + 13"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich auf dem Markt, morgen gehe ich zur Bank.",
+   "es": "Ayer fui al mercado, mañana voy al banco.",
+   "alt": [
+    "Ayer fui al mercado, mañana voy a ir al banco."
+   ],
+   "note": "🔁 Lektion 10 + 13: drei Zeiten"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy trabajo.",
+   "task": "Sag es für gestern",
+   "es": "Ayer trabajé.",
+   "de": "Gestern habe ich gearbeitet."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy hablo con mi mamá.",
+   "task": "Sag es für gestern",
+   "es": "Ayer hablé con mi mamá.",
+   "de": "Gestern habe ich mit meiner Mama gesprochen."
+  },
+  {
+   "type": "transform",
+   "from": "Hoy voy al mercado.",
+   "task": "Sag es für gestern",
+   "es": "Ayer fui al mercado.",
+   "de": "Gestern war ich auf dem Markt."
+  },
+  {
+   "type": "transform",
+   "from": "Ayer bailé.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Bailaste ayer?",
+   "de": "Hast du gestern getanzt?",
+   "alt": [
+    "Ayer, ¿bailaste?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Ayer trabajé.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés trabajó ayer.",
+   "de": "Andrés hat gestern gearbeitet.",
+   "alt": [
+    "Ayer Andrés trabajó.",
+    "Ayer trabajó."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Mañana voy a estudiar.",
+   "task": "Sag es für gestern",
+   "es": "Ayer estudié.",
+   "de": "Gestern habe ich gelernt."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will wissen, was du gestern gemacht hast.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué hiciste ayer?",
+   "accepted": [
+    "ayer",
+    "trabaje",
+    "fui",
+    "baile",
+    "estudie",
+    "hable"
+   ],
+   "tip": "Zum Beispiel: Ayer trabajé mucho y anoche fui al cine."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Andrés von deinem letzten Wochenende: wohin du gegangen bist, was du gemacht hast. Und was du nächstes Wochenende vorhast.",
+   "checks": [
+    {
+     "label": "Etwas, das du gemacht hast",
+     "keywords": [
+      "trabaje",
+      "baile",
+      "estudie",
+      "hable",
+      "cene",
+      "desayune"
+     ]
+    },
+    {
+     "label": "Wohin du gegangen bist",
+     "keywords": [
+      "fui"
+     ]
+    },
+    {
+     "label": "Wann",
+     "keywords": [
+      "ayer",
+      "anoche",
+      "el sabado",
+      "el domingo",
+      "la semana pasada"
+     ]
+    },
+    {
+     "label": "Dein nächster Plan",
+     "keywords": [
+      "voy a",
+      "vamos a"
+     ]
+    }
+   ],
+   "example": "El sábado fui a la playa con mi esposa. Por la noche bailé salsa. ¡Qué fino! El domingo voy a trabajar."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "ayer",
+     "de": "gestern"
+    },
+    {
+     "es": "anoche",
+     "de": "gestern Abend"
+    },
+    {
+     "es": "la semana pasada",
+     "de": "letzte Woche"
+    },
+    {
+     "es": "trabajé / trabajaste / trabajó",
+     "de": "ich / du / er hat gearbeitet"
+    },
+    {
+     "es": "hablé",
+     "de": "ich habe gesprochen"
+    },
+    {
+     "es": "bailé",
+     "de": "ich habe getanzt"
+    },
+    {
+     "es": "estudié",
+     "de": "ich habe gelernt"
+    },
+    {
+     "es": "fui / fuiste / fue",
+     "de": "ich / du / er ging, war"
+    },
+    {
+     "es": "¿adónde fuiste?",
+     "de": "wohin bist du gegangen?"
+    },
+    {
+     "es": "¿con quién?",
+     "de": "mit wem?"
+    },
+    {
+     "es": "¡qué fino!",
+     "de": "wie toll!",
+     "note": "Venezuela"
+    },
+    {
+     "es": "la independencia",
+     "de": "die Unabhängigkeit"
+    },
+    {
+     "es": "el petróleo",
+     "de": "das Erdöl"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Der Montag danach",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Am Montag trifft Andrés Valentina.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Hola, Andrés! ¿Qué tal el fin de semana?",
+     "de": "Hallo, Andrés! Wie war das Wochenende?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Muy bien! El sábado fui a la playa con mi hermana.",
+     "de": "Sehr gut! Am Samstag war ich mit meiner Schwester am Strand."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué fino! ¿Y el domingo?",
+     "de": "Wie toll! Und am Sonntag?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "El domingo trabajé en el taller. ¿Y tú? ¿Qué hiciste?",
+     "de": "Am Sonntag habe ich in der Werkstatt gearbeitet. Und du? Was hast du gemacht?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Estudié mucho. Y anoche bailé salsa con mis amigas.",
+     "de": "Ich habe viel gelernt. Und gestern Abend habe ich mit meinen Freundinnen Salsa getanzt."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Bailaste? ¡Y no me invitaste!",
+     "de": "Du hast getanzt? Und mich nicht eingeladen!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "La próxima vez, ¡te invito!",
+     "de": "Nächstes Mal lade ich dich ein!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wo war Andrés am Samstag?",
+   "options": [
+    "Am Strand",
+    "In der Werkstatt",
+    "Im Kino"
+   ],
+   "answer": 0,
+   "explanation": "„El sábado fui a la playa.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Valentina gestern Abend gemacht?",
+   "options": [
+    "Gelernt",
+    "Salsa getanzt",
+    "Gearbeitet"
+   ],
+   "answer": 1,
+   "explanation": "„Anoche bailé salsa con mis amigas.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 13 ist geschafft!"
+    },
+    {
+     "de": "Du erzählst von gestern, von heute und von morgen."
+    },
+    {
+     "de": "Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen. ¡Qué fino!"
+    }
+   ]
+  }
+ ]
+}

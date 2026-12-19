@@ -1,0 +1,150 @@
+{
+ "id": "s19-despedida",
+ "title": "Abschied am Flughafen",
+ "subtitle": "Danken, zurückblicken, wiederkommen",
+ "cover": "✈️",
+ "after": 40,
+ "setting": "Der Urlaub ist vorbei. Andrés und Rosa bringen dich zum Flughafen.",
+ "voices": {
+  "Andrés": "m",
+  "Rosa": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Andrés",
+   "es": "Bueno, pana… llegó el día.",
+   "de": "Tja, Kumpel … jetzt ist es so weit.",
+   "task": "Sag, wie du dich fühlst.",
+   "options": [
+    {
+     "label": "Gefühl",
+     "keywords": [
+      "triste",
+      "feliz",
+      "me siento",
+      "estoy",
+      "contento"
+     ],
+     "example": "Estoy un poco triste, pero muy feliz.",
+     "exampleDe": "Ich bin ein bisschen traurig, aber sehr glücklich.",
+     "next": "gracias"
+    }
+   ]
+  },
+  "gracias": {
+   "speaker": "Rosa",
+   "es": "¡Ay, mijo, te vamos a extrañar!",
+   "de": "Ach, mein Lieber, wir werden dich vermissen!",
+   "task": "Bedank dich für alles.",
+   "options": [
+    {
+     "label": "Danken",
+     "keywords": [
+      "gracias"
+     ],
+     "example": "¡Gracias por todo! Me sentí como en casa.",
+     "exampleDe": "Danke für alles! Ich habe mich wie zu Hause gefühlt.",
+     "next": "mejor"
+    }
+   ]
+  },
+  "mejor": {
+   "speaker": "Andrés",
+   "es": "¿Y qué fue lo mejor del viaje?",
+   "de": "Und was war das Schönste an der Reise?",
+   "task": "Erzähl, was am schönsten war.",
+   "options": [
+    {
+     "label": "Das Schönste",
+     "keywords": [
+      "lo mejor",
+      "me gusto",
+      "me encanto",
+      "fue",
+      "la playa",
+      "merida",
+      "las arepas",
+      "la familia"
+     ],
+     "example": "Lo mejor fue la familia, y las arepas de tu mamá.",
+     "exampleDe": "Das Schönste war die Familie und die Arepas deiner Mama.",
+     "next": "espanol"
+    }
+   ]
+  },
+  "espanol": {
+   "speaker": "Rosa",
+   "es": "¡Y hablas español muy bien! ¿Cómo aprendiste?",
+   "de": "Und du sprichst so gut Spanisch! Wie hast du das gelernt?",
+   "task": "Erzähl, wie du gelernt hast.",
+   "options": [
+    {
+     "label": "Erzählen",
+     "keywords": [
+      "estudie",
+      "aprendi",
+      "todos los dias",
+      "escuchaba",
+      "practicaba",
+      "corria",
+      "desde hace"
+     ],
+     "example": "Estudié todos los días, ¡también cuando corría!",
+     "exampleDe": "Ich habe jeden Tag gelernt, auch beim Laufen!",
+     "next": "volver"
+    }
+   ]
+  },
+  "volver": {
+   "speaker": "Andrés",
+   "es": "¿Y cuándo vuelves?",
+   "de": "Und wann kommst du wieder?",
+   "task": "Sag, wann du wiederkommst – im Futur oder mit ojalá.",
+   "options": [
+    {
+     "label": "Wiederkommen",
+     "keywords": [
+      "volvere",
+      "vuelvo",
+      "el proximo",
+      "ojala",
+      "si dios quiere",
+      "navidad",
+      "pronto"
+     ],
+     "example": "Volveré en Navidad, si Dios quiere.",
+     "exampleDe": "Ich komme zu Weihnachten wieder, so Gott will.",
+     "next": "invitar"
+    }
+   ]
+  },
+  "invitar": {
+   "speaker": "Andrés",
+   "es": "¡Eso! Y la próxima vez yo voy a Viena.",
+   "de": "Genau! Und nächstes Mal komme ich nach Wien.",
+   "task": "Freu dich und lade ihn ein.",
+   "options": [
+    {
+     "label": "Einladen",
+     "keywords": [
+      "ven",
+      "bienvenido",
+      "te espero",
+      "te esperamos",
+      "casa",
+      "claro"
+     ],
+     "example": "¡Claro! Te esperamos en casa.",
+     "exampleDe": "Klar! Wir warten bei uns auf dich.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Rosa",
+   "es": "¡Dios te bendiga, mijo! ¡Buen viaje!",
+   "de": "Gott segne dich, mein Lieber! Gute Reise!"
+  }
+ }
+}

@@ -1,0 +1,739 @@
+{
+ "id": "l35",
+ "number": 35,
+ "title": "Rückblick: Wünsche und Feste",
+ "subtitle": "Rat, Wünsche, Feste, Zukunft",
+ "minutes": 20,
+ "cover": "🔁",
+ "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
+ "goals": [
+  "Ich kann Rat geben, Wünsche äußern und über Pläne sprechen.",
+  "Ich kann eine kleine Rede halten: danken, erinnern, wünschen."
+ ],
+ "homework": "Halte beim nächsten Familienessen einen kleinen Trinkspruch auf Spanisch: Danke, ein Wunsch und ¡Salud!",
+ "travel": [],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Du solltest mehr schlafen.",
+   "es": "___ dormir más.",
+   "options": [
+    "Deberías",
+    "Hay"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich ist es sonnig.",
+   "es": "Ojalá ___ sol.",
+   "options": [
+    "haga",
+    "hace"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hier spricht man Spanisch.",
+   "es": "Aquí ___ habla español.",
+   "options": [
+    "se",
+    "es"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Eines Tages werde ich wiederkommen.",
+   "es": "Algún día ___.",
+   "options": [
+    "volveré",
+    "volví"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa bittet dich um einen Trinkspruch.",
+   "speaker": "Rosa",
+   "prompt": "Lukas, ¿unas palabras?",
+   "accepted": [
+    "gracias",
+    "ojala",
+    "que",
+    "salud",
+    "espero que"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Gracias por todo! Ojalá nos veamos pronto. ¡Salud!"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés braucht einen Rat.",
+   "speaker": "Andrés",
+   "prompt": "No sé qué regalarle a Valentina.",
+   "accepted": [
+    "deberias",
+    "te recomiendo",
+    "por que no"
+   ],
+   "tip": "Zum Beispiel: Te recomiendo flores. ¿Por qué no la invitas a cenar?"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Rückblick",
+   "text": "Kapitel 7 geschafft. Zeit für eine Rede!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Rat, Wünsche, Feste, Zukunft: alles geschafft."
+    },
+    {
+     "de": "Erst ein ehrlicher Blick:"
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Kannst du das? Tipp an, was du schon kannst.",
+   "items": [
+    "Ich kann Ratschläge geben: deberías, te recomiendo.",
+    "Ich kann um Rat fragen: ¿Qué me recomiendas?",
+    "Ich kann sagen, was man tun muss: hay que.",
+    "Ich kann Wünsche und Hoffnungen ausdrücken: ojalá, espero que.",
+    "Ich kann gute Wünsche sagen: ¡Que te vaya bien!",
+    "Ich kenne die wichtigsten Formen nach ojalá.",
+    "Ich kann gratulieren und Glückwünsche sagen.",
+    "Ich kann über Feste und Traditionen sprechen: se celebra, se come.",
+    "Ich kann fragen: ¿Cómo se dice …?",
+    "Ich kann über Pläne und Träume sprechen.",
+    "Ich kann die Zukunft mit -é, -ás, -á bilden.",
+    "Ich kann Vermutungen äußern: creo que será …"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Alles zusammen"
+  },
+  {
+   "type": "grammar",
+   "title": "Auf einen Blick",
+   "header": [
+    "Absicht",
+    "Muster",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Rat",
+     "deberías + Verb",
+     "Deberías descansar."
+    ],
+    [
+     "Pflicht",
+     "hay que + Verb",
+     "Hay que llevar agua."
+    ],
+    [
+     "Wunsch",
+     "ojalá + Subjuntivo",
+     "¡Ojalá haga sol!"
+    ],
+    [
+     "Gute Wünsche",
+     "¡Que + Subjuntivo!",
+     "¡Que te vaya bien!"
+    ],
+    [
+     "Man",
+     "se + Verb",
+     "Aquí se baila salsa."
+    ],
+    [
+     "Zukunft",
+     "Grundform + -é",
+     "Algún día viajaré."
+    ]
+   ],
+   "note": "Sechs Muster, mit denen du ganz natürlich klingst.",
+   "speak": [
+    2
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest Mérida besuchen. Es ist wunderschön.",
+   "es": "Deberías visitar Mérida. Es precioso."
+  },
+  {
+   "type": "practice",
+   "de": "Man muss Sonnencreme mitnehmen.",
+   "es": "Hay que llevar protector solar."
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich regnet es morgen nicht.",
+   "es": "Ojalá no llueva mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Ich hoffe, es gefällt dir in Wien.",
+   "es": "Espero que te guste Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Alles Gute zum Geburtstag! Das ist ein Geschenk für dich.",
+   "es": "¡Feliz cumpleaños! Es un regalo para ti."
+  },
+  {
+   "type": "practice",
+   "de": "An Weihnachten isst man in Venezuela Hallaca.",
+   "es": "En Navidad se come hallaca en Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Nächstes Jahr werde ich nach Venezuela reisen, so Gott will.",
+   "es": "El próximo año viajaré a Venezuela, si Dios quiere."
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, das wird eine tolle Reise.",
+   "es": "Creo que será un viaje fantástico."
+  },
+  {
+   "type": "listen",
+   "es": "Te recomiendo ir en diciembre. Se come hallaca y ojalá haga buen tiempo.",
+   "options": [
+    "Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut.",
+    "Im Dezember regnet es immer.",
+    "Fahr lieber nicht im Dezember."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Hoffentlich sehen wir uns bald!",
+   "es": "¡Ojalá nos veamos pronto!",
+   "extra": [
+    "vemos"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "deberías",
+     "de": "du solltest"
+    },
+    {
+     "es": "ojalá",
+     "de": "hoffentlich"
+    },
+    {
+     "es": "¡que te vaya bien!",
+     "de": "alles Gute!"
+    },
+    {
+     "es": "se celebra",
+     "de": "man feiert"
+    },
+    {
+     "es": "viajaré",
+     "de": "ich werde reisen"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Muster aus Kapitel 7"
+  },
+  {
+   "type": "pattern",
+   "title": "Rat geben",
+   "formula": "deberías / no deberías + Verb",
+   "es": "{adv} {act}.",
+   "de": "{adv} {act}.",
+   "slots": {
+    "adv": [
+     {
+      "es": "deberías",
+      "de": "du solltest"
+     },
+     {
+      "es": "no deberías",
+      "de": "du solltest nicht"
+     },
+     {
+      "es": "tu esposa debería",
+      "de": "deine Frau sollte"
+     },
+     {
+      "es": "deberíamos",
+      "de": "wir sollten"
+     }
+    ],
+    "act": [
+     {
+      "es": "dormir más",
+      "de": "mehr schlafen"
+     },
+     {
+      "es": "tomar más agua",
+      "de": "mehr Wasser trinken"
+     },
+     {
+      "es": "trabajar menos",
+      "de": "weniger arbeiten"
+     },
+     {
+      "es": "visitar Mérida",
+      "de": "Mérida besuchen"
+     },
+     {
+      "es": "aprender a bailar salsa",
+      "de": "Salsa tanzen lernen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Gute Wünsche",
+   "formula": "¡Que + Subjuntivo!",
+   "es": "¡Que {x}!",
+   "de": "{x}!",
+   "slots": {
+    "x": [
+     {
+      "es": "te vaya bien",
+      "de": "alles Gute"
+     },
+     {
+      "es": "tengas un buen viaje",
+      "de": "gute Reise"
+     },
+     {
+      "es": "te mejores",
+      "de": "gute Besserung"
+     },
+     {
+      "es": "disfrutes",
+      "de": "viel Spaß"
+     },
+     {
+      "es": "descanses",
+      "de": "schlaf gut"
+     },
+     {
+      "es": "tengas un buen día",
+      "de": "einen schönen Tag"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "pattern",
+   "title": "Bräuche",
+   "formula": "An … + se + Verb",
+   "es": "{when} se {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "en Navidad",
+      "de": "an Weihnachten"
+     },
+     {
+      "es": "en año nuevo",
+      "de": "an Neujahr"
+     },
+     {
+      "es": "en el cumpleaños",
+      "de": "am Geburtstag"
+     },
+     {
+      "es": "en carnaval",
+      "de": "im Karneval"
+     }
+    ],
+    "act": [
+     {
+      "es": "come mucho",
+      "de": "isst man viel"
+     },
+     {
+      "es": "baila toda la noche",
+      "de": "tanzt man die ganze Nacht"
+     },
+     {
+      "es": "canta",
+      "de": "singt man"
+     },
+     {
+      "es": "visita a la familia",
+      "de": "besucht man die Familie"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Eines Tages …",
+   "formula": "Zeit + Futur",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "algún día",
+      "de": "eines Tages"
+     },
+     {
+      "es": "el próximo año",
+      "de": "nächstes Jahr"
+     },
+     {
+      "es": "en diez años",
+      "de": "in zehn Jahren"
+     }
+    ],
+    "act": [
+     {
+      "es": "viajaré a Venezuela",
+      "de": "werde ich nach Venezuela reisen"
+     },
+     {
+      "es": "hablaré español perfectamente",
+      "de": "werde ich perfekt Spanisch sprechen"
+     },
+     {
+      "es": "viviré cerca del mar",
+      "de": "werde ich am Meer wohnen"
+     },
+     {
+      "es": "tendré una casa en Mérida",
+      "de": "werde ich ein Haus in Mérida haben"
+     },
+     {
+      "es": "aprenderé a bailar joropo",
+      "de": "werde ich Joropo tanzen lernen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "dialog",
+   "title": "Der Abschiedsabend",
+   "intro": "Lukas' letzter Abend in Acarigua. Alle stoßen an.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "¡Lukas, unas palabras!",
+     "de": "Lukas, ein paar Worte!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Bueno … Muchas gracias por todo. Me sentí como en casa.",
+     "de": "Also … Vielen Dank für alles. Ich habe mich wie zu Hause gefühlt."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Andrés, eres un gran pana. Valentina, ¡que te vaya muy bien en el hospital!",
+     "de": "Andrés, du bist ein toller Freund. Valentina, alles Gute im Krankenhaus!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Gracias! Y tú deberías volver pronto, con tu esposa.",
+     "de": "Danke! Und du solltest bald wiederkommen, mit deiner Frau."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Volveré el próximo año, si Dios quiere. ¡Ojalá en Navidad, para probar las hallacas!",
+     "de": "Ich komme nächstes Jahr wieder, so Gott will. Hoffentlich an Weihnachten, um die Hallacas zu probieren!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Así se habla! ¡Salud!",
+     "de": "So muss man reden! Prost!"
+    },
+    {
+     "speaker": "Todos",
+     "es": "¡Salud!",
+     "de": "Prost!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wann möchte Lukas wiederkommen?",
+   "options": [
+    "Nächstes Jahr, am liebsten an Weihnachten",
+    "Nie",
+    "Nächsten Monat"
+   ],
+   "answer": 0,
+   "explanation": "„Volveré el próximo año … ¡Ojalá en Navidad!“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was rät Valentina Lukas?",
+   "options": [
+    "Bald mit seiner Frau wiederzukommen",
+    "Mehr zu schlafen",
+    "Spanisch zu lernen"
+   ],
+   "answer": 0,
+   "explanation": "„Deberías volver pronto, con tu esposa.“"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Deberías visitar Mérida, ¡te va a encantar!",
+   "options": [
+    "Du solltest Mérida besuchen, es wird dir gefallen!",
+    "Mérida war sehr schön.",
+    "Warum warst du nicht in Mérida?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "En diez años tendré mi propia posada en la playa.",
+   "options": [
+    "In zehn Jahren werde ich meine eigene Posada am Strand haben.",
+    "Vor zehn Jahren hatte ich eine Posada.",
+    "Ich wohne seit zehn Jahren am Strand."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Du solltest mehr Wasser trinken.",
+   "es": "___ tomar más agua.",
+   "options": [
+    "Deberías",
+    "Ojalá",
+    "Hay"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Hoffentlich sehen wir uns bald!",
+   "es": "¡Ojalá nos ___ pronto!",
+   "options": [
+    "veamos",
+    "vemos",
+    "vimos"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Nächstes Jahr werde ich nach Venezuela reisen.",
+   "es": "El próximo año ___ a Venezuela.",
+   "options": [
+    "viajaré",
+    "viajé",
+    "viajaba"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau hat morgen eine Prüfung.",
+   "speaker": "Ana",
+   "prompt": "Mañana tengo el examen y estoy nerviosa.",
+   "accepted": [
+    "que te vaya bien",
+    "buena suerte",
+    "no te preocupes",
+    "animo",
+    "tranquila"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Tranquila! ¡Que te vaya bien!"
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Freund plant eine Reise nach Venezuela.",
+   "speaker": "Daniel",
+   "prompt": "¿Qué me recomiendas en Venezuela?",
+   "accepted": [
+    "te recomiendo",
+    "deberias",
+    "por que no"
+   ],
+   "tip": "Zum Beispiel: Te recomiendo visitar Mérida y Los Roques."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich empfehle dir, Spanisch zu lernen, es ist nicht so schwer.",
+   "es": "Te recomiendo estudiar español, no es tan difícil.",
+   "note": "🔁 Lektion 27 + 31"
+  },
+  {
+   "type": "practice",
+   "de": "Letztes Jahr hatte ich keine Zeit, nächstes Jahr werde ich mehr haben.",
+   "es": "El año pasado no tuve tiempo, el próximo año tendré más.",
+   "note": "🔁 Lektion 25 + 34"
+  },
+  {
+   "type": "practice",
+   "de": "Frohe Weihnachten! Hoffentlich sehen wir uns bald.",
+   "es": "¡Feliz Navidad! Ojalá nos veamos pronto.",
+   "note": "🔁 Lektion 32 + 33"
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind wollte ich Lehrer werden.",
+   "es": "De niño quería ser profesor.",
+   "note": "🔁 Lektion 26 + 34"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Visitas Mérida.",
+   "task": "Empfiehl es mit te recomiendo",
+   "es": "Te recomiendo visitar Mérida.",
+   "de": "Ich empfehle dir, Mérida zu besuchen."
+  },
+  {
+   "type": "transform",
+   "from": "Nos vemos pronto.",
+   "task": "Wünsch es dir mit ojalá",
+   "es": "¡Ojalá nos veamos pronto!",
+   "de": "Hoffentlich sehen wir uns bald!"
+  },
+  {
+   "type": "transform",
+   "from": "Viajo a Venezuela.",
+   "task": "Sag es im Futur, mit si Dios quiere",
+   "es": "Viajaré a Venezuela, si Dios quiere.",
+   "de": "Ich werde nach Venezuela reisen, so Gott will."
+  },
+  {
+   "type": "transform",
+   "from": "Tienes un buen viaje.",
+   "task": "Mach einen Wunsch daraus",
+   "es": "¡Que tengas un buen viaje!",
+   "de": "Gute Reise!",
+   "alt": [
+    "¡Buen viaje!"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Voy a tener tiempo.",
+   "task": "Sag es im Futur",
+   "es": "Tendré tiempo.",
+   "de": "Ich werde Zeit haben."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "speak",
+   "situation": "Halte die Abschiedsrede an Lukas' Stelle: Bedank dich, erinnere dich an etwas Schönes, gib einen Rat, wünsch allen etwas, und sag, wann du wiederkommst.",
+   "checks": [
+    {
+     "label": "Danke",
+     "keywords": [
+      "gracias"
+     ]
+    },
+    {
+     "label": "Erinnerung",
+     "keywords": [
+      "fue",
+      "fuimos",
+      "estuve",
+      "comimos",
+      "bailamos",
+      "era"
+     ]
+    },
+    {
+     "label": "Rat",
+     "keywords": [
+      "deberias",
+      "te recomiendo",
+      "hay que"
+     ]
+    },
+    {
+     "label": "Wunsch",
+     "keywords": [
+      "ojala",
+      "que te vaya",
+      "espero que",
+      "que tengan"
+     ]
+    },
+    {
+     "label": "Zukunft",
+     "keywords": [
+      "volvere",
+      "viajare",
+      "el proximo ano",
+      "algun dia"
+     ]
+    },
+    {
+     "label": "Anstoßen",
+     "keywords": [
+      "salud"
+     ]
+    }
+   ],
+   "example": "Muchas gracias por todo. El sábado fuimos a la playa y bailamos toda la noche. ¡Fue increíble! Andrés, deberías visitarme en Viena. Ojalá nos veamos pronto. Volveré el próximo año. ¡Salud!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Kapitel 7 ist rund."
+    },
+    {
+     "de": "Du rätst, wünschst, feierst und planst, auf Spanisch."
+    },
+    {
+     "de": "Noch fünf Lektionen bis zum großen Abschluss!"
+    }
+   ]
+  }
+ ]
+}

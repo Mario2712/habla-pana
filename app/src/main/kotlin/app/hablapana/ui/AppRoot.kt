@@ -1,0 +1,170 @@
+package app.hablapana.ui
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.produceState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.Modifier
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import app.hablapana.HablaApp
+import app.hablapana.reminder.Reminder
+import androidx.compose.ui.platform.LocalContext
+import app.hablapana.data.ProgressRepository
+
+sealed interface Screen {
+    data object Home : Screen
+    data class Lesson(val id: String) : Screen
+    data class Exercises(val id: String) : Screen
+    data object Patterns : Screen
+    data object Daily : Screen
+    data object Scenes : Screen
+    data object Stories : Screen
+    data object Shadow : Screen
+    data object Dictation : Screen
+    data object Speaking : Screen
+    data object Stats : Screen
+    data class Story(val id: String) : Screen
+    data class Scene(val id: String) : Screen
+    data object Book : Screen
+    data object Phrasebook : Screen
+    data object Run : Screen
+    data object Review : Screen
+    data object Settings : Screen
+}
+
+@Composable
+fun AppRoot(app: HablaApp) {
+    // Lektionen werden beim Prozessstart im Hintergrund eingelesen; bis dahin nur ein leerer
+    // Hintergrund, damit der UI-Thread nie auf das Einlesen wartet.
+    val ready by produceState(initialValue = false) {
+        withContext(Dispatchers.Default) { app.progress; app.lessons.all; app.lessons.toolbox }
+        value = true
+    }
+    if (ready) AppContent(app) else Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background))
+}
+
+@Composable
+private fun AppContent(app: HablaApp) {
+    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    val progress by app.progress.state.collectAsState()
+    LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
+    val context = LocalContext.current
+    LaunchedEffect(progress.settings.reminder, progress.settings.reminderMinute) {
+        Reminder.schedule(context, progress.settings)
+    }
+    LaunchedEffect(Unit) {
+        val today = ProgressRepository.today()
+        withContext(Dispatchers.Default) {
+            app.progress.update { p ->
+                app.lessons.everything.filter { p.isCompleted(it.id) }.fold(p) { acc, l -> acc.withWords(l.words, today, l) }
+            }
+        }
+    }
+    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; else -> Screen.Home } }
+    val home = { screen = Screen.Home }
+
+    when (val s = screen) {
+        Screen.Home -> HomeScreen(
+            app = app,
+            openLesson = { screen = Screen.Lesson(it) },
+            openExercises = { screen = Screen.Exercises(it) },
+            openPatterns = { screen = Screen.Patterns },
+            openDaily = { screen = Screen.Daily },
+            openScenes = { screen = Screen.Scenes },
+            openStories = { screen = Screen.Stories },
+            openShadow = { screen = Screen.Shadow },
+            openDictation = { screen = Screen.Dictation },
+            openSpeaking = { screen = Screen.Speaking },
+            openStats = { screen = Screen.Stats },
+            openReview = { screen = Screen.Review },
+            openSettings = { screen = Screen.Settings },
+            openBook = { screen = Screen.Book },
+            openPhrasebook = { screen = Screen.Phrasebook },
+            openRun = { screen = Screen.Run },
+        )
+        is Screen.Lesson -> {
+            val lesson = app.lessons.byId(s.id)
+            if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
+                StudyTimer(app)
+                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) })
+            }
+        }
+        is Screen.Exercises -> {
+            val lesson = app.lessons.byId(s.id)
+            if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
+                StudyTimer(app)
+                ExerciseScreen(app, lesson, onExit = home)
+            }
+        }
+        Screen.Patterns -> {
+            StudyTimer(app)
+            PatternMixScreen(app, app.lessons.everything.filter { progress.isCompleted(it.id) }, onExit = home)
+        }
+        Screen.Dictation -> {
+            StudyTimer(app)
+            val done = app.lessons.everything.filter { progress.isCompleted(it.id) }
+            DictationScreen(app, done.ifEmpty { app.lessons.all.take(1) }, onExit = home)
+        }
+        Screen.Speaking -> {
+            StudyTimer(app)
+            SpeakingScreen(app, onBack = home)
+        }
+        Screen.Stats -> StatsScreen(app, onBack = home)
+        Screen.Shadow -> {
+            StudyTimer(app)
+            val done = app.lessons.everything.filter { progress.isCompleted(it.id) }
+            ShadowScreen(app, done.ifEmpty { app.lessons.all.take(1) }, onExit = home)
+        }
+        Screen.Stories -> StoriesScreen(app, openStory = { screen = Screen.Story(it) }, onBack = home)
+        is Screen.Story -> {
+            val story = app.stories.byId(s.id)
+            if (story == null) LaunchedEffect(s) { screen = Screen.Stories } else {
+                StudyTimer(app)
+                StoryScreen(app, story, onExit = { screen = Screen.Stories })
+            }
+        }
+        Screen.Scenes -> ScenesScreen(app, openScene = { screen = Screen.Scene(it) }, onBack = home)
+        is Screen.Scene -> {
+            val scene = app.scenes.byId(s.id)
+            if (scene == null) LaunchedEffect(s) { screen = Screen.Scenes } else {
+                StudyTimer(app)
+                SceneScreen(app, scene, onExit = { screen = Screen.Scenes })
+            }
+        }
+        Screen.Daily -> {
+            StudyTimer(app)
+            DailyMixScreen(app, app.lessons.everything.filter { progress.isCompleted(it.id) }, onExit = home)
+        }
+        Screen.Review -> {
+            StudyTimer(app)
+            ReviewScreen(app, onExit = home)
+        }
+        Screen.Settings -> SettingsScreen(app, onBack = home)
+        Screen.Book -> PatternBookScreen(app, onBack = home)
+        Screen.Phrasebook -> PhrasebookScreen(app, onBack = home)
+        Screen.Run -> RunScreen(app, onBack = home)
+    }
+}
+
+/** Zählt die Zeit, solange eine Lektion oder Wiederholung offen ist. */
+@Composable
+private fun StudyTimer(app: HablaApp) {
+    DisposableEffect(Unit) {
+        val start = System.currentTimeMillis()
+        onDispose {
+            val seconds = (System.currentTimeMillis() - start) / 1000
+            app.progress.update { it.withStudyTime(ProgressRepository.today(), seconds) }
+        }
+    }
+}

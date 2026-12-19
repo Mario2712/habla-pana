@@ -1,0 +1,1210 @@
+{
+ "id": "l25",
+ "number": 25,
+ "title": "Mi casa es tu casa",
+ "subtitle": "Zu Gast bei der Familie",
+ "minutes": 20,
+ "cover": "🏡",
+ "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
+ "goals": [
+  "Ich kann mich als Gast bedanken und Komplimente machen.",
+  "Ich kann höflich sagen, was ich gern möchte: me gustaría.",
+  "Ich kann erzählen, wo ich war und was ich gemacht habe: estuve, tuve, hice."
+ ],
+ "homework": "Wenn ihr das nächste Mal bei Familie oder Freunden seid: Mach mindestens ein Kompliment auf Spanisch. ¡Qué rico! ¡Qué casa tan bonita!",
+ "travel": [
+  {
+   "es": "Gracias por la invitación.",
+   "de": "Danke für die Einladung."
+  },
+  {
+   "es": "¡Qué rico!",
+   "de": "Wie lecker!"
+  },
+  {
+   "es": "No, gracias, estoy lleno / llena.",
+   "de": "Nein danke, ich bin satt."
+  },
+  {
+   "es": "¡Salud!",
+   "de": "Prost!"
+  },
+  {
+   "es": "Me gustaría volver.",
+   "de": "Ich würde gern wiederkommen."
+  },
+  {
+   "es": "Fue un placer.",
+   "de": "Es war mir ein Vergnügen."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me ___ volver.",
+   "options": [
+    "gustaría",
+    "gusta"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gestern war ich in Mérida.",
+   "es": "Ayer ___ en Mérida.",
+   "options": [
+    "estuve",
+    "estoy",
+    "estaba"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Was hast du heute gemacht?",
+   "es": "¿Qué ___ hoy?",
+   "options": [
+    "hiciste",
+    "hice",
+    "haces"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Nein danke, ich bin satt.",
+   "es": "No, gracias, estoy ___.",
+   "options": [
+    "lleno",
+    "llena"
+   ],
+   "answer": 0,
+   "explanation": "Als Mann lleno, als Frau llena."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa bietet dir noch mehr Essen an.",
+   "speaker": "Rosa",
+   "prompt": "¿Quieres más pabellón?",
+   "accepted": [
+    "si",
+    "un poquito",
+    "no gracias",
+    "estoy lleno",
+    "estoy llena"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, un poquito. ¡Está muy rico!"
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt, ob du wiederkommen willst.",
+   "speaker": "Rosa",
+   "prompt": "¿Te gustaría volver?",
+   "accepted": [
+    "me gustaria",
+    "si",
+    "claro"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! Me gustaría volver el año que viene."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo? (am Telefon)",
+   "es": "¿Aló?"
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich morgen an.",
+   "es": "Llámame mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir eine Sprachnachricht.",
+   "es": "Mándame un audio."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich Arepas gegessen.",
+   "es": "Ayer comí arepas."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Abschied in Acarigua",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, ¿quieres más pabellón?",
+     "de": "Lukas, möchtest du mehr Pabellón?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, gracias, estoy lleno. ¡Estuvo delicioso!",
+     "de": "Nein danke, ich bin satt. Es war köstlich!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¿Y qué hiciste hoy?",
+     "de": "Und was hast du heute gemacht?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Estuve en el centro con Andrés. Hice muchas fotos de la Plaza Bolívar.",
+     "de": "Ich war mit Andrés im Zentrum. Ich habe viele Fotos von der Plaza Bolívar gemacht."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Mañana Lukas vuelve a Austria.",
+     "de": "Morgen fliegt Lukas zurück nach Österreich."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Qué pena! ¿Te gustaría volver?",
+     "de": "Wie schade! Würdest du gern wiederkommen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Me gustaría volver el año que viene, con mi esposa.",
+     "de": "Klar! Ich würde gern nächstes Jahr wiederkommen, mit meiner Frau."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Aquí tienes tu casa, mijo!",
+     "de": "Hier hast du ein Zuhause, mein Junge!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ankommen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Du bist eingeladen! Erst bedanken:"
+    },
+    {
+     "es": "Gracias por la invitación."
+    },
+    {
+     "de": "Und ein Kompliment:"
+    },
+    {
+     "es": "¡Qué casa tan bonita!"
+    },
+    {
+     "de": "Was für ein schönes Haus!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Danke für die Einladung.",
+   "es": "Gracias por la invitación."
+  },
+  {
+   "type": "practice",
+   "de": "Was für ein schönes Haus!",
+   "es": "¡Qué casa tan bonita!"
+  },
+  {
+   "type": "practice",
+   "de": "Das ist für Sie.",
+   "es": "Esto es para usted."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist für dich.",
+   "es": "Esto es para ti."
+  },
+  {
+   "type": "section",
+   "title": "Ich würde gern …"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Quiero un café.",
+     "de": "Ich will einen Kaffee."
+    },
+    {
+     "es": "Me gustaría un café.",
+     "de": "Ich hätte gern einen Kaffee."
+    },
+    {
+     "es": "Quiero ver las fotos.",
+     "de": "Ich will die Fotos sehen."
+    },
+    {
+     "es": "Me gustaría ver las fotos.",
+     "de": "Ich würde gern die Fotos sehen."
+    }
+   ],
+   "question": "Was ist der Unterschied?",
+   "options": [
+    "Me gustaría ist höflicher: ich würde gern",
+    "Me gustaría ist Vergangenheit",
+    "Kein Unterschied"
+   ],
+   "answer": 0,
+   "explanation": "Me gustaría ist die höfliche Form von me gusta: ich würde gern, ich hätte gern."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch höflicher als quiero:"
+    },
+    {
+     "es": "Me gustaría."
+    },
+    {
+     "de": "Ich würde gern."
+    },
+    {
+     "es": "Me gustaría probar las hallacas."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich hätte gern einen Kaffee.",
+   "es": "Me gustaría un café."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern die Fotos sehen.",
+   "es": "Me gustaría ver las fotos."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern Venezuela kennenlernen.",
+   "es": "Me gustaría conocer Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Würdest du gern tanzen?",
+   "es": "¿Te gustaría bailar?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "grammar",
+   "title": "Ich würde gern: gustaría",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "me gustaría",
+     "ich würde gern"
+    ],
+    [
+     "te gustaría",
+     "du würdest gern"
+    ],
+    [
+     "le gustaría",
+     "er, sie würde gern; Sie würden gern"
+    ],
+    [
+     "nos gustaría",
+     "wir würden gern"
+    ]
+   ],
+   "note": "Wie me gusta, nur höflicher. Danach ein Verb oder ein Ding: me gustaría bailar, me gustaría un café."
+  },
+  {
+   "type": "pattern",
+   "title": "Wünsche",
+   "formula": "Me gustaría + Verb",
+   "es": "Me gustaría {act}.",
+   "de": "Ich würde gern {act}.",
+   "slots": {
+    "act": [
+     {
+      "es": "conocer Mérida",
+      "de": "Mérida kennenlernen"
+     },
+     {
+      "es": "probar las hallacas",
+      "de": "die Hallacas probieren"
+     },
+     {
+      "es": "ver las fotos",
+      "de": "die Fotos sehen"
+     },
+     {
+      "es": "aprender a bailar joropo",
+      "de": "Joropo tanzen lernen"
+     },
+     {
+      "es": "volver el año que viene",
+      "de": "nächstes Jahr wiederkommen"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "pattern",
+   "title": "Einladen, ganz höflich",
+   "formula": "¿Te gustaría + Verb + Zeit?",
+   "es": "¿Te gustaría {act} {when}?",
+   "de": "Würdest du {when} gern {act}?",
+   "slots": {
+    "act": [
+     {
+      "es": "ir al cine",
+      "de": "ins Kino gehen"
+     },
+     {
+      "es": "bailar",
+      "de": "tanzen"
+     },
+     {
+      "es": "ir a la playa",
+      "de": "an den Strand gehen"
+     },
+     {
+      "es": "tomar un café",
+      "de": "einen Kaffee trinken"
+     }
+    ],
+    "when": [
+     {
+      "es": "mañana",
+      "de": "morgen"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "esta noche",
+      "de": "heute Abend"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Beim Essen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mehr?"
+    },
+    {
+     "es": "¿Quieres más?"
+    },
+    {
+     "de": "Ja, ein bisschen:"
+    },
+    {
+     "es": "Sí, un poquito."
+    },
+    {
+     "de": "Nein danke, ich bin satt:"
+    },
+    {
+     "es": "No, gracias, estoy lleno."
+    },
+    {
+     "de": "Als Frau:"
+    },
+    {
+     "es": "llena."
+    },
+    {
+     "de": "Und zum Anstoßen:"
+    },
+    {
+     "es": "¡Salud!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Möchtest du mehr?",
+   "es": "¿Quieres más?"
+  },
+  {
+   "type": "practice",
+   "de": "Ja, ein bisschen.",
+   "es": "Sí, un poquito."
+  },
+  {
+   "type": "practice",
+   "de": "Nein danke, ich bin satt.",
+   "es": "No, gracias, estoy lleno.",
+   "alt": [
+    "No, gracias, estoy llena."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Prost!",
+   "es": "¡Salud!"
+  },
+  {
+   "type": "section",
+   "title": "Erzählen, was war"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Ayer estuve en Mérida.",
+     "de": "Gestern war ich in Mérida."
+    },
+    {
+     "es": "Tuve un viaje largo.",
+     "de": "Ich hatte eine lange Reise."
+    },
+    {
+     "es": "¿Qué hiciste hoy?",
+     "de": "Was hast du heute gemacht?"
+    },
+    {
+     "es": "Hice muchas fotos.",
+     "de": "Ich habe viele Fotos gemacht."
+    }
+   ],
+   "question": "Was fällt bei estuve, tuve und hice auf?",
+   "options": [
+    "Sie sind unregelmäßig und haben keinen Akzent",
+    "Sie enden auf -é wie trabajé",
+    "Sie sind Zukunft"
+   ],
+   "answer": 0,
+   "explanation": "Ein paar wichtige Verben haben in der Vergangenheit eigene Formen. Die lernst du am besten wie Vokabeln."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein paar wichtige Verben sind in der Vergangenheit unregelmäßig."
+    },
+    {
+     "de": "estar:"
+    },
+    {
+     "es": "estuve."
+    },
+    {
+     "de": "tener:"
+    },
+    {
+     "es": "tuve."
+    },
+    {
+     "de": "hacer:"
+    },
+    {
+     "es": "hice."
+    },
+    {
+     "de": "Ohne Akzent!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich in Mérida.",
+   "es": "Ayer estuve en Mérida."
+  },
+  {
+   "type": "practice",
+   "de": "Ich hatte eine lange Reise.",
+   "es": "Tuve un viaje largo."
+  },
+  {
+   "type": "practice",
+   "de": "Was hast du heute gemacht?",
+   "es": "¿Qué hiciste hoy?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe viele Fotos gemacht.",
+   "es": "Hice muchas fotos.",
+   "alt": [
+    "Tomé muchas fotos."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es war köstlich!",
+   "es": "¡Estuvo delicioso!"
+  },
+  {
+   "type": "grammar",
+   "title": "Unregelmäßige Vergangenheit",
+   "header": [
+    "",
+    "ich",
+    "du",
+    "er, sie"
+   ],
+   "rows": [
+    [
+     "estar",
+     "estuve",
+     "estuviste",
+     "estuvo"
+    ],
+    [
+     "tener",
+     "tuve",
+     "tuviste",
+     "tuvo"
+    ],
+    [
+     "hacer",
+     "hice",
+     "hiciste",
+     "hizo"
+    ]
+   ],
+   "note": "Eigene Stämme, keine Akzente: estuv-, tuv-, hic-. Am besten hören und nachsprechen!",
+   "speak": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Von der Reise erzählen",
+   "formula": "Zeit + Vergangenheit",
+   "es": "{when} {act}.",
+   "de": "{when} {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "ayer",
+      "de": "gestern"
+     },
+     {
+      "es": "el lunes",
+      "de": "am Montag"
+     },
+     {
+      "es": "la semana pasada",
+      "de": "letzte Woche"
+     }
+    ],
+    "act": [
+     {
+      "es": "estuve en Mérida",
+      "de": "war ich in Mérida"
+     },
+     {
+      "es": "tuve un día largo",
+      "de": "hatte ich einen langen Tag"
+     },
+     {
+      "es": "hice muchas fotos",
+      "de": "habe ich viele Fotos gemacht"
+     },
+     {
+      "es": "comí pabellón",
+      "de": "habe ich Pabellón gegessen"
+     },
+     {
+      "es": "fui a la playa",
+      "de": "war ich am Strand"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Abschied"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zum Abschied:"
+    },
+    {
+     "es": "Fue un placer."
+    },
+    {
+     "de": "Es war mir ein Vergnügen."
+    },
+    {
+     "es": "¡Muchas gracias por todo!"
+    },
+    {
+     "de": "Und:"
+    },
+    {
+     "es": "¡Hasta pronto!"
+    },
+    {
+     "de": "Bis bald!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es war mir ein Vergnügen.",
+   "es": "Fue un placer."
+  },
+  {
+   "type": "practice",
+   "de": "Vielen Dank für alles.",
+   "es": "Muchas gracias por todo."
+  },
+  {
+   "type": "practice",
+   "de": "Bis bald!",
+   "es": "¡Hasta pronto!"
+  },
+  {
+   "type": "build",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver.",
+   "extra": [
+    "gusta"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Gracias por todo. Me gustaría volver el año que viene.",
+   "options": [
+    "Danke für alles. Ich würde gern nächstes Jahr wiederkommen.",
+    "Danke für das Essen. Ich komme morgen wieder.",
+    "Ich war letztes Jahr hier."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "me gustaría",
+     "de": "ich würde gern"
+    },
+    {
+     "es": "estoy lleno",
+     "de": "ich bin satt"
+    },
+    {
+     "es": "¡salud!",
+     "de": "Prost!"
+    },
+    {
+     "es": "estuve",
+     "de": "ich war"
+    },
+    {
+     "es": "fue un placer",
+     "de": "es war mir ein Vergnügen"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zu Weihnachten gibt es in Venezuela"
+    },
+    {
+     "es": "hallacas."
+    },
+    {
+     "de": "Maisteig, gefüllt mit Fleisch, Oliven und Rosinen, in Bananenblätter gewickelt."
+    },
+    {
+     "de": "Die ganze Familie macht sie zusammen. Ein Fest für sich!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn etwas richtig gut ist, sagen viele Venezolaner:"
+    },
+    {
+     "es": "¡Está full bueno!"
+    },
+    {
+     "de": "Full ist hier ein Verstärker: super, total."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Das ist super gut! (Venezuela)",
+   "es": "¡Está full bueno!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zu Gast in Lateinamerika:"
+    },
+    {
+     "de": "Bring etwas mit, zum Beispiel einen Nachtisch."
+    },
+    {
+     "de": "Begrüß jeden einzeln."
+    },
+    {
+     "de": "Und nach dem Essen bleibt man sitzen und redet:"
+    },
+    {
+     "es": "la sobremesa."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist „la sobremesa“?",
+   "options": [
+    "Die Tischdecke",
+    "Das gemütliche Plaudern nach dem Essen",
+    "Der Nachtisch"
+   ],
+   "answer": 1,
+   "explanation": "Nach dem Essen bleibt man sitzen und redet, oft stundenlang."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Satz, den du oft hören wirst:"
+    },
+    {
+     "es": "Mi casa es tu casa."
+    },
+    {
+     "de": "Mein Haus ist dein Haus."
+    },
+    {
+     "de": "Das ist ernst gemeint. Fühl dich wie zu Hause!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Me gustaría conocer Mérida, pero no tengo tiempo.",
+   "options": [
+    "Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.",
+    "Ich kenne Mérida schon gut.",
+    "Ich war gestern in Mérida."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Ayer estuve en la playa e hice muchas fotos.",
+   "options": [
+    "Gestern war ich am Strand und habe viele Fotos gemacht.",
+    "Morgen fahre ich an den Strand.",
+    "Am Strand darf man keine Fotos machen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich würde gern tanzen.",
+   "es": "Me ___ bailar.",
+   "options": [
+    "gustaría",
+    "gusta",
+    "gustan"
+   ],
+   "answer": 0,
+   "explanation": "Höflicher Wunsch: me gustaría."
+  },
+  {
+   "type": "gap",
+   "de": "Gestern war ich in Caracas.",
+   "es": "Ayer ___ en Caracas.",
+   "options": [
+    "estuve",
+    "estoy",
+    "estás"
+   ],
+   "answer": 0,
+   "explanation": "Wo man war: estuve en …"
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa bietet dir Nachschlag an.",
+   "speaker": "Rosa",
+   "prompt": "¿Quieres más hallacas?",
+   "accepted": [
+    "un poquito",
+    "estoy lleno",
+    "estoy llena",
+    "no, gracias",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Un poquito, ¡están deliciosas!"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern Venezuela kennenlernen, ich liebe Arepas.",
+   "es": "Me gustaría conocer Venezuela, me encantan las arepas.",
+   "note": "🔁 Lektion 8 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich krank, heute geht es mir gut.",
+   "es": "Ayer estuve enfermo, hoy estoy bien.",
+   "note": "🔁 Lektion 1 + 22 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Was hast du am Samstag gemacht? Ich war am Strand.",
+   "es": "¿Qué hiciste el sábado? Fui a la playa.",
+   "alt": [
+    "¿Qué hiciste el sábado? Estuve en la playa."
+   ],
+   "note": "🔁 Lektion 13 + 25"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hatte keine Zeit, ich musste arbeiten.",
+   "es": "No tuve tiempo, tuve que trabajar.",
+   "note": "🔁 Lektion 12 + 25: tengo que → tuve que"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es höflicher, mit gustaría",
+   "es": "Me gustaría un café.",
+   "de": "Ich hätte gern einen Kaffee."
+  },
+  {
+   "type": "transform",
+   "from": "¿Quieres bailar?",
+   "task": "Frag höflicher, mit gustaría",
+   "es": "¿Te gustaría bailar?",
+   "de": "Würdest du gern tanzen?"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy estoy en Mérida.",
+   "task": "Sag es für gestern",
+   "es": "Ayer estuve en Mérida.",
+   "de": "Gestern war ich in Mérida."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo un viaje largo.",
+   "task": "Sag es für gestern",
+   "es": "Ayer tuve un viaje largo.",
+   "de": "Gestern hatte ich eine lange Reise.",
+   "alt": [
+    "Tuve un viaje largo."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Qué haces hoy?",
+   "task": "Frag nach gestern",
+   "es": "¿Qué hiciste ayer?",
+   "de": "Was hast du gestern gemacht?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés' Vater fragt nach deiner Reise.",
+   "speaker": "Señor",
+   "prompt": "¿Qué tal el viaje? ¿Qué hiciste?",
+   "accepted": [
+    "estuve",
+    "fui",
+    "hice",
+    "tuve",
+    "comi"
+   ],
+   "tip": "Zum Beispiel: ¡Muy bien! Estuve en Mérida y hice muchas fotos."
+  },
+  {
+   "type": "speak",
+   "situation": "Abschied von Andrés' Familie: Bedank dich, erzähl, wo du warst und was du gemacht hast, und sag, was du gern noch machen würdest.",
+   "checks": [
+    {
+     "label": "Danke",
+     "keywords": [
+      "gracias por"
+     ]
+    },
+    {
+     "label": "Wo du warst",
+     "keywords": [
+      "estuve",
+      "fui"
+     ]
+    },
+    {
+     "label": "Was du gemacht hast",
+     "keywords": [
+      "hice",
+      "tuve",
+      "comi",
+      "baile"
+     ]
+    },
+    {
+     "label": "Kompliment",
+     "keywords": [
+      "rico",
+      "delicioso",
+      "bonita",
+      "bonito",
+      "chevere",
+      "full bueno"
+     ]
+    },
+    {
+     "label": "Wunsch",
+     "keywords": [
+      "me gustaria"
+     ]
+    },
+    {
+     "label": "Abschied",
+     "keywords": [
+      "hasta pronto",
+      "fue un placer",
+      "chao"
+     ]
+    }
+   ],
+   "example": "Muchas gracias por todo. Estuve en Mérida y en Los Roques. Hice muchas fotos y comí pabellón. ¡Estuvo delicioso! Me gustaría volver el año que viene. ¡Fue un placer!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "gracias por la invitación",
+     "de": "danke für die Einladung"
+    },
+    {
+     "es": "¡qué casa tan bonita!",
+     "de": "was für ein schönes Haus!"
+    },
+    {
+     "es": "para ti / para usted",
+     "de": "für dich / für Sie"
+    },
+    {
+     "es": "me gustaría",
+     "de": "ich würde gern"
+    },
+    {
+     "es": "¿te gustaría …?",
+     "de": "würdest du gern …?"
+    },
+    {
+     "es": "conocer",
+     "de": "kennenlernen"
+    },
+    {
+     "es": "probar",
+     "de": "probieren"
+    },
+    {
+     "es": "volver",
+     "de": "zurückkommen"
+    },
+    {
+     "es": "¿quieres más?",
+     "de": "möchtest du mehr?"
+    },
+    {
+     "es": "un poquito",
+     "de": "ein bisschen"
+    },
+    {
+     "es": "estoy lleno / llena",
+     "de": "ich bin satt"
+    },
+    {
+     "es": "¡salud!",
+     "de": "Prost!"
+    },
+    {
+     "es": "estuve",
+     "de": "ich war"
+    },
+    {
+     "es": "tuve",
+     "de": "ich hatte"
+    },
+    {
+     "es": "hice",
+     "de": "ich habe gemacht"
+    },
+    {
+     "es": "fue un placer",
+     "de": "es war mir ein Vergnügen"
+    },
+    {
+     "es": "¡hasta pronto!",
+     "de": "bis bald!"
+    },
+    {
+     "es": "las hallacas",
+     "de": "venezolanisches Weihnachtsgericht",
+     "note": "Venezuela"
+    },
+    {
+     "es": "¡está full bueno!",
+     "de": "das ist super gut!",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Abschied in Acarigua",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas' letzter Abend bei Andrés' Familie.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, ¿quieres más pabellón?",
+     "de": "Lukas, möchtest du mehr Pabellón?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, gracias, estoy lleno. ¡Estuvo delicioso!",
+     "de": "Nein danke, ich bin satt. Es war köstlich!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¿Y qué hiciste hoy?",
+     "de": "Und was hast du heute gemacht?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Estuve en el centro con Andrés. Hice muchas fotos de la Plaza Bolívar.",
+     "de": "Ich war mit Andrés im Zentrum. Ich habe viele Fotos von der Plaza Bolívar gemacht."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Mañana Lukas vuelve a Austria.",
+     "de": "Morgen fliegt Lukas zurück nach Österreich."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Qué pena! ¿Te gustaría volver?",
+     "de": "Wie schade! Würdest du gern wiederkommen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Me gustaría volver el año que viene, con mi esposa.",
+     "de": "Klar! Ich würde gern nächstes Jahr wiederkommen, mit meiner Frau."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Aquí tienes tu casa, mijo!",
+     "de": "Hier hast du ein Zuhause, mein Junge!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas heute gemacht?",
+   "options": [
+    "Fotos an der Plaza Bolívar",
+    "Er war am Strand",
+    "Er hat gearbeitet"
+   ],
+   "answer": 0,
+   "explanation": "„Hice muchas fotos de la Plaza Bolívar.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wann will Lukas wiederkommen?",
+   "options": [
+    "Nächstes Jahr mit seiner Frau",
+    "Nie",
+    "Nächste Woche"
+   ],
+   "answer": 0,
+   "explanation": "„Me gustaría volver el año que viene, con mi esposa.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Teil 2 ist geschafft!"
+    },
+    {
+     "de": "Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast."
+    },
+    {
+     "de": "Damit bist du bereit für deine Reise. ¡Buen viaje!"
+    }
+   ]
+  }
+ ]
+}

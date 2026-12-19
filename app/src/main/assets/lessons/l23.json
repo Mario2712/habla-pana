@@ -1,0 +1,960 @@
+{
+ "id": "l23",
+ "number": 23,
+ "title": "¡Ayuda!",
+ "subtitle": "Notfälle und Hilfe",
+ "minutes": 20,
+ "cover": "🆘",
+ "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
+ "goals": [
+  "Ich kann im Notfall um Hilfe rufen.",
+  "Ich kann erzählen, was passiert ist: perdí, me robaron.",
+  "Ich kann sagen, wenn ich etwas nicht verstehe."
+ ],
+ "homework": "Übe mit deiner Frau: Sie ist die Polizistin, du hast etwas verloren. Erzähl ihr auf Spanisch, was passiert ist.",
+ "travel": [
+  {
+   "es": "¡Ayuda!",
+   "de": "Hilfe!"
+  },
+  {
+   "es": "¡Llame a una ambulancia!",
+   "de": "Rufen Sie einen Krankenwagen!"
+  },
+  {
+   "es": "Perdí mi pasaporte.",
+   "de": "Ich habe meinen Pass verloren."
+  },
+  {
+   "es": "Me robaron el celular.",
+   "de": "Man hat mir das Handy gestohlen."
+  },
+  {
+   "es": "No entiendo. ¿Habla inglés?",
+   "de": "Ich verstehe nicht. Sprechen Sie Englisch?"
+  },
+  {
+   "es": "¿Dónde está la embajada?",
+   "de": "Wo ist die Botschaft?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich habe meinen Pass verloren.",
+   "es": "___ mi pasaporte.",
+   "options": [
+    "Perdí",
+    "Perdió",
+    "Pierdo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Andrés hat Arepas gegessen.",
+   "es": "Andrés ___ arepas.",
+   "options": [
+    "comió",
+    "comí",
+    "come"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Rufen Sie die Polizei!",
+   "es": "¡___ a la policía!",
+   "options": [
+    "Llame",
+    "Llama",
+    "Llamo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich verstehe nicht.",
+   "es": "No ___.",
+   "options": [
+    "entiendo",
+    "entiende",
+    "entiendes"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Die Polizistin fragt dich.",
+   "speaker": "Policía",
+   "prompt": "¿Qué le pasó?",
+   "accepted": [
+    "perdi",
+    "me robaron"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Perdí mi cartera en el bus."
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Passant sieht, dass du Hilfe brauchst.",
+   "speaker": "Señor",
+   "prompt": "¿Necesita ayuda?",
+   "accepted": [
+    "si",
+    "necesito",
+    "no",
+    "gracias"
+   ],
+   "tip": "Zum Beispiel: Sí, por favor. Perdí mi pasaporte."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Mir tut der Kopf weh.",
+   "es": "Me duele la cabeza."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe seit gestern Fieber.",
+   "es": "Tengo fiebre desde ayer."
+  },
+  {
+   "type": "practice",
+   "de": "Ich brauche einen Arzt.",
+   "es": "Necesito un médico."
+  },
+  {
+   "type": "practice",
+   "de": "Halten Sie hier!",
+   "es": "¡Pare aquí!"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Auf der Polizeiwache",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Policía": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Policía",
+     "es": "Buenas. ¿Qué le pasó?",
+     "de": "Hallo. Was ist Ihnen passiert?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perdí mi cartera. Creo que me la robaron en el bus.",
+     "de": "Ich habe meine Brieftasche verloren. Ich glaube, sie wurde mir im Bus gestohlen."
+    },
+    {
+     "speaker": "Policía",
+     "es": "¿Qué tenía en la cartera?",
+     "de": "Was war in der Brieftasche?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Mi tarjeta y cincuenta dólares. El pasaporte no, está en la posada.",
+     "de": "Meine Karte und fünfzig Dollar. Der Pass nicht, der ist in der Posada."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Muy bien. ¿Cuándo pasó?",
+     "de": "Gut. Wann ist es passiert?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Esta mañana, a las nueve.",
+     "de": "Heute Morgen, um neun."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Necesito su nombre y su número de teléfono.",
+     "de": "Ich brauche Ihren Namen und Ihre Telefonnummer."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Claro. Aquí tiene.",
+     "de": "Natürlich. Bitte schön."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Gracias. ¡Y pilas en el bus!",
+     "de": "Danke. Und passen Sie im Bus auf!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Hilfe!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hoffentlich brauchst du's nie. Aber für alle Fälle:"
+    },
+    {
+     "es": "¡Ayuda!"
+    },
+    {
+     "de": "Hilfe!"
+    },
+    {
+     "de": "Und höflich auffordern kennst du schon:"
+    },
+    {
+     "es": "¡Llame a la policía!"
+    },
+    {
+     "de": "Rufen Sie die Polizei!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hilfe!",
+   "es": "¡Ayuda!"
+  },
+  {
+   "type": "practice",
+   "de": "Rufen Sie die Polizei!",
+   "es": "¡Llame a la policía!"
+  },
+  {
+   "type": "practice",
+   "de": "Rufen Sie einen Krankenwagen!",
+   "es": "¡Llame a una ambulancia!"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist ein Notfall.",
+   "es": "Es una emergencia."
+  },
+  {
+   "type": "practice",
+   "de": "Ich brauche Hilfe.",
+   "es": "Necesito ayuda."
+  },
+  {
+   "type": "section",
+   "title": "Was ist passiert?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Ayer trabajé.",
+     "de": "Gestern habe ich gearbeitet."
+    },
+    {
+     "es": "Ayer comí arepas.",
+     "de": "Gestern habe ich Arepas gegessen."
+    },
+    {
+     "es": "Perdí mi pasaporte.",
+     "de": "Ich habe meinen Pass verloren."
+    },
+    {
+     "es": "Viví en Caracas.",
+     "de": "Ich habe in Caracas gewohnt."
+    }
+   ],
+   "question": "Wie endet die Vergangenheit bei Verben auf -er und -ir (ich)?",
+   "options": [
+    "Auf -í",
+    "Auf -é",
+    "Auf -o"
+   ],
+   "answer": 0,
+   "explanation": "-ar: trabajé. -er und -ir: comí, perdí, viví. Beide mit Akzent am Ende."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei Verben auf -er und -ir endet die Vergangenheit auf -í:"
+    },
+    {
+     "es": "perdí, comí, viví."
+    },
+    {
+     "de": "Du:"
+    },
+    {
+     "es": "perdiste."
+    },
+    {
+     "de": "Er oder sie:"
+    },
+    {
+     "es": "perdió."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe meinen Pass verloren.",
+   "es": "Perdí mi pasaporte."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe meine Brieftasche verloren.",
+   "es": "Perdí mi cartera."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du dein Handy verloren?",
+   "es": "¿Perdiste tu celular?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat seinen Schlüssel verloren.",
+   "es": "Andrés perdió su llave.",
+   "note": "su heißt sein oder ihr."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich Pabellón gegessen.",
+   "es": "Ayer comí pabellón."
+  },
+  {
+   "type": "grammar",
+   "title": "Vergangenheit auf -er und -ir",
+   "header": [
+    "comer",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "comí",
+     "ich habe gegessen"
+    ],
+    [
+     "comiste",
+     "du hast gegessen"
+    ],
+    [
+     "comió",
+     "er, sie hat gegessen"
+    ],
+    [
+     "comimos",
+     "wir haben gegessen"
+    ],
+    [
+     "comieron",
+     "sie haben gegessen"
+    ]
+   ],
+   "note": "Genauso: perder (perdí), vivir (viví), salir (salí). Zum Vergleich -ar: trabajé, trabajaste, trabajó."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und bei Diebstahl:"
+    },
+    {
+     "es": "Me robaron el celular."
+    },
+    {
+     "de": "Man hat mir das Handy gestohlen. Wörtlich: Sie haben mir das Handy geraubt."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Man hat mir das Handy gestohlen.",
+   "es": "Me robaron el celular."
+  },
+  {
+   "type": "practice",
+   "de": "Man hat mir die Tasche gestohlen.",
+   "es": "Me robaron la bolsa."
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist die Polizei?",
+   "es": "¿Dónde está la policía?"
+  },
+  {
+   "type": "pattern",
+   "title": "Was ist verloren?",
+   "formula": "perdí / perdiste / perdió + Ding",
+   "es": "{who} {thing}.",
+   "de": "{who} {thing} verloren.",
+   "slots": {
+    "who": [
+     {
+      "es": "perdí",
+      "de": "ich habe"
+     },
+     {
+      "es": "perdiste",
+      "de": "du hast"
+     },
+     {
+      "es": "mi esposa perdió",
+      "de": "meine Frau hat"
+     },
+     {
+      "es": "Andrés perdió",
+      "de": "Andrés hat"
+     }
+    ],
+    "thing": [
+     {
+      "es": "el pasaporte",
+      "de": "den Pass"
+     },
+     {
+      "es": "la cartera",
+      "de": "die Brieftasche"
+     },
+     {
+      "es": "el celular",
+      "de": "das Handy"
+     },
+     {
+      "es": "la llave",
+      "de": "den Schlüssel"
+     },
+     {
+      "es": "la maleta",
+      "de": "den Koffer"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Verständigung"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wenn's schnell geht:"
+    },
+    {
+     "es": "No entiendo."
+    },
+    {
+     "de": "Ich verstehe nicht."
+    },
+    {
+     "es": "¿Habla inglés?"
+    },
+    {
+     "de": "Sprechen Sie Englisch?"
+    },
+    {
+     "de": "Und:"
+    },
+    {
+     "es": "¿Me puede repetir, por favor?"
+    },
+    {
+     "de": "Können Sie das wiederholen?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe nicht.",
+   "es": "No entiendo."
+  },
+  {
+   "type": "practice",
+   "de": "Sprechen Sie Englisch?",
+   "es": "¿Habla inglés?"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie das bitte wiederholen?",
+   "es": "¿Me puede repetir, por favor?"
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist die Botschaft?",
+   "es": "¿Dónde está la embajada?"
+  },
+  {
+   "type": "build",
+   "de": "Ich habe meinen Pass verloren.",
+   "es": "Perdí mi pasaporte.",
+   "extra": [
+    "perdió"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Me robaron la cartera en el bus.",
+   "options": [
+    "Man hat mir im Bus die Brieftasche gestohlen.",
+    "Ich habe den Bus verpasst.",
+    "Ich habe meine Brieftasche im Bus gefunden."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "¡ayuda!",
+     "de": "Hilfe!"
+    },
+    {
+     "es": "la policía",
+     "de": "die Polizei"
+    },
+    {
+     "es": "la embajada",
+     "de": "die Botschaft"
+    },
+    {
+     "es": "perdí",
+     "de": "ich habe verloren"
+    },
+    {
+     "es": "me robaron",
+     "de": "man hat mir gestohlen"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela und Kolumbien hörst du oft:"
+    },
+    {
+     "es": "¡Pilas!"
+    },
+    {
+     "de": "Wörtlich: Batterien! Gemeint ist: Pass auf! Bleib wach!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Pass auf! (Venezuela)",
+   "es": "¡Pilas!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Notrufnummern: In Mexiko, Venezuela und vielen anderen Ländern wählst du"
+    },
+    {
+     "es": "911."
+    },
+    {
+     "de": "In Kolumbien die 123."
+    },
+    {
+     "de": "Speichere die Nummer deines Reiselandes vor der Reise."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Welche Notrufnummer gilt in Mexiko?",
+   "options": [
+    "112",
+    "911",
+    "144"
+   ],
+   "answer": 1,
+   "explanation": "In Mexiko und vielen anderen Ländern Lateinamerikas: 911."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Tipp vor jeder Reise: Mach ein Foto von deinem Pass, und nimm eine Papierkopie mit."
+    },
+    {
+     "de": "Geht er verloren, stellt die Botschaft deines Landes einen Ersatz aus, oft in der Hauptstadt."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Perdí mi pasaporte en el bus. ¿Dónde está la embajada?",
+   "options": [
+    "Ich habe meinen Pass im Bus verloren. Wo ist die Botschaft?",
+    "Mein Pass wurde gestohlen. Wo ist die Polizei?",
+    "Ich habe den Bus verpasst."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¡Pilas! Aquí roban celulares.",
+   "options": [
+    "Pass auf! Hier werden Handys gestohlen.",
+    "Achtung, hier kann man Handys kaufen.",
+    "Ruf schnell die Polizei!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich habe meine Brieftasche verloren.",
+   "es": "___ mi cartera.",
+   "options": [
+    "Perdí",
+    "Pierdo",
+    "Perdió"
+   ],
+   "answer": 0,
+   "explanation": "-er-Verben: perdí."
+  },
+  {
+   "type": "gap",
+   "de": "Gestern habe ich Arepas gegessen.",
+   "es": "Ayer ___ arepas.",
+   "options": [
+    "comí",
+    "como",
+    "comió"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Der Polizist fragt, was passiert ist.",
+   "speaker": "Policía",
+   "prompt": "¿Qué le pasó?",
+   "accepted": [
+    "me robaron",
+    "perdi"
+   ],
+   "tip": "Zum Beispiel: Me robaron el celular en el centro."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich Pabellón gegessen. Sehr lecker!",
+   "es": "Ayer comí pabellón. ¡Muy rico!",
+   "alt": [
+    "Ayer comí pabellón. ¡Qué rico!"
+   ],
+   "note": "🔁 Lektion 18 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Mir wurde das Handy gestohlen, ich muss die Polizei anrufen.",
+   "es": "Me robaron el celular, tengo que llamar a la policía.",
+   "note": "🔁 Lektion 12 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie langsamer sprechen? Ich verstehe nicht.",
+   "es": "¿Puede hablar más despacio? No entiendo.",
+   "note": "🔁 Lektion 12 + 16 + 23"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat seinen Schlüssel in der Posada verloren.",
+   "es": "Andrés perdió su llave en la posada.",
+   "note": "🔁 Lektion 16 + 23"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Perdí mi pasaporte.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés perdió su pasaporte.",
+   "de": "Andrés hat seinen Pass verloren.",
+   "hint": "mi → su"
+  },
+  {
+   "type": "transform",
+   "from": "Perdí mi celular.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Perdiste tu celular?",
+   "de": "Hast du dein Handy verloren?"
+  },
+  {
+   "type": "transform",
+   "from": "Hoy como arepas.",
+   "task": "Sag es für gestern",
+   "es": "Ayer comí arepas.",
+   "de": "Gestern habe ich Arepas gegessen."
+  },
+  {
+   "type": "transform",
+   "from": "¿Hablas inglés?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Habla inglés?",
+   "de": "Sprechen Sie Englisch?"
+  },
+  {
+   "type": "transform",
+   "from": "¡Llama a la policía!",
+   "task": "Sag es höflich (usted)",
+   "es": "¡Llame a la policía!",
+   "de": "Rufen Sie die Polizei!"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Die Polizistin will wissen, wann es passiert ist.",
+   "speaker": "Policía",
+   "prompt": "¿Cuándo pasó?",
+   "accepted": [
+    "ayer",
+    "hoy",
+    "esta manana",
+    "anoche"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Esta mañana, en el bus."
+  },
+  {
+   "type": "speak",
+   "situation": "Du hast im Bus deine Tasche verloren. Erklär der Polizistin, was passiert ist, was drin war, und bitte um Hilfe.",
+   "checks": [
+    {
+     "label": "Was passiert ist",
+     "keywords": [
+      "perdi",
+      "me robaron"
+     ]
+    },
+    {
+     "label": "Was du verloren hast",
+     "keywords": [
+      "pasaporte",
+      "cartera",
+      "celular",
+      "bolsa",
+      "llave"
+     ]
+    },
+    {
+     "label": "Wo oder wann",
+     "keywords": [
+      "en el bus",
+      "ayer",
+      "hoy",
+      "esta manana",
+      "anoche"
+     ]
+    },
+    {
+     "label": "Bitte um Hilfe",
+     "keywords": [
+      "ayuda",
+      "me puede",
+      "necesito"
+     ]
+    }
+   ],
+   "example": "Perdí mi bolsa en el bus esta mañana. Tenía mi celular y mi cartera. ¿Me puede ayudar, por favor?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¡ayuda!",
+     "de": "Hilfe!"
+    },
+    {
+     "es": "¡llame a …!",
+     "de": "rufen Sie …!"
+    },
+    {
+     "es": "la policía",
+     "de": "die Polizei"
+    },
+    {
+     "es": "la ambulancia",
+     "de": "der Krankenwagen"
+    },
+    {
+     "es": "la emergencia",
+     "de": "der Notfall"
+    },
+    {
+     "es": "necesito ayuda",
+     "de": "ich brauche Hilfe"
+    },
+    {
+     "es": "perdí / perdiste / perdió",
+     "de": "ich / du / er hat verloren"
+    },
+    {
+     "es": "comí",
+     "de": "ich habe gegessen"
+    },
+    {
+     "es": "me robaron …",
+     "de": "man hat mir … gestohlen"
+    },
+    {
+     "es": "la cartera",
+     "de": "die Brieftasche"
+    },
+    {
+     "es": "el celular",
+     "de": "das Handy"
+    },
+    {
+     "es": "su",
+     "de": "sein, ihr"
+    },
+    {
+     "es": "no entiendo",
+     "de": "ich verstehe nicht"
+    },
+    {
+     "es": "¿habla inglés?",
+     "de": "sprechen Sie Englisch?"
+    },
+    {
+     "es": "¿me puede repetir?",
+     "de": "können Sie das wiederholen?"
+    },
+    {
+     "es": "la embajada",
+     "de": "die Botschaft"
+    },
+    {
+     "es": "¡pilas!",
+     "de": "pass auf!",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Auf der Polizeiwache",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas hat im Bus seine Brieftasche verloren.",
+   "voices": {
+    "Policía": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Policía",
+     "es": "Buenas. ¿Qué le pasó?",
+     "de": "Hallo. Was ist Ihnen passiert?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perdí mi cartera. Creo que me la robaron en el bus.",
+     "de": "Ich habe meine Brieftasche verloren. Ich glaube, sie wurde mir im Bus gestohlen."
+    },
+    {
+     "speaker": "Policía",
+     "es": "¿Qué tenía en la cartera?",
+     "de": "Was war in der Brieftasche?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Mi tarjeta y cincuenta dólares. El pasaporte no, está en la posada.",
+     "de": "Meine Karte und fünfzig Dollar. Der Pass nicht, der ist in der Posada."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Muy bien. ¿Cuándo pasó?",
+     "de": "Gut. Wann ist es passiert?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Esta mañana, a las nueve.",
+     "de": "Heute Morgen, um neun."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Necesito su nombre y su número de teléfono.",
+     "de": "Ich brauche Ihren Namen und Ihre Telefonnummer."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Claro. Aquí tiene.",
+     "de": "Natürlich. Bitte schön."
+    },
+    {
+     "speaker": "Policía",
+     "es": "Gracias. ¡Y pilas en el bus!",
+     "de": "Danke. Und passen Sie im Bus auf!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas verloren?",
+   "options": [
+    "Seinen Pass",
+    "Seine Brieftasche",
+    "Sein Handy"
+   ],
+   "answer": 1,
+   "explanation": "„Perdí mi cartera.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo ist sein Pass?",
+   "options": [
+    "In der Posada",
+    "In der Brieftasche",
+    "Bei der Polizei"
+   ],
+   "answer": 0,
+   "explanation": "„El pasaporte no, está en la posada.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 23 ist geschafft."
+    },
+    {
+     "de": "Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet!"
+    },
+    {
+     "de": "In Lektion 24 telefonierst du und schreibst Nachrichten."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "id": "l31",
+ "number": 31,
+ "title": "¿Qué me recomiendas?",
+ "subtitle": "Ratschläge geben und holen",
+ "minutes": 20,
+ "cover": "💡",
+ "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
+ "goals": [
+  "Ich kann Ratschläge geben: deberías, te recomiendo.",
+  "Ich kann um Rat fragen: ¿Qué me recomiendas?",
+  "Ich kann sagen, was man tun muss: hay que."
+ ],
+ "homework": "Gib deiner Frau heute auf Spanisch einen Rat. Und frag sie um einen: ¿Qué me recomiendas?",
+ "travel": [
+  {
+   "es": "¿Qué me recomiendas?",
+   "de": "Was empfiehlst du mir?"
+  },
+  {
+   "es": "¿Qué debería ver?",
+   "de": "Was sollte ich mir ansehen?"
+  },
+  {
+   "es": "Hay que tener cuidado.",
+   "de": "Man muss vorsichtig sein."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Du solltest dich ausruhen.",
+   "es": "___ descansar.",
+   "options": [
+    "Deberías",
+    "Debes de",
+    "Debería"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Man muss Wasser mitnehmen.",
+   "es": "___ que llevar agua.",
+   "options": [
+    "Hay",
+    "Tiene",
+    "Es"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich empfehle dir die Arepa.",
+   "es": "Te ___ la arepa.",
+   "options": [
+    "recomiendo",
+    "recomiendas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Warum gehst du nicht zum Arzt?",
+   "es": "¿Por qué no ___ al médico?",
+   "options": [
+    "vas",
+    "vayas",
+    "ir"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas will Wien entdecken. Er fragt dich.",
+   "speaker": "Lukas",
+   "prompt": "¿Qué me recomiendas en Viena?",
+   "accepted": [
+    "te recomiendo",
+    "deberias",
+    "hay que"
+   ],
+   "tip": "Zum Beispiel: Te recomiendo el Prater. Y deberías probar la Sachertorte."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina schläft schlecht.",
+   "speaker": "Valentina",
+   "prompt": "No duermo bien. ¿Qué hago?",
+   "accepted": [
+    "deberias",
+    "por que no",
+    "tienes que",
+    "te recomiendo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Deberías tomar menos café."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "Creo que es una buena idea."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin einverstanden.",
+   "es": "Estoy de acuerdo."
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich auf dem Land.",
+   "es": "Antes vivía en el campo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss arbeiten.",
+   "es": "Tengo que trabajar."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Tipps für Los Roques",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Lukas": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Valentina, voy a ir a Los Roques. ¿Qué me recomiendas?",
+     "de": "Valentina, ich fahre nach Los Roques. Was empfiehlst du mir?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué chévere! Deberías llevar mucho protector solar. El sol es muy fuerte.",
+     "de": "Wie toll! Du solltest viel Sonnencreme mitnehmen. Die Sonne ist sehr stark."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y qué más?",
+     "de": "Und was noch?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Hay que llevar efectivo, porque no hay muchos cajeros.",
+     "de": "Man muss Bargeld mitnehmen, weil es nicht viele Geldautomaten gibt."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y para comer?",
+     "de": "Und zum Essen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Te recomiendo el pescado frito. ¡Es buenísimo!",
+     "de": "Ich empfehle dir den frittierten Fisch. Der ist super!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Debería ir en barco?",
+     "de": "Sollte ich mit dem Boot fahren?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "No, en avioneta desde Caracas. ¡Es mucho más rápido!",
+     "de": "Nein, mit dem Kleinflugzeug ab Caracas. Das ist viel schneller!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Einen Rat geben"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Tienes que descansar.",
+     "de": "Du musst dich ausruhen. (stark)"
+    },
+    {
+     "es": "Deberías descansar.",
+     "de": "Du solltest dich ausruhen. (Rat)"
+    },
+    {
+     "es": "Hay que llevar agua.",
+     "de": "Man muss Wasser mitnehmen. (allgemein)"
+    },
+    {
+     "es": "¿Por qué no vas al médico?",
+     "de": "Warum gehst du nicht zum Arzt? (Vorschlag)"
+    }
+   ],
+   "question": "Welche Form ist ein freundlicher Rat?",
+   "options": [
+    "deberías",
+    "tienes que",
+    "hay que"
+   ],
+   "answer": 0,
+   "explanation": "Deberías heißt du solltest: freundlich und höflich. Tienes que ist stärker, hay que gilt für alle."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der freundlichste Rat:"
+    },
+    {
+     "es": "Deberías …"
+    },
+    {
+     "de": "Du solltest …"
+    },
+    {
+     "es": "Deberías descansar."
+    },
+    {
+     "de": "Für alle gilt:"
+    },
+    {
+     "es": "Hay que …"
+    },
+    {
+     "de": "Man muss …"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen.",
+   "es": "Deberías descansar."
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest mehr Wasser trinken.",
+   "es": "Deberías tomar más agua."
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest nicht so viel arbeiten.",
+   "es": "No deberías trabajar tanto."
+  },
+  {
+   "type": "practice",
+   "de": "Was soll ich machen?",
+   "es": "¿Qué debería hacer?"
+  },
+  {
+   "type": "practice",
+   "de": "Man muss früh aufstehen.",
+   "es": "Hay que levantarse temprano."
+  },
+  {
+   "type": "practice",
+   "de": "Man muss vorsichtig sein.",
+   "es": "Hay que tener cuidado."
+  },
+  {
+   "type": "grammar",
+   "title": "Ein Rat: deber",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "debería",
+     "ich sollte"
+    ],
+    [
+     "deberías",
+     "du solltest"
+    ],
+    [
+     "debería",
+     "er, sie sollte; Sie sollten"
+    ],
+    [
+     "deberíamos",
+     "wir sollten"
+    ]
+   ],
+   "note": "Danach kommt das Verb in der Grundform: deberías descansar. Für alle: hay que + Verb."
+  },
+  {
+   "type": "pattern",
+   "title": "Rat geben",
+   "formula": "deberías / no deberías + Verb",
+   "es": "{adv} {act}.",
+   "de": "{adv} {act}.",
+   "slots": {
+    "adv": [
+     {
+      "es": "deberías",
+      "de": "du solltest"
+     },
+     {
+      "es": "no deberías",
+      "de": "du solltest nicht"
+     },
+     {
+      "es": "tu esposa debería",
+      "de": "deine Frau sollte"
+     },
+     {
+      "es": "deberíamos",
+      "de": "wir sollten"
+     }
+    ],
+    "act": [
+     {
+      "es": "dormir más",
+      "de": "mehr schlafen"
+     },
+     {
+      "es": "tomar más agua",
+      "de": "mehr Wasser trinken"
+     },
+     {
+      "es": "trabajar menos",
+      "de": "weniger arbeiten"
+     },
+     {
+      "es": "visitar Mérida",
+      "de": "Mérida besuchen"
+     },
+     {
+      "es": "aprender a bailar salsa",
+      "de": "Salsa tanzen lernen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Empfehlen und vorschlagen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich empfehle dir:"
+    },
+    {
+     "es": "Te recomiendo …"
+    },
+    {
+     "es": "Te recomiendo la arepa."
+    },
+    {
+     "de": "Und ein lockerer Vorschlag:"
+    },
+    {
+     "es": "¿Por qué no …?"
+    },
+    {
+     "de": "Warum nicht …?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich empfehle dir die Arepa.",
+   "es": "Te recomiendo la arepa."
+  },
+  {
+   "type": "practice",
+   "de": "Ich empfehle dir, Mérida zu besuchen.",
+   "es": "Te recomiendo visitar Mérida."
+  },
+  {
+   "type": "practice",
+   "de": "Was empfiehlst du mir?",
+   "es": "¿Qué me recomiendas?"
+  },
+  {
+   "type": "practice",
+   "de": "Warum gehst du nicht zum Arzt?",
+   "es": "¿Por qué no vas al médico?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist besser, ein Taxi zu nehmen.",
+   "es": "Es mejor tomar un taxi."
+  },
+  {
+   "type": "pattern",
+   "title": "Reisetipps",
+   "formula": "En + Ort + hay que + Verb",
+   "es": "En {place} hay que {act}.",
+   "de": "In {place} muss man {act}.",
+   "slots": {
+    "place": [
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     },
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Los Roques",
+      "de": "Los Roques"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     }
+    ],
+    "act": [
+     {
+      "es": "llevar una chaqueta",
+      "de": "eine Jacke mitnehmen"
+     },
+     {
+      "es": "tomar mucha agua",
+      "de": "viel Wasser trinken"
+     },
+     {
+      "es": "probar las arepas",
+      "de": "die Arepas probieren"
+     },
+     {
+      "es": "tener cuidado",
+      "de": "vorsichtig sein"
+     },
+     {
+      "es": "llevar protector solar",
+      "de": "Sonnencreme mitnehmen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Du solltest mehr schlafen.",
+   "es": "Deberías dormir más.",
+   "extra": [
+    "debería"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "No deberías ir solo de noche. Es mejor tomar un taxi.",
+   "options": [
+    "Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen.",
+    "Nachts fahren keine Taxis.",
+    "Du solltest ein Taxi rufen, es ist billig."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "deberías",
+     "de": "du solltest"
+    },
+    {
+     "es": "hay que",
+     "de": "man muss"
+    },
+    {
+     "es": "te recomiendo",
+     "de": "ich empfehle dir"
+    },
+    {
+     "es": "¿por qué no …?",
+     "de": "warum nicht …?"
+    },
+    {
+     "es": "es mejor",
+     "de": "es ist besser"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn jemand einen Schubs braucht? In Venezuela sagt man:"
+    },
+    {
+     "es": "¡Échale pichón!"
+    },
+    {
+     "de": "Gib alles! Streng dich an!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Gib alles! (Venezuela)",
+   "es": "¡Échale pichón!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ratschläge der Älteren haben Gewicht."
+    },
+    {
+     "de": "Ein bekanntes Sprichwort:"
+    },
+    {
+     "es": "El que no oye consejo, no llega a viejo."
+    },
+    {
+     "de": "Wer keinen Rat annimmt, wird nicht alt."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was bedeutet „El que no oye consejo, no llega a viejo“?",
+   "options": [
+    "Wer keinen Rat annimmt, wird nicht alt",
+    "Alte Leute hören schlecht",
+    "Rat ist teuer"
+   ],
+   "answer": 0,
+   "explanation": "„El consejo“ ist der Rat."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Unterwegs ist der beste Rat oft von Einheimischen."
+    },
+    {
+     "de": "Frag ruhig:"
+    },
+    {
+     "es": "¿Qué me recomiendas?"
+    },
+    {
+     "de": "Die meisten freuen sich und erzählen gern."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Es mejor tomar un taxi, ya es muy tarde.",
+   "options": [
+    "Nimm besser ein Taxi, es ist schon sehr spät.",
+    "Das Taxi ist zu teuer.",
+    "Es ist noch früh, geh zu Fuß."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Te recomiendo visitar Mérida, hay montañas muy bonitas.",
+   "options": [
+    "Ich empfehle dir Mérida, dort gibt es sehr schöne Berge.",
+    "Mérida ist sehr teuer.",
+    "In Mérida gibt es keinen Strand."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Du solltest dich ausruhen.",
+   "es": "___ descansar.",
+   "options": [
+    "Deberías",
+    "Debo",
+    "Hay"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Man muss früh aufstehen.",
+   "es": "___ que levantarse temprano.",
+   "options": [
+    "Hay",
+    "Tiene",
+    "Es"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés ist gestresst.",
+   "speaker": "Andrés",
+   "prompt": "Estoy muy cansado, trabajo tanto. ¿Qué hago?",
+   "accepted": [
+    "deberias",
+    "te recomiendo",
+    "por que no",
+    "es mejor"
+   ],
+   "tip": "Zum Beispiel: Deberías descansar. ¿Por qué no vas a la playa?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Du hast Fieber, du solltest zum Arzt gehen.",
+   "es": "Tienes fiebre, deberías ir al médico.",
+   "note": "🔁 Lektion 22 + 31"
+  },
+  {
+   "type": "practice",
+   "de": "Ich empfehle dir den Pabellón, er ist sehr lecker.",
+   "es": "Te recomiendo el pabellón, está muy rico.",
+   "note": "🔁 Lektion 18 + 31"
+  },
+  {
+   "type": "practice",
+   "de": "Warum rufst du Andrés nicht an?",
+   "es": "¿Por qué no llamas a Andrés?",
+   "note": "🔁 Lektion 24 + 31"
+  },
+  {
+   "type": "practice",
+   "de": "Früher habe ich so viel gearbeitet, jetzt ruhe ich mich mehr aus.",
+   "es": "Antes trabajaba tanto, ahora descanso más.",
+   "note": "🔁 Lektion 26 + 31"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Descansas.",
+   "task": "Mach einen Rat daraus",
+   "es": "Deberías descansar.",
+   "de": "Du solltest dich ausruhen."
+  },
+  {
+   "type": "transform",
+   "from": "Trabajas mucho.",
+   "task": "Rat: nicht so viel arbeiten",
+   "es": "No deberías trabajar tanto.",
+   "de": "Du solltest nicht so viel arbeiten."
+  },
+  {
+   "type": "transform",
+   "from": "Tomo un taxi.",
+   "task": "Sag: Es ist besser, ein Taxi zu nehmen",
+   "es": "Es mejor tomar un taxi.",
+   "de": "Nimm besser ein Taxi."
+  },
+  {
+   "type": "transform",
+   "from": "Vas al médico.",
+   "task": "Mach einen Vorschlag mit ¿por qué no …?",
+   "es": "¿Por qué no vas al médico?",
+   "de": "Warum gehst du nicht zum Arzt?"
+  },
+  {
+   "type": "transform",
+   "from": "¿Qué me recomienda?",
+   "task": "Frag einen Freund (tú)",
+   "es": "¿Qué me recomiendas?",
+   "de": "Was empfiehlst du mir?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés hat Kopfschmerzen.",
+   "speaker": "Andrés",
+   "prompt": "Me duele la cabeza.",
+   "accepted": [
+    "deberias",
+    "por que no",
+    "tienes que"
+   ],
+   "tip": "Zum Beispiel: Deberías descansar. ¿Por qué no tomas una pastilla?"
+  },
+  {
+   "type": "speak",
+   "situation": "Lukas' Kollegin reist nach Wien. Gib ihr Ratschläge: was sie sehen, essen und mitnehmen sollte.",
+   "checks": [
+    {
+     "label": "Rat",
+     "keywords": [
+      "deberias",
+      "te recomiendo"
+     ]
+    },
+    {
+     "label": "Was man muss",
+     "keywords": [
+      "hay que",
+      "tienes que"
+     ]
+    },
+    {
+     "label": "Vorschlag",
+     "keywords": [
+      "por que no"
+     ]
+    },
+    {
+     "label": "Begründung",
+     "keywords": [
+      "porque"
+     ]
+    }
+   ],
+   "example": "Te recomiendo visitar el centro. Deberías probar la Sachertorte. Hay que llevar una chaqueta, porque hace frío. ¿Por qué no vas al Prater?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "deberías",
+     "de": "du solltest"
+    },
+    {
+     "es": "debería",
+     "de": "ich sollte"
+    },
+    {
+     "es": "hay que …",
+     "de": "man muss …"
+    },
+    {
+     "es": "te recomiendo …",
+     "de": "ich empfehle dir …"
+    },
+    {
+     "es": "¿qué me recomiendas?",
+     "de": "was empfiehlst du mir?"
+    },
+    {
+     "es": "¿por qué no …?",
+     "de": "warum nicht …?"
+    },
+    {
+     "es": "es mejor …",
+     "de": "es ist besser …"
+    },
+    {
+     "es": "descansar",
+     "de": "sich ausruhen"
+    },
+    {
+     "es": "dormir",
+     "de": "schlafen"
+    },
+    {
+     "es": "tener cuidado",
+     "de": "vorsichtig sein"
+    },
+    {
+     "es": "el consejo",
+     "de": "der Rat"
+    },
+    {
+     "es": "tanto",
+     "de": "so viel"
+    },
+    {
+     "es": "la avioneta",
+     "de": "das Kleinflugzeug"
+    },
+    {
+     "es": "¡échale pichón!",
+     "de": "gib alles!",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Tipps für Los Roques",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas fragt Valentina um Rat.",
+   "voices": {
+    "Lukas": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Valentina, voy a ir a Los Roques. ¿Qué me recomiendas?",
+     "de": "Valentina, ich fahre nach Los Roques. Was empfiehlst du mir?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Qué chévere! Deberías llevar mucho protector solar. El sol es muy fuerte.",
+     "de": "Wie toll! Du solltest viel Sonnencreme mitnehmen. Die Sonne ist sehr stark."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y qué más?",
+     "de": "Und was noch?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Hay que llevar efectivo, porque no hay muchos cajeros.",
+     "de": "Man muss Bargeld mitnehmen, weil es nicht viele Geldautomaten gibt."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y para comer?",
+     "de": "Und zum Essen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Te recomiendo el pescado frito. ¡Es buenísimo!",
+     "de": "Ich empfehle dir den frittierten Fisch. Der ist super!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Debería ir en barco?",
+     "de": "Sollte ich mit dem Boot fahren?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "No, en avioneta desde Caracas. ¡Es mucho más rápido!",
+     "de": "Nein, mit dem Kleinflugzeug ab Caracas. Das ist viel schneller!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum soll Lukas Bargeld mitnehmen?",
+   "options": [
+    "Es gibt wenige Geldautomaten",
+    "Es ist billiger",
+    "Karten gehen nie"
+   ],
+   "answer": 0,
+   "explanation": "„No hay muchos cajeros.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie kommt man am besten nach Los Roques?",
+   "options": [
+    "Mit dem Kleinflugzeug",
+    "Mit dem Bus",
+    "Mit dem Auto"
+   ],
+   "answer": 0,
+   "explanation": "„En avioneta desde Caracas.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 31 ist geschafft."
+    },
+    {
+     "de": "Du gibst Ratschläge und holst dir welche."
+    },
+    {
+     "de": "In Lektion 32 geht's um Wünsche und Hoffnungen. ¡Ojalá!"
+    }
+   ]
+  }
+ ]
+}

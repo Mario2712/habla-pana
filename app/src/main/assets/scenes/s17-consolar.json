@@ -1,0 +1,102 @@
+{
+ "id": "s17-consolar",
+ "title": "Valentina ist traurig",
+ "subtitle": "Mitgefühl zeigen und trösten",
+ "cover": "🫂",
+ "after": 36,
+ "setting": "Du triffst Valentina im Park. Sie sitzt allein auf einer Bank und schaut traurig.",
+ "voices": {
+  "Valentina": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Valentina",
+   "es": "Hola…",
+   "de": "Hallo … (leise)",
+   "task": "Frag, was los ist.",
+   "options": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "que te pasa",
+      "que pasa",
+      "estas bien",
+      "como te sientes"
+     ],
+     "example": "¿Qué te pasa? ¿Estás bien?",
+     "exampleDe": "Was ist los? Geht's dir gut?",
+     "next": "problema"
+    }
+   ]
+  },
+  "problema": {
+   "speaker": "Valentina",
+   "es": "No mucho… Es que mi hermano se va a vivir a Chile.",
+   "de": "Nicht so … Mein Bruder zieht nach Chile.",
+   "task": "Zeig Mitgefühl.",
+   "options": [
+    {
+     "label": "Mitgefühl",
+     "keywords": [
+      "lo siento",
+      "que triste",
+      "ay",
+      "entiendo"
+     ],
+     "example": "¡Ay, lo siento mucho!",
+     "exampleDe": "Oh, das tut mir sehr leid!",
+     "next": "extranar"
+    }
+   ]
+  },
+  "extranar": {
+   "speaker": "Valentina",
+   "es": "Lo voy a extrañar muchísimo.",
+   "de": "Ich werde ihn so sehr vermissen.",
+   "task": "Tröste sie.",
+   "options": [
+    {
+     "label": "Trösten",
+     "keywords": [
+      "no te preocupes",
+      "animo",
+      "tranquila",
+      "pueden hablar",
+      "videollamada",
+      "pronto",
+      "visitar"
+     ],
+     "example": "¡Ánimo! Pueden hablar todos los días por videollamada.",
+     "exampleDe": "Kopf hoch! Ihr könnt jeden Tag per Videoanruf reden.",
+     "next": "mejor"
+    }
+   ]
+  },
+  "mejor": {
+   "speaker": "Valentina",
+   "es": "Sí, es verdad… Gracias, me siento un poco mejor.",
+   "de": "Ja, stimmt … Danke, mir geht's schon etwas besser.",
+   "task": "Schlag etwas vor, das sie aufmuntert.",
+   "options": [
+    {
+     "label": "Vorschlag",
+     "keywords": [
+      "vamos",
+      "por que no",
+      "quieres",
+      "te invito"
+     ],
+     "example": "¿Quieres ir a tomar un café? Te invito.",
+     "exampleDe": "Willst du einen Kaffee trinken gehen? Ich lad dich ein.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Valentina",
+   "es": "¡Dale! Me alegra mucho tenerte como amigo.",
+   "de": "Gern! Ich bin so froh, dass du mein Freund bist."
+  }
+ }
+}

@@ -1,0 +1,944 @@
+{
+ "id": "l12",
+ "number": 12,
+ "title": "¿Puedes?",
+ "subtitle": "Einladen, zusagen, absagen",
+ "minutes": 20,
+ "cover": "🎬",
+ "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann jemanden einladen.",
+  "Ich kann höflich absagen und einen anderen Tag vorschlagen.",
+  "Ich kann sagen, was ich muss, kann und will."
+ ],
+ "homework": "Lade deine Frau auf Spanisch zu etwas ein: ¿Quieres ir al cine el sábado? ¡Te invito!",
+ "travel": [
+  {
+   "es": "¿Puede hablar más despacio, por favor?",
+   "de": "Können Sie bitte langsamer sprechen?"
+  },
+  {
+   "es": "Lo siento, no puedo.",
+   "de": "Tut mir leid, ich kann nicht."
+  },
+  {
+   "es": "¡Claro!",
+   "de": "Klar!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Kannst du morgen?",
+   "es": "¿___ mañana?",
+   "options": [
+    "Puedes",
+    "Puedo",
+    "Puede"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Sie will tanzen.",
+   "es": "___ bailar.",
+   "options": [
+    "Quiere",
+    "Quiero",
+    "Quieres"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich muss arbeiten.",
+   "es": "Tengo ___ trabajar.",
+   "options": [
+    "que",
+    "de",
+    "a"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich kann heute nicht.",
+   "es": "Hoy no ___.",
+   "options": [
+    "puedo",
+    "podo"
+   ],
+   "answer": 0,
+   "explanation": "Bei poder wird o zu ue: puedo."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina lädt dich ein.",
+   "speaker": "Valentina",
+   "prompt": "¿Quieres ir a bailar el sábado?",
+   "accepted": [
+    "si",
+    "claro",
+    "dale",
+    "no puedo",
+    "lo siento",
+    "tengo que"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Dale! ¿A qué hora?"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés lädt dich auf einen Kaffee ein.",
+   "speaker": "Andrés",
+   "prompt": "¡Te invito a un café!",
+   "accepted": [
+    "gracias",
+    "dale",
+    "claro",
+    "si"
+   ],
+   "tip": "Zum Beispiel: ¡Gracias! ¡Dale!"
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt nach morgen.",
+   "speaker": "Carmen",
+   "prompt": "¿Tienes que trabajar mañana?",
+   "accepted": [
+    "tengo que",
+    "no",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, tengo que trabajar a las ocho."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich stehe um sieben auf.",
+   "es": "Me levanto a las siete."
+  },
+  {
+   "type": "practice",
+   "de": "Wann gehst du ins Bett?",
+   "es": "¿A qué hora te acuestas?"
+  },
+  {
+   "type": "practice",
+   "de": "Heute Abend werde ich tanzen.",
+   "es": "Esta noche voy a bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Gehen wir an den Strand?",
+   "es": "¿Vamos a la playa?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Eine Einladung",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Valentina, ¿quieres ir al cine el viernes?",
+     "de": "Valentina, willst du am Freitag ins Kino gehen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Lo siento, el viernes no puedo. Tengo que estudiar.",
+     "de": "Tut mir leid, am Freitag kann ich nicht. Ich muss lernen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué ladilla! ¿Y el sábado?",
+     "de": "Wie blöd! Und am Samstag?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "El sábado sí puedo. ¿A qué hora?",
+     "de": "Am Samstag kann ich. Um wie viel Uhr?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las siete. ¡Te invito!",
+     "de": "Um sieben. Ich lade dich ein!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Dale! Nos vemos el sábado.",
+     "de": "Abgemacht! Wir sehen uns am Samstag."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ich kann, ich will"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Quiero bailar.",
+     "de": "Ich will tanzen."
+    },
+    {
+     "es": "Quieres bailar.",
+     "de": "Du willst tanzen."
+    },
+    {
+     "es": "Puedo bailar.",
+     "de": "Ich kann tanzen."
+    },
+    {
+     "es": "Puedes bailar.",
+     "de": "Du kannst tanzen."
+    }
+   ],
+   "question": "Was kommt nach quiero und puedo?",
+   "options": [
+    "Ein Verb in der Grundform",
+    "Ein Ort",
+    "Eine Uhrzeit"
+   ],
+   "answer": 0,
+   "explanation": "Wie im Deutschen: Ich kann tanzen. Puedo bailar. Das zweite Verb bleibt in der Grundform."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Können heißt"
+    },
+    {
+     "es": "poder."
+    },
+    {
+     "de": "Ich kann:"
+    },
+    {
+     "es": "puedo."
+    },
+    {
+     "de": "Du kannst:"
+    },
+    {
+     "es": "puedes."
+    },
+    {
+     "de": "Er oder sie kann:"
+    },
+    {
+     "es": "puede."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann tanzen.",
+   "es": "Puedo bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du morgen?",
+   "es": "¿Puedes mañana?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann heute nicht.",
+   "es": "Hoy no puedo."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés kann um acht.",
+   "es": "Andrés puede a las ocho."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der Lebensretter für jedes Gespräch:"
+    },
+    {
+     "es": "¿Puedes hablar más despacio?"
+    },
+    {
+     "de": "Kannst du langsamer sprechen?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du langsamer sprechen?",
+   "es": "¿Puedes hablar más despacio?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wollen kennst du schon:"
+    },
+    {
+     "es": "quiero."
+    },
+    {
+     "de": "Jetzt mit Verb:"
+    },
+    {
+     "es": "Quiero bailar."
+    },
+    {
+     "de": "Und trinken heißt in Lateinamerika oft:"
+    },
+    {
+     "es": "tomar."
+    },
+    {
+     "es": "¿Quieres tomar un café?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich will Spanisch lernen.",
+   "es": "Quiero estudiar español."
+  },
+  {
+   "type": "practice",
+   "de": "Willst du tanzen?",
+   "es": "¿Quieres bailar?"
+  },
+  {
+   "type": "practice",
+   "de": "Sie will an den Strand gehen.",
+   "es": "Quiere ir a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Willst du einen Kaffee trinken?",
+   "es": "¿Quieres tomar un café?"
+  },
+  {
+   "type": "grammar",
+   "title": "Wollen, können, haben",
+   "header": [
+    "",
+    "ich",
+    "du",
+    "er, sie"
+   ],
+   "rows": [
+    [
+     "querer",
+     "quiero",
+     "quieres",
+     "quiere"
+    ],
+    [
+     "poder",
+     "puedo",
+     "puedes",
+     "puede"
+    ],
+    [
+     "tener",
+     "tengo",
+     "tienes",
+     "tiene"
+    ]
+   ],
+   "note": "Hier ändert sich der Stamm: e wird zu ie (quiero), o wird zu ue (puedo). Dahinter kommt das zweite Verb in der Grundform.",
+   "speak": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ich muss …"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Müssen? Da hilft ein alter Bekannter:"
+    },
+    {
+     "es": "tengo que"
+    },
+    {
+     "de": "plus Verb."
+    },
+    {
+     "es": "Tengo que trabajar."
+    },
+    {
+     "de": "Ich muss arbeiten."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss arbeiten.",
+   "es": "Tengo que trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss zur Bank gehen.",
+   "es": "Tengo que ir al banco."
+  },
+  {
+   "type": "practice",
+   "de": "Musst du arbeiten?",
+   "es": "¿Tienes que trabajar?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés muss am Samstag arbeiten.",
+   "es": "Andrés tiene que trabajar el sábado."
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann nicht, ich muss arbeiten.",
+   "es": "No puedo, tengo que trabajar."
+  },
+  {
+   "type": "gap",
+   "de": "Ich muss arbeiten.",
+   "es": "Tengo ___ trabajar.",
+   "options": [
+    "que",
+    "de",
+    "a"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Einladen und absagen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Eine Einladung:"
+    },
+    {
+     "es": "¿Quieres ir al cine?"
+    },
+    {
+     "de": "Willst du ins Kino?"
+    },
+    {
+     "de": "Zusagen:"
+    },
+    {
+     "es": "¡Claro!"
+    },
+    {
+     "de": "Absagen? Höflich mit:"
+    },
+    {
+     "es": "Lo siento, no puedo."
+    },
+    {
+     "de": "Und dann:"
+    },
+    {
+     "es": "¿Otro día?"
+    },
+    {
+     "de": "An einem anderen Tag?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Willst du ins Kino gehen?",
+   "es": "¿Quieres ir al cine?"
+  },
+  {
+   "type": "practice",
+   "de": "Klar!",
+   "es": "¡Claro!"
+  },
+  {
+   "type": "practice",
+   "de": "Tut mir leid, ich kann nicht.",
+   "es": "Lo siento, no puedo."
+  },
+  {
+   "type": "practice",
+   "de": "Tut mir leid, ich muss arbeiten.",
+   "es": "Lo siento, tengo que trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Ein andermal?",
+   "es": "¿Otro día?"
+  },
+  {
+   "type": "build",
+   "de": "Tut mir leid, ich kann heute nicht.",
+   "es": "Lo siento, hoy no puedo.",
+   "extra": [
+    "puedes"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "No puedo, tengo que trabajar.",
+   "options": [
+    "Ich kann nicht, ich muss arbeiten.",
+    "Ich will nicht arbeiten.",
+    "Ich kann arbeiten."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "puedo",
+     "de": "ich kann"
+    },
+    {
+     "es": "quiero",
+     "de": "ich will"
+    },
+    {
+     "es": "tengo que",
+     "de": "ich muss"
+    },
+    {
+     "es": "lo siento",
+     "de": "es tut mir leid"
+    },
+    {
+     "es": "¡claro!",
+     "de": "klar!"
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Einladen",
+   "formula": "¿Quieres + Verb + Zeit?",
+   "es": "¿Quieres {act} {when}?",
+   "de": "Willst du {when} {act}?",
+   "slots": {
+    "act": [
+     {
+      "es": "ir al cine",
+      "de": "ins Kino gehen"
+     },
+     {
+      "es": "bailar",
+      "de": "tanzen"
+     },
+     {
+      "es": "ir a la playa",
+      "de": "an den Strand gehen"
+     },
+     {
+      "es": "tomar un café",
+      "de": "einen Kaffee trinken"
+     },
+     {
+      "es": "estudiar español",
+      "de": "Spanisch lernen"
+     }
+    ],
+    "when": [
+     {
+      "es": "mañana",
+      "de": "morgen"
+     },
+     {
+      "es": "esta noche",
+      "de": "heute Abend"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "el domingo",
+      "de": "am Sonntag"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Absagen",
+   "formula": "Lo siento, no puedo. Tengo que + Verb",
+   "es": "Lo siento, no puedo. Tengo que {act}.",
+   "de": "Tut mir leid, ich kann nicht. Ich muss {act}.",
+   "slots": {
+    "act": [
+     {
+      "es": "trabajar",
+      "de": "arbeiten"
+     },
+     {
+      "es": "estudiar",
+      "de": "lernen"
+     },
+     {
+      "es": "ir al banco",
+      "de": "zur Bank gehen"
+     },
+     {
+      "es": "hablar con mi mamá",
+      "de": "mit meiner Mama sprechen"
+     },
+     {
+      "es": "levantarme temprano",
+      "de": "früh aufstehen"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die venezolanische Zusage schlechthin:"
+    },
+    {
+     "es": "¡Dale!"
+    },
+    {
+     "de": "Heißt: Okay! Abgemacht! Los!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Okay, abgemacht! (Venezuela)",
+   "es": "¡Dale!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Achtung, Falle!"
+    },
+    {
+     "de": "Wer sagt"
+    },
+    {
+     "es": "te invito,"
+    },
+    {
+     "de": "lädt wirklich ein. Und zahlt!"
+    },
+    {
+     "de": "Sagst du also zum Kaffee te invito, geht die Rechnung auf dich."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was bedeutet „Te invito a un café“?",
+   "options": [
+    "Ich zahle deinen Kaffee",
+    "Lass uns getrennt zahlen",
+    "Du zahlst"
+   ],
+   "answer": 0,
+   "explanation": "„Te invito“ heißt: Ich lade dich ein und zahle."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Möchtest du am Samstag an den Strand fahren?",
+   "es": "¿Quieres ir a la playa el sábado?",
+   "alt": [
+    "¿El sábado quieres ir a la playa?"
+   ],
+   "note": "🔁 Lektion 9 + 10 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Ich kann nicht, ich muss um acht aufstehen.",
+   "es": "No puedo, me tengo que levantar a las ocho.",
+   "alt": [
+    "No puedo, tengo que levantarme a las ocho."
+   ],
+   "note": "🔁 Lektion 11 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Ich lade dich ein: Gehen wir einen Kaffee trinken?",
+   "es": "Te invito: ¿vamos a tomar un café?",
+   "note": "🔁 Lektion 10 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du um halb acht?",
+   "es": "¿Puedes a las siete y media?",
+   "note": "🔁 Lektion 9 + 12"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester will Spanisch lernen.",
+   "es": "Mi hermana quiere estudiar español.",
+   "note": "🔁 Lektion 4 + 7 + 12"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Puedo bailar.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Puedes bailar?",
+   "de": "Kannst du tanzen?"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero ir al cine.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés quiere ir al cine.",
+   "de": "Andrés will ins Kino gehen."
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag: Ich muss arbeiten",
+   "es": "Tengo que trabajar.",
+   "de": "Ich muss arbeiten."
+  },
+  {
+   "type": "transform",
+   "from": "Puedo mañana.",
+   "task": "Sag: Heute kann ich nicht",
+   "es": "Hoy no puedo.",
+   "de": "Heute kann ich nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Tengo que ir al banco.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Tienes que ir al banco?",
+   "de": "Musst du zur Bank?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will sich am Freitag treffen.",
+   "speaker": "Valentina",
+   "prompt": "¿Puedes el viernes?",
+   "accepted": [
+    "puedo",
+    "no puedo",
+    "si",
+    "no",
+    "lo siento"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Lo siento, el viernes no puedo. ¿El sábado?"
+  },
+  {
+   "type": "speak",
+   "situation": "Andrés lädt dich ein, aber du hast keine Zeit. Sag freundlich ab, erklär warum, und schlag einen anderen Tag vor.",
+   "checks": [
+    {
+     "label": "Bedauern",
+     "keywords": [
+      "lo siento"
+     ]
+    },
+    {
+     "label": "Absagen",
+     "keywords": [
+      "no puedo"
+     ]
+    },
+    {
+     "label": "Grund",
+     "keywords": [
+      "tengo que"
+     ]
+    },
+    {
+     "label": "Anderer Tag",
+     "keywords": [
+      "otro dia",
+      "sabado",
+      "domingo",
+      "manana",
+      "viernes"
+     ]
+    },
+    {
+     "label": "Selbst einladen",
+     "keywords": [
+      "quieres",
+      "vamos",
+      "te invito"
+     ]
+    }
+   ],
+   "example": "Lo siento, hoy no puedo. Tengo que trabajar. ¿Otro día? ¿Quieres ir al cine el sábado? ¡Te invito!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "puedo / puedes / puede",
+     "de": "ich kann / du kannst / er kann"
+    },
+    {
+     "es": "quiero / quieres / quiere",
+     "de": "ich will / du willst / er will"
+    },
+    {
+     "es": "tengo que + Verb",
+     "de": "ich muss …"
+    },
+    {
+     "es": "¿puedes hablar más despacio?",
+     "de": "kannst du langsamer sprechen?"
+    },
+    {
+     "es": "tomar",
+     "de": "trinken; nehmen"
+    },
+    {
+     "es": "el cine",
+     "de": "das Kino"
+    },
+    {
+     "es": "¡claro!",
+     "de": "klar!"
+    },
+    {
+     "es": "lo siento",
+     "de": "es tut mir leid"
+    },
+    {
+     "es": "otro día",
+     "de": "ein andermal"
+    },
+    {
+     "es": "te invito",
+     "de": "ich lade dich ein (und zahle)"
+    },
+    {
+     "es": "¡dale!",
+     "de": "okay, abgemacht!",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Eine Einladung",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés ruft Valentina an. Sie ist gerade zu Besuch in Acarigua.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Valentina, ¿quieres ir al cine el viernes?",
+     "de": "Valentina, willst du am Freitag ins Kino gehen?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Lo siento, el viernes no puedo. Tengo que estudiar.",
+     "de": "Tut mir leid, am Freitag kann ich nicht. Ich muss lernen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué ladilla! ¿Y el sábado?",
+     "de": "Wie blöd! Und am Samstag?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "El sábado sí puedo. ¿A qué hora?",
+     "de": "Am Samstag kann ich. Um wie viel Uhr?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las siete. ¡Te invito!",
+     "de": "Um sieben. Ich lade dich ein!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Dale! Nos vemos el sábado.",
+     "de": "Abgemacht! Wir sehen uns am Samstag."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum kann Valentina am Freitag nicht?",
+   "options": [
+    "Sie muss arbeiten",
+    "Sie muss lernen",
+    "Sie ist krank"
+   ],
+   "answer": 1,
+   "explanation": "„Tengo que estudiar.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wer zahlt im Kino?",
+   "options": [
+    "Valentina",
+    "Andrés",
+    "Jeder selbst"
+   ],
+   "answer": 1,
+   "explanation": "„¡Te invito!“: Andrés lädt ein."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 12 ist geschafft!"
+    },
+    {
+     "de": "Du lädst ein, sagst zu oder höflich ab."
+    },
+    {
+     "de": "In Lektion 13 erzählst du, was du gestern gemacht hast!"
+    }
+   ]
+  }
+ ]
+}

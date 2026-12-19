@@ -1,0 +1,1134 @@
+{
+ "id": "l07",
+ "number": 7,
+ "title": "¿Qué haces?",
+ "subtitle": "Arbeit, Wohnen, Sprachen",
+ "minutes": 18,
+ "cover": "🔧",
+ "chapter": "Kapitel 2 · Alltag in Acarigua",
+ "goals": [
+  "Ich kann erzählen, was ich beruflich mache.",
+  "Ich kann sagen, wo ich wohne und welche Sprachen ich spreche."
+ ],
+ "homework": "Erzähl deiner Frau beim Abendessen auf Spanisch, was du heute gearbeitet hast. Ein, zwei Sätze reichen!",
+ "travel": [
+  {
+   "es": "Hablo un poco de español.",
+   "de": "Ich spreche ein bisschen Spanisch."
+  },
+  {
+   "es": "Vivo en Viena.",
+   "de": "Ich wohne in Wien."
+  },
+  {
+   "es": "Soy ingeniero.",
+   "de": "Ich bin Ingenieur."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Wo wohnst du?",
+   "es": "¿Dónde ___?",
+   "options": [
+    "vivo",
+    "vives",
+    "vive"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich arbeite in Wien.",
+   "es": "___ en Viena.",
+   "options": [
+    "Trabajo",
+    "Trabajas",
+    "Trabaja"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Sprichst du Englisch?",
+   "es": "¿___ inglés?",
+   "options": [
+    "Hablo",
+    "Hablas",
+    "Habla"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin Lehrerin.",
+   "es": "Soy ___.",
+   "options": [
+    "profesora",
+    "una profesora"
+   ],
+   "answer": 0,
+   "explanation": "Beim Beruf ohne Artikel."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt, wo du wohnst.",
+   "speaker": "Valentina",
+   "prompt": "¿Dónde vives?",
+   "accepted": [
+    "vivo en",
+    "vivo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Vivo en Viena."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du Englisch sprichst.",
+   "speaker": "Andrés",
+   "prompt": "¿Hablas inglés?",
+   "accepted": [
+    "sí",
+    "no",
+    "hablo",
+    "un poco"
+   ],
+   "tip": "Zum Beispiel: Sí, hablo un poco de inglés."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt nach deinem Beruf.",
+   "speaker": "Carmen",
+   "prompt": "¿Y tú, qué haces?",
+   "accepted": [
+    "soy",
+    "trabajo",
+    "estudio"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Soy ingeniero. Trabajo en Viena."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist die Toilette?",
+   "es": "¿Dónde está el baño?"
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist rechts.",
+   "es": "Está a la derecha."
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier eine Apotheke?",
+   "es": "¿Hay una farmacia por aquí?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe zwei Brüder.",
+   "es": "Tengo dos hermanos."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Am Telefon",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Andrés, ¿y qué haces tú? ¿Trabajas?",
+     "de": "Andrés, und was machst du? Arbeitest du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy mecánico. Trabajo en un taller en Araure.",
+     "de": "Ja, ich bin Mechaniker. Ich arbeite in einer Werkstatt in Araure."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y vives en Araure?",
+     "de": "Und wohnst du in Araure?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, vivo en Acarigua. Está muy cerca. ¿Y tú?",
+     "de": "Nein, ich wohne in Acarigua. Das ist ganz nah. Und du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Yo estudio medicina en Bogotá.",
+     "de": "Ich studiere Medizin in Bogotá."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué chévere! ¿Hablas inglés también?",
+     "de": "Wie toll! Sprichst du auch Englisch?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí, hablo un poco. ¿Y tú?",
+     "de": "Ja, ein bisschen. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Yo? ¡Nada!",
+     "de": "Ich? Gar nicht!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Arbeiten"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute geht's um deinen Alltag!"
+    },
+    {
+     "de": "Ich arbeite:"
+    },
+    {
+     "es": "trabajo."
+    },
+    {
+     "de": "Du arbeitest:"
+    },
+    {
+     "es": "trabajas."
+    },
+    {
+     "de": "Er oder sie arbeitet:"
+    },
+    {
+     "es": "trabaja."
+    },
+    {
+     "de": "Merk dir dieses Muster. Es klappt bei vielen Verben!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite.",
+   "es": "Trabajo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite viel.",
+   "es": "Trabajo mucho."
+  },
+  {
+   "type": "practice",
+   "de": "Arbeitest du?",
+   "es": "¿Trabajas?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In heißt:"
+    },
+    {
+     "es": "en."
+    },
+    {
+     "es": "Trabajo en Viena."
+    },
+    {
+     "de": "Ich arbeite in Wien."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite in Wien.",
+   "es": "Trabajo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Wo arbeitest du?",
+   "es": "¿Dónde trabajas?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés arbeitet in Acarigua.",
+   "es": "Andrés trabaja en Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite in einer Bank.",
+   "es": "Trabajo en un banco."
+  },
+  {
+   "type": "section",
+   "title": "Sprachen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "trabajo",
+     "de": "ich arbeite"
+    },
+    {
+     "es": "trabajas",
+     "de": "du arbeitest"
+    },
+    {
+     "es": "trabaja",
+     "de": "er/sie arbeitet"
+    },
+    {
+     "es": "hablo",
+     "de": "ich spreche"
+    }
+   ],
+   "question": "Wie sagt man dann wohl: du sprichst?",
+   "options": [
+    "hablas",
+    "habla",
+    "hablo"
+   ],
+   "answer": 0,
+   "explanation": "Gleiches Muster: -o für ich, -as für du, -a für er und sie."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Sprechen geht genauso:"
+    },
+    {
+     "es": "hablo, hablas, habla."
+    },
+    {
+     "de": "Ich spreche Deutsch:"
+    },
+    {
+     "es": "Hablo alemán."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich spreche Deutsch.",
+   "es": "Hablo alemán."
+  },
+  {
+   "type": "practice",
+   "de": "Sprichst du Spanisch?",
+   "es": "¿Hablas español?"
+  },
+  {
+   "type": "practice",
+   "de": "Sie spricht Englisch.",
+   "es": "Habla inglés.",
+   "alt": [
+    "Ella habla inglés."
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein bisschen:"
+    },
+    {
+     "es": "un poco."
+    },
+    {
+     "es": "Hablo un poco de español."
+    },
+    {
+     "de": "Ich spreche ein bisschen Spanisch. Bald mehr!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich spreche ein bisschen Spanisch.",
+   "es": "Hablo un poco de español."
+  },
+  {
+   "type": "practice",
+   "de": "Sprichst du Deutsch? Ein bisschen.",
+   "es": "¿Hablas alemán? Un poco."
+  },
+  {
+   "type": "gap",
+   "de": "Sprichst du Englisch?",
+   "es": "¿___ inglés?",
+   "options": [
+    "Hablo",
+    "Hablas",
+    "Habla"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und lernen? Genau gleich:"
+    },
+    {
+     "es": "estudio, estudias, estudia."
+    },
+    {
+     "es": "Estudio español."
+    },
+    {
+     "de": "Ich lerne Spanisch. Machst du ja gerade!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich lerne Spanisch.",
+   "es": "Estudio español."
+  },
+  {
+   "type": "practice",
+   "de": "Was lernst du?",
+   "es": "¿Qué estudias?"
+  },
+  {
+   "type": "practice",
+   "de": "Daniela studiert in Caracas.",
+   "es": "Daniela estudia en Caracas."
+  },
+  {
+   "type": "pattern",
+   "title": "Sprachen",
+   "formula": "Person + hablo/estudio … + Sprache",
+   "es": "{sv} {lang}.",
+   "de": "{sv} {lang}.",
+   "slots": {
+    "sv": [
+     {
+      "es": "Hablo",
+      "de": "Ich spreche"
+     },
+     {
+      "es": "Hablas",
+      "de": "Du sprichst"
+     },
+     {
+      "es": "Mi esposa habla",
+      "de": "Meine Frau spricht"
+     },
+     {
+      "es": "Estudio",
+      "de": "Ich lerne"
+     },
+     {
+      "es": "Andrés estudia",
+      "de": "Andrés lernt"
+     }
+    ],
+    "lang": [
+     {
+      "es": "español",
+      "de": "Spanisch"
+     },
+     {
+      "es": "alemán",
+      "de": "Deutsch"
+     },
+     {
+      "es": "inglés",
+      "de": "Englisch"
+     },
+     {
+      "es": "un poco de español",
+      "de": "ein bisschen Spanisch"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Ich lerne ein bisschen Spanisch.",
+   "es": "Estudio un poco de español.",
+   "extra": [
+    "hablo"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wohnen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "vivo",
+     "de": "ich wohne"
+    },
+    {
+     "es": "vives",
+     "de": "du wohnst"
+    },
+    {
+     "es": "vive",
+     "de": "er/sie wohnt"
+    },
+    {
+     "es": "trabajas",
+     "de": "du arbeitest"
+    }
+   ],
+   "question": "Was ist bei vivir anders als bei trabajar?",
+   "options": [
+    "Bei du und er steht e statt a",
+    "Gar nichts",
+    "Bei ich steht -a"
+   ],
+   "answer": 0,
+   "explanation": "Verben auf -ir (und -er): vivo, vives, vive. Auf -ar: trabajo, trabajas, trabaja."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wohnen heißt"
+    },
+    {
+     "es": "vivir."
+    },
+    {
+     "de": "Endet auf I-R. Da klingt's ein bisschen anders:"
+    },
+    {
+     "es": "vivo, vives, vive."
+    },
+    {
+     "de": "Wo wohnst du?"
+    },
+    {
+     "es": "¿Dónde vives?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in Wien.",
+   "es": "Vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Wo wohnst du?",
+   "es": "¿Dónde vives?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés wohnt in Acarigua.",
+   "es": "Andrés vive en Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Wohnst du hier?",
+   "es": "¿Vives aquí?"
+  },
+  {
+   "type": "grammar",
+   "title": "Verben auf -ar und -ir",
+   "header": [
+    "",
+    "trabajar",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "trabajo",
+     "vivo"
+    ],
+    [
+     "tú",
+     "trabajas",
+     "vives"
+    ],
+    [
+     "él, ella",
+     "trabaja",
+     "vive"
+    ],
+    [
+     "nosotros",
+     "trabajamos",
+     "vivimos"
+    ],
+    [
+     "ellos",
+     "trabajan",
+     "viven"
+    ]
+   ],
+   "note": "Das Muster gilt für fast alle Verben: hablar wie trabajar, escribir wie vivir.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Wer wohnt und arbeitet wo?",
+   "formula": "Person + Verb + en + Ort (Familie aus Lektion 4)",
+   "es": "{sv} en {place}.",
+   "de": "{sv} in {place}.",
+   "slots": {
+    "sv": [
+     {
+      "es": "Vivo",
+      "de": "Ich wohne"
+     },
+     {
+      "es": "Trabajo",
+      "de": "Ich arbeite"
+     },
+     {
+      "es": "Mi hermana vive",
+      "de": "Meine Schwester wohnt"
+     },
+     {
+      "es": "Andrés trabaja",
+      "de": "Andrés arbeitet"
+     },
+     {
+      "es": "Estudio",
+      "de": "Ich studiere"
+     }
+    ],
+    "place": [
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "listen",
+   "es": "Vivo en Viena, pero trabajo en Linz.",
+   "options": [
+    "Ich wohne in Linz und arbeite in Wien.",
+    "Ich wohne in Wien, aber ich arbeite in Linz.",
+    "Ich arbeite in Wien und wohne in Linz."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "section",
+   "title": "Was machst du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Was machst du?"
+    },
+    {
+     "es": "¿Qué haces?"
+    },
+    {
+     "de": "Beim Beruf sagst du einfach soy. Ohne Artikel!"
+    },
+    {
+     "es": "Soy profesor. Soy médica. Soy ingeniero."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was machst du?",
+   "es": "¿Qué haces?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Lehrer.",
+   "es": "Soy profesor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Ärztin.",
+   "es": "Soy médica."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Ingenieur.",
+   "es": "Soy ingeniero."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés ist Mechaniker.",
+   "es": "Andrés es mecánico."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "profesor",
+     "de": "Lehrer"
+    },
+    {
+     "es": "médica",
+     "de": "Ärztin"
+    },
+    {
+     "es": "ingeniero",
+     "de": "Ingenieur"
+    },
+    {
+     "es": "mecánico",
+     "de": "Mechaniker"
+    },
+    {
+     "es": "estudiante",
+     "de": "Student"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Locker sagt man in vielen Ländern statt trabajo:"
+    },
+    {
+     "es": "la chamba."
+    },
+    {
+     "es": "Tengo mucha chamba."
+    },
+    {
+     "de": "Ich hab viel zu tun."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich hab viel zu tun. (locker)",
+   "es": "Tengo mucha chamba."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn dich etwas nervt? In Venezuela sagt man:"
+    },
+    {
+     "es": "¡Qué ladilla!"
+    },
+    {
+     "de": "Wie lästig!"
+    },
+    {
+     "de": "Ziemlich umgangssprachlich. Unter Freunden passt's."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Wie lästig! (Venezuela, locker)",
+   "es": "¡Qué ladilla!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Arbeit ohne Vertrag ist in Lateinamerika häufig."
+    },
+    {
+     "de": "Etwa die Hälfte der Menschen arbeitet informell."
+    },
+    {
+     "de": "Ohne Vertrag, oft ohne Versicherung. Zum Beispiel als Straßenverkäufer."
+    },
+    {
+     "de": "In Venezuela heißen die:"
+    },
+    {
+     "es": "buhoneros."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viele Menschen arbeiten in Lateinamerika ungefähr informell?",
+   "options": [
+    "Jeder Zehnte",
+    "Etwa die Hälfte",
+    "Fast niemand"
+   ],
+   "answer": 1,
+   "explanation": "Etwa die Hälfte, je nach Land deutlich mehr oder weniger."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und die Mittagspause?"
+    },
+    {
+     "de": "Das Mittagessen,"
+    },
+    {
+     "es": "el almuerzo,"
+    },
+    {
+     "de": "ist oft die Hauptmahlzeit."
+    },
+    {
+     "de": "Mittags warm und reichlich. Abends eher leicht."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Lukas, ich bin aus Österreich und wohne in Wien.",
+   "es": "Me llamo Lukas, soy de Austria y vivo en Viena.",
+   "note": "🔁 Lektion 1 + 2 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau spricht Spanisch und Deutsch.",
+   "es": "Mi esposa habla español y alemán.",
+   "note": "🔁 Lektion 4 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder ist Arzt, er arbeitet in Wien.",
+   "es": "Mi hermano es médico, trabaja en Viena.",
+   "note": "🔁 Lektion 4 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Wo wohnst du? Ist es weit?",
+   "es": "¿Dónde vives? ¿Está lejos?",
+   "note": "🔁 Lektion 6 + 7"
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite viel, aber ich lerne Spanisch.",
+   "es": "Trabajo mucho, pero estudio español.",
+   "note": "🔁 Lektion 7"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo en Viena.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Trabajas en Viena?",
+   "de": "Arbeitest du in Wien?"
+  },
+  {
+   "type": "transform",
+   "from": "Hablo español.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés habla español.",
+   "de": "Andrés spricht Spanisch."
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Estudias español?",
+   "de": "Lernst du Spanisch?"
+  },
+  {
+   "type": "transform",
+   "from": "Soy profesor.",
+   "task": "Sag es als Frau",
+   "es": "Soy profesora.",
+   "de": "Ich bin Lehrerin."
+  },
+  {
+   "type": "transform",
+   "from": "Hablo alemán.",
+   "task": "Sag: ein bisschen Spanisch",
+   "es": "Hablo un poco de español.",
+   "de": "Ich spreche ein bisschen Spanisch."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will wissen, was du machst.",
+   "speaker": "Valentina",
+   "prompt": "¿Y tú, qué haces? ¿Trabajas?",
+   "accepted": [
+    "trabajo",
+    "soy",
+    "estudio",
+    "sí",
+    "no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, trabajo en un banco."
+  },
+  {
+   "type": "speak",
+   "situation": "Valentina will mehr über dich wissen. Erzähl von deiner Arbeit, wo du wohnst und welche Sprachen du sprichst.",
+   "checks": [
+    {
+     "label": "Beruf",
+     "keywords": [
+      "soy",
+      "trabajo"
+     ]
+    },
+    {
+     "label": "Wohnort",
+     "keywords": [
+      "vivo"
+     ]
+    },
+    {
+     "label": "Sprachen",
+     "keywords": [
+      "hablo"
+     ]
+    },
+    {
+     "label": "Spanisch lernen",
+     "keywords": [
+      "estudio"
+     ]
+    }
+   ],
+   "example": "Soy ingeniero y trabajo en Viena. Vivo en Viena con mi esposa. Hablo alemán e inglés, y estudio español."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "trabajo / trabajas / trabaja",
+     "de": "ich arbeite / du arbeitest / er arbeitet"
+    },
+    {
+     "es": "hablo / hablas / habla",
+     "de": "ich spreche / du sprichst / er spricht"
+    },
+    {
+     "es": "estudio / estudias / estudia",
+     "de": "ich lerne / du lernst / er lernt"
+    },
+    {
+     "es": "vivo / vives / vive",
+     "de": "ich wohne / du wohnst / er wohnt"
+    },
+    {
+     "es": "en",
+     "de": "in"
+    },
+    {
+     "es": "¿dónde vives?",
+     "de": "wo wohnst du?"
+    },
+    {
+     "es": "¿qué haces?",
+     "de": "was machst du?"
+    },
+    {
+     "es": "el español",
+     "de": "Spanisch"
+    },
+    {
+     "es": "el alemán",
+     "de": "Deutsch"
+    },
+    {
+     "es": "el inglés",
+     "de": "Englisch"
+    },
+    {
+     "es": "un poco de",
+     "de": "ein bisschen"
+    },
+    {
+     "es": "mucho",
+     "de": "viel"
+    },
+    {
+     "es": "pero",
+     "de": "aber"
+    },
+    {
+     "es": "el profesor / la profesora",
+     "de": "der Lehrer / die Lehrerin"
+    },
+    {
+     "es": "el médico / la médica",
+     "de": "der Arzt / die Ärztin"
+    },
+    {
+     "es": "el ingeniero / la ingeniera",
+     "de": "der Ingenieur / die Ingenieurin"
+    },
+    {
+     "es": "el mecánico",
+     "de": "der Mechaniker"
+    },
+    {
+     "es": "el / la estudiante",
+     "de": "der Student / die Studentin"
+    },
+    {
+     "es": "el almuerzo",
+     "de": "das Mittagessen"
+    },
+    {
+     "es": "la chamba",
+     "de": "die Arbeit (locker)"
+    },
+    {
+     "es": "¡qué ladilla!",
+     "de": "wie lästig!",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el buhonero",
+     "de": "der Straßenverkäufer",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Am Telefon",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés telefoniert mit Valentina, die er am Busbahnhof kennengelernt hat.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Andrés, ¿y qué haces tú? ¿Trabajas?",
+     "de": "Andrés, und was machst du? Arbeitest du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, soy mecánico. Trabajo en un taller en Araure.",
+     "de": "Ja, ich bin Mechaniker. Ich arbeite in einer Werkstatt in Araure."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y vives en Araure?",
+     "de": "Und wohnst du in Araure?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "No, vivo en Acarigua. Está muy cerca. ¿Y tú?",
+     "de": "Nein, ich wohne in Acarigua. Das ist ganz nah. Und du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Yo estudio medicina en Bogotá.",
+     "de": "Ich studiere Medizin in Bogotá."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué chévere! ¿Hablas inglés también?",
+     "de": "Wie toll! Sprichst du auch Englisch?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Sí, hablo un poco. ¿Y tú?",
+     "de": "Ja, ein bisschen. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Yo? ¡Nada!",
+     "de": "Ich? Gar nicht!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist Andrés von Beruf?",
+   "options": [
+    "Lehrer",
+    "Mechaniker",
+    "Arzt"
+   ],
+   "answer": 1,
+   "explanation": "„Soy mecánico. Trabajo en un taller.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was studiert Valentina?",
+   "options": [
+    "Medizin",
+    "Englisch",
+    "Musik"
+   ],
+   "answer": 0,
+   "explanation": "„Estudio medicina en Bogotá.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 7 ist geschafft!"
+    },
+    {
+     "de": "Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst."
+    },
+    {
+     "de": "In Lektion 8 wird's gemütlich. Was magst du?"
+    }
+   ]
+  }
+ ]
+}

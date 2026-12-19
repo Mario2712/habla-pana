@@ -1,0 +1,1044 @@
+{
+ "id": "l37",
+ "number": 37,
+ "title": "¡A cocinar!",
+ "subtitle": "Arepas kochen mit Rosa",
+ "minutes": 20,
+ "cover": "🫓",
+ "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
+ "goals": [
+  "Ich kann ein einfaches Rezept verstehen und erklären.",
+  "Ich kann Zutaten und Mengen nennen.",
+  "Ich kann Anweisungen geben: mezcla, agrega, prueba."
+ ],
+ "homework": "Kocht zusammen ein Gericht, und eine Person erklärt die Schritte nur auf Spanisch. Am besten Arepas!",
+ "travel": [
+  {
+   "es": "¿Qué lleva esto?",
+   "de": "Was ist da drin?"
+  },
+  {
+   "es": "¿Tiene picante?",
+   "de": "Ist das scharf?"
+  },
+  {
+   "es": "¡Qué rico huele!",
+   "de": "Das riecht lecker!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Misch das Mehl mit Wasser.",
+   "es": "___ la harina con agua.",
+   "options": [
+    "Mezcla",
+    "Mezclo",
+    "Mezclas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Man braucht zwei Tassen.",
+   "es": "Se ___ dos tazas.",
+   "options": [
+    "necesitan",
+    "necesita"
+   ],
+   "answer": 0,
+   "explanation": "Bei mehreren Dingen: se necesitan."
+  },
+  {
+   "type": "gap",
+   "de": "Ungefähr zehn Minuten.",
+   "es": "Más o ___ diez minutos.",
+   "options": [
+    "menos",
+    "más"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Probier mal!",
+   "es": "¡___!",
+   "options": [
+    "Prueba",
+    "Pruebo",
+    "Probar"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa bittet dich um Hilfe in der Küche.",
+   "speaker": "Rosa",
+   "prompt": "¿Me ayudas a cocinar?",
+   "accepted": [
+    "si",
+    "claro",
+    "que hago",
+    "con gusto"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! ¿Qué hago?"
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas fragt nach dem Rezept.",
+   "speaker": "Lukas",
+   "prompt": "¿Qué lleva la arepa?",
+   "accepted": [
+    "harina",
+    "agua",
+    "sal"
+   ],
+   "tip": "Zum Beispiel: Harina de maíz, agua y un poco de sal."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wie fühlst du dich?",
+   "es": "¿Cómo te sientes?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin glücklich.",
+   "es": "Estoy feliz."
+  },
+  {
+   "type": "practice",
+   "de": "An Weihnachten isst man Hallaca.",
+   "es": "En Navidad se come hallaca."
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir eine Sprachnachricht.",
+   "es": "Mándame un audio."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Arepas mit Rosa",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, hoy vamos a hacer arepas. Primero, pon dos tazas de agua en un bol.",
+     "de": "Lukas, heute machen wir Arepas. Zuerst gib zwei Tassen Wasser in eine Schüssel."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y después?",
+     "de": "Und dann?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Agrega un poco de sal y la harina, poco a poco. Mezcla con la mano.",
+     "de": "Gib ein bisschen Salz und das Mehl dazu, nach und nach. Misch mit der Hand."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cuánto tiempo hay que amasar?",
+     "de": "Wie lange muss man kneten?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Más o menos dos minutos. La masa tiene que estar suave.",
+     "de": "Ungefähr zwei Minuten. Der Teig muss weich sein."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y ahora?",
+     "de": "Und jetzt?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Haz bolitas y ponlas en el budare caliente.",
+     "de": "Form kleine Kugeln und leg sie auf den heißen Budare."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo sé cuándo están listas?",
+     "de": "Woher weiß ich, wann sie fertig sind?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Cuando suenan huecas. ¡Prueba!",
+     "de": "Wenn sie hohl klingen. Probier!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Zutaten"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute kochen wir! Mit Rosa, und natürlich Arepas."
+    },
+    {
+     "de": "Du brauchst:"
+    },
+    {
+     "es": "harina de maíz,"
+    },
+    {
+     "de": "Maismehl,"
+    },
+    {
+     "es": "agua,"
+    },
+    {
+     "de": "Wasser, und"
+    },
+    {
+     "es": "sal,"
+    },
+    {
+     "de": "Salz."
+    },
+    {
+     "de": "Für die Füllung zum Beispiel:"
+    },
+    {
+     "es": "queso."
+    },
+    {
+     "de": "Käse."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mengen:"
+    },
+    {
+     "es": "una taza,"
+    },
+    {
+     "de": "eine Tasse,"
+    },
+    {
+     "es": "una cucharada,"
+    },
+    {
+     "de": "ein Esslöffel,"
+    },
+    {
+     "es": "un poco de,"
+    },
+    {
+     "de": "ein bisschen."
+    },
+    {
+     "de": "Und ungefähr:"
+    },
+    {
+     "es": "más o menos."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Man braucht zwei Tassen Mehl.",
+   "es": "Se necesitan dos tazas de harina."
+  },
+  {
+   "type": "practice",
+   "de": "Ein bisschen Salz.",
+   "es": "Un poco de sal."
+  },
+  {
+   "type": "practice",
+   "de": "Ein Esslöffel Öl.",
+   "es": "Una cucharada de aceite."
+  },
+  {
+   "type": "practice",
+   "de": "Ungefähr zwei Tassen Wasser.",
+   "es": "Más o menos dos tazas de agua."
+  },
+  {
+   "type": "practice",
+   "de": "Was ist da drin?",
+   "es": "¿Qué lleva esto?"
+  },
+  {
+   "type": "pattern",
+   "title": "Mengen",
+   "formula": "Se necesita + Menge + de + Zutat",
+   "es": "Se necesita {q} de {ing}.",
+   "de": "Man braucht {q} {ing}.",
+   "slots": {
+    "q": [
+     {
+      "es": "una taza",
+      "de": "eine Tasse"
+     },
+     {
+      "es": "una cucharada",
+      "de": "einen Esslöffel"
+     },
+     {
+      "es": "un poco",
+      "de": "ein bisschen"
+     },
+     {
+      "es": "un kilo",
+      "de": "ein Kilo"
+     }
+    ],
+    "ing": [
+     {
+      "es": "harina",
+      "de": "Mehl"
+     },
+     {
+      "es": "sal",
+      "de": "Salz"
+     },
+     {
+      "es": "aceite",
+      "de": "Öl"
+     },
+     {
+      "es": "queso",
+      "de": "Käse"
+     },
+     {
+      "es": "azúcar",
+      "de": "Zucker"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Schritt für Schritt"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Mezcla la harina con agua.",
+     "de": "Misch das Mehl mit Wasser."
+    },
+    {
+     "es": "Agrega sal.",
+     "de": "Gib Salz dazu."
+    },
+    {
+     "es": "Se mezcla la harina con agua.",
+     "de": "Man mischt das Mehl mit Wasser."
+    },
+    {
+     "es": "Se agrega sal.",
+     "de": "Man gibt Salz dazu."
+    }
+   ],
+   "question": "Welche zwei Arten gibt es, ein Rezept zu erklären?",
+   "options": [
+    "Du-Aufforderung (mezcla) oder man-Form (se mezcla)",
+    "Nur Vergangenheit",
+    "Nur Futur"
+   ],
+   "answer": 0,
+   "explanation": "Beides kennst du schon: die du-Aufforderung aus Lektion 24 und se für man aus Lektion 33."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Rezepte erklärst du wie einem Freund:"
+    },
+    {
+     "es": "Mezcla. Agrega. Prueba."
+    },
+    {
+     "de": "Misch. Gib dazu. Probier."
+    },
+    {
+     "de": "Oder allgemein mit se:"
+    },
+    {
+     "es": "Se mezcla. Se agrega."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Misch das Mehl mit Wasser.",
+   "es": "Mezcla la harina con agua."
+  },
+  {
+   "type": "practice",
+   "de": "Gib ein bisschen Salz dazu.",
+   "es": "Agrega un poco de sal."
+  },
+  {
+   "type": "practice",
+   "de": "Knete den Teig.",
+   "es": "Amasa la masa."
+  },
+  {
+   "type": "practice",
+   "de": "Erhitz die Pfanne.",
+   "es": "Calienta la sartén.",
+   "alt": [
+    "Calienta el sartén.",
+    "Calienta el budare."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Schneid den Käse.",
+   "es": "Corta el queso."
+  },
+  {
+   "type": "practice",
+   "de": "Probier mal!",
+   "es": "¡Prueba!"
+  },
+  {
+   "type": "practice",
+   "de": "Fertig!",
+   "es": "¡Listo!"
+  },
+  {
+   "type": "grammar",
+   "title": "Rezept-Verben",
+   "header": [
+    "Verb",
+    "du!",
+    "man"
+   ],
+   "rows": [
+    [
+     "mezclar",
+     "mezcla",
+     "se mezcla"
+    ],
+    [
+     "agregar",
+     "agrega",
+     "se agrega"
+    ],
+    [
+     "calentar",
+     "calienta",
+     "se calienta"
+    ],
+    [
+     "cortar",
+     "corta",
+     "se corta"
+    ],
+    [
+     "servir",
+     "sirve",
+     "se sirve"
+    ]
+   ],
+   "note": "Beides findest du in Rezepten. Bei calentar und servir ändert sich der Stamm: calienta, sirve.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "In der Küche",
+   "formula": "Aufforderung + Zutat",
+   "es": "{v} {thing}.",
+   "de": "{v} {thing}.",
+   "slots": {
+    "v": [
+     {
+      "es": "mezcla",
+      "de": "misch"
+     },
+     {
+      "es": "corta",
+      "de": "schneid"
+     },
+     {
+      "es": "calienta",
+      "de": "erhitz"
+     },
+     {
+      "es": "prueba",
+      "de": "probier"
+     },
+     {
+      "es": "lava",
+      "de": "wasch"
+     }
+    ],
+    "thing": [
+     {
+      "es": "el queso",
+      "de": "den Käse"
+     },
+     {
+      "es": "la harina",
+      "de": "das Mehl"
+     },
+     {
+      "es": "el agua",
+      "de": "das Wasser"
+     },
+     {
+      "es": "los tomates",
+      "de": "die Tomaten"
+     },
+     {
+      "es": "la cebolla",
+      "de": "die Zwiebel"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wie lange?"
+    },
+    {
+     "es": "¿Cuánto tiempo?"
+    },
+    {
+     "de": "Die Antwort:"
+    },
+    {
+     "es": "Más o menos diez minutos."
+    },
+    {
+     "de": "Und das schönste Kompliment beim Kochen:"
+    },
+    {
+     "es": "¡Qué rico huele!"
+    },
+    {
+     "de": "Das riecht lecker!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie lange?",
+   "es": "¿Cuánto tiempo?"
+  },
+  {
+   "type": "practice",
+   "de": "Ungefähr zehn Minuten.",
+   "es": "Más o menos diez minutos."
+  },
+  {
+   "type": "practice",
+   "de": "Das riecht lecker!",
+   "es": "¡Qué rico huele!"
+  },
+  {
+   "type": "build",
+   "de": "Misch das Mehl mit Wasser.",
+   "es": "Mezcla la harina con agua.",
+   "extra": [
+    "mezclo"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.",
+   "options": [
+    "Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.",
+    "Zuerst knetet man, dann gibt man Salz dazu.",
+    "Man braucht kein Wasser."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la harina",
+     "de": "das Mehl"
+    },
+    {
+     "es": "mezcla",
+     "de": "misch"
+    },
+    {
+     "es": "agrega",
+     "de": "gib dazu"
+    },
+    {
+     "es": "la taza",
+     "de": "die Tasse"
+    },
+    {
+     "es": "más o menos",
+     "de": "ungefähr"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Arepas backt man in Venezuela auf dem"
+    },
+    {
+     "es": "budare,"
+    },
+    {
+     "de": "einer flachen, runden Eisenplatte."
+    },
+    {
+     "de": "Und wann sind sie fertig? Wenn sie beim Klopfen hohl klingen:"
+    },
+    {
+     "es": "¡Suena hueca!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Die Arepa ist fertig, wenn sie hohl klingt.",
+   "es": "La arepa está lista cuando suena hueca."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der Mais stammt aus Mexiko und ist seit Jahrtausenden Grundnahrungsmittel in ganz Lateinamerika."
+    },
+    {
+     "de": "Tortillas in Mexiko, Arepas in Venezuela und Kolumbien, Tamales und Hallacas."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Woher stammt der Mais ursprünglich?",
+   "options": [
+    "Aus Mexiko",
+    "Aus Spanien",
+    "Aus Brasilien"
+   ],
+   "answer": 0,
+   "explanation": "Mais wurde vor Tausenden von Jahren in Mexiko gezüchtet."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wer hat die Arepa erfunden? Darüber streiten Venezuela und Kolumbien gern."
+    },
+    {
+     "de": "Diplomatischer Tipp: Lob einfach beide!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Mezcla dos tazas de harina con agua y un poco de sal.",
+   "options": [
+    "Misch zwei Tassen Mehl mit Wasser und etwas Salz.",
+    "Misch zwei Löffel Salz mit Öl.",
+    "Back zwei Arepas mit Käse."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Cuando la arepa suena hueca, está lista.",
+   "options": [
+    "Wenn die Arepa hohl klingt, ist sie fertig.",
+    "Die Arepa muss noch zehn Minuten backen.",
+    "Die Arepa ist innen leer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gib etwas Salz dazu.",
+   "es": "___ un poco de sal.",
+   "options": [
+    "Agrega",
+    "Agrego",
+    "Agregar"
+   ],
+   "answer": 0,
+   "explanation": "Anweisung an eine Person (tú): agrega."
+  },
+  {
+   "type": "gap",
+   "de": "Schneid den Käse!",
+   "es": "___ el queso.",
+   "options": [
+    "Corta",
+    "Corto",
+    "Cortar"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt, ob du beim Kochen hilfst.",
+   "speaker": "Rosa",
+   "prompt": "¿Me ayudas a cocinar?",
+   "accepted": [
+    "claro",
+    "dale",
+    "si"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! ¿Qué hago primero?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind habe ich mit meiner Oma gekocht.",
+   "es": "De niño cocinaba con mi abuela.",
+   "note": "🔁 Lektion 26 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Die Arepas deiner Mama sind die besten.",
+   "es": "Las arepas de tu mamá son las mejores.",
+   "note": "🔁 Lektion 27 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen kochen wir Pabellón.",
+   "es": "Mañana vamos a cocinar pabellón.",
+   "note": "🔁 Lektion 10 + 18 + 37"
+  },
+  {
+   "type": "practice",
+   "de": "Probier mal! Ich hoffe, es schmeckt dir.",
+   "es": "¡Prueba! Espero que te guste.",
+   "note": "🔁 Lektion 32 + 37"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Mezclo la harina.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Mezcla la harina.",
+   "de": "Misch das Mehl."
+  },
+  {
+   "type": "transform",
+   "from": "Agrego sal.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Agrega sal.",
+   "de": "Gib Salz dazu."
+  },
+  {
+   "type": "transform",
+   "from": "Corto el queso.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Corta el queso.",
+   "de": "Schneid den Käse."
+  },
+  {
+   "type": "transform",
+   "from": "Caliento el budare.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Calienta el budare.",
+   "de": "Heiz die Platte (Budare) auf."
+  },
+  {
+   "type": "transform",
+   "from": "Pruebo la masa.",
+   "task": "Mach eine Anweisung daraus (tú)",
+   "es": "Prueba la masa.",
+   "de": "Probier den Teig."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt, ob es schmeckt.",
+   "speaker": "Rosa",
+   "prompt": "¿Qué tal? ¿Te gusta?",
+   "accepted": [
+    "rico",
+    "delicioso",
+    "me gusta",
+    "me encanta",
+    "buenisimo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Está buenísima! ¡Me encanta!"
+  },
+  {
+   "type": "speak",
+   "situation": "Erklär Lukas, wie man Arepas macht: Zutaten, Schritte, wie lange, und am Ende: probieren!",
+   "checks": [
+    {
+     "label": "Zutaten",
+     "keywords": [
+      "harina",
+      "agua",
+      "sal",
+      "queso"
+     ]
+    },
+    {
+     "label": "Schritte",
+     "keywords": [
+      "mezcla",
+      "agrega",
+      "amasa",
+      "calienta",
+      "se mezcla",
+      "se agrega"
+     ]
+    },
+    {
+     "label": "Reihenfolge",
+     "keywords": [
+      "primero",
+      "luego",
+      "despues",
+      "al final"
+     ]
+    },
+    {
+     "label": "Zeit",
+     "keywords": [
+      "minutos",
+      "mas o menos"
+     ]
+    },
+    {
+     "label": "Ende",
+     "keywords": [
+      "listo",
+      "prueba",
+      "buen provecho"
+     ]
+    }
+   ],
+   "example": "Primero mezcla dos tazas de harina con agua y un poco de sal. Luego amasa bien. Después calienta el budare. Más o menos diez minutos por cada lado. ¡Listo! ¡Prueba!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "cocinar",
+     "de": "kochen"
+    },
+    {
+     "es": "la receta",
+     "de": "das Rezept"
+    },
+    {
+     "es": "la harina de maíz",
+     "de": "das Maismehl"
+    },
+    {
+     "es": "la sal",
+     "de": "das Salz"
+    },
+    {
+     "es": "el aceite",
+     "de": "das Öl"
+    },
+    {
+     "es": "la taza",
+     "de": "die Tasse"
+    },
+    {
+     "es": "la cucharada",
+     "de": "der Esslöffel"
+    },
+    {
+     "es": "un poco de",
+     "de": "ein bisschen"
+    },
+    {
+     "es": "mezclar",
+     "de": "mischen"
+    },
+    {
+     "es": "agregar",
+     "de": "hinzufügen"
+    },
+    {
+     "es": "amasar",
+     "de": "kneten"
+    },
+    {
+     "es": "la masa",
+     "de": "der Teig"
+    },
+    {
+     "es": "calentar",
+     "de": "erhitzen"
+    },
+    {
+     "es": "cortar",
+     "de": "schneiden"
+    },
+    {
+     "es": "probar",
+     "de": "probieren"
+    },
+    {
+     "es": "más o menos",
+     "de": "ungefähr"
+    },
+    {
+     "es": "¡listo!",
+     "de": "fertig!"
+    },
+    {
+     "es": "el budare",
+     "de": "Eisenplatte für Arepas",
+     "note": "Venezuela"
+    },
+    {
+     "es": "hueco / hueca",
+     "de": "hohl"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Arepas mit Rosa",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Rosa zeigt Lukas, wie man Arepas macht.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, hoy vamos a hacer arepas. Primero, pon dos tazas de agua en un bol.",
+     "de": "Lukas, heute machen wir Arepas. Zuerst gib zwei Tassen Wasser in eine Schüssel."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y después?",
+     "de": "Und dann?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Agrega un poco de sal y la harina, poco a poco. Mezcla con la mano.",
+     "de": "Gib ein bisschen Salz und das Mehl dazu, nach und nach. Misch mit der Hand."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cuánto tiempo hay que amasar?",
+     "de": "Wie lange muss man kneten?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Más o menos dos minutos. La masa tiene que estar suave.",
+     "de": "Ungefähr zwei Minuten. Der Teig muss weich sein."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y ahora?",
+     "de": "Und jetzt?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Haz bolitas y ponlas en el budare caliente.",
+     "de": "Form kleine Kugeln und leg sie auf den heißen Budare."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo sé cuándo están listas?",
+     "de": "Woher weiß ich, wann sie fertig sind?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Cuando suenan huecas. ¡Prueba!",
+     "de": "Wenn sie hohl klingen. Probier!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viel Wasser kommt in die Schüssel?",
+   "options": [
+    "Zwei Tassen",
+    "Ein Liter",
+    "Eine Tasse"
+   ],
+   "answer": 0,
+   "explanation": "„Pon dos tazas de agua en un bol.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wann sind die Arepas fertig?",
+   "options": [
+    "Wenn sie hohl klingen",
+    "Nach einer Stunde",
+    "Wenn sie schwarz sind"
+   ],
+   "answer": 0,
+   "explanation": "„Cuando suenan huecas.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Buen provecho! Lektion 37 ist geschafft."
+    },
+    {
+     "de": "Du verstehst Rezepte und erklärst selbst, wie man kocht."
+    },
+    {
+     "de": "In Lektion 38 geht's raus in die Natur!"
+    }
+   ]
+  }
+ ]
+}

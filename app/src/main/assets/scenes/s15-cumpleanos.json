@@ -1,0 +1,155 @@
+{
+ "id": "s15-cumpleanos",
+ "title": "Carmens Geburtstag",
+ "subtitle": "Gratulieren, schenken, wünschen",
+ "cover": "🎂",
+ "after": 33,
+ "setting": "Carmen feiert Geburtstag und hat dich eingeladen. Du hast ein Geschenk dabei.",
+ "voices": {
+  "Carmen": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Carmen",
+   "es": "¡Hola! ¡Qué bueno que viniste!",
+   "de": "Hallo! Wie schön, dass du gekommen bist!",
+   "task": "Gratulier ihr zum Geburtstag.",
+   "options": [
+    {
+     "label": "Gratulieren",
+     "keywords": [
+      "feliz cumpleanos",
+      "felicidades"
+     ],
+     "example": "¡Feliz cumpleaños, Carmen!",
+     "exampleDe": "Alles Gute zum Geburtstag, Carmen!",
+     "next": "regalo"
+    }
+   ]
+  },
+  "regalo": {
+   "speaker": "Carmen",
+   "es": "¡Gracias! ¡Ay, qué bonito paquete!",
+   "de": "Danke! Oh, was für ein hübsches Päckchen!",
+   "task": "Gib ihr das Geschenk und sag, dass es für sie ist.",
+   "options": [
+    {
+     "label": "Schenken",
+     "keywords": [
+      "para ti",
+      "regalo",
+      "es para"
+     ],
+     "example": "Esto es para ti. Espero que te guste.",
+     "exampleDe": "Das ist für dich. Ich hoffe, es gefällt dir.",
+     "next": "abrir"
+    }
+   ]
+  },
+  "abrir": {
+   "speaker": "Carmen",
+   "es": "¡Un libro de cocina austriaca! ¡Me encanta! ¿Cuántos años crees que cumplo?",
+   "de": "Ein österreichisches Kochbuch! Ich liebe es! Was glaubst du, wie alt ich werde?",
+   "task": "Rate ihr Alter – charmant!",
+   "options": [
+    {
+     "label": "Raten",
+     "keywords": [
+      "veint*",
+      "treint*",
+      "cumples",
+      "anos",
+      "no se"
+     ],
+     "example": "¿Veinticinco?",
+     "exampleDe": "Fünfundzwanzig?",
+     "next": "edad"
+    }
+   ]
+  },
+  "edad": {
+   "speaker": "Carmen",
+   "es": "¡Jaja, qué amable! Cumplo treinta y dos.",
+   "de": "Haha, wie lieb! Ich werde zweiunddreißig.",
+   "task": "Wünsch ihr etwas: ¡Que …!",
+   "options": [
+    {
+     "label": "Wünschen",
+     "keywords": [
+      "que",
+      "ojala",
+      "espero que"
+     ],
+     "example": "¡Que cumplas muchos más!",
+     "exampleDe": "Auf viele weitere Jahre!",
+     "next": "torta"
+    }
+   ]
+  },
+  "torta": {
+   "speaker": "Carmen",
+   "es": "¡Gracias! Ahora vamos a picar la torta. ¿En Austria cómo se celebra el cumpleaños?",
+   "de": "Danke! Jetzt schneiden wir die Torte an. Wie feiert man in Österreich Geburtstag?",
+   "task": "Erzähl, wie man in Österreich Geburtstag feiert.",
+   "options": [
+    {
+     "label": "Erzählen",
+     "keywords": [
+      "se celebra",
+      "se come",
+      "se canta",
+      "fiesta",
+      "torta",
+      "tarta",
+      "con la familia"
+     ],
+     "example": "En Austria se celebra con torta, café y la familia.",
+     "exampleDe": "In Österreich feiert man mit Torte, Kaffee und der Familie.",
+     "next": "cantar"
+    }
+   ]
+  },
+  "cantar": {
+   "speaker": "Carmen",
+   "es": "¡Igualito que aquí! Bueno… ¡a cantar! ¿Cantas con nosotros?",
+   "de": "Genau wie hier! Also … jetzt wird gesungen! Singst du mit?",
+   "task": "Sag zu – oder sag, dass du das Lied nicht kennst.",
+   "options": [
+    {
+     "label": "Mitsingen",
+     "keywords": [
+      "si",
+      "claro",
+      "dale",
+      "vamos"
+     ],
+     "example": "¡Claro que sí!",
+     "exampleDe": "Na klar!",
+     "next": "fin"
+    },
+    {
+     "label": "Lied unbekannt",
+     "keywords": [
+      "no conozco",
+      "no me se",
+      "cancion"
+     ],
+     "example": "No conozco la canción, pero aplaudo.",
+     "exampleDe": "Ich kenne das Lied nicht, aber ich klatsche.",
+     "next": "fin_aplauso"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Carmen",
+   "es": "¡Ay, qué noche tan linda! ¡Gracias por venir!",
+   "de": "Ach, was für ein schöner Abend! Danke, dass du gekommen bist!"
+  },
+  "fin_aplauso": {
+   "speaker": "Carmen",
+   "es": "¡Jaja, perfecto! Aplaudir también cuenta.",
+   "de": "Haha, perfekt! Klatschen zählt auch."
+  }
+ }
+}

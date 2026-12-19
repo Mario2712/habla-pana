@@ -1,0 +1,7 @@
+# Baseline-Profil: Diese Klassen und Methoden werden bei der Installation vorkompiliert,
+# damit Start, Startseite und Lektionen ohne Ruckeln laufen.
+# Compose und AndroidX liefern ihre eigenen Profile mit; hier kommt der App-Code dazu.
+HSPLapp/hablapana/**->**(**)**
+Lapp/hablapana/**;
+HSPLkotlinx/serialization/**->**(**)**
+Lkotlinx/serialization/**;

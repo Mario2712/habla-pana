@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>
+:root{--navy:#1E2D5E;--navy2:#2B3F7E;--gold:#E5A23E;--sun:#F06A3B;--cream:#FBF6EC;--ink:#1d1d1f;--muted:#6e6e73;--green:#2E7D4F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9E4DA;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);padding:36px 40px}
+h1{font-size:26px;margin-bottom:6px}.sub{color:var(--muted);margin-bottom:26px;font-size:15px}
+.row{display:flex;gap:38px;align-items:flex-start}
+.col{display:flex;flex-direction:column;align-items:center;gap:14px}
+.cap{font-weight:700;font-size:16px}.cap span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:3px;max-width:330px;text-align:center}
+.phone{width:340px;height:700px;border-radius:44px;background:#111;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.screen{width:100%;height:100%;border-radius:34px;background:var(--cream);overflow:hidden;position:relative;display:flex;flex-direction:column}
+.status{height:30px;display:flex;justify-content:space-between;align-items:center;padding:0 22px;font-size:12px;font-weight:600}
+/* Home */
+.hero{margin:6px 14px 0;border-radius:24px;padding:18px;color:#fff;background:linear-gradient(135deg,var(--navy) 0%,#3B3F8F 55%,var(--sun) 130%);position:relative;overflow:hidden}
+.hero .stars{position:absolute;right:16px;top:12px;font-size:9px;letter-spacing:3px;opacity:.9}
+.av{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;flex:none}
+.hero .greet{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.hero .greet b{font-size:18px}.hero small{opacity:.8;font-size:12px}
+.hero .now{font-size:13px;opacity:.85}.hero .title{font-size:22px;font-weight:800;margin:2px 0 12px}
+.btn{background:var(--gold);color:#2a1a00;border-radius:16px;padding:13px;text-align:center;font-weight:800;font-size:15px}
+.ring{position:absolute;right:16px;bottom:76px;width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--gold) 0 40%,rgba(255,255,255,.25) 40% 100%);display:flex;align-items:center;justify-content:center}
+.ring i{width:42px;height:42px;border-radius:50%;background:#33408a;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:700}
+.week{display:flex;justify-content:space-between;margin:14px 18px 4px;font-size:11px;color:var(--muted)}
+.day{display:flex;flex-direction:column;align-items:center;gap:4px}
+.dot{width:26px;height:26px;border-radius:50%;background:#E5DED0;display:flex;align-items:center;justify-content:center;font-size:10px}
+.dot.on{background:var(--gold);color:#2a1a00;font-weight:700}.dot.today{outline:2px solid var(--navy)}
+.tiles{display:flex;gap:8px;margin:10px 14px}
+.tile{flex:1;background:#fff;border-radius:16px;padding:10px;font-size:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.tile b{display:block;font-size:18px;margin-bottom:2px}
+.chap{margin:8px 18px 6px;font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.les{display:flex;gap:12px;align-items:center;margin:0 14px 8px;background:#fff;border-radius:18px;padding:9px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.cover{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;flex:none}
+.les .t{font-weight:800;font-size:14px}.les .s{font-size:12px;color:var(--muted)}
+.bar{height:5px;border-radius:3px;background:#EEE7DA;margin-top:6px;width:170px}.bar i{display:block;height:100%;border-radius:3px;background:var(--green)}
+/* Dialog */
+.top{padding:6px 18px 10px;border-bottom:1px solid #EAE3D6}
+.top .k{font-size:11px;color:var(--sun);font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.top .h{font-size:19px;font-weight:800;margin-top:2px}
+.chat{flex:1;padding:12px 12px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(#FBF6EC,#F5EEDF)}
+.msg{display:flex;gap:8px;align-items:flex-end;max-width:88%}.msg.me{align-self:flex-end;flex-direction:row-reverse}
+.bub{background:#fff;border-radius:18px 18px 18px 6px;padding:9px 12px;font-size:14px;box-shadow:0 1px 2px rgba(0,0,0,.07)}
+.me .bub{background:#DCE4FF;border-radius:18px 18px 6px 18px}
+.bub .de{font-size:11px;color:var(--muted);margin-top:3px;font-style:italic}
+.bub.speaking{outline:2px solid var(--gold);box-shadow:0 0 0 6px rgba(229,162,62,.18)}
+.sm{width:30px;height:30px;font-size:12px}
+.wave{display:inline-flex;gap:2px;margin-left:6px;vertical-align:middle}.wave i{width:3px;background:var(--gold);border-radius:2px;display:block}
+.player{padding:10px 14px 16px;background:#fff;border-top:1px solid #EAE3D6;display:flex;gap:10px;align-items:center}
+.pbtn{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+.chip{border:1.5px solid #D9D0BF;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:600}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+/* Practice */
+.seg{display:flex;gap:3px;padding:8px 18px}.seg i{flex:1;height:5px;border-radius:3px;background:#E5DED0}.seg i.d{background:var(--navy2)}.seg i.c{background:var(--gold)}
+.prompt{margin:18px 18px 0;text-align:center}
+.prompt .k{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.prompt .de{font-size:26px;font-weight:800;margin-top:10px;line-height:1.25}
+.micwrap{flex:1;display:flex;align-items:center;justify-content:center;position:relative}
+.ringw{position:absolute;border-radius:50%;border:2px solid rgba(240,106,59,.25)}
+.mic{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FF8A5B,var(--sun));display:flex;align-items:center;justify-content:center;font-size:44px;box-shadow:0 10px 24px rgba(240,106,59,.4);z-index:2}
+.hear{position:absolute;bottom:28px;font-size:13px;color:var(--sun);font-weight:700}
+.sheet{background:var(--green);color:#fff;border-radius:26px 26px 0 0;padding:16px 18px 18px}
+.sheet .ok{font-weight:800;font-size:16px}.sheet .heard{font-size:12px;opacity:.85;margin:3px 0 10px}
+.sheet .es{font-size:21px;font-weight:800;background:rgba(255,255,255,.12);border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.sheet .row2{display:flex;gap:8px}.sheet .b2{flex:1;text-align:center;border-radius:14px;padding:11px;font-weight:700;font-size:13px;background:rgba(255,255,255,.18)}
+.sheet .b2.w{background:#fff;color:var(--green);flex:1.4}
+</style></head><body>
+<h1>Habla Pana · Layout-Ideen</h1>
+<div class="sub">Entwurf zum Besprechen. Farben aus dem Logo, mehr Persönlichkeit, weniger Listen.</div>
+<div class="row">
+
+<div class="col"><div class="phone"><div class="screen">
+ <div class="status"><span>9:41</span><span>●●● 🔋</span></div>
+ <div class="hero"><div class="stars">★★★★★★★★</div>
+  <div class="greet"><div class="av" style="background:var(--gold);color:#2a1a00">A</div><div><b>¡Buenos días!</b><br><small>Andrés wartet schon auf dich</small></div></div>
+  <div class="now">Heute dran · Lektion 9</div><div class="title">¿Qué hora es?</div>
+  <div class="ring"><i>40%</i></div>
+  <div class="btn">▶ Weiterlernen · noch 12 Min</div></div>
+ <div class="week">
+  <div class="day"><div class="dot on">12</div>Mo</div><div class="day"><div class="dot on">18</div>Di</div><div class="day"><div class="dot on">9</div>Mi</div>
+  <div class="day"><div class="dot">–</div>Do</div><div class="day"><div class="dot on">22</div>Fr</div><div class="day"><div class="dot on">15</div>Sa</div><div class="day"><div class="dot today">·</div>So</div></div>
+ <div class="tiles"><div class="tile"><b>12</b>🔁 Wiederholen</div><div class="tile"><b>🧱</b>Satzbaukasten</div><div class="tile"><b>📐</b>Musterbuch</div></div>
+ <div class="chap">Kapitel 2 · Alltag in Acarigua</div>
+ <div class="les"><div class="cover" style="background:#FFE2B5">🛒</div><div><div class="t">5 · Los números</div><div class="s">Zahlen, Alter, Preise</div><div class="bar"><i style="width:100%"></i></div></div></div>
+ <div class="les"><div class="cover" style="background:#DCE4FF">🗺️</div><div><div class="t">6 · ¿Dónde está?</div><div class="s">Den Weg finden</div><div class="bar"><i style="width:100%"></i></div></div></div>
+ <div class="les"><div class="cover" style="background:#FFD9CC">⏰</div><div><div class="t">9 · ¿Qué hora es?</div><div class="s">Uhrzeit und Wochentage</div><div class="bar"><i style="width:40%;background:var(--gold)"></i></div></div></div>
+</div></div><div class="cap">1 · Startseite mit „Heute dran“<span>Ein großer Weiterlernen-Knopf statt Liste. Wochenstreifen mit Minuten. Lektionen als Kapitel mit Titelbild.</span></div></div>
+
+<div class="col"><div class="phone"><div class="screen">
+ <div class="status"><span>9:41</span><span>●●● 🔋</span></div>
+ <div class="top"><div class="k">👂 Hörverstehen</div><div class="h">Am Markt</div></div>
+ <div class="chat">
+  <div class="msg me"><div class="av sm" style="background:var(--navy2)">A</div><div class="bub">Buenas. ¿Cuánto cuestan los mangos?<div class="de">Hallo. Was kosten die Mangos?</div></div></div>
+  <div class="msg"><div class="av sm" style="background:var(--sun)">S</div><div class="bub speaking">Cinco mangos cuestan dos dólares.<span class="wave"><i style="height:8px"></i><i style="height:14px"></i><i style="height:6px"></i><i style="height:12px"></i></span><div class="de">Fünf Mangos kosten zwei Dollar.</div></div></div>
+  <div class="msg me"><div class="av sm" style="background:var(--navy2)">A</div><div class="bub">¡Qué caro! ¿Y las piñas?</div></div>
+  <div class="msg"><div class="av sm" style="background:var(--sun)">S</div><div class="bub" style="opacity:.55">Las piñas cuestan un dólar.</div></div>
+  <div class="msg me"><div class="av sm" style="background:var(--navy2)">A</div><div class="bub" style="opacity:.55">Bueno. Quiero dos piñas…</div></div>
+ </div>
+ <div class="player"><div class="pbtn">❚❚</div><div class="chip on">🐢 Langsam</div><div class="chip">DE</div><div class="chip">↻</div></div>
+</div></div><div class="cap">2 · Dialoge als Chat<span>Figuren mit Avatar, Sprechblasen wie im Messenger. Die aktuelle Zeile leuchtet, kommende sind blass.</span></div></div>
+
+<div class="col"><div class="phone"><div class="screen">
+ <div class="status"><span>9:41</span><span>●●● 🔋</span></div>
+ <div class="seg"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="c"></i><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="prompt"><div class="k">Sag auf Spanisch</div><div class="de">Am Samstag werde ich Salsa tanzen.</div></div>
+ <div class="micwrap"><div class="ringw" style="width:190px;height:190px"></div><div class="ringw" style="width:150px;height:150px;border-color:rgba(240,106,59,.45)"></div><div class="mic">🎤</div><div class="hear">Ich höre zu …</div></div>
+ <div class="sheet"><div class="ok">✅ ¡Muy bien!</div><div class="heard">Gehört: „el sábado voy a bailar salsa“</div>
+  <div class="es">El sábado voy a bailar salsa.</div>
+  <div class="row2"><div class="b2">🔊</div><div class="b2">🐢</div><div class="b2 w">Weiter →</div></div></div>
+</div></div><div class="cap">3 · Sprechen im Mittelpunkt<span>Großer Mikrofon-Knopf mit Pegel-Ringen. Die Rückmeldung fährt als farbiges Feld von unten herein, mit Vibration.</span></div></div>
+
+</div></body></html>

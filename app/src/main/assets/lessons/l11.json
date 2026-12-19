@@ -1,0 +1,970 @@
+{
+ "id": "l11",
+ "number": 11,
+ "title": "Mi rutina",
+ "subtitle": "Tagesablauf",
+ "minutes": 20,
+ "cover": "🌅",
+ "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann meinen Tagesablauf beschreiben.",
+  "Ich kann sagen, wann ich aufstehe, esse und schlafen gehe."
+ ],
+ "homework": "Beschreib morgen früh beim Aufstehen leise auf Spanisch, was du gerade machst: Me levanto, me ducho …",
+ "travel": [
+  {
+   "es": "Me levanto temprano.",
+   "de": "Ich stehe früh auf."
+  },
+  {
+   "es": "¿A qué hora es el desayuno?",
+   "de": "Um wie viel Uhr ist das Frühstück?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "es": "¿A qué hora ___ levantas?",
+   "options": [
+    "te",
+    "me",
+    "se"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich gehe um elf ins Bett.",
+   "es": "Me ___ a las once.",
+   "options": [
+    "acuesto",
+    "acosto"
+   ],
+   "answer": 0,
+   "explanation": "Bei acostarse wird o zu ue: me acuesto."
+  },
+  {
+   "type": "gap",
+   "de": "Zuerst stehe ich auf, dann dusche ich.",
+   "es": "Primero me levanto, ___ me ducho.",
+   "options": [
+    "después",
+    "antes",
+    "ahora"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Andrés steht früh auf.",
+   "es": "Andrés ___ levanta temprano.",
+   "options": [
+    "se",
+    "me",
+    "te"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt, was du frühstückst.",
+   "speaker": "Carmen",
+   "prompt": "¿Qué desayunas?",
+   "accepted": [
+    "desayuno",
+    "un cafe",
+    "una arepa",
+    "pan"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Desayuno un café con leche y pan."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, wann du ins Bett gehst.",
+   "speaker": "Andrés",
+   "prompt": "¿A qué hora te acuestas?",
+   "accepted": [
+    "me acuesto",
+    "a las"
+   ],
+   "tip": "Zum Beispiel: Me acuesto a las once."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wohin gehst du?",
+   "es": "¿Adónde vas?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe zum Markt.",
+   "es": "Voy al mercado."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich arbeiten.",
+   "es": "Mañana voy a trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist halb neun.",
+   "es": "Son las ocho y media."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Frühaufsteher",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "¿A qué hora te levantas?",
+     "de": "Um wie viel Uhr stehst du auf?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las cinco y media. Trabajo a las siete.",
+     "de": "Um halb sechs. Ich arbeite um sieben."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué temprano! Yo me levanto a las ocho.",
+     "de": "Wie früh! Ich stehe um acht auf."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y qué desayunas?",
+     "de": "Und was frühstückst du?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un café y pan. ¿Y tú?",
+     "de": "Einen Kaffee und Brot. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Una arepa con perico. Y después del almuerzo, ¡echo un camarón!",
+     "de": "Eine Arepa mit Rührei. Und nach dem Mittagessen mache ich ein Nickerchen!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Un camarón?",
+     "de": "Eine Garnele?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Una siesta, chamo!",
+     "de": "Ein Nickerchen, Junge!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Aufstehen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me llamo Andrés.",
+     "de": "Ich heiße Andrés."
+    },
+    {
+     "es": "Me levanto a las seis.",
+     "de": "Ich stehe um sechs auf."
+    },
+    {
+     "es": "Te levantas tarde.",
+     "de": "Du stehst spät auf."
+    },
+    {
+     "es": "Se levanta temprano.",
+     "de": "Er steht früh auf."
+    }
+   ],
+   "question": "Was haben me llamo und me levanto gemeinsam?",
+   "options": [
+    "Beide haben me davor",
+    "Beide sind Fragen",
+    "Beide sagen eine Uhrzeit"
+   ],
+   "answer": 0,
+   "explanation": "Das sind rückbezügliche Verben. Wörtlich: Ich nenne mich. Ich erhebe mich. me, te, se zeigen, wer."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Aufstehen heißt"
+    },
+    {
+     "es": "levantarse."
+    },
+    {
+     "de": "Wörtlich: sich erheben."
+    },
+    {
+     "es": "Me levanto, te levantas, se levanta."
+    },
+    {
+     "de": "Das me kennst du schon von me llamo!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Früh:"
+    },
+    {
+     "es": "temprano."
+    },
+    {
+     "de": "Spät:"
+    },
+    {
+     "es": "tarde."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich stehe auf.",
+   "es": "Me levanto."
+  },
+  {
+   "type": "practice",
+   "de": "Ich stehe um sechs auf.",
+   "es": "Me levanto a las seis."
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "es": "¿A qué hora te levantas?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés steht früh auf.",
+   "es": "Andrés se levanta temprano."
+  },
+  {
+   "type": "practice",
+   "de": "Am Sonntag stehe ich spät auf.",
+   "es": "El domingo me levanto tarde."
+  },
+  {
+   "type": "grammar",
+   "title": "Rückbezügliche Verben",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "me levanto",
+     "ich stehe auf"
+    ],
+    [
+     "te levantas",
+     "du stehst auf"
+    ],
+    [
+     "se levanta",
+     "er, sie steht auf"
+    ],
+    [
+     "nos levantamos",
+     "wir stehen auf"
+    ],
+    [
+     "se levantan",
+     "sie stehen auf"
+    ]
+   ],
+   "note": "Genauso: me llamo, me ducho, me acuesto. Das me, te, se steht vor dem Verb."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich dusche:"
+    },
+    {
+     "es": "me ducho."
+    },
+    {
+     "de": "Ich gehe ins Bett:"
+    },
+    {
+     "es": "me acuesto."
+    },
+    {
+     "de": "Achtung, hier wird O zu UE: acostarse, me acuesto."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich dusche.",
+   "es": "Me ducho."
+  },
+  {
+   "type": "practice",
+   "de": "Ich dusche am Morgen.",
+   "es": "Me ducho por la mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe um elf ins Bett.",
+   "es": "Me acuesto a las once."
+  },
+  {
+   "type": "practice",
+   "de": "Wann gehst du ins Bett?",
+   "es": "¿A qué hora te acuestas?"
+  },
+  {
+   "type": "gap",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "es": "¿A qué hora ___ levantas?",
+   "options": [
+    "te",
+    "me",
+    "se"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "pattern",
+   "title": "Wer steht wann auf?",
+   "formula": "me / te / se + levanto … + a las + Uhrzeit",
+   "es": "{who} a las {time}.",
+   "de": "Um {time} {who}.",
+   "slots": {
+    "who": [
+     {
+      "es": "me levanto",
+      "de": "stehe ich auf"
+     },
+     {
+      "es": "te levantas",
+      "de": "stehst du auf"
+     },
+     {
+      "es": "Andrés se levanta",
+      "de": "steht Andrés auf"
+     },
+     {
+      "es": "mi hermana se levanta",
+      "de": "steht meine Schwester auf"
+     }
+    ],
+    "time": [
+     {
+      "es": "cinco",
+      "de": "fünf"
+     },
+     {
+      "es": "seis",
+      "de": "sechs"
+     },
+     {
+      "es": "siete",
+      "de": "sieben"
+     },
+     {
+      "es": "ocho",
+      "de": "acht"
+     },
+     {
+      "es": "nueve",
+      "de": "neun"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Essen über den Tag"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Frühstücken:"
+    },
+    {
+     "es": "desayunar."
+    },
+    {
+     "de": "Zu Mittag essen:"
+    },
+    {
+     "es": "almorzar."
+    },
+    {
+     "de": "Zu Abend essen:"
+    },
+    {
+     "es": "cenar."
+    },
+    {
+     "de": "Ich frühstücke:"
+    },
+    {
+     "es": "desayuno."
+    },
+    {
+     "de": "Ich esse zu Mittag:"
+    },
+    {
+     "es": "almuerzo."
+    },
+    {
+     "de": "Ich esse zu Abend:"
+    },
+    {
+     "es": "ceno."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich frühstücke um sieben.",
+   "es": "Desayuno a las siete."
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse um eins zu Mittag.",
+   "es": "Almuerzo a la una."
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse um acht zu Abend.",
+   "es": "Ceno a las ocho."
+  },
+  {
+   "type": "practice",
+   "de": "Was frühstückst du?",
+   "es": "¿Qué desayunas?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich frühstücke eine Arepa.",
+   "es": "Desayuno una arepa."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und die Reihenfolge? Zuerst:"
+    },
+    {
+     "es": "primero."
+    },
+    {
+     "de": "Danach:"
+    },
+    {
+     "es": "después."
+    },
+    {
+     "es": "Primero me levanto, después me ducho."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Zuerst stehe ich auf, dann dusche ich.",
+   "es": "Primero me levanto, después me ducho."
+  },
+  {
+   "type": "practice",
+   "de": "Danach frühstücke ich.",
+   "es": "Después desayuno."
+  },
+  {
+   "type": "build",
+   "de": "Ich stehe um sechs auf.",
+   "es": "Me levanto a las seis.",
+   "extra": [
+    "te"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Me levanto a las seis y desayuno a las siete.",
+   "options": [
+    "Ich stehe um sieben auf und frühstücke um sechs.",
+    "Ich stehe um sechs auf und frühstücke um sieben.",
+    "Ich gehe um sechs ins Bett."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "me levanto",
+     "de": "ich stehe auf"
+    },
+    {
+     "es": "me ducho",
+     "de": "ich dusche"
+    },
+    {
+     "es": "me acuesto",
+     "de": "ich gehe ins Bett"
+    },
+    {
+     "es": "desayuno",
+     "de": "ich frühstücke"
+    },
+    {
+     "es": "ceno",
+     "de": "ich esse zu Abend"
+    }
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Mein Tag",
+   "formula": "primero … después … (mit Uhrzeiten aus Lektion 9)",
+   "es": "Primero {a}, después {b}.",
+   "de": "Zuerst {a}, danach {b}.",
+   "slots": {
+    "a": [
+     {
+      "es": "me levanto",
+      "de": "stehe ich auf"
+     },
+     {
+      "es": "me ducho",
+      "de": "dusche ich"
+     },
+     {
+      "es": "desayuno",
+      "de": "frühstücke ich"
+     }
+    ],
+    "b": [
+     {
+      "es": "trabajo",
+      "de": "arbeite ich"
+     },
+     {
+      "es": "voy al mercado",
+      "de": "gehe ich zum Markt"
+     },
+     {
+      "es": "estudio español",
+      "de": "lerne ich Spanisch"
+     },
+     {
+      "es": "hablo con mi mamá",
+      "de": "spreche ich mit meiner Mama"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Typisch venezolanisches Frühstück?"
+    },
+    {
+     "de": "Eine Arepa mit"
+    },
+    {
+     "es": "perico."
+    },
+    {
+     "de": "Das ist Rührei mit Tomate und Zwiebel."
+    },
+    {
+     "de": "Dazu schwarze Bohnen,"
+    },
+    {
+     "es": "caraotas,"
+    },
+    {
+     "de": "und weißer Käse."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und nach dem Mittagessen ein Nickerchen? In Venezuela sagt man:"
+    },
+    {
+     "es": "echar un camarón."
+    },
+    {
+     "de": "Wörtlich: eine Garnele werfen!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mache ein Nickerchen. (Venezuela)",
+   "es": "Voy a echar un camarón."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Kaffee bestellen in Kolumbien?"
+    },
+    {
+     "de": "Ein kleiner schwarzer Kaffee heißt dort:"
+    },
+    {
+     "es": "un tinto."
+    },
+    {
+     "de": "Aber Vorsicht: In Spanien ist tinto Rotwein!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was bekommst du in Kolumbien, wenn du „un tinto“ bestellst?",
+   "options": [
+    "Rotwein",
+    "Einen kleinen schwarzen Kaffee",
+    "Tee"
+   ],
+   "answer": 1,
+   "explanation": "In Kolumbien ist „tinto“ schwarzer Kaffee."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Montags stehe ich um sechs auf.",
+   "es": "Los lunes me levanto a las seis.",
+   "note": "🔁 Lektion 9 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Ich frühstücke eine Käse-Arepa und einen Kaffee.",
+   "es": "Desayuno una arepa de queso y un café.",
+   "note": "🔁 Lektion 3 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag stehe ich spät auf und fahre an den Strand.",
+   "es": "El sábado me levanto tarde y voy a la playa.",
+   "note": "🔁 Lektion 10 + 11"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich früh aufstehen.",
+   "es": "Mañana me voy a levantar temprano.",
+   "alt": [
+    "Mañana voy a levantarme temprano."
+   ],
+   "note": "🔁 Lektion 10 + 11: me wandert nach vorn oder hängt hinten dran"
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit.",
+   "es": "Almuerzo a la una, pero hoy tengo mucha chamba.",
+   "note": "🔁 Lektion 7 + 9 + 11"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto a las seis.",
+   "task": "Frag dein Gegenüber nach der Uhrzeit",
+   "es": "¿A qué hora te levantas?",
+   "de": "Um wie viel Uhr stehst du auf?"
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto temprano.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés se levanta temprano.",
+   "de": "Andrés steht früh auf.",
+   "alt": [
+    "Se levanta temprano."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me levanto temprano.",
+   "task": "Sag das Gegenteil",
+   "es": "Me levanto tarde.",
+   "de": "Ich stehe spät auf."
+  },
+  {
+   "type": "transform",
+   "from": "Ceno a las ocho.",
+   "task": "Sag es fürs Frühstück um sieben",
+   "es": "Desayuno a las siete.",
+   "de": "Ich frühstücke um sieben."
+  },
+  {
+   "type": "transform",
+   "from": "Me ducho.",
+   "task": "Sag: Zuerst dusche ich, dann frühstücke ich",
+   "es": "Primero me ducho, después desayuno.",
+   "de": "Zuerst dusche ich, dann frühstücke ich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen wundert sich, dass du so müde bist.",
+   "speaker": "Carmen",
+   "prompt": "¿A qué hora te levantas?",
+   "accepted": [
+    "me levanto",
+    "a las"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me levanto a las cinco. ¡Qué temprano!"
+  },
+  {
+   "type": "speak",
+   "situation": "Beschreib Andrés deinen typischen Tag, vom Aufstehen bis ins Bett.",
+   "checks": [
+    {
+     "label": "Aufstehen",
+     "keywords": [
+      "me levanto"
+     ]
+    },
+    {
+     "label": "Essen",
+     "keywords": [
+      "desayuno",
+      "almuerzo",
+      "ceno"
+     ]
+    },
+    {
+     "label": "Arbeit oder Lernen",
+     "keywords": [
+      "trabajo",
+      "estudio"
+     ]
+    },
+    {
+     "label": "Ins Bett gehen",
+     "keywords": [
+      "me acuesto"
+     ]
+    },
+    {
+     "label": "Uhrzeiten",
+     "keywords": [
+      "a las",
+      "a la"
+     ]
+    },
+    {
+     "label": "Reihenfolge",
+     "keywords": [
+      "primero",
+      "despues"
+     ]
+    }
+   ],
+   "example": "Me levanto a las seis. Primero me ducho, después desayuno. Trabajo a las ocho. Ceno a las siete y me acuesto a las once."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "me levanto / te levantas / se levanta",
+     "de": "ich stehe auf / du stehst auf / er steht auf"
+    },
+    {
+     "es": "me ducho",
+     "de": "ich dusche"
+    },
+    {
+     "es": "me acuesto",
+     "de": "ich gehe ins Bett"
+    },
+    {
+     "es": "temprano",
+     "de": "früh"
+    },
+    {
+     "es": "tarde",
+     "de": "spät"
+    },
+    {
+     "es": "desayunar / desayuno",
+     "de": "frühstücken / ich frühstücke"
+    },
+    {
+     "es": "almorzar / almuerzo",
+     "de": "zu Mittag essen / ich esse zu Mittag"
+    },
+    {
+     "es": "cenar / ceno",
+     "de": "zu Abend essen / ich esse zu Abend"
+    },
+    {
+     "es": "primero",
+     "de": "zuerst"
+    },
+    {
+     "es": "después",
+     "de": "danach"
+    },
+    {
+     "es": "el desayuno",
+     "de": "das Frühstück"
+    },
+    {
+     "es": "la cena",
+     "de": "das Abendessen"
+    },
+    {
+     "es": "el perico",
+     "de": "Rührei mit Tomate und Zwiebel",
+     "note": "Venezuela"
+    },
+    {
+     "es": "las caraotas",
+     "de": "schwarze Bohnen",
+     "note": "Venezuela"
+    },
+    {
+     "es": "echar un camarón",
+     "de": "ein Nickerchen machen",
+     "note": "Venezuela"
+    },
+    {
+     "es": "un tinto",
+     "de": "schwarzer Kaffee (Kolumbien)"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Frühaufsteher",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas reden über ihren Alltag.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "¿A qué hora te levantas?",
+     "de": "Um wie viel Uhr stehst du auf?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las cinco y media. Trabajo a las siete.",
+     "de": "Um halb sechs. Ich arbeite um sieben."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué temprano! Yo me levanto a las ocho.",
+     "de": "Wie früh! Ich stehe um acht auf."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y qué desayunas?",
+     "de": "Und was frühstückst du?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Un café y pan. ¿Y tú?",
+     "de": "Einen Kaffee und Brot. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Una arepa con perico. Y después del almuerzo, ¡echo un camarón!",
+     "de": "Eine Arepa mit Rührei. Und nach dem Mittagessen mache ich ein Nickerchen!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Un camarón?",
+     "de": "Eine Garnele?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Una siesta, chamo!",
+     "de": "Ein Nickerchen, Junge!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wann steht Andrés auf?",
+   "options": [
+    "Um halb sechs",
+    "Um acht",
+    "Um sieben"
+   ],
+   "answer": 0,
+   "explanation": "„A las cinco y media.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht Andrés nach dem Mittagessen?",
+   "options": [
+    "Er isst Garnelen",
+    "Er macht ein Nickerchen",
+    "Er geht zum Strand"
+   ],
+   "answer": 1,
+   "explanation": "„Echar un camarón“ heißt in Venezuela: ein Nickerchen machen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 11 ist geschafft!"
+    },
+    {
+     "de": "Du erzählst von deinem ganzen Tag. Vom Aufstehen bis ins Bett."
+    },
+    {
+     "de": "In Lektion 12 lädst du jemanden ein. Oder sagst höflich ab."
+    }
+   ]
+  }
+ ]
+}

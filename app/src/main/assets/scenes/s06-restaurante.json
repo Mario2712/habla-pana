@@ -1,0 +1,258 @@
+{
+ "id": "s06-restaurante",
+ "title": "Im Restaurant",
+ "subtitle": "Tisch, Bestellung, Allergie, Rechnung",
+ "cover": "🍽️",
+ "after": 18,
+ "setting": "Du gehst mit deiner Frau in ein Restaurant in Acarigua.",
+ "voices": {
+  "Mesonero": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Mesonero",
+   "es": "Buenas noches. ¿Mesa para cuántos?",
+   "de": "Guten Abend. Einen Tisch für wie viele?",
+   "task": "Sag: für zwei.",
+   "options": [
+    {
+     "label": "Für zwei",
+     "keywords": [
+      "dos",
+      "uno",
+      "tres",
+      "cuatro"
+     ],
+     "example": "Para dos, por favor.",
+     "exampleDe": "Für zwei, bitte.",
+     "next": "tomar"
+    }
+   ]
+  },
+  "tomar": {
+   "speaker": "Mesonero",
+   "es": "Pasen por aquí. ¿Qué les traigo para tomar?",
+   "de": "Hier entlang. Was darf ich Ihnen zu trinken bringen?",
+   "task": "Bestell Getränke.",
+   "options": [
+    {
+     "label": "Getränke",
+     "keywords": [
+      "jugo*",
+      "limonada*",
+      "cerveza*",
+      "agua",
+      "cafe*",
+      "vino"
+     ],
+     "example": "Para mí, una limonada, y para mi esposa, un jugo.",
+     "exampleDe": "Für mich eine Limonade und für meine Frau einen Saft.",
+     "next": "comida"
+    }
+   ]
+  },
+  "comida": {
+   "speaker": "Mesonero",
+   "es": "¿Y ya saben qué van a comer?",
+   "de": "Und wissen Sie schon, was Sie essen möchten?",
+   "task": "Bestell – oder frag nach einer Empfehlung.",
+   "options": [
+    {
+     "label": "Empfehlung",
+     "keywords": [
+      "recomienda",
+      "recomendacion",
+      "que es bueno"
+     ],
+     "example": "¿Qué nos recomienda?",
+     "exampleDe": "Was empfehlen Sie uns?",
+     "next": "recomienda"
+    },
+    {
+     "label": "Bestellen",
+     "keywords": [
+      "pollo",
+      "pescado",
+      "carne",
+      "pabellon",
+      "sopa",
+      "ensalada"
+     ],
+     "example": "Para mí, el pescado, por favor.",
+     "exampleDe": "Für mich den Fisch, bitte.",
+     "next": "alergia"
+    }
+   ]
+  },
+  "recomienda": {
+   "speaker": "Mesonero",
+   "es": "Le recomiendo el pabellón criollo: carne mechada, caraotas, arroz y tajadas.",
+   "de": "Ich empfehle den Pabellón criollo: gezupftes Fleisch, schwarze Bohnen, Reis und gebratene Kochbananen.",
+   "task": "Bestell ihn – oder etwas anderes.",
+   "options": [
+    {
+     "label": "Pabellón nehmen",
+     "keywords": [
+      "pabellon",
+      "eso",
+      "dale",
+      "bueno"
+     ],
+     "example": "¡Bueno, un pabellón para mí!",
+     "exampleDe": "Gut, einen Pabellón für mich!",
+     "next": "alergia"
+    },
+    {
+     "label": "Etwas anderes",
+     "keywords": [
+      "pollo",
+      "pescado",
+      "sopa",
+      "ensalada",
+      "mejor"
+     ],
+     "example": "Mejor el pollo, por favor.",
+     "exampleDe": "Lieber das Huhn, bitte.",
+     "next": "alergia"
+    }
+   ]
+  },
+  "alergia": {
+   "speaker": "Mesonero",
+   "es": "Perfecto. ¿Algo más? ¿Alguna alergia?",
+   "de": "Perfekt. Noch etwas? Irgendeine Allergie?",
+   "task": "Sag, dass du es nicht scharf willst oder eine Allergie hast – oder nein.",
+   "options": [
+    {
+     "label": "Allergie / nicht scharf",
+     "keywords": [
+      "alergico",
+      "alergica",
+      "sin picante",
+      "no como",
+      "vegetariano",
+      "vegetariana"
+     ],
+     "example": "Sin picante, por favor. Soy alérgico al maní.",
+     "exampleDe": "Nicht scharf, bitte. Ich bin allergisch gegen Erdnüsse.",
+     "next": "despues"
+    },
+    {
+     "label": "Nein",
+     "keywords": [
+      "no",
+      "nada",
+      "eso es todo"
+     ],
+     "example": "No, eso es todo, gracias.",
+     "exampleDe": "Nein, das ist alles, danke.",
+     "next": "despues"
+    }
+   ]
+  },
+  "despues": {
+   "speaker": "Mesonero",
+   "es": "(Nach dem Essen) ¿Qué tal la comida?",
+   "de": "(Nach dem Essen) Wie war das Essen?",
+   "task": "Sag, wie es geschmeckt hat.",
+   "options": [
+    {
+     "label": "Lob",
+     "keywords": [
+      "rico",
+      "delicioso",
+      "bueno",
+      "buenisimo",
+      "excelente",
+      "me gusto",
+      "me encanto"
+     ],
+     "example": "¡Estuvo delicioso, gracias!",
+     "exampleDe": "Es war köstlich, danke!",
+     "next": "postre"
+    }
+   ]
+  },
+  "postre": {
+   "speaker": "Mesonero",
+   "es": "¡Qué bueno! ¿Les traigo un postre o un cafecito?",
+   "de": "Wie schön! Darf ich Ihnen eine Nachspeise oder einen Kaffee bringen?",
+   "task": "Nimm einen Kaffee – oder bitte um die Rechnung.",
+   "options": [
+    {
+     "label": "Kaffee",
+     "keywords": [
+      "cafe*",
+      "postre",
+      "si"
+     ],
+     "example": "Sí, dos cafés, por favor.",
+     "exampleDe": "Ja, zwei Kaffee, bitte.",
+     "next": "cafes"
+    },
+    {
+     "label": "Rechnung",
+     "keywords": [
+      "cuenta",
+      "pagar",
+      "no gracias"
+     ],
+     "example": "No, gracias. La cuenta, por favor.",
+     "exampleDe": "Nein danke. Die Rechnung, bitte.",
+     "next": "cuenta"
+    }
+   ]
+  },
+  "cafes": {
+   "speaker": "Mesonero",
+   "es": "Aquí tienen sus cafés.",
+   "de": "Hier sind Ihre Kaffees.",
+   "task": "Bitte um die Rechnung.",
+   "options": [
+    {
+     "label": "Rechnung",
+     "keywords": [
+      "cuenta",
+      "pagar"
+     ],
+     "example": "Gracias. ¿Nos trae la cuenta, por favor?",
+     "exampleDe": "Danke. Bringen Sie uns die Rechnung?",
+     "next": "cuenta"
+    }
+   ]
+  },
+  "cuenta": {
+   "speaker": "Mesonero",
+   "es": "Son cuarenta y cinco dólares. ¿Efectivo o tarjeta?",
+   "de": "Das macht 45 Dollar. Bar oder mit Karte?",
+   "task": "Sag, wie du zahlst.",
+   "options": [
+    {
+     "label": "Karte",
+     "keywords": [
+      "tarjeta"
+     ],
+     "example": "Con tarjeta, por favor.",
+     "exampleDe": "Mit Karte, bitte.",
+     "next": "fin"
+    },
+    {
+     "label": "Bar",
+     "keywords": [
+      "efectivo",
+      "aqui tiene"
+     ],
+     "example": "En efectivo. Aquí tiene.",
+     "exampleDe": "Bar. Bitte schön.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Mesonero",
+   "es": "Muchas gracias. ¡Vuelvan pronto!",
+   "de": "Vielen Dank. Kommen Sie bald wieder!"
+  }
+ }
+}

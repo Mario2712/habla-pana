@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Benachrichtigungs-Symbol: Sprechblase mit Play-Dreieck -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2C6.48,2 2,5.92 2,10.75c0,2.63 1.33,4.98 3.43,6.58L4.5,22l5.02,-2.62C10.32,19.55 11.15,19.6 12,19.6c5.52,0 10,-3.92 10,-8.85S17.52,2 12,2zM10,14.5v-7.5l6,3.75L10,14.5z" />
+</vector>

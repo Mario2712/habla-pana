@@ -1,0 +1,1118 @@
+{
+ "id": "l01",
+ "number": 1,
+ "title": "¡Hola! ¿Qué tal?",
+ "subtitle": "Grüßen und sich vorstellen",
+ "minutes": 15,
+ "cover": "👋",
+ "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann jemanden zu jeder Tageszeit begrüßen.",
+  "Ich kann fragen, wie es jemandem geht, und antworten.",
+  "Ich kann mich vorstellen und nach dem Namen fragen."
+ ],
+ "homework": "Begrüß deine Frau heute auf Spanisch und frag sie, wie es ihr geht. Antworte auch auf ihre Frage!",
+ "travel": [
+  {
+   "es": "Hola, ¿qué tal?",
+   "de": "Hallo, wie geht's?"
+  },
+  {
+   "es": "Me llamo …",
+   "de": "Ich heiße …"
+  },
+  {
+   "es": "Mucho gusto.",
+   "de": "Freut mich."
+  },
+  {
+   "es": "Gracias.",
+   "de": "Danke."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Guten Morgen!",
+   "es": "¡Buenos ___!",
+   "options": [
+    "días",
+    "tardes",
+    "noches"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie geht's dir?",
+   "es": "¿Cómo ___?",
+   "options": [
+    "estás",
+    "llamas",
+    "tal"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wie heißt du?",
+   "es": "¿Cómo te ___?",
+   "options": [
+    "llamo",
+    "llamas",
+    "estás"
+   ],
+   "answer": 1,
+   "explanation": "Ich heiße: me llamo. Du heißt: te llamas."
+  },
+  {
+   "type": "gap",
+   "de": "Sehr gut, danke.",
+   "es": "___ bien, gracias.",
+   "options": [
+    "Muy",
+    "Más",
+    "Mucho"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Eine Nachbarin grüßt dich am Morgen.",
+   "speaker": "Carmen",
+   "prompt": "¡Buenos días! ¿Cómo estás?",
+   "accepted": [
+    "bien",
+    "muy bien",
+    "estoy bien",
+    "buenos días"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Muy bien, gracias. ¿Y tú?"
+  },
+  {
+   "type": "respond",
+   "situation": "Jemand stellt sich dir vor. Antworte freundlich!",
+   "speaker": "Carmen",
+   "prompt": "Hola, me llamo Carmen. Mucho gusto.",
+   "accepted": [
+    "igualmente",
+    "mucho gusto",
+    "me llamo",
+    "soy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Igualmente. Me llamo Ana."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will wissen, wie du heißt.",
+   "speaker": "Andrés",
+   "prompt": "¿Cómo te llamas?",
+   "accepted": [
+    "me llamo",
+    "soy"
+   ],
+   "tip": "Zum Beispiel: Me llamo Lukas."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Willkommen",
+   "text": "Lektion 1 · Grüßen und sich vorstellen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Schön, dass du da bist!"
+    },
+    {
+     "de": "Hier lernst du Spanisch, wie man es in Lateinamerika spricht."
+    },
+    {
+     "de": "Damit verstehen dich alle. Von Mexiko bis Argentinien!"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Begleitet wirst du von Andrés."
+    },
+    {
+     "de": "Er ist 32 und kommt aus Acarigua, in Venezuela."
+    },
+    {
+     "de": "Ab und zu verrät er dir, wie man's bei ihm zu Hause sagt."
+    },
+    {
+     "de": "Das erkennst du an der kleinen Flagge."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wusstest du das?"
+    },
+    {
+     "de": "Rund 500 Millionen Menschen sprechen Spanisch als Muttersprache."
+    },
+    {
+     "de": "Die meisten leben in Lateinamerika."
+    },
+    {
+     "de": "Und das Land mit den meisten Sprechern? Nicht Spanien. Sondern Mexiko!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "So läuft's: Du hörst einen deutschen Satz."
+    },
+    {
+     "de": "Du sagst ihn auf Spanisch. Laut!"
+    },
+    {
+     "de": "Dann hörst du die Lösung."
+    },
+    {
+     "de": "Fehler? Super! Genau so lernst du. Los geht's!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Vor dem Café",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Hola, Carmen! ¿Cómo estás?",
+     "de": "Hallo, Carmen! Wie geht's dir?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Hola, Andrés! Muy bien, ¿y tú?",
+     "de": "Hallo, Andrés! Sehr gut, und dir?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bien, gracias. Mira, él es Lukas.",
+     "de": "Gut, danke. Schau, das ist Lukas."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Hola, Lukas. Mucho gusto.",
+     "de": "Hallo, Lukas. Freut mich."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Igualmente. ¿Cómo te llamas?",
+     "de": "Gleichfalls. Wie heißt du?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Me llamo Carmen. ¡Bienvenido!",
+     "de": "Ich heiße Carmen. Willkommen!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Hallo sagen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Fangen wir ganz einfach an:"
+    },
+    {
+     "es": "Hola."
+    },
+    {
+     "de": "Hörst du's? Das H ist stumm. Also nur:"
+    },
+    {
+     "es": "Hola."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hallo!",
+   "es": "¡Hola!"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, Carmen!",
+   "es": "¡Hola, Carmen!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Guten Morgen!"
+    },
+    {
+     "es": "¡Buenos días!"
+    },
+    {
+     "de": "Ab Mittag:"
+    },
+    {
+     "es": "¡Buenas tardes!"
+    },
+    {
+     "de": "Und am Abend:"
+    },
+    {
+     "es": "¡Buenas noches!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Guten Morgen!",
+   "es": "¡Buenos días!"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Tag! (am Nachmittag)",
+   "es": "¡Buenas tardes!"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Abend!",
+   "es": "¡Buenas noches!"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Abend, Carmen!",
+   "es": "¡Buenas noches, Carmen!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zu lang? In ganz Lateinamerika hörst du auch einfach:"
+    },
+    {
+     "es": "¡Buenas!"
+    },
+    {
+     "de": "Passt immer. Morgens, mittags, abends. Perfekt für den Laden ums Eck!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Grüß Gott! (kurz, zu jeder Tageszeit)",
+   "es": "¡Buenas!"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Morgen, Andrés!",
+   "es": "¡Buenos días, Andrés!"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "hola",
+     "de": "hallo"
+    },
+    {
+     "es": "buenos días",
+     "de": "guten Morgen"
+    },
+    {
+     "es": "buenas tardes",
+     "de": "guten Tag (nachmittags)"
+    },
+    {
+     "es": "buenas noches",
+     "de": "guten Abend"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wie geht's?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie geht's dir?"
+    },
+    {
+     "es": "¿Cómo estás?"
+    },
+    {
+     "de": "Schon gesehen? Das Fragezeichen steht auch vorne. Auf dem Kopf!"
+    },
+    {
+     "de": "Beim Sprechen geht einfach die Stimme am Ende hoch."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie geht's dir?",
+   "es": "¿Cómo estás?"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, wie geht's dir?",
+   "es": "Hola, ¿cómo estás?"
+  },
+  {
+   "type": "practice",
+   "de": "Guten Morgen, Carmen! Wie geht's dir?",
+   "es": "¡Buenos días, Carmen! ¿Cómo estás?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch kürzer, und überall beliebt:"
+    },
+    {
+     "es": "¿Qué tal?"
+    },
+    {
+     "de": "Das heißt: Wie geht's? Wie läuft's?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie läuft's?",
+   "es": "¿Qué tal?"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo! Wie läuft's?",
+   "es": "¡Hola! ¿Qué tal?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und die Antwort? Mir geht's gut:"
+    },
+    {
+     "es": "Estoy bien."
+    },
+    {
+     "de": "Oder kurz:"
+    },
+    {
+     "es": "Bien."
+    },
+    {
+     "de": "Und wenn's richtig gut läuft:"
+    },
+    {
+     "es": "Muy bien!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mir geht's gut.",
+   "es": "Estoy bien."
+  },
+  {
+   "type": "practice",
+   "de": "Gut.",
+   "es": "Bien."
+  },
+  {
+   "type": "practice",
+   "de": "Sehr gut!",
+   "es": "¡Muy bien!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Danke?"
+    },
+    {
+     "es": "Gracias."
+    },
+    {
+     "de": "Hör genau hin! In Lateinamerika klingt das C wie ein S."
+    },
+    {
+     "de": "Gra-sias."
+    },
+    {
+     "de": "Und du?"
+    },
+    {
+     "es": "¿Y tú?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Danke.",
+   "es": "Gracias."
+  },
+  {
+   "type": "practice",
+   "de": "Und du?",
+   "es": "¿Y tú?"
+  },
+  {
+   "type": "practice",
+   "de": "Gut, danke.",
+   "es": "Bien, gracias."
+  },
+  {
+   "type": "practice",
+   "de": "Sehr gut, danke. Und du?",
+   "es": "Muy bien, gracias, ¿y tú?"
+  },
+  {
+   "type": "build",
+   "de": "Gut, danke. Und du?",
+   "es": "Bien, gracias, ¿y tú?",
+   "extra": [
+    "estoy"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Hola, ¿qué tal?",
+   "options": [
+    "Hallo, wie läuft's?",
+    "Hallo, wie heißt du?",
+    "Guten Abend!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt wird's kurz venezolanisch!"
+    },
+    {
+     "de": "Unter Freunden sagt man dort oft:"
+    },
+    {
+     "es": "¡Epa!"
+    },
+    {
+     "de": "Locker und herzlich. Und ein Kumpel ist ein"
+    },
+    {
+     "es": "pana."
+    },
+    {
+     "de": "Zusammen:"
+    },
+    {
+     "es": "¡Epa, pana!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Hey, Kumpel! (Venezuela)",
+   "es": "¡Epa, pana!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und statt ¿qué tal? fragt Andrés gern:"
+    },
+    {
+     "es": "¿Qué más?"
+    },
+    {
+     "de": "Wörtlich: Was noch? Gemeint ist: Was geht?"
+    },
+    {
+     "de": "Und wenn etwas super ist? Dann ist es"
+    },
+    {
+     "es": "chévere."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Was geht? (Venezuela)",
+   "es": "¿Qué más?"
+  },
+  {
+   "type": "practice",
+   "de": "Super! (Venezuela)",
+   "es": "¡Chévere!"
+  },
+  {
+   "type": "section",
+   "title": "Sich vorstellen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich heiße Andrés:"
+    },
+    {
+     "es": "Me llamo Andrés."
+    },
+    {
+     "de": "Hör genau hin:"
+    },
+    {
+     "es": "llamo."
+    },
+    {
+     "de": "Das Doppel-L klingt in den meisten Ländern wie unser J. Wie in „ja“!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Andrés.",
+   "es": "Me llamo Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Ana.",
+   "es": "Me llamo Ana."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch kürzer:"
+    },
+    {
+     "es": "Soy Andrés."
+    },
+    {
+     "de": "Ich bin Andrés."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Andrés.",
+   "es": "Soy Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, ich bin Ana.",
+   "es": "Hola, soy Ana."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿Cómo estás?",
+     "de": "Wie geht's dir?"
+    },
+    {
+     "es": "¿Cómo te llamas?",
+     "de": "Wie heißt du?"
+    }
+   ],
+   "question": "Welches Wort steckt in beiden Fragen? Und was heißt es wohl?",
+   "options": [
+    "cómo: wie",
+    "qué: was",
+    "tú: du"
+   ],
+   "answer": 0,
+   "explanation": "Mit ¿Cómo …? fragst du nach dem Wie. Das brauchst du ständig."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wie fragst du nach dem Namen?"
+    },
+    {
+     "es": "¿Cómo te llamas?"
+    },
+    {
+     "de": "Das"
+    },
+    {
+     "es": "cómo"
+    },
+    {
+     "de": "kennst du schon. Von"
+    },
+    {
+     "es": "¿Cómo estás?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt du?",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, wie heißt du?",
+   "es": "Hola, ¿cómo te llamas?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich heiße Andrés. Und du?",
+   "es": "Me llamo Andrés, ¿y tú?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Fast geschafft! Freut mich:"
+    },
+    {
+     "es": "Mucho gusto."
+    },
+    {
+     "de": "Und die Antwort? Gleichfalls:"
+    },
+    {
+     "es": "Igualmente."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Freut mich.",
+   "es": "Mucho gusto."
+  },
+  {
+   "type": "practice",
+   "de": "Gleichfalls.",
+   "es": "Igualmente."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin Ana. Freut mich.",
+   "es": "Soy Ana, mucho gusto.",
+   "alt": [
+    "Soy Ana. Mucho gusto."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hallo! Ich heiße Andrés. Freut mich.",
+   "es": "¡Hola! Me llamo Andrés, mucho gusto."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie begrüßt man sich eigentlich?"
+    },
+    {
+     "de": "In Lateinamerika geht's herzlich zu."
+    },
+    {
+     "de": "Frauen bekommen meist einen Kuss auf die Wange. Einen, nicht zwei!"
+    },
+    {
+     "de": "Unter Männern gibt's einen Handschlag. Unter Freunden auch eine Umarmung."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viele Wangenküsse gibt es in Lateinamerika meist zur Begrüßung?",
+   "options": [
+    "Einen",
+    "Zwei",
+    "Drei"
+   ],
+   "answer": 0,
+   "explanation": "Meist nur einen, anders als in Österreich oder Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hast du's gemerkt? Wir duzen hier. Mit"
+    },
+    {
+     "es": "tú."
+    },
+    {
+     "de": "Bei Älteren und Fremden sagt man oft"
+    },
+    {
+     "es": "usted."
+    },
+    {
+     "de": "Das ist das Sie."
+    },
+    {
+     "de": "Und in Kolumbien? Da siezen sich sogar Freunde manchmal!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "pattern",
+   "title": "Begrüßen und fragen",
+   "formula": "¡Gruß, Name! + Frage",
+   "es": "¡{greet}, {name}! {q}",
+   "de": "{greet}, {name}! {q}",
+   "slots": {
+    "greet": [
+     {
+      "es": "Hola",
+      "de": "Hallo"
+     },
+     {
+      "es": "Buenos días",
+      "de": "Guten Morgen"
+     },
+     {
+      "es": "Buenas tardes",
+      "de": "Guten Tag"
+     },
+     {
+      "es": "Buenas noches",
+      "de": "Guten Abend"
+     }
+    ],
+    "name": [
+     {
+      "es": "Carmen",
+      "de": "Carmen"
+     },
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     },
+     {
+      "es": "Ana",
+      "de": "Ana"
+     },
+     {
+      "es": "Lukas",
+      "de": "Lukas"
+     }
+    ],
+    "q": [
+     {
+      "es": "¿Cómo estás?",
+      "de": "Wie geht's dir?"
+     },
+     {
+      "es": "¿Qué tal?",
+      "de": "Wie läuft's?"
+     },
+     {
+      "es": "¿Cómo te llamas?",
+      "de": "Wie heißt du?"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Buenos días, Andrés.",
+   "task": "Sag es für den Nachmittag",
+   "es": "Buenas tardes, Andrés.",
+   "de": "Guten Tag, Andrés (nachmittags)."
+  },
+  {
+   "type": "transform",
+   "from": "Buenas tardes.",
+   "task": "Sag es für den Abend",
+   "es": "Buenas noches.",
+   "de": "Guten Abend."
+  },
+  {
+   "type": "transform",
+   "from": "Me llamo Ana.",
+   "task": "Frag nach dem Namen",
+   "es": "¿Cómo te llamas?",
+   "de": "Wie heißt du?"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy bien.",
+   "task": "Sag: sehr gut",
+   "es": "Estoy muy bien.",
+   "de": "Mir geht es sehr gut.",
+   "alt": [
+    "Muy bien."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Cómo estás?",
+   "task": "Frag lockerer, mit qué tal",
+   "es": "¿Qué tal?",
+   "de": "Wie geht's?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen begrüßt dich auf der Straße. Antworte ihr!",
+   "speaker": "Carmen",
+   "prompt": "¡Hola! ¿Qué tal? ¿Cómo estás?",
+   "accepted": [
+    "bien",
+    "muy bien",
+    "estoy bien",
+    "todo bien"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Muy bien, gracias. ¿Y tú?"
+  },
+  {
+   "type": "speak",
+   "situation": "Carmen ist neu in der Nachbarschaft. Begrüße sie, stell dich vor und frag nach ihr. Sprich ruhig mehrere Sätze nacheinander.",
+   "checks": [
+    {
+     "label": "Begrüßen",
+     "keywords": [
+      "hola",
+      "buenos dias",
+      "buenas tardes",
+      "buenas noches",
+      "buenas"
+     ]
+    },
+    {
+     "label": "Deinen Namen sagen",
+     "keywords": [
+      "me llamo",
+      "soy"
+     ]
+    },
+    {
+     "label": "Nach ihr fragen",
+     "keywords": [
+      "como estas",
+      "que tal",
+      "como te llamas",
+      "y tu"
+     ]
+    },
+    {
+     "label": "Freut mich",
+     "keywords": [
+      "mucho gusto",
+      "igualmente"
+     ]
+    }
+   ],
+   "example": "¡Hola! Me llamo Lukas. Mucho gusto. ¿Cómo te llamas? ¿Qué tal?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "hola",
+     "de": "hallo"
+    },
+    {
+     "es": "buenos días",
+     "de": "guten Morgen"
+    },
+    {
+     "es": "buenas tardes",
+     "de": "guten Tag (nachmittags)"
+    },
+    {
+     "es": "buenas noches",
+     "de": "guten Abend, gute Nacht"
+    },
+    {
+     "es": "¡buenas!",
+     "de": "Grüß dich! (zu jeder Tageszeit)"
+    },
+    {
+     "es": "¿cómo estás?",
+     "de": "wie geht's dir?"
+    },
+    {
+     "es": "¿qué tal?",
+     "de": "wie geht's? wie läuft's?"
+    },
+    {
+     "es": "estoy bien",
+     "de": "mir geht's gut"
+    },
+    {
+     "es": "muy bien",
+     "de": "sehr gut"
+    },
+    {
+     "es": "gracias",
+     "de": "danke"
+    },
+    {
+     "es": "¿y tú?",
+     "de": "und du?"
+    },
+    {
+     "es": "me llamo …",
+     "de": "ich heiße …"
+    },
+    {
+     "es": "¿cómo te llamas?",
+     "de": "wie heißt du?"
+    },
+    {
+     "es": "mucho gusto",
+     "de": "freut mich"
+    },
+    {
+     "es": "igualmente",
+     "de": "gleichfalls"
+    },
+    {
+     "es": "¡epa!",
+     "de": "hey!",
+     "note": "Venezuela"
+    },
+    {
+     "es": "pana",
+     "de": "Kumpel, Freund",
+     "note": "Venezuela"
+    },
+    {
+     "es": "¿qué más?",
+     "de": "was geht?",
+     "note": "Venezuela"
+    },
+    {
+     "es": "chévere",
+     "de": "super, toll",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Vor dem Café",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés trifft vor dem Café seine Bekannte Carmen. Hör zuerst nur zu. Dann kannst du die Übersetzung einblenden.",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Hola, Carmen! ¿Cómo estás?",
+     "de": "Hallo, Carmen! Wie geht's dir?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Hola, Andrés! Muy bien, ¿y tú?",
+     "de": "Hallo, Andrés! Sehr gut, und dir?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bien, gracias. Mira, él es Lukas.",
+     "de": "Gut, danke. Schau, das ist Lukas."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Hola, Lukas. Mucho gusto.",
+     "de": "Hallo, Lukas. Freut mich."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Igualmente. ¿Cómo te llamas?",
+     "de": "Gleichfalls. Wie heißt du?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "Me llamo Carmen. ¡Bienvenido!",
+     "de": "Ich heiße Carmen. Willkommen!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie fragt Andrés Carmen, wie es ihr geht?",
+   "options": [
+    "¿Cómo te llamas?",
+    "¿Cómo estás?",
+    "Mucho gusto."
+   ],
+   "answer": 1,
+   "explanation": "„¿Cómo estás?“ heißt: Wie geht's dir?"
+  },
+  {
+   "type": "quiz",
+   "question": "Was antwortet Lukas auf „Mucho gusto“?",
+   "options": [
+    "Igualmente.",
+    "Gracias.",
+    "Buenas noches."
+   ],
+   "answer": 0,
+   "explanation": "Auf „Mucho gusto“ (freut mich) antwortet man „Igualmente“ (gleichfalls)."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 1 ist geschafft!"
+    },
+    {
+     "de": "Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor."
+    },
+    {
+     "de": "Die neuen Wörter warten im Wiederholungsstapel."
+    },
+    {
+     "de": "Und in Lektion 2? Erzählt Andrés, woher er kommt."
+    }
+   ]
+  }
+ ]
+}

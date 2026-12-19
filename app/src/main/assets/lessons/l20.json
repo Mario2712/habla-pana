@@ -1,0 +1,757 @@
+{
+ "id": "l20",
+ "number": 20,
+ "title": "Rückblick: Unterwegs",
+ "subtitle": "Ankunft bis Einkaufen",
+ "minutes": 20,
+ "cover": "🔁",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann eine ganze Reise auf Spanisch meistern: ankommen, wohnen, fahren, essen, einkaufen.",
+  "Ich kann zwischen du und Sie wechseln."
+ ],
+ "homework": "Spielt zu zweit eine ganze Reise durch: Deine Frau ist Beamtin, Rezeptionistin, Taxifahrerin, Kellnerin und Verkäuferin. Du bist der Tourist, nur auf Spanisch!",
+ "travel": [],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Bringen Sie mich zum Flughafen?",
+   "es": "¿Me ___ al aeropuerto?",
+   "options": [
+    "lleva",
+    "llevas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Haben Sie das in Rot?",
+   "es": "¿Tiene esto en ___?",
+   "options": [
+    "rojo",
+    "roja"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich komme aus Wien.",
+   "es": "___ de Viena.",
+   "options": [
+    "Vengo",
+    "Voy"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Für mich den Fisch.",
+   "es": "Para ___, el pescado.",
+   "options": [
+    "mí",
+    "me",
+    "yo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Du kommst in einer Posada an.",
+   "speaker": "Recepcionista",
+   "prompt": "¡Bienvenido! ¿Tiene reserva?",
+   "accepted": [
+    "tengo una reserva",
+    "si",
+    "no",
+    "a nombre de"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, tengo una reserva a nombre de Lukas."
+  },
+  {
+   "type": "respond",
+   "situation": "Im Laden fragt die Verkäuferin.",
+   "speaker": "Vendedora",
+   "prompt": "¿Qué talla necesita?",
+   "accepted": [
+    "talla",
+    "m",
+    "l",
+    "s",
+    "grande",
+    "pequena"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Talla M, por favor."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Rückblick",
+   "text": "Kapitel 4 geschafft. Zeit für eine ganze Reise!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Du hast fünf Reise-Lektionen geschafft."
+    },
+    {
+     "de": "Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden."
+    },
+    {
+     "de": "Erst ein ehrlicher Blick:"
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Kannst du das? Tipp an, was du schon kannst.",
+   "items": [
+    "Ich kann sagen, woher ich komme und wie lange ich bleibe.",
+    "Ich kann am Flughafen nach dem Weg, Gepäck und Geld fragen.",
+    "Ich kann in einer Unterkunft einchecken.",
+    "Ich kann höflich mit usted fragen.",
+    "Ich kann sagen, wenn etwas nicht funktioniert.",
+    "Ich kann ein Taxi nehmen und den Preis vorher klären.",
+    "Ich kann nach Bussen und Abfahrtszeiten fragen.",
+    "Ich kann höfliche Aufforderungen verstehen und geben.",
+    "Ich kann im Restaurant bestellen und nach Empfehlungen fragen.",
+    "Ich kann sagen, was ich nicht esse oder vertrage.",
+    "Ich kann Essen loben und die Rechnung verlangen.",
+    "Ich kann nach Farben und Größen fragen.",
+    "Ich kann sagen, ob etwas passt, und anprobieren.",
+    "Ich kann fragen, wie ich bezahlen kann."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Eine ganze Reise"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Stell dir vor: Du landest gerade. Los geht's!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Guten Tag. Ich komme aus Österreich und bleibe zwei Wochen.",
+   "es": "Buenas tardes. Vengo de Austria y me quedo dos semanas."
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier einen Geldautomaten?",
+   "es": "¿Hay un cajero automático por aquí?"
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mich zur Posada? Was kostet das?",
+   "es": "¿Me lleva a la posada? ¿Cuánto cuesta?"
+  },
+  {
+   "type": "practice",
+   "de": "Fahren Sie geradeaus und halten Sie an der Ecke.",
+   "es": "Siga derecho y pare en la esquina."
+  },
+  {
+   "type": "practice",
+   "de": "Guten Abend. Ich habe eine Reservierung für drei Nächte.",
+   "es": "Buenas noches. Tengo una reserva para tres noches."
+  },
+  {
+   "type": "practice",
+   "de": "Die Klimaanlage funktioniert nicht. Können Sie mir helfen?",
+   "es": "El aire acondicionado no funciona. ¿Me puede ayudar?"
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mir die Karte? Was empfehlen Sie mir?",
+   "es": "¿Me trae la carta? ¿Qué me recomienda?"
+  },
+  {
+   "type": "practice",
+   "de": "Für mich das Hähnchen, aber nicht scharf.",
+   "es": "Para mí, el pollo, pero sin picante."
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie dieses Hemd in Blau, Größe M?",
+   "es": "¿Tiene esta camisa en azul, talla M?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist mir zu groß. Haben Sie eine kleinere?",
+   "es": "Me queda grande. ¿Tiene una más pequeña?"
+  },
+  {
+   "type": "practice",
+   "de": "Kann ich mit Karte zahlen?",
+   "es": "¿Puedo pagar con tarjeta?"
+  },
+  {
+   "type": "grammar",
+   "title": "Die wichtigsten Fragen unterwegs",
+   "header": [
+    "Frage",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "¿Dónde está …?",
+     "Wo ist …?"
+    ],
+    [
+     "¿Hay … por aquí?",
+     "Gibt es hier in der Nähe …?"
+    ],
+    [
+     "¿Cuánto cuesta …?",
+     "Was kostet …?"
+    ],
+    [
+     "¿Me lleva a …?",
+     "Bringen Sie mich zu …?"
+    ],
+    [
+     "¿Me puede ayudar?",
+     "Können Sie mir helfen?"
+    ],
+    [
+     "¿Tiene …?",
+     "Haben Sie …?"
+    ],
+    [
+     "¿A qué hora sale …?",
+     "Wann fährt … ab?"
+    ]
+   ],
+   "note": "Mit diesen sieben Fragen kommst du durch fast jede Reise."
+  },
+  {
+   "type": "listen",
+   "es": "Vengo de Viena, me quedo diez días y visito a mi familia.",
+   "options": [
+    "Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie.",
+    "Ich fahre nach Wien und bleibe zehn Tage.",
+    "Meine Familie kommt aus Wien."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Bringen Sie mich zum Flughafen?",
+   "es": "¿Me lleva al aeropuerto?",
+   "extra": [
+    "llevas"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "vengo de",
+     "de": "ich komme aus"
+    },
+    {
+     "es": "me quedo",
+     "de": "ich bleibe"
+    },
+    {
+     "es": "¿me lleva?",
+     "de": "bringen Sie mich?"
+    },
+    {
+     "es": "¿me trae?",
+     "de": "bringen Sie mir?"
+    },
+    {
+     "es": "me queda",
+     "de": "es passt mir"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Muster aus Kapitel 4"
+  },
+  {
+   "type": "pattern",
+   "title": "Bei der Einreise",
+   "formula": "Me quedo + Zeit. + Grund",
+   "es": "Me quedo {time}. {why}.",
+   "de": "Ich bleibe {time}. {why}.",
+   "slots": {
+    "time": [
+     {
+      "es": "una semana",
+      "de": "eine Woche"
+     },
+     {
+      "es": "dos semanas",
+      "de": "zwei Wochen"
+     },
+     {
+      "es": "diez días",
+      "de": "zehn Tage"
+     },
+     {
+      "es": "un mes",
+      "de": "einen Monat"
+     }
+    ],
+    "why": [
+     {
+      "es": "Estoy de vacaciones",
+      "de": "Ich bin im Urlaub"
+     },
+     {
+      "es": "Visito a mi familia",
+      "de": "Ich besuche meine Familie"
+     },
+     {
+      "es": "Visito a unos amigos",
+      "de": "Ich besuche Freunde"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "pattern",
+   "title": "Taxi",
+   "formula": "¿Me lleva a/al … ? ¿Cuánto cuesta?",
+   "es": "¿Me lleva {place}? ¿Cuánto cuesta?",
+   "de": "Bringen Sie mich {place}? Was kostet das?",
+   "slots": {
+    "place": [
+     {
+      "es": "al centro",
+      "de": "ins Zentrum"
+     },
+     {
+      "es": "al aeropuerto",
+      "de": "zum Flughafen"
+     },
+     {
+      "es": "a la posada",
+      "de": "zur Posada"
+     },
+     {
+      "es": "al terminal",
+      "de": "zum Busbahnhof"
+     },
+     {
+      "es": "a la playa",
+      "de": "an den Strand"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "pattern",
+   "title": "Bestellen",
+   "formula": "Para + Person + Gericht",
+   "es": "Para {who}, {food}, por favor.",
+   "de": "Für {who} {food}, bitte.",
+   "slots": {
+    "who": [
+     {
+      "es": "mí",
+      "de": "mich"
+     },
+     {
+      "es": "mi esposa",
+      "de": "meine Frau"
+     },
+     {
+      "es": "mi amigo",
+      "de": "meinen Freund"
+     },
+     {
+      "es": "la niña",
+      "de": "das Mädchen"
+     }
+    ],
+    "food": [
+     {
+      "es": "el pollo",
+      "de": "das Hähnchen"
+     },
+     {
+      "es": "el pescado",
+      "de": "den Fisch"
+     },
+     {
+      "es": "la carne",
+      "de": "das Fleisch"
+     },
+     {
+      "es": "una ensalada",
+      "de": "einen Salat"
+     },
+     {
+      "es": "una sopa",
+      "de": "eine Suppe"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Kleidung und Farben",
+   "formula": "Ding + Farbe",
+   "es": "Busco {thing} {color}.",
+   "de": "Ich suche {thing} {color}.",
+   "slots": {
+    "thing": [
+     {
+      "es": "una camisa",
+      "de": "ein Hemd"
+     },
+     {
+      "es": "un pantalón",
+      "de": "eine Hose"
+     },
+     {
+      "es": "un vestido",
+      "de": "ein Kleid"
+     },
+     {
+      "es": "una bolsa",
+      "de": "eine Tasche"
+     }
+    ],
+    "color": [
+     {
+      "es": "azul",
+      "de": "in Blau"
+     },
+     {
+      "es": "verde",
+      "de": "in Grün"
+     },
+     {
+      "es": "de color negro",
+      "de": "in Schwarz"
+     },
+     {
+      "es": "de color blanco",
+      "de": "in Weiß"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "dialog",
+   "title": "Ein Tag in Mérida",
+   "intro": "Lukas erzählt Andrés am Telefon von seinem Tag.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas! ¿Qué tal Mérida?",
+     "de": "Lukas! Wie ist Mérida?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Muy bonito! Fui en taxi al centro. El taxista fue muy amable.",
+     "de": "Sehr schön! Ich bin mit dem Taxi ins Zentrum gefahren. Der Taxifahrer war sehr nett."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y comiste algo?",
+     "de": "Und hast du was gegessen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, una sopa y una arepa. El mesonero me recomendó la trucha.",
+     "de": "Ja, eine Suppe und eine Arepa. Der Kellner hat mir die Forelle empfohlen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡La trucha de Mérida es famosa! ¿Y compraste algo?",
+     "de": "Die Forelle aus Mérida ist berühmt! Und hast du was gekauft?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, una chaqueta. ¡Aquí hace frío!",
+     "de": "Ja, eine Jacke. Hier ist es kalt!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Claro, estás en los Andes, pana!",
+     "de": "Klar, du bist in den Anden, Kumpel!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie ist Lukas ins Zentrum gekommen?",
+   "options": [
+    "Mit dem Bus",
+    "Mit dem Taxi",
+    "Zu Fuß"
+   ],
+   "answer": 1,
+   "explanation": "„Fui en taxi al centro.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum hat Lukas eine Jacke gekauft?",
+   "options": [
+    "Es regnet",
+    "Es ist kalt in Mérida",
+    "Sie war billig"
+   ],
+   "answer": 1,
+   "explanation": "„¡Aquí hace frío!“ Mérida liegt hoch in den Anden."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Buenas noches, tengo una reserva a nombre de Lukas para dos noches.",
+   "options": [
+    "Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.",
+    "Guten Abend, ich möchte zwei Zimmer.",
+    "Ich habe keine Reservierung."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¿Me lleva al terminal? El bus sale a las seis.",
+   "options": [
+    "Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs.",
+    "Bringen Sie mich zum Flughafen? Der Flug geht um sechs.",
+    "Wo ist die Haltestelle?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Bringen Sie mich ins Zentrum?",
+   "es": "¿Me ___ al centro?",
+   "options": [
+    "lleva",
+    "llevo",
+    "llevas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Es ist mir zu groß.",
+   "es": "Me ___ grande.",
+   "options": [
+    "queda",
+    "quedo",
+    "quedas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich komme aus Österreich.",
+   "es": "___ de Austria.",
+   "options": [
+    "Vengo",
+    "Viene",
+    "Voy"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Die Kellnerin fragt nach deiner Bestellung.",
+   "speaker": "Mesonera",
+   "prompt": "¿Qué le traigo?",
+   "accepted": [
+    "para mi",
+    "me trae",
+    "quiero",
+    "pollo",
+    "pescado",
+    "carne",
+    "sopa",
+    "ensalada",
+    "pabellon"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Para mí, el pollo, sin picante."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Rezeptionist fragt nach deinem Aufenthalt.",
+   "speaker": "Recepcionista",
+   "prompt": "¿Cuántas noches se queda?",
+   "accepted": [
+    "noche",
+    "me quedo"
+   ],
+   "tip": "Zum Beispiel: Me quedo tres noches."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Wien und bleibe zehn Tage. Ich besuche meine Familie.",
+   "es": "Soy de Viena y me quedo diez días. Visito a mi familia.",
+   "note": "🔁 Lektion 2 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern bin ich mit dem Taxi zur Posada gefahren.",
+   "es": "Ayer fui a la posada en taxi.",
+   "note": "🔁 Lektion 13 + 16 + 17"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Fisch, aber heute möchte ich das Huhn.",
+   "es": "Me gusta el pescado, pero hoy quiero el pollo.",
+   "note": "🔁 Lektion 8 + 18"
+  },
+  {
+   "type": "practice",
+   "de": "Morgen suche ich ein rotes Kleid für meine Frau.",
+   "es": "Mañana voy a buscar un vestido rojo para mi esposa.",
+   "note": "🔁 Lektion 10 + 19"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "¿Tienes una habitación?",
+   "task": "Frag höflich (usted)",
+   "es": "¿Tiene una habitación?",
+   "de": "Haben Sie ein Zimmer?"
+  },
+  {
+   "type": "transform",
+   "from": "Paro aquí.",
+   "task": "Mach daraus eine Bitte an den Fahrer",
+   "es": "Pare aquí, por favor.",
+   "de": "Halten Sie hier, bitte.",
+   "alt": [
+    "Pare aquí."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Una camisa blanca.",
+   "task": "Sag es für Schuhe",
+   "es": "Unos zapatos blancos.",
+   "de": "Weiße Schuhe.",
+   "alt": [
+    "Los zapatos blancos."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés se queda dos semanas.",
+   "de": "Andrés bleibt zwei Wochen.",
+   "alt": [
+    "Se queda dos semanas."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Hoy voy al centro.",
+   "task": "Sag es für gestern",
+   "es": "Ayer fui al centro.",
+   "de": "Gestern war ich im Zentrum."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Valentina von deiner Reise: wie du angekommen bist, wo du wohnst, wie du gefahren bist, was du gegessen und gekauft hast.",
+   "checks": [
+    {
+     "label": "Ankunft",
+     "keywords": [
+      "vengo de",
+      "me quedo",
+      "llegue"
+     ]
+    },
+    {
+     "label": "Unterkunft",
+     "keywords": [
+      "posada",
+      "hotel",
+      "habitacion"
+     ]
+    },
+    {
+     "label": "Fahren",
+     "keywords": [
+      "taxi",
+      "bus"
+     ]
+    },
+    {
+     "label": "Essen",
+     "keywords": [
+      "comi",
+      "pollo",
+      "pescado",
+      "arepa",
+      "sopa",
+      "rico",
+      "delicioso"
+     ]
+    },
+    {
+     "label": "Einkaufen",
+     "keywords": [
+      "compre",
+      "camisa",
+      "vestido",
+      "chaqueta",
+      "talla"
+     ]
+    }
+   ],
+   "example": "Vengo de Viena y me quedo dos semanas. Estoy en una posada muy bonita. Ayer fui en taxi al centro y comí una arepa muy rica. Compré una chaqueta azul."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Du kannst eine ganze Reise auf Spanisch erleben."
+    },
+    {
+     "de": "In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,939 @@
+{
+ "id": "l24",
+ "number": 24,
+ "title": "¿Aló?",
+ "subtitle": "Telefonieren und Nachrichten",
+ "minutes": 20,
+ "cover": "📱",
+ "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
+ "goals": [
+  "Ich kann telefonieren und mich melden.",
+  "Ich kann Freunde um etwas bitten: llámame, escríbeme.",
+  "Ich kann Nummern austauschen und mich verabreden."
+ ],
+ "homework": "Schick deiner Frau heute eine Sprachnachricht auf Spanisch, mindestens drei Sätze. Und bitte sie, auf Spanisch zu antworten!",
+ "travel": [
+  {
+   "es": "¿Aló?",
+   "de": "Hallo? (am Telefon)"
+  },
+  {
+   "es": "No te escucho bien.",
+   "de": "Ich höre dich nicht gut."
+  },
+  {
+   "es": "¿Me pasas tu número?",
+   "de": "Gibst du mir deine Nummer?"
+  },
+  {
+   "es": "Mándame la dirección, por favor.",
+   "de": "Schick mir bitte die Adresse."
+  },
+  {
+   "es": "Te llamo más tarde.",
+   "de": "Ich rufe dich später an."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ruf mich an!",
+   "es": "¡___!",
+   "options": [
+    "Llámame",
+    "Me llama",
+    "Llamo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Die Verbindung ist abgebrochen.",
+   "es": "Se ___.",
+   "options": [
+    "cortó",
+    "corta",
+    "corto"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich höre dich nicht gut.",
+   "es": "No te ___ bien.",
+   "options": [
+    "escucho",
+    "escuchas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Schreib mir!",
+   "es": "¡___!",
+   "options": [
+    "Escríbeme",
+    "Me escribe",
+    "Escribo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Jemand ruft dich an.",
+   "speaker": "Valentina",
+   "prompt": "¿Aló? ¿Quién habla?",
+   "accepted": [
+    "habla",
+    "soy",
+    "hola"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Hola! Habla Lukas."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will deine Nummer.",
+   "speaker": "Andrés",
+   "prompt": "¿Me pasas tu número?",
+   "accepted": [
+    "mi numero",
+    "si",
+    "claro"
+   ],
+   "tip": "Zum Beispiel: ¡Claro! Mi número es …"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe mein Handy verloren.",
+   "es": "Perdí mi celular."
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe nicht.",
+   "es": "No entiendo."
+  },
+  {
+   "type": "practice",
+   "de": "Können Sie das wiederholen?",
+   "es": "¿Me puede repetir?"
+  },
+  {
+   "type": "practice",
+   "de": "Was machst du gerade?",
+   "es": "¿Qué estás haciendo?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Schlechte Verbindung",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Aló?",
+     "de": "Hallo?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Hola, Andrés! Habla Valentina.",
+     "de": "Hallo, Andrés! Hier ist Valentina."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Valentina! No te escucho bien. ¿Dónde estás?",
+     "de": "Valentina! Ich höre dich nicht gut. Wo bist du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Estoy en el bus. ¿Me escuchas ahora?",
+     "de": "Ich bin im Bus. Hörst du mich jetzt?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, ahora sí. ¿Qué pasó?",
+     "de": "Ja, jetzt schon. Was gibt's?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Mañana voy a Acarigua. ¿Nos vemos?",
+     "de": "Morgen komme ich nach Acarigua. Sehen wir uns?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Claro! Mándame un audio cuando llegues.",
+     "de": "Klar! Schick mir eine Sprachnachricht, wenn du ankommst."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Dale! … ¿Aló? ¿Andrés? ¡Se cortó!",
+     "de": "Abgemacht! … Hallo? Andrés? Die Verbindung ist weg!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "¿Aló?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Handy klingelt! In Venezuela und vielen anderen Ländern meldet man sich mit:"
+    },
+    {
+     "es": "¿Aló?"
+    },
+    {
+     "de": "Und dann:"
+    },
+    {
+     "es": "Habla Lukas."
+    },
+    {
+     "de": "Hier spricht Lukas."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Hallo? (am Telefon)",
+   "es": "¿Aló?"
+  },
+  {
+   "type": "practice",
+   "de": "Hier spricht Lukas.",
+   "es": "Habla Lukas."
+  },
+  {
+   "type": "practice",
+   "de": "Wer ist dran?",
+   "es": "¿Quién habla?"
+  },
+  {
+   "type": "practice",
+   "de": "Ist Valentina da?",
+   "es": "¿Está Valentina?"
+  },
+  {
+   "type": "practice",
+   "de": "Einen Moment, bitte.",
+   "es": "Un momento, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Schlechte Verbindung?"
+    },
+    {
+     "es": "No te escucho bien."
+    },
+    {
+     "de": "Ich höre dich nicht gut."
+    },
+    {
+     "es": "Se cortó."
+    },
+    {
+     "de": "Die Verbindung ist weg."
+    },
+    {
+     "es": "Te llamo más tarde."
+    },
+    {
+     "de": "Ich rufe dich später an."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich höre dich nicht gut.",
+   "es": "No te escucho bien."
+  },
+  {
+   "type": "practice",
+   "de": "Die Verbindung ist abgebrochen.",
+   "es": "Se cortó."
+  },
+  {
+   "type": "practice",
+   "de": "Ich rufe dich später an.",
+   "es": "Te llamo más tarde."
+  },
+  {
+   "type": "practice",
+   "de": "Rufst du mich morgen an?",
+   "es": "¿Me llamas mañana?"
+  },
+  {
+   "type": "section",
+   "title": "Ruf mich an!"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Llama a Carmen.",
+     "de": "Ruf Carmen an."
+    },
+    {
+     "es": "Llámame.",
+     "de": "Ruf mich an."
+    },
+    {
+     "es": "Escribe un mensaje.",
+     "de": "Schreib eine Nachricht."
+    },
+    {
+     "es": "Escríbeme.",
+     "de": "Schreib mir."
+    }
+   ],
+   "question": "Wo steht das me bei einer Aufforderung?",
+   "options": [
+    "Hinten am Verb angehängt",
+    "Vor dem Verb",
+    "Gar nicht"
+   ],
+   "answer": 0,
+   "explanation": "Bei Aufforderungen hängt me hinten dran: llámame, escríbeme. Der Akzent hält die Betonung an ihrem Platz."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Unter Freunden fordert man so auf:"
+    },
+    {
+     "es": "Llama. Escribe."
+    },
+    {
+     "de": "Ruf an. Schreib."
+    },
+    {
+     "de": "Mit mir:"
+    },
+    {
+     "es": "Llámame. Escríbeme."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich an!",
+   "es": "¡Llámame!"
+  },
+  {
+   "type": "practice",
+   "de": "Schreib mir!",
+   "es": "¡Escríbeme!"
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich morgen an.",
+   "es": "Llámame mañana."
+  },
+  {
+   "type": "practice",
+   "de": "Schreib mir auf WhatsApp.",
+   "es": "Escríbeme por WhatsApp."
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir eine Sprachnachricht.",
+   "es": "Mándame un audio."
+  },
+  {
+   "type": "practice",
+   "de": "Warte auf mich!",
+   "es": "¡Espérame!"
+  },
+  {
+   "type": "grammar",
+   "title": "Aufforderungen unter Freunden",
+   "header": [
+    "Verb",
+    "du!",
+    "mit mir"
+   ],
+   "rows": [
+    [
+     "llamar",
+     "llama",
+     "llámame"
+    ],
+    [
+     "escribir",
+     "escribe",
+     "escríbeme"
+    ],
+    [
+     "mandar",
+     "manda",
+     "mándame"
+    ],
+    [
+     "esperar",
+     "espera",
+     "espérame"
+    ],
+    [
+     "ayudar",
+     "ayuda",
+     "ayúdame"
+    ]
+   ],
+   "note": "Die du-Aufforderung sieht aus wie die er-Form: él llama, ¡llama! Und me hängt sich hinten an.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Bitten unter Freunden",
+   "formula": "Aufforderung + me + Zeit",
+   "es": "{a} {when}, por favor.",
+   "de": "{a} {when}, bitte.",
+   "slots": {
+    "a": [
+     {
+      "es": "escríbeme",
+      "de": "schreib mir"
+     },
+     {
+      "es": "ayúdame",
+      "de": "hilf mir"
+     },
+     {
+      "es": "contéstame",
+      "de": "antworte mir"
+     }
+    ],
+    "when": [
+     {
+      "es": "mañana",
+      "de": "morgen"
+     },
+     {
+      "es": "esta noche",
+      "de": "heute Abend"
+     },
+     {
+      "es": "más tarde",
+      "de": "später"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Nummern und Nachrichten"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gibst du mir deine Nummer?"
+    },
+    {
+     "es": "¿Me pasas tu número?"
+    },
+    {
+     "de": "Nummern sagt man oft Ziffer für Ziffer:"
+    },
+    {
+     "es": "Mi número es cero, seis, seis, cuatro …"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was ist deine Nummer?",
+   "es": "¿Cuál es tu número?"
+  },
+  {
+   "type": "practice",
+   "de": "Gibst du mir deine Nummer?",
+   "es": "¿Me pasas tu número?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich schreibe dir auf WhatsApp.",
+   "es": "Te escribo por WhatsApp."
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir bitte die Adresse.",
+   "es": "Mándame la dirección, por favor."
+  },
+  {
+   "type": "build",
+   "de": "Ruf mich morgen an.",
+   "es": "Llámame mañana.",
+   "extra": [
+    "llama"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "No te escucho bien. Te llamo más tarde.",
+   "options": [
+    "Ich höre dich nicht gut. Ich rufe dich später an.",
+    "Ruf mich später an.",
+    "Ich höre dich gut."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "¿aló?",
+     "de": "Hallo? (Telefon)"
+    },
+    {
+     "es": "se cortó",
+     "de": "die Verbindung ist weg"
+    },
+    {
+     "es": "llámame",
+     "de": "ruf mich an"
+    },
+    {
+     "es": "escríbeme",
+     "de": "schreib mir"
+    },
+    {
+     "es": "un audio",
+     "de": "eine Sprachnachricht"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Venezolaner lieben"
+    },
+    {
+     "es": "audios."
+    },
+    {
+     "de": "Sprachnachrichten, gern auch mal fünf Minuten lang!"
+    },
+    {
+     "de": "Und wenn's schnell gehen soll: Mándame un audio."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In ganz Lateinamerika läuft fast alles über WhatsApp."
+    },
+    {
+     "de": "Auch Ärzte, Läden, Taxis und Posadas."
+    },
+    {
+     "de": "Und am Telefon? In Mexiko meldet man sich übrigens mit"
+    },
+    {
+     "es": "¿Bueno?"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie meldet man sich in Mexiko am Telefon?",
+   "options": [
+    "¿Aló?",
+    "¿Bueno?",
+    "¿Diga?"
+   ],
+   "answer": 1,
+   "explanation": "In Mexiko „¿Bueno?“, in Venezuela „¿Aló?“, in Spanien „¿Diga?“."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ländervorwahlen: Venezuela +58, Kolumbien +57, Mexiko +52."
+    },
+    {
+     "de": "Österreich ist +43, Deutschland +49."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Se cortó. Te llamo más tarde, ¿okey?",
+   "options": [
+    "Die Verbindung ist weg. Ich ruf dich später an, okay?",
+    "Ich höre dich nicht, sprich lauter.",
+    "Ruf mich morgen früh an."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Mándame la dirección por WhatsApp y te espero a las ocho.",
+   "options": [
+    "Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.",
+    "Schick mir um acht eine Sprachnachricht.",
+    "Ich schicke dir die Adresse morgen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ruf mich an!",
+   "es": "¡___!",
+   "options": [
+    "Llámame",
+    "Me llama",
+    "Llamo"
+   ],
+   "answer": 0,
+   "explanation": "Unter Freunden: llama + me = llámame."
+  },
+  {
+   "type": "gap",
+   "de": "Ich höre dich nicht gut.",
+   "es": "No te ___ bien.",
+   "options": [
+    "escucho",
+    "escuchas",
+    "escucha"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Das Telefon klingelt.",
+   "speaker": "Valentina",
+   "prompt": "¿Aló? ¿Quién habla?",
+   "accepted": [
+    "habla",
+    "soy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Hola, Valentina, habla Lukas."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich morgen um neun an, heute arbeite ich.",
+   "es": "Llámame mañana a las nueve, hoy trabajo.",
+   "note": "🔁 Lektion 9 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Jetzt kann ich nicht, ich esse gerade. Ich ruf dich später an.",
+   "es": "Ahora no puedo, estoy comiendo. Te llamo más tarde.",
+   "note": "🔁 Lektion 21 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Schick mir die Adresse der Posada.",
+   "es": "Mándame la dirección de la posada.",
+   "note": "🔁 Lektion 16 + 24"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern habe ich mit Valentina telefoniert.",
+   "es": "Ayer hablé con Valentina por teléfono.",
+   "note": "🔁 Lektion 13 + 24"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Me llamas.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Llámame!",
+   "de": "Ruf mich an!"
+  },
+  {
+   "type": "transform",
+   "from": "Me escribes.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Escríbeme!",
+   "de": "Schreib mir!"
+  },
+  {
+   "type": "transform",
+   "from": "Me esperas.",
+   "task": "Mach eine Aufforderung daraus",
+   "es": "¡Espérame!",
+   "de": "Warte auf mich!"
+  },
+  {
+   "type": "transform",
+   "from": "¡Llámame!",
+   "task": "Sag es für morgen",
+   "es": "¡Llámame mañana!",
+   "de": "Ruf mich morgen an!"
+  },
+  {
+   "type": "transform",
+   "from": "Te llamo.",
+   "task": "Sag: später",
+   "es": "Te llamo más tarde.",
+   "de": "Ich ruf dich später an."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will sich verabreden.",
+   "speaker": "Valentina",
+   "prompt": "¿Me llamas mañana?",
+   "accepted": [
+    "si",
+    "te llamo",
+    "claro",
+    "dale"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! Te llamo mañana a las diez."
+  },
+  {
+   "type": "speak",
+   "situation": "Ruf Valentina an: Melde dich, verabrede dich mit ihr, bitte sie, dir die Adresse zu schicken, und verabschiede dich.",
+   "checks": [
+    {
+     "label": "Melden",
+     "keywords": [
+      "alo",
+      "habla",
+      "soy"
+     ]
+    },
+    {
+     "label": "Verabreden",
+     "keywords": [
+      "quieres",
+      "a las",
+      "sabado",
+      "manana",
+      "nos vemos"
+     ]
+    },
+    {
+     "label": "Bitte",
+     "keywords": [
+      "mandame",
+      "escribeme",
+      "llamame"
+     ]
+    },
+    {
+     "label": "Abschied",
+     "keywords": [
+      "chao",
+      "hasta",
+      "nos vemos"
+     ]
+    }
+   ],
+   "example": "¿Aló? ¡Hola, Valentina! Habla Lukas. ¿Quieres ir al cine el sábado? Mándame la dirección, por favor. ¡Chao, nos vemos!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿aló?",
+     "de": "Hallo? (am Telefon)"
+    },
+    {
+     "es": "habla …",
+     "de": "hier spricht …"
+    },
+    {
+     "es": "¿quién habla?",
+     "de": "wer ist dran?"
+    },
+    {
+     "es": "un momento",
+     "de": "einen Moment"
+    },
+    {
+     "es": "no te escucho bien",
+     "de": "ich höre dich nicht gut"
+    },
+    {
+     "es": "se cortó",
+     "de": "die Verbindung ist weg"
+    },
+    {
+     "es": "te llamo más tarde",
+     "de": "ich rufe dich später an"
+    },
+    {
+     "es": "¡llámame!",
+     "de": "ruf mich an!"
+    },
+    {
+     "es": "¡escríbeme!",
+     "de": "schreib mir!"
+    },
+    {
+     "es": "¡mándame …!",
+     "de": "schick mir …!"
+    },
+    {
+     "es": "¡espérame!",
+     "de": "warte auf mich!"
+    },
+    {
+     "es": "el número",
+     "de": "die Nummer"
+    },
+    {
+     "es": "¿me pasas tu número?",
+     "de": "gibst du mir deine Nummer?"
+    },
+    {
+     "es": "el mensaje",
+     "de": "die Nachricht"
+    },
+    {
+     "es": "el audio",
+     "de": "die Sprachnachricht"
+    },
+    {
+     "es": "la dirección",
+     "de": "die Adresse"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Schlechte Verbindung",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Valentina ruft Andrés aus dem Bus an.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¿Aló?",
+     "de": "Hallo?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Hola, Andrés! Habla Valentina.",
+     "de": "Hallo, Andrés! Hier ist Valentina."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Valentina! No te escucho bien. ¿Dónde estás?",
+     "de": "Valentina! Ich höre dich nicht gut. Wo bist du?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Estoy en el bus. ¿Me escuchas ahora?",
+     "de": "Ich bin im Bus. Hörst du mich jetzt?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Sí, ahora sí. ¿Qué pasó?",
+     "de": "Ja, jetzt schon. Was gibt's?"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Mañana voy a Acarigua. ¿Nos vemos?",
+     "de": "Morgen komme ich nach Acarigua. Sehen wir uns?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Claro! Mándame un audio cuando llegues.",
+     "de": "Klar! Schick mir eine Sprachnachricht, wenn du ankommst."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡Dale! … ¿Aló? ¿Andrés? ¡Se cortó!",
+     "de": "Abgemacht! … Hallo? Andrés? Die Verbindung ist weg!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wo ist Valentina?",
+   "options": [
+    "Im Bus",
+    "Zu Hause",
+    "An der Uni"
+   ],
+   "answer": 0,
+   "explanation": "„Estoy en el bus.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was soll Valentina schicken, wenn sie ankommt?",
+   "options": [
+    "Eine Sprachnachricht",
+    "Ein Foto",
+    "Die Adresse"
+   ],
+   "answer": 0,
+   "explanation": "„Mándame un audio cuando llegues.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 24 ist geschafft."
+    },
+    {
+     "de": "Du telefonierst, schreibst und verabredest dich."
+    },
+    {
+     "de": "In Lektion 25 bist du zu Gast bei Andrés' Familie!"
+    }
+   ]
+  }
+ ]
+}

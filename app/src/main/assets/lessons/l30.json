@@ -1,0 +1,730 @@
+{
+ "id": "l30",
+ "number": 30,
+ "title": "Rückblick: Erzählen",
+ "subtitle": "Alle Zeiten zusammen",
+ "minutes": 20,
+ "cover": "🔁",
+ "chapter": "Kapitel 6 · Erzählen",
+ "goals": [
+  "Ich kann frei über Vergangenheit, Gegenwart und Zukunft sprechen.",
+  "Ich kann eine längere Geschichte zusammenhängend erzählen."
+ ],
+ "homework": "Erzähl deiner Frau heute die Geschichte, wie ihr euch kennengelernt habt, auf Spanisch, mit Bühne und Handlung. Sie darf korrigieren!",
+ "travel": [],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes ___ en Linz.",
+   "options": [
+    "vivía",
+    "viví"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Gestern war ich am Markt.",
+   "es": "Ayer ___ al mercado.",
+   "options": [
+    "fui",
+    "iba"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich esse gerade.",
+   "es": "Estoy ___.",
+   "options": [
+    "comiendo",
+    "comido"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Morgen werde ich reisen.",
+   "es": "Mañana voy ___ viajar.",
+   "options": [
+    "a",
+    "de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa will deine Geschichte hören.",
+   "speaker": "Rosa",
+   "prompt": "¿Cómo conociste a tu esposa?",
+   "accepted": [
+    "estaba",
+    "conoci",
+    "fue",
+    "era",
+    "cuando"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Estaba en una fiesta en Viena cuando la vi. Era muy simpática."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinen Plänen.",
+   "speaker": "Andrés",
+   "prompt": "¿Y qué vas a hacer el próximo año?",
+   "accepted": [
+    "voy a",
+    "me gustaria"
+   ],
+   "tip": "Zum Beispiel: Me gustaría volver a Venezuela."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Rückblick",
+   "text": "Kapitel 6 geschafft. Jetzt kommt alles zusammen!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Du kannst jetzt richtig erzählen."
+    },
+    {
+     "de": "Früher, gestern, heute, morgen. Lass uns alles zusammenbringen."
+    },
+    {
+     "de": "Erst ein ehrlicher Blick:"
+    }
+   ]
+  },
+  {
+   "type": "goals",
+   "title": "Kannst du das? Tipp an, was du schon kannst.",
+   "items": [
+    "Ich kann erzählen, wie es früher war.",
+    "Ich kann Gewohnheiten von früher beschreiben: jugaba, vivía.",
+    "Ich kann früher und heute vergleichen.",
+    "Ich kann Personen beschreiben: Aussehen und Charakter.",
+    "Ich kann Dinge vergleichen: más … que, mejor.",
+    "Ich weiß, wann es und wann está.",
+    "Ich kann meine Meinung sagen und begründen.",
+    "Ich kann zustimmen und höflich widersprechen.",
+    "Ich kann nach der Meinung fragen: ¿Qué te parece?",
+    "Ich kann eine Geschichte mit Hintergrund und Handlung erzählen.",
+    "Ich weiß, wann Imperfekt und wann Indefinido.",
+    "Ich kann Ereignisse verbinden: primero, luego, de repente, al final."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Alle Zeiten"
+  },
+  {
+   "type": "grammar",
+   "title": "Fünf Zeiten, ein Überblick",
+   "header": [
+    "Beispiel",
+    "wofür"
+   ],
+   "rows": [
+    [
+     "Vivo en Viena.",
+     "jetzt, allgemein"
+    ],
+    [
+     "Estoy comiendo.",
+     "gerade in diesem Moment"
+    ],
+    [
+     "Ayer fui al mercado.",
+     "abgeschlossen, einmal passiert"
+    ],
+    [
+     "Antes vivía en Linz.",
+     "früher, Gewohnheit, Hintergrund"
+    ],
+    [
+     "Mañana voy a viajar.",
+     "geplant, Zukunft"
+    ]
+   ],
+   "note": "Mit diesen fünf Formen kannst du fast alles erzählen. Den Rest erklärt der Zusammenhang."
+  },
+  {
+   "type": "practice",
+   "de": "Jetzt wohne ich in Wien, aber früher wohnte ich in Linz.",
+   "es": "Ahora vivo en Viena, pero antes vivía en Linz."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich am Strand, und morgen fahre ich nach Mérida.",
+   "es": "Ayer fui a la playa y mañana voy a ir a Mérida."
+  },
+  {
+   "type": "practice",
+   "de": "Ich lerne gerade Spanisch, weil ich nach Venezuela reisen will.",
+   "es": "Estoy estudiando español porque quiero viajar a Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind hatte ich einen Hund, jetzt habe ich eine Katze.",
+   "es": "De niño tenía un perro, ahora tengo un gato."
+  },
+  {
+   "type": "practice",
+   "de": "Ich war zu Hause, als Andrés anrief.",
+   "es": "Estaba en casa cuando llamó Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, Mérida ist schöner als Caracas.",
+   "es": "Me parece que Mérida es más bonita que Caracas."
+  },
+  {
+   "type": "practice",
+   "de": "Es regnete, deshalb blieben wir im Café.",
+   "es": "Llovía, por eso nos quedamos en el café."
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, nächstes Jahr fahre ich nach Venezuela.",
+   "es": "Creo que el próximo año voy a ir a Venezuela."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niño, vivía en el campo. Ahora vivo en la ciudad, pero el año que viene voy a volver al campo.",
+   "options": [
+    "Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land.",
+    "Ich habe immer in der Stadt gelebt.",
+    "Nächstes Jahr ziehe ich in die Stadt."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "de": "Ich war am Strand, als es anfing zu regnen.",
+   "es": "Estaba en la playa cuando empezó a llover.",
+   "extra": [
+    "estuve"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "vivo",
+     "de": "ich wohne"
+    },
+    {
+     "es": "vivía",
+     "de": "ich wohnte (früher)"
+    },
+    {
+     "es": "viví",
+     "de": "ich habe gewohnt (abgeschlossen)"
+    },
+    {
+     "es": "estoy viviendo",
+     "de": "ich wohne gerade"
+    },
+    {
+     "es": "voy a vivir",
+     "de": "ich werde wohnen"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Muster aus Kapitel 6"
+  },
+  {
+   "type": "pattern",
+   "title": "Früher und heute",
+   "formula": "Antes + Imperfekt, pero ahora + Gegenwart",
+   "es": "Antes {past}, pero ahora {now}.",
+   "de": "Früher {past}, aber jetzt {now}.",
+   "slots": {
+    "past": [
+     {
+      "es": "vivía en Linz",
+      "de": "wohnte ich in Linz"
+     },
+     {
+      "es": "trabajaba mucho",
+      "de": "arbeitete ich viel"
+     },
+     {
+      "es": "no hablaba español",
+      "de": "sprach ich kein Spanisch"
+     },
+     {
+      "es": "comía carne",
+      "de": "aß ich Fleisch"
+     }
+    ],
+    "now": [
+     {
+      "es": "vivo en Viena",
+      "de": "wohne ich in Wien"
+     },
+     {
+      "es": "estudio español",
+      "de": "lerne ich Spanisch"
+     },
+     {
+      "es": "hablo un poco",
+      "de": "spreche ich ein bisschen"
+     },
+     {
+      "es": "me levanto temprano",
+      "de": "stehe ich früh auf"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Städte vergleichen",
+   "formula": "Stadt + es más + Eigenschaft + que + Stadt",
+   "es": "{a} es más {adj} que {b}.",
+   "de": "{a} ist {adj} als {b}.",
+   "slots": {
+    "a": [
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     },
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     }
+    ],
+    "adj": [
+     {
+      "es": "grande",
+      "de": "größer"
+     },
+     {
+      "es": "caliente",
+      "de": "heißer"
+     },
+     {
+      "es": "interesante",
+      "de": "interessanter"
+     },
+     {
+      "es": "verde",
+      "de": "grüner"
+     }
+    ],
+    "b": [
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     },
+     {
+      "es": "Linz",
+      "de": "Linz"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Meinung sagen",
+   "formula": "creo que / me parece que + Aussage",
+   "es": "{op} {claim}.",
+   "de": "{op} {claim}.",
+   "slots": {
+    "op": [
+     {
+      "es": "creo que",
+      "de": "ich glaube,"
+     },
+     {
+      "es": "me parece que",
+      "de": "ich finde,"
+     }
+    ],
+    "claim": [
+     {
+      "es": "Mérida es más bonita que Caracas",
+      "de": "Mérida ist schöner als Caracas"
+     },
+     {
+      "es": "el café de Venezuela es el mejor",
+      "de": "der Kaffee aus Venezuela ist der beste"
+     },
+     {
+      "es": "el español no es tan difícil",
+      "de": "Spanisch ist nicht so schwer"
+     },
+     {
+      "es": "la playa es mejor que la montaña",
+      "de": "der Strand ist besser als die Berge"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Bühne und Handlung",
+   "formula": "Imperfekt + cuando + Indefinido",
+   "es": "{bg} cuando {ev}.",
+   "de": "{bg}, als {ev}.",
+   "slots": {
+    "bg": [
+     {
+      "es": "estaba en la playa",
+      "de": "ich war am Strand"
+     },
+     {
+      "es": "comíamos",
+      "de": "wir aßen gerade"
+     },
+     {
+      "es": "caminaba por el centro",
+      "de": "ich ging durchs Zentrum"
+     },
+     {
+      "es": "hacía sol",
+      "de": "die Sonne schien"
+     }
+    ],
+    "ev": [
+     {
+      "es": "llegó Andrés",
+      "de": "Andrés kam"
+     },
+     {
+      "es": "empezó a llover",
+      "de": "es anfing zu regnen"
+     },
+     {
+      "es": "sonó el teléfono",
+      "de": "das Telefon klingelte"
+     },
+     {
+      "es": "vi a Carmen",
+      "de": "ich Carmen sah"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "dialog",
+   "title": "Wie Rosa ihren Mann kennenlernte",
+   "intro": "Rosa erzählt Lukas eine Familiengeschichte.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "Rosa, ¿cómo conociste a tu esposo?",
+     "de": "Rosa, wie hast du deinen Mann kennengelernt?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Ay, fue hace mucho tiempo. Yo tenía veinte años.",
+     "de": "Ach, das ist lange her. Ich war zwanzig."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Era carnaval y había una fiesta en la plaza. Todos bailaban.",
+     "de": "Es war Karneval und auf dem Platz war ein Fest. Alle tanzten."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "De repente, un muchacho muy alto me invitó a bailar.",
+     "de": "Plötzlich hat mich ein sehr großer junger Mann zum Tanzen aufgefordert."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Y bailaba bien?",
+     "de": "Und tanzte er gut?"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Muy mal! Pero era muy simpático. Bailamos toda la noche.",
+     "de": "Sehr schlecht! Aber er war sehr sympathisch. Wir tanzten die ganze Nacht."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "Al final, nos casamos un año después.",
+     "de": "Am Ende haben wir ein Jahr später geheiratet."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Qué bonita historia!",
+     "de": "Was für eine schöne Geschichte!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie alt war Rosa damals?",
+   "options": [
+    "Zwanzig",
+    "Fünfzehn",
+    "Dreißig"
+   ],
+   "answer": 0,
+   "explanation": "„Yo tenía veinte años.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie tanzte ihr späterer Mann?",
+   "options": [
+    "Sehr gut",
+    "Sehr schlecht, aber er war sympathisch",
+    "Gar nicht"
+   ],
+   "answer": 1,
+   "explanation": "„¡Muy mal! Pero era muy simpático.“"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.",
+   "options": [
+    "Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.",
+    "Ich will einmal in Acarigua wohnen.",
+    "Als Kind war ich in Wien."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me parece que el bus es mejor, porque es más barato.",
+   "options": [
+    "Ich finde den Bus besser, weil er billiger ist.",
+    "Der Bus ist teurer, aber schneller.",
+    "Ich nehme lieber das Taxi."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Als Kind hatte ich einen Hund.",
+   "es": "De niño ___ un perro.",
+   "options": [
+    "tenía",
+    "tuve",
+    "tengo"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Es ist billiger als das Taxi.",
+   "es": "Es más barato ___ el taxi.",
+   "options": [
+    "que",
+    "como",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich ging nach Hause, als es zu regnen begann.",
+   "es": "Iba a casa cuando ___ a llover.",
+   "options": [
+    "empezó",
+    "empezaba",
+    "empieza"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Kindheit.",
+   "speaker": "Andrés",
+   "prompt": "¿Cómo eras de niño?",
+   "accepted": [
+    "era",
+    "tenia",
+    "jugaba",
+    "me gustaba"
+   ],
+   "tip": "Zum Beispiel: Era muy travieso y jugaba fútbol todos los días."
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen macht einen Vorschlag.",
+   "speaker": "Carmen",
+   "prompt": "¿Vamos a Mérida en bus? ¿Qué te parece?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "de acuerdo",
+    "buena idea"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me parece una buena idea."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Früher war ich schüchtern, aber jetzt rede ich mit allen.",
+   "es": "Antes era tímido, pero ahora hablo con todos.",
+   "note": "🔁 Lektion 26"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Mama ist größer als mein Papa.",
+   "es": "Mi mamá es más alta que mi papá.",
+   "note": "🔁 Lektion 4 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, du hast recht.",
+   "es": "Creo que tienes razón.",
+   "note": "🔁 Lektion 28"
+  },
+  {
+   "type": "practice",
+   "de": "Ich war in der Posada, als Andrés anrief.",
+   "es": "Estaba en la posada cuando llamó Andrés.",
+   "note": "🔁 Lektion 16 + 29"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Juego béisbol.",
+   "task": "Sag es für deine Kindheit",
+   "es": "De niño jugaba béisbol.",
+   "de": "Als Kind spielte ich Baseball."
+  },
+  {
+   "type": "transform",
+   "from": "Mérida es bonita.",
+   "task": "Vergleiche: schöner als Caracas",
+   "es": "Mérida es más bonita que Caracas.",
+   "de": "Mérida ist schöner als Caracas."
+  },
+  {
+   "type": "transform",
+   "from": "Es una buena idea.",
+   "task": "Sag es mit me parece",
+   "es": "Me parece una buena idea.",
+   "de": "Ich finde, das ist eine gute Idee."
+  },
+  {
+   "type": "transform",
+   "from": "Empieza a llover.",
+   "task": "Erzähl es für gestern",
+   "es": "Ayer empezó a llover.",
+   "de": "Gestern begann es zu regnen."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy cansado.",
+   "task": "Sag es als Hintergrund für gestern Abend",
+   "es": "Anoche estaba cansado.",
+   "de": "Gestern Abend war ich müde."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "speak",
+   "situation": "Großes Erzählen: Erzähl Rosa dein Leben in ein paar Minuten. Wie war es früher, was hast du erlebt, wie ist es jetzt, und was hast du vor?",
+   "checks": [
+    {
+     "label": "Früher",
+     "keywords": [
+      "era",
+      "vivia",
+      "tenia",
+      "jugaba",
+      "antes"
+     ]
+    },
+    {
+     "label": "Ein Erlebnis",
+     "keywords": [
+      "fui",
+      "conoci",
+      "estuve",
+      "hice",
+      "llegue"
+     ]
+    },
+    {
+     "label": "Jetzt",
+     "keywords": [
+      "ahora",
+      "vivo",
+      "trabajo",
+      "estoy"
+     ]
+    },
+    {
+     "label": "Meinung",
+     "keywords": [
+      "creo que",
+      "me parece",
+      "para mi"
+     ]
+    },
+    {
+     "label": "Pläne",
+     "keywords": [
+      "voy a",
+      "me gustaria"
+     ]
+    }
+   ],
+   "example": "De niño vivía en un pueblo y era muy tímido. Hace diez años conocí a mi esposa en Viena. Ahora vivo en Viena y estoy estudiando español. Creo que es muy bonito. El próximo año voy a ir a Venezuela."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Felicidades! Kapitel 6 ist rund."
+    },
+    {
+     "de": "Du erzählst von früher, von gestern, von jetzt und von morgen."
+    },
+    {
+     "de": "Als Nächstes: Ratschläge, Wünsche, Feste und Gefühle."
+    }
+   ]
+  }
+ ]
+}

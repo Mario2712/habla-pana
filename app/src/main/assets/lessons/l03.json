@@ -1,0 +1,1239 @@
+{
+ "id": "l03",
+ "number": 3,
+ "title": "Un café, por favor",
+ "subtitle": "Im Café bestellen",
+ "minutes": 18,
+ "cover": "☕",
+ "chapter": "Kapitel 1 · Ankommen",
+ "goals": [
+  "Ich kann im Café etwas bestellen.",
+  "Ich kann sagen: mit oder ohne Milch, Zucker, Käse.",
+  "Ich kann nach dem Preis und der Rechnung fragen."
+ ],
+ "homework": "Bestell beim nächsten Kaffee zu Hause auf Spanisch: Quiero un café con leche, por favor.",
+ "travel": [
+  {
+   "es": "¿Me da un café, por favor?",
+   "de": "Bekomme ich einen Kaffee, bitte?"
+  },
+  {
+   "es": "Con leche, sin azúcar.",
+   "de": "Mit Milch, ohne Zucker."
+  },
+  {
+   "es": "¿Cuánto es?",
+   "de": "Was macht das?"
+  },
+  {
+   "es": "La cuenta, por favor.",
+   "de": "Die Rechnung, bitte."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich möchte eine Empanada.",
+   "es": "Quiero ___ empanada.",
+   "options": [
+    "un",
+    "una"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "gap",
+   "de": "Ein Kaffee mit Milch.",
+   "es": "Un café ___ leche.",
+   "options": [
+    "con",
+    "de",
+    "y"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Die Rechnung, bitte.",
+   "es": "La ___, por favor.",
+   "options": [
+    "cuenta",
+    "quiero",
+    "nada"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich möchte keinen Kaffee.",
+   "es": "No quiero ___.",
+   "options": [
+    "un café",
+    "café"
+   ],
+   "answer": 1,
+   "explanation": "Bei „kein“ fällt „un“ weg."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du einen Kaffee willst.",
+   "speaker": "Andrés",
+   "prompt": "¿Quieres un café?",
+   "accepted": [
+    "sí quiero",
+    "no gracias",
+    "quiero un café",
+    "no quiero café",
+    "sí",
+    "me da"
+   ],
+   "tip": "Zum Beispiel: Sí, quiero un café con leche, por favor."
+  },
+  {
+   "type": "respond",
+   "situation": "Du hast bezahlt und sagst danke. Die Kellnerin antwortet. Verabschiede dich!",
+   "speaker": "Carmen",
+   "prompt": "¡De nada! ¡Hasta luego!",
+   "accepted": [
+    "gracias",
+    "chao",
+    "hasta luego",
+    "adiós",
+    "muchas gracias"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Gracias! ¡Chao!"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich.",
+   "es": "Soy de Austria."
+  },
+  {
+   "type": "practice",
+   "de": "Nein, ich bin nicht aus Mexiko.",
+   "es": "No, no soy de México."
+  },
+  {
+   "type": "practice",
+   "de": "Guten Morgen! Wie geht's dir?",
+   "es": "¡Buenos días! ¿Cómo estás?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Im Café von Carmen",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Buenos días, tía!",
+     "de": "Guten Morgen, Tante!"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Hola, mijo! ¿Qué quieres?",
+     "de": "Hallo, mein Junge! Was möchtest du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Una arepa de queso y un marrón, por favor.",
+     "de": "Eine Arepa mit Käse und einen Kaffee mit Milch, bitte."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y tu amigo? ¿Qué quiere?",
+     "de": "Und dein Freund? Was möchte er?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Me da una empanada de pollo, por favor? Y un jugo.",
+     "de": "Bekomme ich eine Empanada mit Hähnchen, bitte? Und einen Saft."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Quieres café también?",
+     "de": "Möchtest du auch Kaffee?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, gracias. No quiero café.",
+     "de": "Nein, danke. Ich möchte keinen Kaffee."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Gracias, tía. ¿Cuánto es?",
+     "de": "Danke, Tante. Was macht das?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Nada, mijo! ¡A la orden!",
+     "de": "Nichts, mein Junge! Gern geschehen!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ich möchte …"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Hunger? Wir gehen mit Andrés ins Café!"
+    },
+    {
+     "de": "Das wichtigste Wort zum Bestellen:"
+    },
+    {
+     "es": "quiero."
+    },
+    {
+     "de": "Ich möchte. Wörtlich: ich will."
+    },
+    {
+     "de": "Klingt frech? Ist es nicht! Vor allem mit"
+    },
+    {
+     "es": "por favor."
+    },
+    {
+     "de": "Bitte."
+    }
+   ]
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "un café",
+     "de": "ein Kaffee"
+    },
+    {
+     "es": "un jugo",
+     "de": "ein Saft"
+    },
+    {
+     "es": "una empanada",
+     "de": "eine Empanada"
+    },
+    {
+     "es": "una arepa",
+     "de": "eine Arepa"
+    }
+   ],
+   "question": "Wann steht una statt un?",
+   "options": [
+    "Bei weiblichen Wörtern, oft auf -a",
+    "Bei allem zum Essen",
+    "Bei langen Wörtern"
+   ],
+   "answer": 0,
+   "explanation": "Wörter auf -a sind meist weiblich: una. Die meisten anderen sind männlich: un."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein Kaffee:"
+    },
+    {
+     "es": "un café."
+    },
+    {
+     "de": "Eine Empanada:"
+    },
+    {
+     "es": "una empanada."
+    },
+    {
+     "de": "Warum mal"
+    },
+    {
+     "es": "un,"
+    },
+    {
+     "de": "mal"
+    },
+    {
+     "es": "una?"
+    },
+    {
+     "de": "Café ist männlich. Empanada ist weiblich. Fertig!"
+    },
+    {
+     "de": "Also:"
+    },
+    {
+     "es": "Quiero un café."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee.",
+   "es": "Quiero un café."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Empanada.",
+   "es": "Quiero una empanada."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee, bitte.",
+   "es": "Quiero un café, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Empanada, bitte.",
+   "es": "Quiero una empanada, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Noch was zu trinken? Ein Saft heißt in Lateinamerika:"
+    },
+    {
+     "es": "un jugo."
+    },
+    {
+     "de": "Und ein Tee:"
+    },
+    {
+     "es": "un té."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Saft.",
+   "es": "Quiero un jugo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Tee, bitte.",
+   "es": "Quiero un té, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Guten Morgen! Ich möchte einen Kaffee, bitte.",
+   "es": "¡Buenos días! Quiero un café, por favor.",
+   "alt": [
+    "¡Buenas! Quiero un café, por favor."
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Apropos Kaffee:"
+    },
+    {
+     "de": "Kolumbien gehört zu den größten Kaffeeproduzenten der Welt."
+    },
+    {
+     "de": "Und getrunken wird er in vielen Ländern klein, stark und süß."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "Mit oder ohne?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mit heißt:"
+    },
+    {
+     "es": "con."
+    },
+    {
+     "de": "Ohne heißt:"
+    },
+    {
+     "es": "sin."
+    },
+    {
+     "de": "Kaffee mit Milch:"
+    },
+    {
+     "es": "café con leche."
+    },
+    {
+     "de": "Ohne Zucker:"
+    },
+    {
+     "es": "sin azúcar."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ein Kaffee mit Milch.",
+   "es": "Un café con leche."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee mit Milch.",
+   "es": "Quiero un café con leche."
+  },
+  {
+   "type": "practice",
+   "de": "Ein Tee ohne Zucker.",
+   "es": "Un té sin azúcar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee ohne Zucker, bitte.",
+   "es": "Quiero un café sin azúcar, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei Essen kommt die Füllung mit"
+    },
+    {
+     "es": "de."
+    },
+    {
+     "de": "Eine Empanada mit Käse:"
+    },
+    {
+     "es": "una empanada de queso."
+    },
+    {
+     "de": "Mit Hähnchen:"
+    },
+    {
+     "es": "de pollo."
+    },
+    {
+     "de": "Mit Fleisch:"
+    },
+    {
+     "es": "de carne."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Eine Empanada mit Käse.",
+   "es": "Una empanada de queso."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Empanada mit Hähnchen.",
+   "es": "Quiero una empanada de pollo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Empanada mit Fleisch, bitte.",
+   "es": "Quiero una empanada de carne, por favor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Empanadas gibt's fast überall in Lateinamerika."
+    },
+    {
+     "de": "Aber jede Region macht sie anders!"
+    },
+    {
+     "de": "In Argentinien aus Weizenteig, oft im Ofen gebacken."
+    },
+    {
+     "de": "In Venezuela und Kolumbien aus Maisteig, und frittiert."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Eins allein? Zu wenig!"
+    },
+    {
+     "de": "Und heißt einfach:"
+    },
+    {
+     "es": "y."
+    },
+    {
+     "es": "Quiero un café y una empanada."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Einen Kaffee und eine Empanada.",
+   "es": "Un café y una empanada."
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Saft und eine Empanada mit Käse.",
+   "es": "Quiero un jugo y una empanada de queso."
+  },
+  {
+   "type": "grammar",
+   "title": "Ein und der",
+   "header": [
+    "männlich",
+    "weiblich"
+   ],
+   "rows": [
+    [
+     "un café",
+     "una empanada"
+    ],
+    [
+     "el café",
+     "la empanada"
+    ],
+    [
+     "un jugo",
+     "una arepa"
+    ],
+    [
+     "el jugo",
+     "la arepa"
+    ]
+   ],
+   "note": "Wörter auf -a sind meist weiblich (una, la), die meisten anderen männlich (un, el).",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Bestellen",
+   "formula": "Quiero + Getränk + con/sin … + y + Essen",
+   "es": "Quiero {drink} {mod} y {food}, por favor.",
+   "de": "Ich möchte {drink} {mod} und {food}, bitte.",
+   "slots": {
+    "drink": [
+     {
+      "es": "un café",
+      "de": "einen Kaffee"
+     },
+     {
+      "es": "un té",
+      "de": "einen Tee"
+     }
+    ],
+    "mod": [
+     {
+      "es": "con leche",
+      "de": "mit Milch"
+     },
+     {
+      "es": "sin azúcar",
+      "de": "ohne Zucker"
+     }
+    ],
+    "food": [
+     {
+      "es": "una empanada de queso",
+      "de": "eine Empanada mit Käse"
+     },
+     {
+      "es": "una empanada de pollo",
+      "de": "eine Empanada mit Hähnchen"
+     },
+     {
+      "es": "una empanada de carne",
+      "de": "eine Empanada mit Fleisch"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "gap",
+   "de": "Ich möchte einen Saft.",
+   "es": "Quiero ___ jugo.",
+   "options": [
+    "un",
+    "una"
+   ],
+   "answer": 0,
+   "explanation": "Jugo ist männlich: un jugo."
+  },
+  {
+   "type": "build",
+   "de": "Ich möchte einen Kaffee mit Milch.",
+   "es": "Quiero un café con leche.",
+   "extra": [
+    "una",
+    "sin"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Höflich bestellen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Willst du's noch netter? In ganz Lateinamerika sagt man oft:"
+    },
+    {
+     "es": "¿Me da un café, por favor?"
+    },
+    {
+     "de": "Wörtlich: Geben Sie mir einen Kaffee?"
+    },
+    {
+     "de": "Höflich und ganz normal!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Bekomme ich einen Kaffee, bitte?",
+   "es": "¿Me da un café, por favor?"
+  },
+  {
+   "type": "practice",
+   "de": "Bekomme ich eine Empanada mit Käse, bitte?",
+   "es": "¿Me da una empanada de queso, por favor?"
+  },
+  {
+   "type": "pattern",
+   "title": "Höflich bestellen",
+   "formula": "¿Me da + Ding, por favor?",
+   "es": "¿Me da {item}, por favor?",
+   "de": "Bekomme ich {item}, bitte?",
+   "slots": {
+    "item": [
+     {
+      "es": "un café con leche",
+      "de": "einen Kaffee mit Milch"
+     },
+     {
+      "es": "un té sin azúcar",
+      "de": "einen Tee ohne Zucker"
+     },
+     {
+      "es": "un jugo",
+      "de": "einen Saft"
+     },
+     {
+      "es": "una empanada de pollo",
+      "de": "eine Empanada mit Hähnchen"
+     },
+     {
+      "es": "la cuenta",
+      "de": "die Rechnung"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "section",
+   "title": "Was möchtest du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Jetzt fragt die Kellnerin dich!"
+    },
+    {
+     "de": "Du möchtest:"
+    },
+    {
+     "es": "quieres."
+    },
+    {
+     "de": "Was möchtest du?"
+    },
+    {
+     "es": "¿Qué quieres?"
+    },
+    {
+     "de": "Möchtest du einen Kaffee?"
+    },
+    {
+     "es": "¿Quieres un café?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was möchtest du?",
+   "es": "¿Qué quieres?"
+  },
+  {
+   "type": "practice",
+   "de": "Möchtest du einen Kaffee?",
+   "es": "¿Quieres un café?"
+  },
+  {
+   "type": "practice",
+   "de": "Ja, ich möchte einen Tee.",
+   "es": "Sí, quiero un té."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Kein Kaffee? Kein Problem!"
+    },
+    {
+     "es": "No quiero café."
+    },
+    {
+     "de": "Siehst du? Das"
+    },
+    {
+     "es": "un"
+    },
+    {
+     "de": "fällt einfach weg."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte keinen Kaffee.",
+   "es": "No quiero café."
+  },
+  {
+   "type": "practice",
+   "de": "Nein, danke. Ich möchte keinen Saft.",
+   "es": "No, gracias. No quiero jugo."
+  },
+  {
+   "type": "listen",
+   "es": "Quiero un café con leche, por favor.",
+   "options": [
+    "Ich möchte einen Kaffee ohne Zucker, bitte.",
+    "Ich möchte einen Kaffee mit Milch, bitte.",
+    "Ich möchte einen Saft, bitte."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "section",
+   "title": "Bezahlen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zahlen, bitte! Was macht das?"
+    },
+    {
+     "es": "¿Cuánto es?"
+    },
+    {
+     "de": "Die Rechnung, bitte:"
+    },
+    {
+     "es": "La cuenta, por favor."
+    },
+    {
+     "de": "Und auf dein Danke hörst du:"
+    },
+    {
+     "es": "De nada."
+    },
+    {
+     "de": "Gern geschehen!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was macht das?",
+   "es": "¿Cuánto es?"
+  },
+  {
+   "type": "practice",
+   "de": "Die Rechnung, bitte.",
+   "es": "La cuenta, por favor."
+  },
+  {
+   "type": "practice",
+   "de": "Gern geschehen.",
+   "es": "De nada."
+  },
+  {
+   "type": "practice",
+   "de": "Danke! Was macht das?",
+   "es": "¡Gracias! ¿Cuánto es?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Trinkgeld?"
+    },
+    {
+     "es": "La propina."
+    },
+    {
+     "de": "In vielen Ländern sind etwa zehn Prozent üblich."
+    },
+    {
+     "de": "Manchmal steht es schon auf der Rechnung. Ein kurzer Blick lohnt sich!"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie heißt Trinkgeld auf Spanisch?",
+   "options": [
+    "la cuenta",
+    "la propina",
+    "el azúcar"
+   ],
+   "answer": 1,
+   "explanation": "„La cuenta“ ist die Rechnung, „la propina“ das Trinkgeld."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und jetzt: Kaffee auf Venezolanisch!"
+    },
+    {
+     "de": "Dort hat er eigene Namen."
+    },
+    {
+     "es": "Un negrito:"
+    },
+    {
+     "de": "klein und schwarz."
+    },
+    {
+     "es": "Un marrón:"
+    },
+    {
+     "de": "mit etwas Milch."
+    },
+    {
+     "de": "Und statt de nada hörst du oft:"
+    },
+    {
+     "es": "¡A la orden!"
+    },
+    {
+     "de": "Zu Diensten!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte einen Kaffee mit Milch. (Venezuela)",
+   "es": "Quiero un marrón."
+  },
+  {
+   "type": "practice",
+   "de": "Gern geschehen! (Venezuela)",
+   "es": "¡A la orden!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Frühstück schlechthin in Venezuela?"
+    },
+    {
+     "es": "Una arepa!"
+    },
+    {
+     "de": "Ein Fladen aus Maismehl. Gefüllt mit allem, was schmeckt."
+    },
+    {
+     "de": "Zum Beispiel:"
+    },
+    {
+     "es": "una arepa de queso."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Arepa mit Käse. (Venezuela)",
+   "es": "Quiero una arepa de queso."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Hallo, ich bin Lukas. Ich möchte einen Saft, bitte.",
+   "es": "Hola, soy Lukas. Quiero un jugo, por favor.",
+   "alt": [
+    "Hola, me llamo Lukas. Quiero un jugo, por favor."
+   ],
+   "note": "🔁 Lektion 1 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Bist du aus Mexiko? Möchtest du einen Tee?",
+   "es": "¿Eres de México? ¿Quieres un té?",
+   "note": "🔁 Lektion 2 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin aus Österreich und ich möchte eine Arepa.",
+   "es": "Soy de Austria y quiero una arepa.",
+   "note": "🔁 Lektion 2 + 3"
+  },
+  {
+   "type": "practice",
+   "de": "Nein danke, ich möchte keinen Saft. Wie viel macht das?",
+   "es": "No, gracias, no quiero jugo. ¿Cuánto es?",
+   "note": "🔁 Lektion 2 + 3: no vor das Verb"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es höflich mit ¿me da …?",
+   "es": "¿Me da un café, por favor?",
+   "de": "Geben Sie mir bitte einen Kaffee?",
+   "alt": [
+    "¿Me da un café?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Un café con leche.",
+   "task": "Sag es ohne Milch",
+   "es": "Un café sin leche.",
+   "de": "Ein Kaffee ohne Milch."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero una empanada de queso.",
+   "task": "Sag es mit Huhn",
+   "es": "Quiero una empanada de pollo.",
+   "de": "Ich möchte eine Hühner-Empanada."
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un té.",
+   "task": "Verneine den Satz",
+   "es": "No quiero té.",
+   "de": "Ich möchte keinen Tee.",
+   "alt": [
+    "No quiero un té."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un jugo.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Quieres un jugo?",
+   "de": "Möchtest du einen Saft?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Du stehst im Café. Die Kellnerin fragt, was du möchtest. Bestell etwas!",
+   "speaker": "Carmen",
+   "prompt": "¡Buenos días! ¿Qué quieres?",
+   "accepted": [
+    "quiero un café",
+    "quiero un té",
+    "quiero un jugo",
+    "quiero una empanada",
+    "me da",
+    "quiero"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Quiero un café con leche y una empanada de queso, por favor."
+  },
+  {
+   "type": "speak",
+   "situation": "Du bist im Café. Bestell ein Getränk und etwas zu essen, frag nach dem Preis und bedank dich.",
+   "checks": [
+    {
+     "label": "Grüßen",
+     "keywords": [
+      "buenos dias",
+      "buenas",
+      "hola"
+     ]
+    },
+    {
+     "label": "Bestellen",
+     "keywords": [
+      "quiero",
+      "me da"
+     ]
+    },
+    {
+     "label": "Mit oder ohne",
+     "keywords": [
+      "con",
+      "sin",
+      "de"
+     ]
+    },
+    {
+     "label": "Nach dem Preis fragen",
+     "keywords": [
+      "cuanto es",
+      "cuanto cuesta",
+      "la cuenta"
+     ]
+    },
+    {
+     "label": "Danke sagen",
+     "keywords": [
+      "gracias"
+     ]
+    }
+   ],
+   "example": "¡Buenos días! Quiero un café con leche y una empanada de queso, por favor. ¿Cuánto es? ¡Gracias!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "quiero",
+     "de": "ich möchte, ich will"
+    },
+    {
+     "es": "quieres",
+     "de": "du möchtest"
+    },
+    {
+     "es": "¿qué quieres?",
+     "de": "was möchtest du?"
+    },
+    {
+     "es": "por favor",
+     "de": "bitte"
+    },
+    {
+     "es": "un café",
+     "de": "ein Kaffee"
+    },
+    {
+     "es": "un jugo",
+     "de": "ein Saft"
+    },
+    {
+     "es": "un té",
+     "de": "ein Tee"
+    },
+    {
+     "es": "una empanada",
+     "de": "eine Empanada"
+    },
+    {
+     "es": "con",
+     "de": "mit"
+    },
+    {
+     "es": "sin",
+     "de": "ohne"
+    },
+    {
+     "es": "la leche",
+     "de": "die Milch"
+    },
+    {
+     "es": "el azúcar",
+     "de": "der Zucker"
+    },
+    {
+     "es": "de queso",
+     "de": "mit Käse"
+    },
+    {
+     "es": "de pollo",
+     "de": "mit Hähnchen"
+    },
+    {
+     "es": "de carne",
+     "de": "mit Fleisch"
+    },
+    {
+     "es": "y",
+     "de": "und"
+    },
+    {
+     "es": "¿me da …?",
+     "de": "bekomme ich …?"
+    },
+    {
+     "es": "¿cuánto es?",
+     "de": "was macht das?"
+    },
+    {
+     "es": "la cuenta",
+     "de": "die Rechnung"
+    },
+    {
+     "es": "la propina",
+     "de": "das Trinkgeld"
+    },
+    {
+     "es": "de nada",
+     "de": "gern geschehen"
+    },
+    {
+     "es": "un marrón",
+     "de": "Kaffee mit Milch",
+     "note": "Venezuela"
+    },
+    {
+     "es": "¡a la orden!",
+     "de": "gern geschehen",
+     "note": "Venezuela"
+    },
+    {
+     "es": "una arepa",
+     "de": "Maisfladen, gefüllt",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Im Café von Carmen",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas frühstücken in Acarigua. Carmen, die Tante von Andrés, bedient.",
+   "voices": {
+    "Andrés": "m",
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Buenos días, tía!",
+     "de": "Guten Morgen, Tante!"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Hola, mijo! ¿Qué quieres?",
+     "de": "Hallo, mein Junge! Was möchtest du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Una arepa de queso y un marrón, por favor.",
+     "de": "Eine Arepa mit Käse und einen Kaffee mit Milch, bitte."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y tu amigo? ¿Qué quiere?",
+     "de": "Und dein Freund? Was möchte er?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Me da una empanada de pollo, por favor? Y un jugo.",
+     "de": "Bekomme ich eine Empanada mit Hähnchen, bitte? Und einen Saft."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Quieres café también?",
+     "de": "Möchtest du auch Kaffee?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, gracias. No quiero café.",
+     "de": "Nein, danke. Ich möchte keinen Kaffee."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Gracias, tía. ¿Cuánto es?",
+     "de": "Danke, Tante. Was macht das?"
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Nada, mijo! ¡A la orden!",
+     "de": "Nichts, mein Junge! Gern geschehen!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was bestellt Lukas?",
+   "options": [
+    "Einen Kaffee mit Milch",
+    "Eine Empanada mit Hähnchen und einen Saft",
+    "Eine Arepa mit Käse"
+   ],
+   "answer": 1,
+   "explanation": "„¿Me da una empanada de pollo? Y un jugo.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum muss Andrés nichts bezahlen?",
+   "options": [
+    "Das Café ist geschlossen.",
+    "Lukas bezahlt.",
+    "Carmen ist seine Tante und lädt ihn ein."
+   ],
+   "answer": 2,
+   "explanation": "„¡Nada, mijo!“: Für den Neffen ist es gratis. „Mijo“ ist eine liebevolle Kurzform von „mi hijo“, mein Sohn."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Du hast es geschafft!"
+    },
+    {
+     "de": "Du bestellst. Du fragst nach. Und du zahlst."
+    },
+    {
+     "de": "Das waren die ersten drei Lektionen. ¡Qué bueno!"
+    },
+    {
+     "de": "Probier jetzt den Übungsmix aus. ¡Buen provecho!"
+    }
+   ]
+  }
+ ]
+}

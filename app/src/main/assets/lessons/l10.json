@@ -1,0 +1,940 @@
+{
+ "id": "l10",
+ "number": 10,
+ "title": "Voy a la playa",
+ "subtitle": "Wohin? Und was hast du vor?",
+ "minutes": 20,
+ "cover": "🏖️",
+ "chapter": "Kapitel 3 · Pläne und Geschichten",
+ "goals": [
+  "Ich kann sagen, wohin ich gehe.",
+  "Ich kann von meinen Plänen erzählen: voy a + Verb."
+ ],
+ "homework": "Erzähl deiner Frau auf Spanisch, was du am Wochenende vorhast: El sábado voy a …",
+ "travel": [
+  {
+   "es": "Voy al centro.",
+   "de": "Ich gehe ins Zentrum."
+  },
+  {
+   "es": "¿Qué vas a hacer?",
+   "de": "Was wirst du machen?"
+  },
+  {
+   "es": "¡Vamos!",
+   "de": "Los geht's!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Wohin gehst du?",
+   "es": "¿___ vas?",
+   "options": [
+    "Adónde",
+    "Dónde",
+    "Qué"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Morgen werde ich lernen.",
+   "es": "Mañana voy ___ estudiar.",
+   "options": [
+    "a",
+    "al",
+    "de"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich gehe zum Markt.",
+   "es": "Voy ___ mercado.",
+   "options": [
+    "al",
+    "a la",
+    "a el"
+   ],
+   "answer": 0,
+   "explanation": "a + el wird zu al."
+  },
+  {
+   "type": "gap",
+   "de": "Andrés geht zur Bank.",
+   "es": "Andrés ___ al banco.",
+   "options": [
+    "va",
+    "voy",
+    "vas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas trifft dich auf der Straße.",
+   "speaker": "Lukas",
+   "prompt": "¿Adónde vas?",
+   "accepted": [
+    "voy a",
+    "voy al"
+   ],
+   "tip": "Zum Beispiel: Voy al mercado."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina hat eine Idee.",
+   "speaker": "Valentina",
+   "prompt": "¿Vamos a la playa el domingo?",
+   "accepted": [
+    "si",
+    "claro",
+    "vamos",
+    "dale",
+    "no puedo",
+    "no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: ¡Claro! ¿A qué hora?"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wie spät ist es?",
+   "es": "¿Qué hora es?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist halb vier.",
+   "es": "Son las tres y media."
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag tanze ich gern.",
+   "es": "El sábado me gusta bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Um wie viel Uhr arbeitest du?",
+   "es": "¿A qué hora trabajas?"
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Pläne fürs Wochenende",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Lukas, ¿qué vas a hacer el sábado?",
+     "de": "Lukas, was machst du am Samstag?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Voy a ir al mercado por la mañana. ¿Y tú?",
+     "de": "Ich gehe vormittags zum Markt. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Voy a la playa con mi hermana. ¿Vamos juntos?",
+     "de": "Ich fahre mit meiner Schwester an den Strand. Kommst du mit?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! ¿A qué hora?",
+     "de": "Klar! Um wie viel Uhr?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las ocho. Es temprano, pero la playa está lejos.",
+     "de": "Um acht. Das ist früh, aber der Strand ist weit weg."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! Nos vemos a las ocho.",
+     "de": "Perfekt! Wir sehen uns um acht."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wohin gehst du?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Voy al mercado.",
+     "de": "Ich gehe zum Markt."
+    },
+    {
+     "es": "Voy a la playa.",
+     "de": "Ich gehe an den Strand."
+    },
+    {
+     "es": "Voy al banco.",
+     "de": "Ich gehe zur Bank."
+    },
+    {
+     "es": "Voy a la farmacia.",
+     "de": "Ich gehe zur Apotheke."
+    }
+   ],
+   "question": "Was passiert, wenn a und el zusammentreffen?",
+   "options": [
+    "Sie werden zu al",
+    "Es bleibt a el",
+    "Es wird zu a la"
+   ],
+   "answer": 0,
+   "explanation": "a + el = al. Bei la bleibt alles: a la playa."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich gehe:"
+    },
+    {
+     "es": "voy."
+    },
+    {
+     "de": "Du gehst:"
+    },
+    {
+     "es": "vas."
+    },
+    {
+     "de": "Er oder sie geht:"
+    },
+    {
+     "es": "va."
+    },
+    {
+     "de": "Und wohin?"
+    },
+    {
+     "es": "¿Adónde vas?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe zum Markt.",
+   "es": "Voy al mercado."
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe an den Strand.",
+   "es": "Voy a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Wohin gehst du?",
+   "es": "¿Adónde vas?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés geht zur Bank.",
+   "es": "Andrés va al banco."
+  },
+  {
+   "type": "practice",
+   "de": "Gehst du zur Apotheke?",
+   "es": "¿Vas a la farmacia?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wir gehen?"
+    },
+    {
+     "es": "vamos."
+    },
+    {
+     "de": "Ganz praktisch:"
+    },
+    {
+     "es": "¡Vamos!"
+    },
+    {
+     "de": "heißt auch: Los geht's!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wir gehen an den Strand.",
+   "es": "Vamos a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Los geht's!",
+   "es": "¡Vamos!"
+  },
+  {
+   "type": "practice",
+   "de": "Gehen wir ins Café?",
+   "es": "¿Vamos al café?"
+  },
+  {
+   "type": "grammar",
+   "title": "Das Verb ir (gehen, fahren)",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "voy",
+     "ich gehe"
+    ],
+    [
+     "vas",
+     "du gehst"
+    ],
+    [
+     "va",
+     "er, sie geht"
+    ],
+    [
+     "vamos",
+     "wir gehen"
+    ],
+    [
+     "van",
+     "sie gehen"
+    ]
+   ],
+   "note": "a + el = al: Voy al mercado. Aber: Voy a la playa."
+  },
+  {
+   "type": "pattern",
+   "title": "Wer geht wohin?",
+   "formula": "voy / vas / va / vamos + al / a la + Ort",
+   "es": "{who} {place}.",
+   "de": "{who} {place}.",
+   "slots": {
+    "who": [
+     {
+      "es": "voy",
+      "de": "ich gehe"
+     },
+     {
+      "es": "vas",
+      "de": "du gehst"
+     },
+     {
+      "es": "Andrés va",
+      "de": "Andrés geht"
+     },
+     {
+      "es": "vamos",
+      "de": "wir gehen"
+     }
+    ],
+    "place": [
+     {
+      "es": "al mercado",
+      "de": "zum Markt"
+     },
+     {
+      "es": "a la playa",
+      "de": "an den Strand"
+     },
+     {
+      "es": "al banco",
+      "de": "zur Bank"
+     },
+     {
+      "es": "a la farmacia",
+      "de": "zur Apotheke"
+     },
+     {
+      "es": "al supermercado",
+      "de": "zum Supermarkt"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Was hast du vor?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Voy a trabajar.",
+     "de": "Ich werde arbeiten."
+    },
+    {
+     "es": "Voy a bailar.",
+     "de": "Ich werde tanzen."
+    },
+    {
+     "es": "Vas a estudiar.",
+     "de": "Du wirst lernen."
+    },
+    {
+     "es": "Vamos a comer.",
+     "de": "Wir werden essen."
+    }
+   ],
+   "question": "Wie sagst du, was du vorhast?",
+   "options": [
+    "voy a + Verb in der Grundform",
+    "voy + al + Ort",
+    "Nur das Verb"
+   ],
+   "answer": 0,
+   "explanation": "Die Zukunft ist ganz leicht: ir + a + Verb. Voy a bailar. Ich werde tanzen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Pläne gehen ganz leicht:"
+    },
+    {
+     "es": "voy a"
+    },
+    {
+     "de": "plus Verb."
+    },
+    {
+     "es": "Voy a trabajar."
+    },
+    {
+     "de": "Ich werde arbeiten."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich werde arbeiten.",
+   "es": "Voy a trabajar."
+  },
+  {
+   "type": "practice",
+   "de": "Was wirst du machen?",
+   "es": "¿Qué vas a hacer?"
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag werde ich tanzen.",
+   "es": "El sábado voy a bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Wir werden an den Strand gehen.",
+   "es": "Vamos a ir a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés wird mit Carmen sprechen.",
+   "es": "Andrés va a hablar con Carmen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Heute:"
+    },
+    {
+     "es": "hoy."
+    },
+    {
+     "de": "Morgen:"
+    },
+    {
+     "es": "mañana."
+    },
+    {
+     "de": "Heute Abend:"
+    },
+    {
+     "es": "esta noche."
+    },
+    {
+     "de": "Und Achtung: mañana heißt auch Vormittag."
+    },
+    {
+     "es": "Mañana por la mañana:"
+    },
+    {
+     "de": "morgen früh!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Heute Abend werde ich tanzen.",
+   "es": "Esta noche voy a bailar."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen werde ich Spanisch lernen.",
+   "es": "Mañana voy a estudiar español."
+  },
+  {
+   "type": "practice",
+   "de": "Morgen früh gehe ich zum Markt.",
+   "es": "Mañana por la mañana voy al mercado."
+  },
+  {
+   "type": "build",
+   "de": "Am Samstag werde ich tanzen.",
+   "es": "El sábado voy a bailar.",
+   "extra": [
+    "vas"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Mañana vamos a ir a la playa.",
+   "options": [
+    "Heute gehen wir an den Strand.",
+    "Morgen werden wir an den Strand gehen.",
+    "Morgen gehe ich zur Bank."
+   ],
+   "answer": 1
+  },
+  {
+   "type": "pattern",
+   "title": "Pläne",
+   "formula": "Zeit + voy a + Verb (Wochentage aus Lektion 9)",
+   "es": "{when} voy a {act}.",
+   "de": "{when} werde ich {act}.",
+   "slots": {
+    "when": [
+     {
+      "es": "mañana",
+      "de": "morgen"
+     },
+     {
+      "es": "hoy",
+      "de": "heute"
+     },
+     {
+      "es": "esta noche",
+      "de": "heute Abend"
+     },
+     {
+      "es": "el sábado",
+      "de": "am Samstag"
+     },
+     {
+      "es": "el domingo",
+      "de": "am Sonntag"
+     }
+    ],
+    "act": [
+     {
+      "es": "trabajar",
+      "de": "arbeiten"
+     },
+     {
+      "es": "estudiar español",
+      "de": "Spanisch lernen"
+     },
+     {
+      "es": "bailar salsa",
+      "de": "Salsa tanzen"
+     },
+     {
+      "es": "hablar con mi familia",
+      "de": "mit meiner Familie sprechen"
+     },
+     {
+      "es": "ir a la playa",
+      "de": "an den Strand gehen"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und ganz locker? Da verschluckt man gern Silben."
+    },
+    {
+     "es": "Para"
+    },
+    {
+     "de": "wird zu"
+    },
+    {
+     "es": "pa'."
+    },
+    {
+     "es": "¡Vamos pa' la playa!"
+    },
+    {
+     "de": "Gehen wir an den Strand!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Gehen wir an den Strand! (locker)",
+   "es": "¡Vamos pa' la playa!",
+   "alt": [
+    "¡Vamos para la playa!",
+    "¡Vamos a la playa!"
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der höchste Wasserfall der Welt steht in Venezuela:"
+    },
+    {
+     "es": "el Salto Ángel."
+    },
+    {
+     "de": "Fast tausend Meter fällt das Wasser in die Tiefe."
+    },
+    {
+     "de": "Er liegt im Nationalpark Canaima."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo steht der höchste Wasserfall der Welt?",
+   "options": [
+    "In Brasilien",
+    "In Venezuela",
+    "In Peru"
+   ],
+   "answer": 1,
+   "explanation": "Der Salto Ángel in Venezuela ist fast tausend Meter hoch."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und zum Baden? Vor der Küste liegt"
+    },
+    {
+     "es": "Los Roques."
+    },
+    {
+     "de": "Hunderte kleine Inseln, weißer Sand, türkises Wasser."
+    },
+    {
+     "de": "Das ganze Gebiet ist ein Nationalpark."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag fahre ich an den Strand, ich liebe den Strand.",
+   "es": "El sábado voy a la playa, me encanta la playa.",
+   "note": "🔁 Lektion 8 + 9 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Um acht gehe ich auf den Markt.",
+   "es": "A las ocho voy al mercado.",
+   "note": "🔁 Lektion 9 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Ich gehe zur Bank, ich habe kein Geld.",
+   "es": "Voy al banco, no tengo real.",
+   "note": "🔁 Lektion 5 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Heute Abend werde ich mit meiner Schwester sprechen.",
+   "es": "Esta noche voy a hablar con mi hermana.",
+   "note": "🔁 Lektion 4 + 7 + 10"
+  },
+  {
+   "type": "practice",
+   "de": "Gehen wir ins Café? Ich möchte einen Saft.",
+   "es": "¿Vamos al café? Quiero un jugo.",
+   "note": "🔁 Lektion 3 + 10"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Voy a la playa.",
+   "task": "Sag es für „wir“",
+   "es": "Vamos a la playa.",
+   "de": "Wir fahren an den Strand."
+  },
+  {
+   "type": "transform",
+   "from": "Voy a la farmacia.",
+   "task": "Sag es für den Markt",
+   "es": "Voy al mercado.",
+   "de": "Ich gehe auf den Markt.",
+   "hint": "a + el = al"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag, dass du es morgen machst",
+   "es": "Mañana voy a trabajar.",
+   "de": "Morgen werde ich arbeiten.",
+   "alt": [
+    "Voy a trabajar mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Sag, dass du es morgen machst",
+   "es": "Mañana voy a estudiar español.",
+   "de": "Morgen werde ich Spanisch lernen.",
+   "alt": [
+    "Voy a estudiar español mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Andrés va al banco.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿Vas al banco?",
+   "de": "Gehst du zur Bank?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will wissen, was du am Wochenende vorhast.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué vas a hacer el fin de semana?",
+   "accepted": [
+    "voy a",
+    "vamos a"
+   ],
+   "tip": "Zum Beispiel: El sábado voy a ir a la playa."
+  },
+  {
+   "type": "speak",
+   "situation": "Andrés fragt nach deinen Plänen fürs Wochenende. Erzähl, was du vorhast, wohin du gehst und um wie viel Uhr.",
+   "checks": [
+    {
+     "label": "Was du vorhast",
+     "keywords": [
+      "voy a",
+      "vamos a"
+     ]
+    },
+    {
+     "label": "Wohin",
+     "keywords": [
+      "al",
+      "a la"
+     ]
+    },
+    {
+     "label": "Wann",
+     "keywords": [
+      "manana",
+      "hoy",
+      "esta noche",
+      "sabado",
+      "domingo"
+     ]
+    },
+    {
+     "label": "Um wie viel Uhr",
+     "keywords": [
+      "a las",
+      "a la"
+     ]
+    }
+   ],
+   "example": "El sábado voy a ir a la playa con mi esposa. Vamos a las ocho de la mañana. Y esta noche voy a bailar."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "voy / vas / va",
+     "de": "ich gehe / du gehst / er geht"
+    },
+    {
+     "es": "vamos",
+     "de": "wir gehen; los geht's"
+    },
+    {
+     "es": "van",
+     "de": "sie gehen"
+    },
+    {
+     "es": "¿adónde vas?",
+     "de": "wohin gehst du?"
+    },
+    {
+     "es": "al (a + el)",
+     "de": "zum, zur"
+    },
+    {
+     "es": "el mercado",
+     "de": "der Markt"
+    },
+    {
+     "es": "la playa",
+     "de": "der Strand"
+    },
+    {
+     "es": "voy a + Verb",
+     "de": "ich werde …"
+    },
+    {
+     "es": "¿qué vas a hacer?",
+     "de": "was wirst du machen?"
+    },
+    {
+     "es": "ir",
+     "de": "gehen, fahren"
+    },
+    {
+     "es": "hacer",
+     "de": "machen"
+    },
+    {
+     "es": "hoy",
+     "de": "heute"
+    },
+    {
+     "es": "mañana",
+     "de": "morgen"
+    },
+    {
+     "es": "esta noche",
+     "de": "heute Abend"
+    },
+    {
+     "es": "mañana por la mañana",
+     "de": "morgen früh"
+    },
+    {
+     "es": "comer",
+     "de": "essen"
+    },
+    {
+     "es": "pa' (para)",
+     "de": "für, nach (locker)"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Pläne fürs Wochenende",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés und Lukas planen den Samstag.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Lukas, ¿qué vas a hacer el sábado?",
+     "de": "Lukas, was machst du am Samstag?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Voy a ir al mercado por la mañana. ¿Y tú?",
+     "de": "Ich gehe vormittags zum Markt. Und du?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Voy a la playa con mi hermana. ¿Vamos juntos?",
+     "de": "Ich fahre mit meiner Schwester an den Strand. Kommst du mit?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! ¿A qué hora?",
+     "de": "Klar! Um wie viel Uhr?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "A las ocho. Es temprano, pero la playa está lejos.",
+     "de": "Um acht. Das ist früh, aber der Strand ist weit weg."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! Nos vemos a las ocho.",
+     "de": "Perfekt! Wir sehen uns um acht."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht Lukas am Samstagvormittag?",
+   "options": [
+    "Er geht zum Markt",
+    "Er arbeitet",
+    "Er geht zur Bank"
+   ],
+   "answer": 0,
+   "explanation": "„Voy a ir al mercado por la mañana.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum fahren sie so früh?",
+   "options": [
+    "Der Strand ist weit weg",
+    "Es wird heiß",
+    "Der Bus fährt nur um acht"
+   ],
+   "answer": 0,
+   "explanation": "„Es temprano, pero la playa está lejos.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 10 ist geschafft!"
+    },
+    {
+     "de": "Du sagst, wohin du gehst. Und was du vorhast."
+    },
+    {
+     "de": "In Lektion 11 erzählst du von deinem ganzen Tag."
+    }
+   ]
+  }
+ ]
+}

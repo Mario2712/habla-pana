@@ -1,0 +1,197 @@
+{
+ "id": "s02-fiesta",
+ "title": "Auf einer Fiesta",
+ "subtitle": "Jemanden kennenlernen",
+ "cover": "🎉",
+ "after": 8,
+ "setting": "Du bist auf einer Geburtstagsfeier bei Andrés' Familie. Eine Frau kommt auf dich zu.",
+ "voices": {
+  "Carmen": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Carmen",
+   "es": "¡Hola! Soy Carmen, la prima de Andrés. ¿Y tú, cómo te llamas?",
+   "de": "Hallo! Ich bin Carmen, die Cousine von Andrés. Und wie heißt du?",
+   "task": "Stell dich vor.",
+   "options": [
+    {
+     "label": "Sich vorstellen",
+     "keywords": [
+      "me llamo",
+      "soy"
+     ],
+     "example": "Me llamo Lukas, mucho gusto.",
+     "exampleDe": "Ich heiße Lukas, freut mich.",
+     "next": "origen"
+    }
+   ]
+  },
+  "origen": {
+   "speaker": "Carmen",
+   "es": "Mucho gusto. No eres de aquí, ¿verdad? ¿De dónde eres?",
+   "de": "Freut mich. Du bist nicht von hier, oder? Woher kommst du?",
+   "task": "Sag, woher du kommst.",
+   "options": [
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "soy de",
+      "vengo de",
+      "austria",
+      "viena",
+      "alemania"
+     ],
+     "example": "No, soy de Austria, de Viena.",
+     "exampleDe": "Nein, ich bin aus Österreich, aus Wien.",
+     "next": "motivo"
+    }
+   ]
+  },
+  "motivo": {
+   "speaker": "Carmen",
+   "es": "¡Qué chévere! ¿Y qué haces aquí en Venezuela?",
+   "de": "Wie cool! Und was machst du hier in Venezuela?",
+   "task": "Sag, warum du hier bist: Urlaub, Familie oder Arbeit.",
+   "options": [
+    {
+     "label": "Urlaub",
+     "keywords": [
+      "vacaciones"
+     ],
+     "example": "Estoy de vacaciones.",
+     "exampleDe": "Ich bin im Urlaub.",
+     "next": "gusta"
+    },
+    {
+     "label": "Familie besuchen",
+     "keywords": [
+      "familia",
+      "visito",
+      "esposa"
+     ],
+     "example": "Visito a la familia de mi esposa.",
+     "exampleDe": "Ich besuche die Familie meiner Frau.",
+     "next": "esposa"
+    },
+    {
+     "label": "Arbeit",
+     "keywords": [
+      "trabajo",
+      "trabajar"
+     ],
+     "example": "Estoy aquí por trabajo.",
+     "exampleDe": "Ich bin beruflich hier.",
+     "next": "trabajo"
+    }
+   ]
+  },
+  "esposa": {
+   "speaker": "Carmen",
+   "es": "¡Ah, tu esposa es venezolana! ¿De dónde es ella?",
+   "de": "Ah, deine Frau ist Venezolanerin! Woher kommt sie?",
+   "task": "Sag, woher deine Frau kommt.",
+   "options": [
+    {
+     "label": "Stadt nennen",
+     "keywords": [
+      "es de",
+      "acarigua",
+      "caracas",
+      "maracaibo",
+      "valencia",
+      "merida",
+      "barquisimeto"
+     ],
+     "example": "Es de Acarigua.",
+     "exampleDe": "Sie ist aus Acarigua.",
+     "next": "gusta"
+    }
+   ]
+  },
+  "trabajo": {
+   "speaker": "Carmen",
+   "es": "¿En serio? ¿Y en qué trabajas?",
+   "de": "Echt? Und was arbeitest du?",
+   "task": "Sag deinen Beruf.",
+   "options": [
+    {
+     "label": "Beruf nennen",
+     "keywords": [
+      "soy",
+      "trabajo en",
+      "trabajo como"
+     ],
+     "example": "Soy ingeniero.",
+     "exampleDe": "Ich bin Ingenieur.",
+     "next": "gusta"
+    }
+   ]
+  },
+  "gusta": {
+   "speaker": "Carmen",
+   "es": "¿Y te gusta Venezuela?",
+   "de": "Und gefällt dir Venezuela?",
+   "task": "Sag, was dir gefällt.",
+   "options": [
+    {
+     "label": "Gefällt mir",
+     "keywords": [
+      "me gusta",
+      "me gustan",
+      "me encanta",
+      "me encantan",
+      "si"
+     ],
+     "example": "¡Sí, me encanta! Me gustan mucho las arepas.",
+     "exampleDe": "Ja, sehr! Ich mag Arepas total.",
+     "next": "bailar"
+    }
+   ]
+  },
+  "bailar": {
+   "speaker": "Carmen",
+   "es": "¡Chévere! Oye, ¿te gusta bailar? ¡Es salsa!",
+   "de": "Cool! Sag mal, tanzt du gern? Das ist Salsa!",
+   "task": "Sag zu – oder lehn ab.",
+   "options": [
+    {
+     "label": "Ja, tanzen",
+     "keywords": [
+      "si",
+      "claro",
+      "vamos",
+      "dale",
+      "me encanta"
+     ],
+     "example": "¡Claro, vamos!",
+     "exampleDe": "Klar, los!",
+     "next": "fin_si"
+    },
+    {
+     "label": "Lieber nicht",
+     "keywords": [
+      "no",
+      "no me gusta",
+      "no puedo",
+      "no se"
+     ],
+     "example": "No, gracias, no me gusta bailar.",
+     "exampleDe": "Nein danke, ich tanze nicht gern.",
+     "next": "fin_no"
+    }
+   ]
+  },
+  "fin_si": {
+   "speaker": "Carmen",
+   "es": "¡Dale! ¡Vamos a bailar!",
+   "de": "Super! Lass uns tanzen!"
+  },
+  "fin_no": {
+   "speaker": "Carmen",
+   "es": "¡Tranquilo! Entonces tomamos algo. ¡Salud!",
+   "de": "Kein Problem! Dann trinken wir was. Prost!"
+  }
+ }
+}

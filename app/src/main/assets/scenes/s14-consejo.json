@@ -1,0 +1,139 @@
+{
+ "id": "s14-consejo",
+ "title": "Ein Rat für Andrés",
+ "subtitle": "Zuhören und Ratschläge geben",
+ "cover": "🧘",
+ "after": 31,
+ "setting": "Andrés ruft dich an. Er klingt müde.",
+ "voices": {
+  "Andrés": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Andrés",
+   "es": "Pana, estoy agotado. Trabajo todo el día y no duermo bien.",
+   "de": "Mann, ich bin völlig erschöpft. Ich arbeite den ganzen Tag und schlafe schlecht.",
+   "task": "Frag, was los ist – oder gib gleich einen Rat.",
+   "options": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "que te pasa",
+      "por que",
+      "que pasa"
+     ],
+     "example": "¿Qué te pasa? ¿Por qué trabajas tanto?",
+     "exampleDe": "Was ist los? Warum arbeitest du so viel?",
+     "next": "trabajo"
+    },
+    {
+     "label": "Rat geben",
+     "keywords": [
+      "deberias",
+      "te recomiendo",
+      "por que no",
+      "es mejor",
+      "descans*"
+     ],
+     "example": "Deberías descansar un poco.",
+     "exampleDe": "Du solltest dich ein bisschen ausruhen.",
+     "next": "descansar"
+    }
+   ]
+  },
+  "trabajo": {
+   "speaker": "Andrés",
+   "es": "Mi jefe quiere todo para ayer. Y además mi mamá está enferma.",
+   "de": "Mein Chef will alles bis gestern. Und dazu ist meine Mama krank.",
+   "task": "Gib ihm einen Rat.",
+   "options": [
+    {
+     "label": "Rat",
+     "keywords": [
+      "deberias",
+      "te recomiendo",
+      "por que no",
+      "es mejor",
+      "hay que"
+     ],
+     "example": "Deberías hablar con tu jefe.",
+     "exampleDe": "Du solltest mit deinem Chef reden.",
+     "next": "dormir"
+    }
+   ]
+  },
+  "descansar": {
+   "speaker": "Andrés",
+   "es": "Sí, pero no puedo. Tengo mucho trabajo.",
+   "de": "Ja, aber ich kann nicht. Ich habe so viel Arbeit.",
+   "task": "Gib einen konkreten Rat.",
+   "options": [
+    {
+     "label": "Konkreter Rat",
+     "keywords": [
+      "deberias",
+      "te recomiendo",
+      "por que no",
+      "es mejor",
+      "hay que"
+     ],
+     "example": "¿Por qué no tomas unos días libres?",
+     "exampleDe": "Warum nimmst du dir nicht ein paar Tage frei?",
+     "next": "dormir"
+    }
+   ]
+  },
+  "dormir": {
+   "speaker": "Andrés",
+   "es": "Mmm, tienes razón. ¿Y qué hago para dormir mejor?",
+   "de": "Hm, du hast recht. Und was mache ich, um besser zu schlafen?",
+   "task": "Gib einen Rat zum Schlafen.",
+   "options": [
+    {
+     "label": "Schlaf-Tipp",
+     "keywords": [
+      "deberias",
+      "no deberias",
+      "te recomiendo",
+      "es mejor",
+      "hay que",
+      "por que no"
+     ],
+     "example": "No deberías tomar café en la noche.",
+     "exampleDe": "Du solltest abends keinen Kaffee trinken.",
+     "next": "relajarse"
+    }
+   ]
+  },
+  "relajarse": {
+   "speaker": "Andrés",
+   "es": "¡Es verdad! Tomo como cinco cafés al día. ¿Y tú qué haces para relajarte?",
+   "de": "Stimmt! Ich trinke so fünf Kaffee am Tag. Und was machst du, um dich zu entspannen?",
+   "task": "Erzähl, was du zur Entspannung machst.",
+   "options": [
+    {
+     "label": "Entspannung",
+     "keywords": [
+      "corro",
+      "camino",
+      "leo",
+      "escucho",
+      "bailo",
+      "voy",
+      "juego",
+      "me gusta"
+     ],
+     "example": "Yo corro y escucho música. Me ayuda mucho.",
+     "exampleDe": "Ich laufe und höre Musik. Das hilft mir sehr.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Andrés",
+   "es": "¡Échale pichón! Mañana salgo a correr contigo. ¡Gracias, pana!",
+   "de": "Na dann, los! Morgen gehe ich mit dir laufen. Danke, Kumpel!"
+  }
+ }
+}

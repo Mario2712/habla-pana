@@ -1,0 +1,138 @@
+{
+ "id": "s03-migracion",
+ "title": "Einreise",
+ "subtitle": "Fragen am Flughafen beantworten",
+ "cover": "🛂",
+ "after": 15,
+ "setting": "Du landest in Caracas und stehst bei der Passkontrolle.",
+ "voices": {
+  "Funcionario": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Funcionario",
+   "es": "Buenas tardes. Su pasaporte, por favor.",
+   "de": "Guten Tag. Ihren Pass, bitte.",
+   "task": "Grüß und gib deinen Pass.",
+   "options": [
+    {
+     "label": "Pass geben",
+     "keywords": [
+      "aqui",
+      "pasaporte",
+      "buenas",
+      "tenga"
+     ],
+     "example": "Buenas tardes. Aquí está mi pasaporte.",
+     "exampleDe": "Guten Tag. Hier ist mein Pass.",
+     "next": "motivo"
+    }
+   ]
+  },
+  "motivo": {
+   "speaker": "Funcionario",
+   "es": "¿Cuál es el motivo de su viaje?",
+   "de": "Was ist der Grund Ihrer Reise?",
+   "task": "Sag: Urlaub oder Familie besuchen.",
+   "options": [
+    {
+     "label": "Urlaub",
+     "keywords": [
+      "vacaciones",
+      "turismo"
+     ],
+     "example": "Estoy de vacaciones.",
+     "exampleDe": "Ich bin im Urlaub.",
+     "next": "tiempo"
+    },
+    {
+     "label": "Familie",
+     "keywords": [
+      "familia",
+      "visito",
+      "visitar"
+     ],
+     "example": "Visito a mi familia.",
+     "exampleDe": "Ich besuche meine Familie.",
+     "next": "donde_fam"
+    }
+   ]
+  },
+  "donde_fam": {
+   "speaker": "Funcionario",
+   "es": "¿Y dónde vive su familia?",
+   "de": "Und wo wohnt Ihre Familie?",
+   "task": "Nenn die Stadt.",
+   "options": [
+    {
+     "label": "Stadt",
+     "keywords": [
+      "en",
+      "acarigua",
+      "caracas",
+      "maracaibo",
+      "valencia",
+      "merida"
+     ],
+     "example": "Mi familia vive en Acarigua.",
+     "exampleDe": "Meine Familie wohnt in Acarigua.",
+     "next": "tiempo"
+    }
+   ]
+  },
+  "tiempo": {
+   "speaker": "Funcionario",
+   "es": "¿Cuánto tiempo se va a quedar?",
+   "de": "Wie lange bleiben Sie?",
+   "task": "Sag, wie lange.",
+   "options": [
+    {
+     "label": "Dauer",
+     "keywords": [
+      "semana*",
+      "dia*",
+      "mes*",
+      "me quedo"
+     ],
+     "example": "Me quedo dos semanas.",
+     "exampleDe": "Ich bleibe zwei Wochen.",
+     "next": "hotel"
+    }
+   ]
+  },
+  "hotel": {
+   "speaker": "Funcionario",
+   "es": "¿Y dónde se va a quedar?",
+   "de": "Und wo werden Sie wohnen?",
+   "task": "Sag: in einer Posada oder bei der Familie.",
+   "options": [
+    {
+     "label": "Posada",
+     "keywords": [
+      "posada",
+      "hotel"
+     ],
+     "example": "En una posada en el centro.",
+     "exampleDe": "In einer Posada im Zentrum.",
+     "next": "fin"
+    },
+    {
+     "label": "Bei der Familie",
+     "keywords": [
+      "familia",
+      "casa"
+     ],
+     "example": "En la casa de mi familia.",
+     "exampleDe": "Im Haus meiner Familie.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Funcionario",
+   "es": "Muy bien. Bienvenido a Venezuela. ¡Que disfrute!",
+   "de": "Sehr gut. Willkommen in Venezuela. Viel Spaß!"
+  }
+ }
+}

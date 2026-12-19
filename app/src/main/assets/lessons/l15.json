@@ -1,0 +1,1022 @@
+{
+ "id": "l15",
+ "number": 15,
+ "title": "¡Bienvenido!",
+ "subtitle": "Ankunft am Flughafen",
+ "minutes": 20,
+ "cover": "✈️",
+ "chapter": "Kapitel 4 · Unterwegs",
+ "goals": [
+  "Ich kann sagen, woher ich komme und wie lange ich bleibe.",
+  "Ich kann am Flughafen nach dem Weg, Gepäck und Geld fragen."
+ ],
+ "homework": "Spiel mit deiner Frau die Ankunft: Sie ist die Beamtin bei der Einreise, du beantwortest ihre Fragen auf Spanisch.",
+ "travel": [
+  {
+   "es": "Vengo de Viena.",
+   "de": "Ich komme aus Wien."
+  },
+  {
+   "es": "Estoy de vacaciones.",
+   "de": "Ich bin im Urlaub."
+  },
+  {
+   "es": "Me quedo dos semanas.",
+   "de": "Ich bleibe zwei Wochen."
+  },
+  {
+   "es": "¿Dónde está la salida?",
+   "de": "Wo ist der Ausgang?"
+  },
+  {
+   "es": "¿Dónde hay un cajero automático?",
+   "de": "Wo gibt es einen Geldautomaten?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich komme aus Wien.",
+   "es": "___ de Viena.",
+   "options": [
+    "Vengo",
+    "Viene",
+    "Vienes"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich bleibe eine Woche.",
+   "es": "Me ___ una semana.",
+   "options": [
+    "quedo",
+    "queda",
+    "quedas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wo ist mein Koffer?",
+   "es": "¿Dónde está ___ maleta?",
+   "options": [
+    "mi",
+    "mis",
+    "tu"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Der Beamte bei der Einreise fragt dich.",
+   "speaker": "Funcionario",
+   "prompt": "¿De dónde viene?",
+   "accepted": [
+    "vengo de",
+    "de austria",
+    "de viena",
+    "soy de"
+   ],
+   "tip": "Zum Beispiel: Vengo de Viena, de Austria."
+  },
+  {
+   "type": "respond",
+   "situation": "Der Beamte will wissen, wie lange du bleibst.",
+   "speaker": "Funcionario",
+   "prompt": "¿Cuánto tiempo se queda?",
+   "accepted": [
+    "me quedo",
+    "semanas",
+    "dias",
+    "una semana",
+    "dos semanas"
+   ],
+   "tip": "Zum Beispiel: Me quedo dos semanas."
+  },
+  {
+   "type": "respond",
+   "situation": "Eine Frau fragt dich in der Schlange.",
+   "speaker": "Señora",
+   "prompt": "¿Viene de vacaciones?",
+   "accepted": [
+    "si",
+    "estoy de vacaciones",
+    "vacaciones",
+    "trabajo",
+    "no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, estoy de vacaciones."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Woher bist du?",
+   "es": "¿De dónde eres?"
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag werde ich an den Strand gehen.",
+   "es": "El sábado voy a ir a la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier eine Toilette?",
+   "es": "¿Hay un baño por aquí?"
+  },
+  {
+   "type": "practice",
+   "de": "Gestern war ich am Markt.",
+   "es": "Ayer fui al mercado."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Bei der Einreise",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Funcionaria": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Funcionaria",
+     "es": "Buenas tardes. Su pasaporte, por favor.",
+     "de": "Guten Tag. Ihren Pass, bitte."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas tardes. Aquí está.",
+     "de": "Guten Tag. Hier ist er."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "¿De dónde viene?",
+     "de": "Woher kommen Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Vengo de Viena, de Austria.",
+     "de": "Ich komme aus Wien, aus Österreich."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "¿Y cuánto tiempo se queda?",
+     "de": "Und wie lange bleiben Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Dos semanas. Estoy de vacaciones. Visito a unos amigos en Acarigua.",
+     "de": "Zwei Wochen. Ich bin im Urlaub. Ich besuche Freunde in Acarigua."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "Muy bien. ¡Bienvenido a Venezuela!",
+     "de": "Sehr gut. Willkommen in Venezuela!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Muchas gracias!",
+     "de": "Vielen Dank!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Woher kommst du?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Soy de Austria.",
+     "de": "Ich bin aus Österreich. (Herkunft)"
+    },
+    {
+     "es": "Vengo de Viena.",
+     "de": "Ich komme (gerade) aus Wien. (Reise)"
+    },
+    {
+     "es": "Voy a Caracas.",
+     "de": "Ich fahre nach Caracas."
+    },
+    {
+     "es": "Vengo de Bogotá.",
+     "de": "Ich komme aus Bogotá."
+    }
+   ],
+   "question": "Wann sagt man vengo de statt soy de?",
+   "options": [
+    "Wenn es um die Reise geht, woher ich gerade komme",
+    "Wenn es um meine Nationalität geht",
+    "Gar kein Unterschied"
+   ],
+   "answer": 0,
+   "explanation": "Soy de: da komme ich her. Vengo de: von da komme ich gerade. Am Flughafen hörst du oft: ¿De dónde viene?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Herzlich willkommen!"
+    },
+    {
+     "es": "¡Bienvenido!"
+    },
+    {
+     "de": "Bei einer Frau:"
+    },
+    {
+     "es": "¡Bienvenida!"
+    },
+    {
+     "de": "Kommen heißt"
+    },
+    {
+     "es": "venir."
+    },
+    {
+     "de": "Ich komme:"
+    },
+    {
+     "es": "vengo."
+    },
+    {
+     "de": "Du kommst:"
+    },
+    {
+     "es": "vienes."
+    },
+    {
+     "de": "Er oder Sie kommt:"
+    },
+    {
+     "es": "viene."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Willkommen! (zu einem Mann)",
+   "es": "¡Bienvenido!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich komme aus Wien.",
+   "es": "Vengo de Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Ich komme aus Österreich.",
+   "es": "Vengo de Austria."
+  },
+  {
+   "type": "practice",
+   "de": "Woher kommst du?",
+   "es": "¿De dónde vienes?"
+  },
+  {
+   "type": "practice",
+   "de": "Andrés kommt aus Caracas.",
+   "es": "Andrés viene de Caracas."
+  },
+  {
+   "type": "grammar",
+   "title": "Das Verb venir (kommen)",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "vengo",
+     "ich komme"
+    ],
+    [
+     "vienes",
+     "du kommst"
+    ],
+    [
+     "viene",
+     "er, sie kommt; Sie kommen"
+    ],
+    [
+     "venimos",
+     "wir kommen"
+    ],
+    [
+     "vienen",
+     "sie kommen"
+    ]
+   ],
+   "note": "Wie tener: tengo, tienes, tiene. Und viene heißt auch Sie kommen, höflich: ¿De dónde viene?"
+  },
+  {
+   "type": "pattern",
+   "title": "Woher, wohin?",
+   "formula": "vengo de … y voy a …",
+   "es": "Vengo de {from} y voy a {to}.",
+   "de": "Ich komme aus {from} und fahre nach {to}.",
+   "slots": {
+    "from": [
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Austria",
+      "de": "Österreich"
+     },
+     {
+      "es": "Madrid",
+      "de": "Madrid"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     }
+    ],
+    "to": [
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     },
+     {
+      "es": "Los Roques",
+      "de": "Los Roques"
+     },
+     {
+      "es": "Lima",
+      "de": "Lima"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Wie lange bleibst du?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei der Einreise kommt garantiert diese Frage:"
+    },
+    {
+     "es": "¿Cuánto tiempo se queda?"
+    },
+    {
+     "de": "Wie lange bleiben Sie?"
+    },
+    {
+     "de": "Die Antwort:"
+    },
+    {
+     "es": "Me quedo dos semanas."
+    },
+    {
+     "de": "Ich bleibe zwei Wochen."
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und der Grund? Urlaub:"
+    },
+    {
+     "es": "Estoy de vacaciones."
+    },
+    {
+     "de": "Familie besuchen:"
+    },
+    {
+     "es": "Visito a mi familia."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe zwei Wochen.",
+   "es": "Me quedo dos semanas."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe zehn Tage.",
+   "es": "Me quedo diez días."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin im Urlaub.",
+   "es": "Estoy de vacaciones."
+  },
+  {
+   "type": "practice",
+   "de": "Ich besuche meine Familie.",
+   "es": "Visito a mi familia."
+  },
+  {
+   "type": "practice",
+   "de": "Wie lange bleibst du?",
+   "es": "¿Cuánto tiempo te quedas?"
+  },
+  {
+   "type": "build",
+   "de": "Ich bleibe drei Wochen.",
+   "es": "Me quedo tres semanas.",
+   "extra": [
+    "queda"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Estoy de vacaciones. Me quedo diez días.",
+   "options": [
+    "Ich bin im Urlaub. Ich bleibe zehn Tage.",
+    "Ich arbeite hier zehn Tage.",
+    "Ich bin seit zehn Tagen im Urlaub."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "pattern",
+   "title": "Bei der Einreise",
+   "formula": "Me quedo + Zeit. + Grund",
+   "es": "Me quedo {time}. {why}.",
+   "de": "Ich bleibe {time}. {why}.",
+   "slots": {
+    "time": [
+     {
+      "es": "una semana",
+      "de": "eine Woche"
+     },
+     {
+      "es": "dos semanas",
+      "de": "zwei Wochen"
+     },
+     {
+      "es": "diez días",
+      "de": "zehn Tage"
+     },
+     {
+      "es": "un mes",
+      "de": "einen Monat"
+     }
+    ],
+    "why": [
+     {
+      "es": "Estoy de vacaciones",
+      "de": "Ich bin im Urlaub"
+     },
+     {
+      "es": "Visito a mi familia",
+      "de": "Ich besuche meine Familie"
+     },
+     {
+      "es": "Visito a unos amigos",
+      "de": "Ich besuche Freunde"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Gepäck und Geld"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Der Koffer:"
+    },
+    {
+     "es": "la maleta."
+    },
+    {
+     "de": "Der Pass:"
+    },
+    {
+     "es": "el pasaporte."
+    },
+    {
+     "de": "Der Ausgang:"
+    },
+    {
+     "es": "la salida."
+    },
+    {
+     "de": "Und wo bekommst du Geld?"
+    },
+    {
+     "es": "Un cajero automático."
+    },
+    {
+     "de": "Ein Geldautomat."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist mein Koffer?",
+   "es": "¿Dónde está mi maleta?"
+  },
+  {
+   "type": "practice",
+   "de": "Hier ist mein Pass.",
+   "es": "Aquí está mi pasaporte."
+  },
+  {
+   "type": "practice",
+   "de": "Wo ist der Ausgang?",
+   "es": "¿Dónde está la salida?"
+  },
+  {
+   "type": "practice",
+   "de": "Gibt es hier einen Geldautomaten?",
+   "es": "¿Hay un cajero automático por aquí?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und fürs Handy? In vielen Ländern Lateinamerikas heißt die SIM-Karte:"
+    },
+    {
+     "es": "el chip."
+    },
+    {
+     "es": "¿Dónde puedo comprar un chip?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wo kann ich eine SIM-Karte kaufen?",
+   "es": "¿Dónde puedo comprar un chip?"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la maleta",
+     "de": "der Koffer"
+    },
+    {
+     "es": "el pasaporte",
+     "de": "der Pass"
+    },
+    {
+     "es": "la salida",
+     "de": "der Ausgang"
+    },
+    {
+     "es": "el cajero automático",
+     "de": "der Geldautomat"
+    },
+    {
+     "es": "el chip",
+     "de": "die SIM-Karte"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Landest du in Caracas, kommst du gar nicht in Caracas an."
+    },
+    {
+     "de": "Der Flughafen liegt in"
+    },
+    {
+     "es": "Maiquetía,"
+    },
+    {
+     "de": "an der Küste. Bis in die Stadt fährt man durch die Berge."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Am Flughafen hörst du oft:"
+    },
+    {
+     "es": "migración."
+    },
+    {
+     "de": "Das ist die Passkontrolle."
+    },
+    {
+     "de": "Bereite dich auf die Fragen vor: Woher? Wie lange? Warum?"
+    },
+    {
+     "de": "Und lächle! Das hilft überall."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist „migración“ am Flughafen?",
+   "options": [
+    "Die Gepäckausgabe",
+    "Die Passkontrolle",
+    "Der Ausgang"
+   ],
+   "answer": 1,
+   "explanation": "In „migración“ wird der Pass kontrolliert."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Geld wechseln am Flughafen ist oft teuer."
+    },
+    {
+     "de": "Besser: am Geldautomaten in der Stadt abheben."
+    },
+    {
+     "de": "Und in manchen Ländern ist der US-Dollar ohnehin weit verbreitet."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Me quedo tres semanas, estoy de vacaciones.",
+   "options": [
+    "Ich bleibe drei Wochen, ich bin im Urlaub.",
+    "Ich bleibe drei Tage, ich arbeite hier.",
+    "Ich komme in drei Wochen zurück."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "¿Hay un cajero automático cerca de la salida?",
+   "options": [
+    "Gibt es einen Geldautomaten beim Ausgang?",
+    "Wo ist der Ausgang?",
+    "Gibt es am Ausgang eine Bank?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich komme aus Wien.",
+   "es": "___ de Viena.",
+   "options": [
+    "Vengo",
+    "Viene",
+    "Vienes"
+   ],
+   "answer": 0,
+   "explanation": "Ich → vengo."
+  },
+  {
+   "type": "gap",
+   "de": "Wie lange bleibst du?",
+   "es": "¿Cuánto tiempo te ___?",
+   "options": [
+    "quedas",
+    "quedo",
+    "queda"
+   ],
+   "answer": 0,
+   "explanation": "Du → te quedas."
+  },
+  {
+   "type": "respond",
+   "situation": "Bei der Einreise fragt dich die Beamtin.",
+   "speaker": "Migración",
+   "prompt": "¿Cuánto tiempo se va a quedar?",
+   "accepted": [
+    "semana",
+    "dias",
+    "mes",
+    "me quedo"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Me quedo dos semanas."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich komme aus Österreich und besuche die Familie meiner Frau.",
+   "es": "Vengo de Austria y visito a la familia de mi esposa.",
+   "note": "🔁 Lektion 2 + 4 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand.",
+   "es": "Me quedo dos semanas. El sábado voy a la playa.",
+   "note": "🔁 Lektion 10 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldigung, wo ist der Ausgang? Ist er weit?",
+   "es": "Disculpe, ¿dónde está la salida? ¿Está lejos?",
+   "note": "🔁 Lektion 6 + 15"
+  },
+  {
+   "type": "practice",
+   "de": "Ich muss einen Chip kaufen.",
+   "es": "Tengo que comprar un chip.",
+   "note": "🔁 Lektion 12 + 15"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Vengo de Viena.",
+   "task": "Frag dein Gegenüber",
+   "es": "¿De dónde vienes?",
+   "de": "Woher kommst du?"
+  },
+  {
+   "type": "transform",
+   "from": "Vengo de Austria.",
+   "task": "Sag es über Andrés aus Caracas",
+   "es": "Andrés viene de Caracas.",
+   "de": "Andrés kommt aus Caracas."
+  },
+  {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Frag: Wie lange bleibst du?",
+   "es": "¿Cuánto tiempo te quedas?",
+   "de": "Wie lange bleibst du?"
+  },
+  {
+   "type": "transform",
+   "from": "Visito a mi hermana.",
+   "task": "Sag es für morgen",
+   "es": "Mañana voy a visitar a mi hermana.",
+   "de": "Morgen besuche ich meine Schwester.",
+   "alt": [
+    "Voy a visitar a mi hermana mañana."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Tengo que comprar un chip.",
+   "task": "Frag, wo du einen Chip kaufen kannst",
+   "es": "¿Dónde puedo comprar un chip?",
+   "de": "Wo kann ich einen Chip kaufen?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Taxifahrer spricht dich am Ausgang an.",
+   "speaker": "Taxista",
+   "prompt": "¡Bienvenido! ¿De dónde viene?",
+   "accepted": [
+    "vengo de",
+    "de austria",
+    "de viena"
+   ],
+   "tip": "Zum Beispiel: Vengo de Viena. ¡Gracias!"
+  },
+  {
+   "type": "speak",
+   "situation": "Du stehst bei der Einreise. Beantworte alle Fragen des Beamten in ein paar Sätzen: woher, wie lange, warum.",
+   "checks": [
+    {
+     "label": "Woher du kommst",
+     "keywords": [
+      "vengo de",
+      "soy de"
+     ]
+    },
+    {
+     "label": "Wie lange",
+     "keywords": [
+      "me quedo",
+      "semana",
+      "semanas",
+      "dias",
+      "mes"
+     ]
+    },
+    {
+     "label": "Warum",
+     "keywords": [
+      "vacaciones",
+      "visito",
+      "familia",
+      "amigos"
+     ]
+    },
+    {
+     "label": "Höflich",
+     "keywords": [
+      "gracias",
+      "buenos dias",
+      "buenas"
+     ]
+    }
+   ],
+   "example": "Buenos días. Vengo de Viena. Me quedo dos semanas. Estoy de vacaciones y visito a la familia de mi esposa. ¡Gracias!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¡bienvenido! / ¡bienvenida!",
+     "de": "willkommen!"
+    },
+    {
+     "es": "vengo / vienes / viene",
+     "de": "ich komme / du kommst / er kommt"
+    },
+    {
+     "es": "¿de dónde viene?",
+     "de": "woher kommen Sie?"
+    },
+    {
+     "es": "me quedo",
+     "de": "ich bleibe"
+    },
+    {
+     "es": "¿cuánto tiempo?",
+     "de": "wie lange?"
+    },
+    {
+     "es": "la semana",
+     "de": "die Woche"
+    },
+    {
+     "es": "el día",
+     "de": "der Tag"
+    },
+    {
+     "es": "el mes",
+     "de": "der Monat"
+    },
+    {
+     "es": "estoy de vacaciones",
+     "de": "ich bin im Urlaub"
+    },
+    {
+     "es": "visito a …",
+     "de": "ich besuche …"
+    },
+    {
+     "es": "la maleta",
+     "de": "der Koffer"
+    },
+    {
+     "es": "el pasaporte",
+     "de": "der Pass"
+    },
+    {
+     "es": "la salida",
+     "de": "der Ausgang"
+    },
+    {
+     "es": "el cajero automático",
+     "de": "der Geldautomat"
+    },
+    {
+     "es": "el chip",
+     "de": "die SIM-Karte"
+    },
+    {
+     "es": "la migración",
+     "de": "die Passkontrolle"
+    },
+    {
+     "es": "comprar",
+     "de": "kaufen"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Bei der Einreise",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas landet in Maiquetía und steht bei der Passkontrolle.",
+   "voices": {
+    "Funcionaria": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Funcionaria",
+     "es": "Buenas tardes. Su pasaporte, por favor.",
+     "de": "Guten Tag. Ihren Pass, bitte."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas tardes. Aquí está.",
+     "de": "Guten Tag. Hier ist er."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "¿De dónde viene?",
+     "de": "Woher kommen Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Vengo de Viena, de Austria.",
+     "de": "Ich komme aus Wien, aus Österreich."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "¿Y cuánto tiempo se queda?",
+     "de": "Und wie lange bleiben Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Dos semanas. Estoy de vacaciones. Visito a unos amigos en Acarigua.",
+     "de": "Zwei Wochen. Ich bin im Urlaub. Ich besuche Freunde in Acarigua."
+    },
+    {
+     "speaker": "Funcionaria",
+     "es": "Muy bien. ¡Bienvenido a Venezuela!",
+     "de": "Sehr gut. Willkommen in Venezuela!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Muchas gracias!",
+     "de": "Vielen Dank!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie lange bleibt Lukas?",
+   "options": [
+    "Zehn Tage",
+    "Zwei Wochen",
+    "Einen Monat"
+   ],
+   "answer": 1,
+   "explanation": "„Dos semanas.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wen besucht Lukas?",
+   "options": [
+    "Seine Familie",
+    "Freunde in Acarigua",
+    "Niemanden, er arbeitet"
+   ],
+   "answer": 1,
+   "explanation": "„Visito a unos amigos en Acarigua.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Bienvenido! Lektion 15 ist geschafft."
+    },
+    {
+     "de": "Du kommst an, beantwortest alle Fragen und findest Geld und Ausgang."
+    },
+    {
+     "de": "In Lektion 16 checkst du ein."
+    }
+   ]
+  }
+ ]
+}

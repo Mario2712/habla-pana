@@ -1,0 +1,130 @@
+{
+ "id": "g2-lunes",
+ "title": "Un lunes en Acarigua",
+ "subtitle": "Ein ganz normaler Montag",
+ "cover": "🕗",
+ "after": 9,
+ "intro": "Ein Montag im Leben von Andrés: Arbeit, Pause, Abend zu Hause.",
+ "voices": {
+  "Erzähler": "m",
+  "Rosa": "f",
+  "Andrés": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Hoy es lunes. Son las siete de la mañana.",
+   "de": "Heute ist Montag. Es ist sieben Uhr früh."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Andrés es mecánico y trabaja en un taller.",
+   "de": "Andrés ist Mechaniker und arbeitet in einer Werkstatt."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Trabaja de ocho a cinco, de lunes a viernes.",
+   "de": "Er arbeitet von acht bis fünf, Montag bis Freitag."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "A la una, Andrés y sus compañeros comen empanadas.",
+   "de": "Um eins essen Andrés und seine Kollegen Empanadas."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Su jefe habla mucho. ¡Qué ladilla!",
+   "de": "Sein Chef redet viel. Wie nervig!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "A las cinco y media, Andrés está en casa.",
+   "de": "Um halb sechs ist Andrés zu Hause."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Le gusta mucho el béisbol, y los lunes hay béisbol en la televisión.",
+   "de": "Er mag Baseball sehr, und montags gibt es Baseball im Fernsehen."
+  },
+  {
+   "speaker": "Rosa",
+   "es": "Mijo, ¿qué hora es?",
+   "de": "Mein Junge, wie spät ist es?"
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Son las nueve, mamá. ¡Y mañana trabajo a las ocho!",
+   "de": "Es ist neun, Mama. Und morgen arbeite ich um acht!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Pero el sábado no trabaja.",
+   "de": "Aber am Samstag arbeitet er nicht."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "¡El sábado es para bailar salsa!",
+   "de": "Der Samstag ist zum Salsatanzen da!"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Was ist Andrés von Beruf?",
+   "options": [
+    "Mechaniker",
+    "Lehrer",
+    "Arzt"
+   ],
+   "answer": 0,
+   "explanation": "Andrés es mecánico."
+  },
+  {
+   "question": "Bis wann arbeitet er?",
+   "options": [
+    "Bis fünf",
+    "Bis acht",
+    "Bis eins"
+   ],
+   "answer": 0,
+   "explanation": "De ocho a cinco."
+  },
+  {
+   "question": "Was gibt es montags im Fernsehen?",
+   "options": [
+    "Baseball",
+    "Fußball",
+    "Salsa"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was macht er am Samstag?",
+   "options": [
+    "Salsa tanzen",
+    "Arbeiten",
+    "Baseball spielen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "el taller",
+   "de": "die Werkstatt"
+  },
+  {
+   "es": "los compañeros",
+   "de": "die Kollegen"
+  },
+  {
+   "es": "el jefe",
+   "de": "der Chef"
+  },
+  {
+   "es": "la televisión",
+   "de": "das Fernsehen"
+  }
+ ]
+}

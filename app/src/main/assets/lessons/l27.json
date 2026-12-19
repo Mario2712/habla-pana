@@ -1,0 +1,1040 @@
+{
+ "id": "l27",
+ "number": 27,
+ "title": "¿Cómo es?",
+ "subtitle": "Beschreiben und vergleichen",
+ "minutes": 20,
+ "cover": "🔍",
+ "chapter": "Kapitel 6 · Erzählen",
+ "goals": [
+  "Ich kann Personen beschreiben: Aussehen und Charakter.",
+  "Ich kann Dinge vergleichen: más … que, mejor.",
+  "Ich weiß, wann es und wann está."
+ ],
+ "homework": "Beschreib deiner Frau auf Spanisch eine Person aus eurer Familie. Sie soll raten, wer es ist!",
+ "travel": [
+  {
+   "es": "¿Cómo es …?",
+   "de": "Wie ist …?"
+  },
+  {
+   "es": "Es más grande que …",
+   "de": "Es ist größer als …"
+  },
+  {
+   "es": "¡Es el mejor!",
+   "de": "Das ist das Beste!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es ___ grande que Acarigua.",
+   "options": [
+    "más",
+    "muy",
+    "tan"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Der Kaffee ist besser.",
+   "es": "El café es ___.",
+   "options": [
+    "mejor",
+    "más bueno",
+    "bien"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Er ist heute müde.",
+   "es": "Hoy ___ cansado.",
+   "options": [
+    "está",
+    "es"
+   ],
+   "answer": 0,
+   "explanation": "Wie es gerade ist: estar."
+  },
+  {
+   "type": "gap",
+   "de": "Sie ist ein fröhlicher Mensch.",
+   "es": "___ alegre.",
+   "options": [
+    "Es",
+    "Está"
+   ],
+   "answer": 0,
+   "explanation": "Charakter: ser."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach deiner Stadt.",
+   "speaker": "Valentina",
+   "prompt": "¿Cómo es Viena?",
+   "accepted": [
+    "es",
+    "mas",
+    "muy"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Es muy bonita, pero más fría que Acarigua."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés will deine Meinung.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué es mejor, el café o el té?",
+   "accepted": [
+    "mejor",
+    "el cafe",
+    "el te"
+   ],
+   "tip": "Zum Beispiel: Para mí, el café es mejor."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes vivía en Linz."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind spielte ich Fußball.",
+   "es": "De niño jugaba fútbol."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin heute müde.",
+   "es": "Hoy estoy cansado.",
+   "alt": [
+    "Hoy estoy cansada."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern wiederkommen.",
+   "es": "Me gustaría volver."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Wie ist deine Frau?",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Lukas, ¿cómo es tu esposa?",
+     "de": "Lukas, wie ist deine Frau?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es muy simpática y divertida. Tiene el pelo negro y los ojos marrones.",
+     "de": "Sie ist sehr sympathisch und lustig. Sie hat schwarze Haare und braune Augen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y es venezolana?",
+     "de": "Und ist sie Venezolanerin?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, de Valencia. Y es un poquito más alta que yo.",
+     "de": "Ja, aus Valencia. Und sie ist ein bisschen größer als ich."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y Viena? ¿Cómo es?",
+     "de": "Und Wien? Wie ist es?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es más fría que Acarigua, pero muy bonita. Y el café es buenísimo.",
+     "de": "Es ist kälter als Acarigua, aber sehr schön. Und der Kaffee ist super."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Mejor que el café de Mérida?",
+     "de": "Besser als der Kaffee aus Mérida?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No! El café de Mérida es el mejor.",
+     "de": "Nein! Der Kaffee aus Mérida ist der beste."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Menschen beschreiben"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie ist er? Wie ist sie?"
+    },
+    {
+     "es": "¿Cómo es?"
+    },
+    {
+     "de": "Mit ser:"
+    },
+    {
+     "es": "Es alto. Es simpática."
+    },
+    {
+     "de": "Groß, klein:"
+    },
+    {
+     "es": "alto, bajo."
+    },
+    {
+     "de": "Sympathisch, nett, lustig:"
+    },
+    {
+     "es": "simpático, amable, divertido."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie ist Andrés?",
+   "es": "¿Cómo es Andrés?"
+  },
+  {
+   "type": "practice",
+   "de": "Er ist groß und sympathisch.",
+   "es": "Es alto y simpático."
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist sehr nett.",
+   "es": "Es muy amable."
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist lustig.",
+   "es": "Mi esposa es divertida."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und das Aussehen?"
+    },
+    {
+     "es": "Tiene el pelo negro."
+    },
+    {
+     "de": "Er hat schwarze Haare."
+    },
+    {
+     "es": "Tiene los ojos marrones."
+    },
+    {
+     "de": "Sie hat braune Augen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Er hat schwarze Haare.",
+   "es": "Tiene el pelo negro."
+  },
+  {
+   "type": "practice",
+   "de": "Sie hat braune Augen.",
+   "es": "Tiene los ojos marrones.",
+   "alt": [
+    "Tiene los ojos café."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Menschen beschreiben",
+   "formula": "Person + es + Eigenschaft",
+   "es": "{who} es {adj}.",
+   "de": "{who} ist {adj}.",
+   "slots": {
+    "who": [
+     {
+      "es": "mi esposa",
+      "de": "meine Frau"
+     },
+     {
+      "es": "mi hermana",
+      "de": "meine Schwester"
+     },
+     {
+      "es": "Valentina",
+      "de": "Valentina"
+     },
+     {
+      "es": "mi mamá",
+      "de": "meine Mutter"
+     }
+    ],
+    "adj": [
+     {
+      "es": "muy simpática",
+      "de": "sehr sympathisch"
+     },
+     {
+      "es": "alta",
+      "de": "groß"
+     },
+     {
+      "es": "divertida",
+      "de": "lustig"
+     },
+     {
+      "es": "muy amable",
+      "de": "sehr nett"
+     },
+     {
+      "es": "inteligente",
+      "de": "intelligent"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Es oder está?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Andrés es alegre.",
+     "de": "Andrés ist ein fröhlicher Mensch."
+    },
+    {
+     "es": "Hoy Andrés está triste.",
+     "de": "Heute ist Andrés traurig."
+    },
+    {
+     "es": "Valentina es tranquila.",
+     "de": "Valentina ist ein ruhiger Mensch."
+    },
+    {
+     "es": "Valentina está cansada.",
+     "de": "Valentina ist (gerade) müde."
+    }
+   ],
+   "question": "Warum einmal es, einmal está?",
+   "options": [
+    "es: wie jemand ist. está: wie es ihm gerade geht",
+    "Reiner Zufall",
+    "es bei Männern, está bei Frauen"
+   ],
+   "answer": 0,
+   "explanation": "Die Regel aus Lektion 6 gilt auch hier: ser für das Wesen, estar für den Moment."
+  },
+  {
+   "type": "practice",
+   "de": "Er ist ein fröhlicher Mensch.",
+   "es": "Es alegre."
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist er traurig.",
+   "es": "Hoy está triste."
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist müde.",
+   "es": "Está cansada."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés ist sehr ruhig.",
+   "es": "Andrés es muy tranquilo."
+  },
+  {
+   "type": "section",
+   "title": "Vergleichen"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Caracas es más grande que Acarigua.",
+     "de": "Caracas ist größer als Acarigua."
+    },
+    {
+     "es": "Acarigua es más tranquila que Caracas.",
+     "de": "Acarigua ist ruhiger als Caracas."
+    },
+    {
+     "es": "Mérida es menos caliente que Acarigua.",
+     "de": "Mérida ist weniger heiß als Acarigua."
+    },
+    {
+     "es": "El café es mejor que el té.",
+     "de": "Der Kaffee ist besser als der Tee."
+    }
+   ],
+   "question": "Wie vergleicht man auf Spanisch?",
+   "options": [
+    "más oder menos + Eigenschaft + que",
+    "Mit -er am Ende wie im Deutschen",
+    "Mit muy"
+   ],
+   "answer": 0,
+   "explanation": "Größer als: más grande que. Nur gut und schlecht sind besonders: mejor, peor."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Größer als:"
+    },
+    {
+     "es": "más grande que."
+    },
+    {
+     "de": "Weniger:"
+    },
+    {
+     "es": "menos … que."
+    },
+    {
+     "de": "So … wie:"
+    },
+    {
+     "es": "tan … como."
+    },
+    {
+     "de": "Besser, schlechter:"
+    },
+    {
+     "es": "mejor, peor."
+    },
+    {
+     "de": "Der Beste:"
+    },
+    {
+     "es": "el mejor."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande que Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Mein Bruder ist größer als ich.",
+   "es": "Mi hermano es más alto que yo."
+  },
+  {
+   "type": "practice",
+   "de": "Wien ist kälter als Caracas.",
+   "es": "Viena es más fría que Caracas."
+  },
+  {
+   "type": "practice",
+   "de": "Der Kaffee hier ist besser.",
+   "es": "El café aquí es mejor."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist die beste Arepa der Welt!",
+   "es": "¡Es la mejor arepa del mundo!"
+  },
+  {
+   "type": "practice",
+   "de": "Spanisch ist nicht so schwer wie Russisch.",
+   "es": "El español no es tan difícil como el ruso."
+  },
+  {
+   "type": "grammar",
+   "title": "Vergleichen",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "más … que",
+     "mehr … als (größer als)"
+    ],
+    [
+     "menos … que",
+     "weniger … als"
+    ],
+    [
+     "tan … como",
+     "so … wie"
+    ],
+    [
+     "mejor",
+     "besser"
+    ],
+    [
+     "peor",
+     "schlechter"
+    ],
+    [
+     "el mejor / la mejor",
+     "der / die beste"
+    ]
+   ],
+   "note": "Die Eigenschaft passt sich an: Caracas es más grande, Viena es más fría."
+  },
+  {
+   "type": "pattern",
+   "title": "Städte vergleichen",
+   "formula": "Stadt + es más + Eigenschaft + que + Stadt",
+   "es": "{a} es más {adj} que {b}.",
+   "de": "{a} ist {adj} als {b}.",
+   "slots": {
+    "a": [
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     },
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     }
+    ],
+    "adj": [
+     {
+      "es": "grande",
+      "de": "größer"
+     },
+     {
+      "es": "caliente",
+      "de": "heißer"
+     },
+     {
+      "es": "interesante",
+      "de": "interessanter"
+     },
+     {
+      "es": "verde",
+      "de": "grüner"
+     }
+    ],
+    "b": [
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     },
+     {
+      "es": "Linz",
+      "de": "Linz"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "build",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande que Acarigua.",
+   "extra": [
+    "menos"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Mi hermano es más alto que yo, pero yo soy más simpático.",
+   "options": [
+    "Mein Bruder ist größer als ich, aber ich bin sympathischer.",
+    "Ich bin größer als mein Bruder.",
+    "Mein Bruder ist sympathischer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "alto",
+     "de": "groß"
+    },
+    {
+     "es": "simpático",
+     "de": "sympathisch"
+    },
+    {
+     "es": "más … que",
+     "de": "…er als"
+    },
+    {
+     "es": "mejor",
+     "de": "besser"
+    },
+    {
+     "es": "tan … como",
+     "de": "so … wie"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Blond? In Venezuela sagt man:"
+    },
+    {
+     "es": "catire,"
+    },
+    {
+     "de": "bei Frauen"
+    },
+    {
+     "es": "catira."
+    },
+    {
+     "de": "Lukas ist also el catire del grupo!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Er ist blond. (Venezuela)",
+   "es": "Es catire."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Lateinamerika ist kulturell sehr vielfältig."
+    },
+    {
+     "de": "Indigene, europäische, afrikanische und asiatische Wurzeln prägen Musik, Essen und Sprache."
+    },
+    {
+     "de": "Viele Wörter kommen aus indigenen Sprachen:"
+    },
+    {
+     "es": "chocolate, tomate, aguacate."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt das Wort „chocolate“?",
+   "options": [
+    "Aus einer indigenen Sprache Mexikos",
+    "Aus dem Arabischen",
+    "Aus dem Englischen"
+   ],
+   "answer": 0,
+   "explanation": "Aus dem Nahuatl, der Sprache der Azteken."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Mi hermana es más alta que yo y muy divertida.",
+   "options": [
+    "Meine Schwester ist größer als ich und sehr lustig.",
+    "Meine Schwester ist kleiner als ich und ruhig.",
+    "Ich bin größer als meine Schwester."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hoy Andrés está cansado, pero normalmente es muy alegre.",
+   "options": [
+    "Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.",
+    "Andrés ist immer müde.",
+    "Heute ist Andrés sehr fröhlich."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Er ist sehr nett.",
+   "es": "___ muy simpático.",
+   "options": [
+    "Es",
+    "Está",
+    "Tiene"
+   ],
+   "answer": 0,
+   "explanation": "Charakter → ser."
+  },
+  {
+   "type": "gap",
+   "de": "Sie ist heute müde.",
+   "es": "Hoy ___ cansada.",
+   "options": [
+    "está",
+    "es",
+    "tiene"
+   ],
+   "answer": 0,
+   "explanation": "Zustand → estar."
+  },
+  {
+   "type": "gap",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande ___ Acarigua.",
+   "options": [
+    "que",
+    "como",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau fragt nach Andrés.",
+   "speaker": "Ana",
+   "prompt": "¿Y cómo es Andrés?",
+   "accepted": [
+    "alto",
+    "bajo",
+    "simpatico",
+    "amable",
+    "divertido",
+    "tranquilo",
+    "alegre"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Es alto, muy simpático y divertido."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als Kind war ich klein, jetzt bin ich groß.",
+   "es": "De niño era bajo, ahora soy alto.",
+   "note": "🔁 Lektion 26 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Frau ist lustig und spricht sehr gut Deutsch.",
+   "es": "Mi esposa es divertida y habla muy bien alemán.",
+   "note": "🔁 Lektion 4 + 7 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Der Kaffee aus Venezuela ist besser als der aus Wien.",
+   "es": "El café de Venezuela es mejor que el de Viena.",
+   "note": "🔁 Lektion 3 + 27"
+  },
+  {
+   "type": "practice",
+   "de": "Heute bin ich müde, gestern habe ich viel gearbeitet.",
+   "es": "Hoy estoy cansado, ayer trabajé mucho.",
+   "note": "🔁 Lektion 13 + 27"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Andrés es alto.",
+   "task": "Sag es über Carmen",
+   "es": "Carmen es alta.",
+   "de": "Carmen ist groß."
+  },
+  {
+   "type": "transform",
+   "from": "Es simpático.",
+   "task": "Sag es für mehrere Personen",
+   "es": "Son simpáticos.",
+   "de": "Sie sind nett."
+  },
+  {
+   "type": "transform",
+   "from": "Caracas es más grande que Acarigua.",
+   "task": "Sag es umgekehrt: Acarigua ist kleiner",
+   "es": "Acarigua es más pequeña que Caracas.",
+   "de": "Acarigua ist kleiner als Caracas.",
+   "alt": [
+    "Acarigua es menos grande que Caracas."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "El café es bueno.",
+   "task": "Sag: Der Kaffee hier ist besser",
+   "es": "El café aquí es mejor.",
+   "de": "Der Kaffee hier ist besser."
+  },
+  {
+   "type": "transform",
+   "from": "Mi hermano es alto.",
+   "task": "Sag: so groß wie ich",
+   "es": "Mi hermano es tan alto como yo.",
+   "de": "Mein Bruder ist so groß wie ich."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Lukas' Kollegin fragt nach Andrés.",
+   "speaker": "Colega",
+   "prompt": "¿Cómo es tu amigo Andrés?",
+   "accepted": [
+    "es",
+    "tiene"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Es alto, muy simpático y tiene el pelo negro."
+  },
+  {
+   "type": "speak",
+   "situation": "Beschreib Andrés deine Familie oder deine Stadt: Wie sind sie? Und vergleiche mit Acarigua.",
+   "checks": [
+    {
+     "label": "Beschreiben",
+     "keywords": [
+      "es",
+      "son"
+     ]
+    },
+    {
+     "label": "Aussehen",
+     "keywords": [
+      "tiene el pelo",
+      "alto",
+      "alta",
+      "bajo",
+      "baja",
+      "ojos"
+     ]
+    },
+    {
+     "label": "Charakter",
+     "keywords": [
+      "simpatico",
+      "simpatica",
+      "amable",
+      "divertido",
+      "divertida",
+      "tranquilo",
+      "tranquila"
+     ]
+    },
+    {
+     "label": "Vergleich",
+     "keywords": [
+      "mas",
+      "menos",
+      "que",
+      "mejor",
+      "tan"
+     ]
+    }
+   ],
+   "example": "Mi esposa es muy divertida y tiene el pelo negro. Viena es más fría que Acarigua, pero es muy bonita. ¡Y el café es mejor!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿cómo es?",
+     "de": "wie ist er / sie / es?"
+    },
+    {
+     "es": "alto / alta",
+     "de": "groß"
+    },
+    {
+     "es": "bajo / baja",
+     "de": "klein"
+    },
+    {
+     "es": "simpático / simpática",
+     "de": "sympathisch"
+    },
+    {
+     "es": "amable",
+     "de": "nett"
+    },
+    {
+     "es": "divertido / divertida",
+     "de": "lustig"
+    },
+    {
+     "es": "tranquilo / tranquila",
+     "de": "ruhig"
+    },
+    {
+     "es": "alegre",
+     "de": "fröhlich"
+    },
+    {
+     "es": "triste",
+     "de": "traurig"
+    },
+    {
+     "es": "cansado / cansada",
+     "de": "müde"
+    },
+    {
+     "es": "tiene el pelo …",
+     "de": "hat … Haare"
+    },
+    {
+     "es": "los ojos",
+     "de": "die Augen"
+    },
+    {
+     "es": "más … que",
+     "de": "…er als"
+    },
+    {
+     "es": "menos … que",
+     "de": "weniger … als"
+    },
+    {
+     "es": "tan … como",
+     "de": "so … wie"
+    },
+    {
+     "es": "mejor / peor",
+     "de": "besser / schlechter"
+    },
+    {
+     "es": "el mejor / la mejor",
+     "de": "der / die beste"
+    },
+    {
+     "es": "catire / catira",
+     "de": "blond",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Wie ist deine Frau?",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Valentina fragt Lukas nach seiner Frau und nach Wien.",
+   "voices": {
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "Lukas, ¿cómo es tu esposa?",
+     "de": "Lukas, wie ist deine Frau?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es muy simpática y divertida. Tiene el pelo negro y los ojos marrones.",
+     "de": "Sie ist sehr sympathisch und lustig. Sie hat schwarze Haare und braune Augen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y es venezolana?",
+     "de": "Und ist sie Venezolanerin?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, de Valencia. Y es un poquito más alta que yo.",
+     "de": "Ja, aus Valencia. Und sie ist ein bisschen größer als ich."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y Viena? ¿Cómo es?",
+     "de": "Und Wien? Wie ist es?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es más fría que Acarigua, pero muy bonita. Y el café es buenísimo.",
+     "de": "Es ist kälter als Acarigua, aber sehr schön. Und der Kaffee ist super."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Mejor que el café de Mérida?",
+     "de": "Besser als der Kaffee aus Mérida?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No! El café de Mérida es el mejor.",
+     "de": "Nein! Der Kaffee aus Mérida ist der beste."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Woher kommt Lukas' Frau?",
+   "options": [
+    "Aus Valencia",
+    "Aus Caracas",
+    "Aus Acarigua"
+   ],
+   "answer": 0,
+   "explanation": "„Sí, de Valencia.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Welcher Kaffee ist für Lukas der beste?",
+   "options": [
+    "Der aus Wien",
+    "Der aus Mérida",
+    "Der aus Bogotá"
+   ],
+   "answer": 1,
+   "explanation": "„El café de Mérida es el mejor.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 27 ist geschafft."
+    },
+    {
+     "de": "Du beschreibst Menschen und Orte und vergleichst sie."
+    },
+    {
+     "de": "In Lektion 28 sagst du deine Meinung!"
+    }
+   ]
+  }
+ ]
+}

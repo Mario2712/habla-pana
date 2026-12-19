@@ -1,0 +1,233 @@
+{
+ "id": "s12-paseo",
+ "title": "Einen Ausflug planen",
+ "subtitle": "Meinung sagen, zustimmen, widersprechen",
+ "cover": "🗺️",
+ "after": 28,
+ "setting": "Andrés will am Wochenende einen Ausflug machen. Er hat Ideen, du hast eine Meinung.",
+ "voices": {
+  "Andrés": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Andrés",
+   "es": "Oye, este fin de semana vamos de paseo. ¿Qué te parece Mérida?",
+   "de": "Sag mal, am Wochenende machen wir einen Ausflug. Was hältst du von Mérida?",
+   "task": "Sag deine Meinung zu Mérida.",
+   "options": [
+    {
+     "label": "Gute Idee",
+     "keywords": [
+      "buena idea",
+      "me parece bien",
+      "me encanta",
+      "chevere",
+      "perfecto"
+     ],
+     "example": "¡Me parece una buena idea!",
+     "exampleDe": "Finde ich eine gute Idee!",
+     "next": "transporte"
+    },
+    {
+     "label": "Lieber Strand",
+     "keywords": [
+      "playa",
+      "prefiero",
+      "mejor"
+     ],
+     "example": "Mmm, creo que es mejor ir a la playa.",
+     "exampleDe": "Hm, ich glaube, Strand ist besser.",
+     "next": "playa"
+    }
+   ]
+  },
+  "playa": {
+   "speaker": "Andrés",
+   "es": "¿La playa? ¡Pero hace mucho calor! En Mérida hace fresco.",
+   "de": "Strand? Aber da ist es so heiß! In Mérida ist es frisch.",
+   "task": "Widersprich – oder gib nach.",
+   "options": [
+    {
+     "label": "Widersprechen",
+     "keywords": [
+      "no estoy de acuerdo",
+      "pero",
+      "me gusta el calor",
+      "el mar"
+     ],
+     "example": "No estoy de acuerdo. Me gusta el calor y el mar.",
+     "exampleDe": "Da bin ich anderer Meinung. Ich mag die Hitze und das Meer.",
+     "next": "compromiso"
+    },
+    {
+     "label": "Nachgeben",
+     "keywords": [
+      "tienes razon",
+      "esta bien",
+      "de acuerdo",
+      "dale"
+     ],
+     "example": "Tienes razón, vamos a Mérida.",
+     "exampleDe": "Du hast recht, fahren wir nach Mérida.",
+     "next": "transporte"
+    }
+   ]
+  },
+  "compromiso": {
+   "speaker": "Andrés",
+   "es": "Bueno… ¿y si vamos a la playa el sábado y a Mérida el domingo?",
+   "de": "Na gut … und wenn wir am Samstag an den Strand fahren und am Sonntag nach Mérida?",
+   "task": "Stimm dem Kompromiss zu.",
+   "options": [
+    {
+     "label": "Zustimmen",
+     "keywords": [
+      "buena idea",
+      "perfecto",
+      "de acuerdo",
+      "me parece bien",
+      "dale"
+     ],
+     "example": "¡Perfecto, me parece muy bien!",
+     "exampleDe": "Perfekt, finde ich sehr gut!",
+     "next": "transporte"
+    }
+   ]
+  },
+  "transporte": {
+   "speaker": "Andrés",
+   "es": "¿Y cómo vamos? ¿En bus o en carro?",
+   "de": "Und wie fahren wir? Mit dem Bus oder mit dem Auto?",
+   "task": "Sag, was du besser findest, und warum.",
+   "options": [
+    {
+     "label": "Bus",
+     "keywords": [
+      "bus",
+      "autobus"
+     ],
+     "example": "Creo que el bus es mejor, porque es más barato.",
+     "exampleDe": "Ich finde den Bus besser, weil er billiger ist.",
+     "next": "bus"
+    },
+    {
+     "label": "Auto",
+     "keywords": [
+      "carro",
+      "auto",
+      "coche"
+     ],
+     "example": "Mejor en carro, porque es más rápido.",
+     "exampleDe": "Lieber mit dem Auto, weil es schneller ist.",
+     "next": "carro"
+    }
+   ]
+  },
+  "bus": {
+   "speaker": "Andrés",
+   "es": "Mmm, pero el bus tarda mucho. Son ocho horas.",
+   "de": "Hm, aber der Bus braucht lang. Das sind acht Stunden.",
+   "task": "Sag, dass es dir nichts ausmacht – oder nimm doch das Auto.",
+   "options": [
+    {
+     "label": "Macht nichts",
+     "keywords": [
+      "no importa",
+      "no hay problema",
+      "esta bien",
+      "de acuerdo"
+     ],
+     "example": "No importa, me gusta viajar en bus.",
+     "exampleDe": "Macht nichts, ich fahre gern Bus.",
+     "next": "hora"
+    },
+    {
+     "label": "Doch Auto",
+     "keywords": [
+      "carro",
+      "auto"
+     ],
+     "example": "Entonces mejor en carro.",
+     "exampleDe": "Dann lieber mit dem Auto.",
+     "next": "carro"
+    }
+   ]
+  },
+  "carro": {
+   "speaker": "Andrés",
+   "es": "¡Dale! Yo manejo. ¿A qué hora salimos?",
+   "de": "Abgemacht! Ich fahre. Um wie viel Uhr fahren wir los?",
+   "task": "Schlag eine Uhrzeit vor.",
+   "options": [
+    {
+     "label": "Uhrzeit",
+     "keywords": [
+      "a las",
+      "temprano",
+      "manana"
+     ],
+     "example": "A las seis de la mañana, temprano.",
+     "exampleDe": "Um sechs Uhr früh, zeitig.",
+     "next": "plan"
+    }
+   ]
+  },
+  "hora": {
+   "speaker": "Andrés",
+   "es": "Bueno, el bus sale a las siete. ¿Te parece bien?",
+   "de": "Gut, der Bus fährt um sieben. Passt dir das?",
+   "task": "Stimm zu.",
+   "options": [
+    {
+     "label": "Passt",
+     "keywords": [
+      "si",
+      "me parece bien",
+      "perfecto",
+      "dale",
+      "de acuerdo"
+     ],
+     "example": "Sí, me parece bien.",
+     "exampleDe": "Ja, passt mir.",
+     "next": "plan"
+    }
+   ]
+  },
+  "plan": {
+   "speaker": "Andrés",
+   "es": "¿Y qué quieres hacer en Mérida? ¿Subir en el teleférico o ir al mercado?",
+   "de": "Und was willst du in Mérida machen? Mit der Seilbahn hoch oder auf den Markt?",
+   "task": "Sag, was du lieber machen willst, und warum.",
+   "options": [
+    {
+     "label": "Seilbahn",
+     "keywords": [
+      "teleferico",
+      "subir",
+      "montana"
+     ],
+     "example": "Me parece mejor el teleférico, porque la vista es increíble.",
+     "exampleDe": "Ich finde die Seilbahn besser, weil die Aussicht unglaublich ist.",
+     "next": "fin"
+    },
+    {
+     "label": "Markt",
+     "keywords": [
+      "mercado",
+      "comprar",
+      "comida"
+     ],
+     "example": "Prefiero el mercado, porque me encanta la comida.",
+     "exampleDe": "Lieber den Markt, weil ich das Essen liebe.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Andrés",
+   "es": "¡Chévere! Va a ser un fin de semana buenísimo.",
+   "de": "Super! Das wird ein tolles Wochenende."
+  }
+ }
+}

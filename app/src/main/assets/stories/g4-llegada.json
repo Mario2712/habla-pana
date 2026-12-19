@@ -1,0 +1,128 @@
+{
+ "id": "g4-llegada",
+ "title": "La llegada",
+ "subtitle": "Lukas kommt in Venezuela an",
+ "cover": "✈️",
+ "after": 20,
+ "intro": "Lukas landet in Caracas. Nicht alles klappt sofort.",
+ "voices": {
+  "Erzähler": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Lukas llegó a Caracas un martes, a las tres de la tarde.",
+   "de": "Lukas kam an einem Dienstag um drei Uhr nachmittags in Caracas an."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "En migración, la funcionaria le preguntó: «¿Cuánto tiempo se queda?»",
+   "de": "Bei der Einreise fragte ihn die Beamtin: „Wie lange bleiben Sie?“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "«Tres semanas», dijo Lukas. «Visito a la familia de mi esposa.»",
+   "de": "„Drei Wochen“, sagte Lukas. „Ich besuche die Familie meiner Frau.“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Pero su maleta no llegó. ¡Qué vaina!",
+   "de": "Aber sein Koffer kam nicht. So ein Mist!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Lukas esperó una hora y por fin llegó la maleta.",
+   "de": "Lukas wartete eine Stunde, und endlich kam der Koffer."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Después tomó un taxi. El taxista dijo: «Son cuarenta dólares.»",
+   "de": "Dann nahm er ein Taxi. Der Fahrer sagte: „Das macht vierzig Dollar.“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "«¡Qué caro! ¿Treinta?» «Bueno, treinta y cinco.»",
+   "de": "„Wie teuer! Dreißig?“ „Na gut, fünfunddreißig.“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "La posada es pequeña y muy bonita.",
+   "de": "Die Posada ist klein und sehr hübsch."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "En el restaurante, Lukas pidió un pabellón criollo.",
+   "de": "Im Restaurant bestellte Lukas einen Pabellón criollo."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "«¡Está buenísimo!», le dijo al mesonero.",
+   "de": "„Der ist super!“, sagte er zum Kellner."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Por la noche, llamó a Ana: «Llegué bien. ¡Mañana voy a Acarigua!»",
+   "de": "Am Abend rief er Ana an: „Ich bin gut angekommen. Morgen fahre ich nach Acarigua!“"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Was war am Flughafen das Problem?",
+   "options": [
+    "Der Koffer kam nicht sofort",
+    "Der Pass fehlte",
+    "Es gab kein Taxi"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie viel hat Lukas fürs Taxi bezahlt?",
+   "options": [
+    "35 Dollar",
+    "40 Dollar",
+    "30 Dollar"
+   ],
+   "answer": 0,
+   "explanation": "Bueno, treinta y cinco."
+  },
+  {
+   "question": "Was hat er gegessen?",
+   "options": [
+    "Pabellón criollo",
+    "Fisch",
+    "Arepas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie lange bleibt Lukas?",
+   "options": [
+    "Drei Wochen",
+    "Drei Tage",
+    "Einen Monat"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "llegó",
+   "de": "er / es kam an"
+  },
+  {
+   "es": "dijo",
+   "de": "er / sie sagte"
+  },
+  {
+   "es": "por fin",
+   "de": "endlich"
+  },
+  {
+   "es": "pidió",
+   "de": "er bestellte"
+  }
+ ]
+}

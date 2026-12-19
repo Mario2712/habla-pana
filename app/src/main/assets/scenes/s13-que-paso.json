@@ -1,0 +1,178 @@
+{
+ "id": "s13-que-paso",
+ "title": "Was ist passiert?",
+ "subtitle": "Eine Geschichte erzählen",
+ "cover": "⏰",
+ "after": 29,
+ "setting": "Du kommst eine Stunde zu spät ins Café. Valentina wartet schon.",
+ "voices": {
+  "Valentina": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Valentina",
+   "es": "¡Por fin! ¿Qué te pasó? ¡Te estoy esperando desde las cuatro!",
+   "de": "Endlich! Was ist passiert? Ich warte seit vier Uhr auf dich!",
+   "task": "Entschuldige dich.",
+   "options": [
+    {
+     "label": "Entschuldigen",
+     "keywords": [
+      "perdon",
+      "disculpa",
+      "lo siento"
+     ],
+     "example": "¡Perdón, perdón! Fue un día muy loco.",
+     "exampleDe": "Entschuldige! Das war ein verrückter Tag.",
+     "next": "que_paso"
+    }
+   ]
+  },
+  "que_paso": {
+   "speaker": "Valentina",
+   "es": "Cuéntame, ¿qué pasó?",
+   "de": "Erzähl, was ist passiert?",
+   "task": "Erzähl, wo du warst: die Bühne der Geschichte.",
+   "options": [
+    {
+     "label": "Bühne",
+     "keywords": [
+      "estaba",
+      "iba",
+      "caminaba",
+      "esperaba"
+     ],
+     "example": "Estaba en el centro, iba al banco…",
+     "exampleDe": "Ich war im Zentrum, auf dem Weg zur Bank …",
+     "next": "entonces"
+    }
+   ]
+  },
+  "entonces": {
+   "speaker": "Valentina",
+   "es": "¿Y entonces?",
+   "de": "Und dann?",
+   "task": "Erzähl, was plötzlich passiert ist.",
+   "options": [
+    {
+     "label": "Regen",
+     "keywords": [
+      "llover",
+      "lluvia",
+      "llovio"
+     ],
+     "example": "De repente empezó a llover muchísimo.",
+     "exampleDe": "Plötzlich fing es heftig an zu regnen.",
+     "next": "lluvia"
+    },
+    {
+     "label": "Handy gestohlen",
+     "keywords": [
+      "celular",
+      "robaron",
+      "perdi"
+     ],
+     "example": "Y de repente me robaron el celular.",
+     "exampleDe": "Und plötzlich wurde mir das Handy gestohlen.",
+     "next": "celular"
+    },
+    {
+     "label": "Bus kam nicht",
+     "keywords": [
+      "bus",
+      "no paso",
+      "no llego"
+     ],
+     "example": "El bus no llegó y tuve que caminar.",
+     "exampleDe": "Der Bus kam nicht, und ich musste laufen.",
+     "next": "bus"
+    }
+   ]
+  },
+  "lluvia": {
+   "speaker": "Valentina",
+   "es": "¡Ay, sí! ¡Qué vaina con la lluvia! ¿Y qué hiciste?",
+   "de": "Oh ja! So ein Mist mit dem Regen! Und was hast du gemacht?",
+   "task": "Erzähl, was du dann gemacht hast.",
+   "options": [
+    {
+     "label": "Dann …",
+     "keywords": [
+      "me quede",
+      "espere",
+      "tome",
+      "entre",
+      "fui"
+     ],
+     "example": "Me quedé en una tienda y esperé.",
+     "exampleDe": "Ich bin in einem Laden geblieben und habe gewartet.",
+     "next": "fin_bien"
+    }
+   ]
+  },
+  "celular": {
+   "speaker": "Valentina",
+   "es": "¡No puede ser! ¿Estás bien? ¿Fuiste a la policía?",
+   "de": "Das gibt's nicht! Geht's dir gut? Warst du bei der Polizei?",
+   "task": "Sag, ob du bei der Polizei warst.",
+   "options": [
+    {
+     "label": "Ja",
+     "keywords": [
+      "si",
+      "fui"
+     ],
+     "example": "Sí, fui a la policía, por eso llegué tarde.",
+     "exampleDe": "Ja, ich war bei der Polizei, deshalb komme ich zu spät.",
+     "next": "fin_policia"
+    },
+    {
+     "label": "Noch nicht",
+     "keywords": [
+      "no",
+      "todavia"
+     ],
+     "example": "No, todavía no. Primero vine aquí.",
+     "exampleDe": "Nein, noch nicht. Ich bin zuerst hergekommen.",
+     "next": "fin_despues"
+    }
+   ]
+  },
+  "bus": {
+   "speaker": "Valentina",
+   "es": "¡Siempre lo mismo con el bus! ¿Caminaste mucho?",
+   "de": "Immer dasselbe mit dem Bus! Bist du weit gelaufen?",
+   "task": "Sag, wie lange du gelaufen bist.",
+   "options": [
+    {
+     "label": "Dauer",
+     "keywords": [
+      "minutos",
+      "hora",
+      "mucho",
+      "camine"
+     ],
+     "example": "Sí, caminé cuarenta minutos.",
+     "exampleDe": "Ja, ich bin vierzig Minuten gelaufen.",
+     "next": "fin_bien"
+    }
+   ]
+  },
+  "fin_bien": {
+   "speaker": "Valentina",
+   "es": "¡Pobrecito! Bueno, lo importante es que estás aquí. ¿Un cafecito?",
+   "de": "Du Armer! Na ja, Hauptsache, du bist da. Einen Kaffee?"
+  },
+  "fin_policia": {
+   "speaker": "Valentina",
+   "es": "¡Qué susto! Ven, siéntate. Te invito un café.",
+   "de": "Was für ein Schreck! Komm, setz dich. Ich lad dich auf einen Kaffee ein."
+  },
+  "fin_despues": {
+   "speaker": "Valentina",
+   "es": "Tranquilo, después vamos juntos a la policía.",
+   "de": "Keine Sorge, nachher gehen wir zusammen zur Polizei."
+  }
+ }
+}

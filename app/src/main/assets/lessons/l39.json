@@ -1,0 +1,892 @@
+{
+ "id": "l39",
+ "number": 39,
+ "title": "Antes y ahora",
+ "subtitle": "Veränderungen und dein Weg",
+ "minutes": 20,
+ "cover": "⏳",
+ "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
+ "goals": [
+  "Ich kann Veränderungen beschreiben: ya no, todavía.",
+  "Ich kann sagen, seit wann und vor wie langer Zeit: desde hace, hace.",
+  "Ich kann über meinen eigenen Lernweg sprechen."
+ ],
+ "homework": "Erzähl deiner Frau auf Spanisch, was du heute verstehst, was du vor ein paar Monaten noch nicht verstanden hast. Feier dich ein bisschen!",
+ "travel": [
+  {
+   "es": "¿Desde cuándo …?",
+   "de": "Seit wann …?"
+  },
+  {
+   "es": "Hace dos años …",
+   "de": "Vor zwei Jahren …"
+  },
+  {
+   "es": "Todavía no.",
+   "de": "Noch nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich rauche nicht mehr.",
+   "es": "___ no fumo.",
+   "options": [
+    "Ya",
+    "Todavía"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich lerne seit drei Monaten Spanisch.",
+   "es": "Estudio español ___ hace tres meses.",
+   "options": [
+    "desde",
+    "hace"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Vor zehn Jahren hatte ich kein Handy.",
+   "es": "___ diez años no tenía celular.",
+   "options": [
+    "Hace",
+    "Desde"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wohnst du noch in Wien?",
+   "es": "¿___ vives en Viena?",
+   "options": [
+    "Todavía",
+    "Ya no"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich.",
+   "speaker": "Andrés",
+   "prompt": "¿Desde cuándo estudias español?",
+   "accepted": [
+    "desde hace",
+    "hace"
+   ],
+   "tip": "Zum Beispiel: Estudio español desde hace unos meses."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt nach Wien.",
+   "speaker": "Valentina",
+   "prompt": "¿Todavía vives en Viena?",
+   "accepted": [
+    "todavia",
+    "si",
+    "ya no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, todavía vivo en Viena."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Das ist der höchste Wasserfall der Welt.",
+   "es": "Es la cascada más alta del mundo."
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich in Linz.",
+   "es": "Antes vivía en Linz."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin glücklich.",
+   "es": "Estoy feliz."
+  },
+  {
+   "type": "practice",
+   "de": "Eines Tages werde ich nach Venezuela reisen.",
+   "es": "Algún día viajaré a Venezuela."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Ein paar Monate später",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas! ¡Hablas muy bien español!",
+     "de": "Lukas! Du sprichst sehr gut Spanisch!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿De verdad? Estudio desde hace unos meses. Antes no entendía nada.",
+     "de": "Wirklich? Ich lerne seit ein paar Monaten. Früher habe ich nichts verstanden."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y ahora?",
+     "de": "Und jetzt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Ahora entiendo casi todo. Bueno, cuando hablas despacio.",
+     "de": "Jetzt verstehe ich fast alles. Na ja, wenn du langsam sprichst."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Ja! ¿Y todavía usas la app?",
+     "de": "Ha! Und benutzt du die App immer noch?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, todos los días. Y ya no tengo miedo de hablar.",
+     "de": "Ja, jeden Tag. Und ich habe keine Angst mehr zu sprechen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Eso es lo más importante, pana!",
+     "de": "Das ist das Wichtigste, Kumpel!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Nicht mehr, immer noch"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Antes vivía en Linz. Ya no vivo allí.",
+     "de": "Früher wohnte ich in Linz. Ich wohne nicht mehr dort."
+    },
+    {
+     "es": "Todavía hablo con mis amigos de Linz.",
+     "de": "Ich spreche immer noch mit meinen Freunden aus Linz."
+    },
+    {
+     "es": "Hace diez años no tenía celular.",
+     "de": "Vor zehn Jahren hatte ich kein Handy."
+    },
+    {
+     "es": "Estudio español desde hace tres meses.",
+     "de": "Ich lerne seit drei Monaten Spanisch."
+    }
+   ],
+   "question": "Was bedeutet ya no?",
+   "options": [
+    "nicht mehr",
+    "noch",
+    "schon"
+   ],
+   "answer": 0,
+   "explanation": "Ya no: nicht mehr. Todavía: noch, immer noch. Hace: vor. Desde hace: seit."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Nicht mehr:"
+    },
+    {
+     "es": "ya no."
+    },
+    {
+     "de": "Noch, immer noch:"
+    },
+    {
+     "es": "todavía."
+    },
+    {
+     "de": "Und noch nicht:"
+    },
+    {
+     "es": "todavía no."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich rauche nicht mehr.",
+   "es": "Ya no fumo."
+  },
+  {
+   "type": "practice",
+   "de": "Die Stadt ist nicht mehr so ruhig.",
+   "es": "La ciudad ya no es tan tranquila."
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne immer noch in Wien.",
+   "es": "Todavía vivo en Viena."
+  },
+  {
+   "type": "practice",
+   "de": "Wohnst du noch in Acarigua?",
+   "es": "¿Todavía vives en Acarigua?"
+  },
+  {
+   "type": "practice",
+   "de": "Noch nicht.",
+   "es": "Todavía no."
+  },
+  {
+   "type": "section",
+   "title": "Seit wann? Vor wie lange?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Vor zehn Jahren:"
+    },
+    {
+     "es": "hace diez años."
+    },
+    {
+     "de": "Seit drei Monaten:"
+    },
+    {
+     "es": "desde hace tres meses."
+    },
+    {
+     "de": "Und die Frage:"
+    },
+    {
+     "es": "¿Desde cuándo …?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Vor zehn Jahren hatte ich kein Handy.",
+   "es": "Hace diez años no tenía celular."
+  },
+  {
+   "type": "practice",
+   "de": "Ich lerne seit drei Monaten Spanisch.",
+   "es": "Estudio español desde hace tres meses."
+  },
+  {
+   "type": "practice",
+   "de": "Seit wann wohnst du in Wien?",
+   "es": "¿Desde cuándo vives en Viena?"
+  },
+  {
+   "type": "practice",
+   "de": "Vor drei Monaten sprach ich kein Spanisch.",
+   "es": "Hace tres meses no hablaba español."
+  },
+  {
+   "type": "practice",
+   "de": "Jetzt verstehe ich fast alles.",
+   "es": "Ahora entiendo casi todo."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und für Entwicklungen:"
+    },
+    {
+     "es": "cada vez más,"
+    },
+    {
+     "de": "immer mehr."
+    },
+    {
+     "es": "Cada vez más gente habla español."
+    },
+    {
+     "de": "Immer mehr Leute sprechen Spanisch."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Immer mehr Leute sprechen Spanisch.",
+   "es": "Cada vez más gente habla español."
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe immer mehr.",
+   "es": "Cada vez entiendo más."
+  },
+  {
+   "type": "grammar",
+   "title": "Zeit und Veränderung",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "ya no",
+     "nicht mehr"
+    ],
+    [
+     "todavía",
+     "noch, immer noch"
+    ],
+    [
+     "todavía no",
+     "noch nicht"
+    ],
+    [
+     "hace + Zeit",
+     "vor …"
+    ],
+    [
+     "desde hace + Zeit",
+     "seit …"
+    ],
+    [
+     "cada vez más",
+     "immer mehr"
+    ]
+   ],
+   "note": "Bei desde hace steht das Verb in der Gegenwart: Estudio español desde hace tres meses. Wie im Deutschen: Ich lerne seit …"
+  },
+  {
+   "type": "pattern",
+   "title": "Seit wann?",
+   "formula": "Gegenwart + desde hace + Zeit",
+   "es": "{act} desde hace {time}.",
+   "de": "{act} seit {time}.",
+   "slots": {
+    "act": [
+     {
+      "es": "vivo en Viena",
+      "de": "ich wohne in Wien"
+     },
+     {
+      "es": "estudio español",
+      "de": "ich lerne Spanisch"
+     },
+     {
+      "es": "estoy casado",
+      "de": "ich bin verheiratet"
+     },
+     {
+      "es": "trabajo aquí",
+      "de": "ich arbeite hier"
+     },
+     {
+      "es": "conozco a Andrés",
+      "de": "ich kenne Andrés"
+     }
+    ],
+    "time": [
+     {
+      "es": "tres meses",
+      "de": "drei Monaten"
+     },
+     {
+      "es": "dos años",
+      "de": "zwei Jahren"
+     },
+     {
+      "es": "mucho tiempo",
+      "de": "langer Zeit"
+     },
+     {
+      "es": "una semana",
+      "de": "einer Woche"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Früher und jetzt",
+   "formula": "Veränderungen mit ya no, todavía, cada vez",
+   "es": "{x}.",
+   "de": "{x}.",
+   "slots": {
+    "x": [
+     {
+      "es": "antes fumaba, pero ya no fumo",
+      "de": "früher habe ich geraucht, aber jetzt nicht mehr"
+     },
+     {
+      "es": "antes no hablaba español, pero ahora sí",
+      "de": "früher sprach ich kein Spanisch, aber jetzt schon"
+     },
+     {
+      "es": "todavía me gusta el café de Mérida",
+      "de": "ich mag immer noch den Kaffee aus Mérida"
+     },
+     {
+      "es": "cada vez entiendo más",
+      "de": "ich verstehe immer mehr"
+     },
+     {
+      "es": "hace un año no conocía a Andrés",
+      "de": "vor einem Jahr kannte ich Andrés nicht"
+     }
+    ]
+   },
+   "count": 4
+  },
+  {
+   "type": "build",
+   "de": "Ich lerne seit drei Monaten Spanisch.",
+   "es": "Estudio español desde hace tres meses.",
+   "extra": [
+    "hacía"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Hace un año no entendía nada. Ahora entiendo casi todo.",
+   "options": [
+    "Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles.",
+    "Ich verstehe seit einem Jahr alles.",
+    "Ich verstehe nichts mehr."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "ya no",
+     "de": "nicht mehr"
+    },
+    {
+     "es": "todavía",
+     "de": "immer noch"
+    },
+    {
+     "es": "hace dos años",
+     "de": "vor zwei Jahren"
+    },
+    {
+     "es": "desde hace",
+     "de": "seit"
+    },
+    {
+     "es": "cada vez más",
+     "de": "immer mehr"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Über Caracas thront ein Berg: offiziell heißt er seit 2010"
+    },
+    {
+     "es": "Waraira Repano."
+    },
+    {
+     "de": "Aber die meisten Caraqueños sagen immer noch:"
+    },
+    {
+     "es": "el Ávila."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Alle sagen immer noch Ávila.",
+   "es": "Todos todavía dicen el Ávila."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Lateinamerika hat sich stark verändert."
+    },
+    {
+     "de": "Heute leben rund 80 Prozent der Menschen in Städten."
+    },
+    {
+     "de": "Vor siebzig Jahren war es weniger als die Hälfte."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie viele Menschen in Lateinamerika leben heute ungefähr in Städten?",
+   "options": [
+    "Die Hälfte",
+    "Rund 80 Prozent",
+    "Ein Fünftel"
+   ],
+   "answer": 1,
+   "explanation": "Rund 80 Prozent, Lateinamerika ist eine der am stärksten verstädterten Regionen der Welt."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Vivo en Viena desde hace diez años, pero todavía extraño Acarigua.",
+   "options": [
+    "Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch.",
+    "Vor zehn Jahren bin ich aus Acarigua weg und vermisse es nicht.",
+    "Ich wohne noch in Acarigua."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Hace un año no hablaba español; ahora entiendo casi todo.",
+   "options": [
+    "Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.",
+    "Ich spreche seit einem Jahr kein Spanisch mehr.",
+    "Ich verstehe noch fast nichts."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich rauche nicht mehr.",
+   "es": "___ fumo.",
+   "options": [
+    "Ya no",
+    "Todavía",
+    "Todavía no"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich lerne seit drei Monaten Spanisch.",
+   "es": "Estudio español ___ tres meses.",
+   "options": [
+    "desde hace",
+    "hace",
+    "desde"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, seit wann du Spanisch lernst.",
+   "speaker": "Andrés",
+   "prompt": "¿Desde cuándo estudias español?",
+   "accepted": [
+    "desde hace",
+    "hace",
+    "meses",
+    "ano"
+   ],
+   "tip": "Zum Beispiel: Estudio español desde hace seis meses."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Früher war ich schüchtern, jetzt nicht mehr.",
+   "es": "Antes era tímido, pero ya no.",
+   "alt": [
+    "Antes era tímido, ya no."
+   ],
+   "note": "🔁 Lektion 26 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Wohnst du noch in Acarigua? Hoffentlich besuchen wir dich bald.",
+   "es": "¿Todavía vives en Acarigua? Ojalá te visitemos pronto.",
+   "note": "🔁 Lektion 32 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Seit einem Jahr lerne ich Spanisch und bin sehr glücklich.",
+   "es": "Estudio español desde hace un año y estoy muy feliz.",
+   "note": "🔁 Lektion 36 + 39"
+  },
+  {
+   "type": "practice",
+   "de": "Vor zwei Jahren war ich in Mérida, es war wunderschön.",
+   "es": "Hace dos años estuve en Mérida, era bonitísimo.",
+   "alt": [
+    "Hace dos años estuve en Mérida, fue bonitísimo."
+   ],
+   "note": "🔁 Lektion 25 + 38 + 39"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Fumo.",
+   "task": "Sag: nicht mehr",
+   "es": "Ya no fumo.",
+   "de": "Ich rauche nicht mehr."
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en Viena.",
+   "task": "Sag: immer noch",
+   "es": "Todavía vivo en Viena.",
+   "de": "Ich wohne immer noch in Wien."
+  },
+  {
+   "type": "transform",
+   "from": "Estudio español.",
+   "task": "Sag: seit drei Monaten",
+   "es": "Estudio español desde hace tres meses.",
+   "de": "Ich lerne seit drei Monaten Spanisch."
+  },
+  {
+   "type": "transform",
+   "from": "No entiendo.",
+   "task": "Sag: noch nicht",
+   "es": "Todavía no entiendo.",
+   "de": "Ich verstehe noch nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Entiendo mucho.",
+   "task": "Sag: immer mehr",
+   "es": "Cada vez entiendo más.",
+   "de": "Ich verstehe immer mehr."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt dich.",
+   "speaker": "Rosa",
+   "prompt": "¿Y cómo es tu español ahora?",
+   "accepted": [
+    "ahora",
+    "entiendo",
+    "hablo",
+    "cada vez",
+    "todavia"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Cada vez entiendo más. Todavía me cuesta, pero ya no tengo miedo de hablar."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl Andrés, wie sich dein Leben verändert hat: was du früher gemacht hast, was nicht mehr, was immer noch, und seit wann du Spanisch lernst.",
+   "checks": [
+    {
+     "label": "Früher",
+     "keywords": [
+      "antes",
+      "hace",
+      "era",
+      "vivia",
+      "tenia",
+      "hablaba"
+     ]
+    },
+    {
+     "label": "Nicht mehr",
+     "keywords": [
+      "ya no"
+     ]
+    },
+    {
+     "label": "Immer noch",
+     "keywords": [
+      "todavia"
+     ]
+    },
+    {
+     "label": "Seit wann",
+     "keywords": [
+      "desde hace"
+     ]
+    },
+    {
+     "label": "Jetzt",
+     "keywords": [
+      "ahora",
+      "cada vez"
+     ]
+    }
+   ],
+   "example": "Hace un año no hablaba español. Estudio desde hace unos meses. Antes tenía miedo de hablar, pero ya no. Todavía cometo errores, pero cada vez entiendo más."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "ya no",
+     "de": "nicht mehr"
+    },
+    {
+     "es": "todavía",
+     "de": "noch, immer noch"
+    },
+    {
+     "es": "todavía no",
+     "de": "noch nicht"
+    },
+    {
+     "es": "hace … años",
+     "de": "vor … Jahren"
+    },
+    {
+     "es": "desde hace …",
+     "de": "seit …"
+    },
+    {
+     "es": "¿desde cuándo?",
+     "de": "seit wann?"
+    },
+    {
+     "es": "cada vez más",
+     "de": "immer mehr"
+    },
+    {
+     "es": "casi",
+     "de": "fast"
+    },
+    {
+     "es": "casi todo",
+     "de": "fast alles"
+    },
+    {
+     "es": "el miedo",
+     "de": "die Angst"
+    },
+    {
+     "es": "tener miedo",
+     "de": "Angst haben"
+    },
+    {
+     "es": "de verdad",
+     "de": "wirklich"
+    },
+    {
+     "es": "cambiar",
+     "de": "sich ändern"
+    },
+    {
+     "es": "el error",
+     "de": "der Fehler"
+    },
+    {
+     "es": "el Ávila",
+     "de": "Hausberg von Caracas",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Ein paar Monate später",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés ruft Lukas in Wien an.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas! ¡Hablas muy bien español!",
+     "de": "Lukas! Du sprichst sehr gut Spanisch!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿De verdad? Estudio desde hace unos meses. Antes no entendía nada.",
+     "de": "Wirklich? Ich lerne seit ein paar Monaten. Früher habe ich nichts verstanden."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y ahora?",
+     "de": "Und jetzt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Ahora entiendo casi todo. Bueno, cuando hablas despacio.",
+     "de": "Jetzt verstehe ich fast alles. Na ja, wenn du langsam sprichst."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Ja! ¿Y todavía usas la app?",
+     "de": "Ha! Und benutzt du die App immer noch?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, todos los días. Y ya no tengo miedo de hablar.",
+     "de": "Ja, jeden Tag. Und ich habe keine Angst mehr zu sprechen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Eso es lo más importante, pana!",
+     "de": "Das ist das Wichtigste, Kumpel!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Seit wann lernt Lukas Spanisch?",
+   "options": [
+    "Seit ein paar Monaten",
+    "Seit zehn Jahren",
+    "Seit gestern"
+   ],
+   "answer": 0,
+   "explanation": "„Estudio desde hace unos meses.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat sich für Lukas geändert?",
+   "options": [
+    "Er hat keine Angst mehr zu sprechen",
+    "Er wohnt nicht mehr in Wien",
+    "Er benutzt die App nicht mehr"
+   ],
+   "answer": 0,
+   "explanation": "„Ya no tengo miedo de hablar.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 39 ist geschafft."
+    },
+    {
+     "de": "Du beschreibst Veränderungen. Und siehst, wie weit du selbst gekommen bist."
+    },
+    {
+     "de": "Jetzt fehlt nur noch eine: der große Abschluss!"
+    }
+   ]
+  }
+ ]
+}

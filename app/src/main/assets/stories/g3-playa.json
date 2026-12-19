@@ -1,0 +1,128 @@
+{
+ "id": "g3-playa",
+ "title": "El sábado en la playa",
+ "subtitle": "Ein Ausflug ans Meer",
+ "cover": "🏖️",
+ "after": 13,
+ "intro": "Andrés und Lukas fahren am Wochenende ans Meer. Hör zu, was passiert ist.",
+ "voices": {
+  "Erzähler": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "El sábado pasado, Andrés y Lukas fueron a la playa.",
+   "de": "Letzten Samstag sind Andrés und Lukas an den Strand gefahren."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Primero, Andrés trabajó un poco en el taller.",
+   "de": "Zuerst hat Andrés ein bisschen in der Werkstatt gearbeitet."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "A las diez, Lukas lo llamó: «¿Vamos o no?»",
+   "de": "Um zehn hat Lukas ihn angerufen: „Fahren wir oder nicht?“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Tomaron un bus a Puerto Cabello.",
+   "de": "Sie haben einen Bus nach Puerto Cabello genommen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "En la playa, Lukas habló con un señor de Colombia.",
+   "de": "Am Strand hat Lukas mit einem Herrn aus Kolumbien geredet."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Andrés compró dos cocos y dos empanadas.",
+   "de": "Andrés hat zwei Kokosnüsse und zwei Empanadas gekauft."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Por la tarde, bailaron salsa en un restaurante.",
+   "de": "Am Nachmittag haben sie in einem Restaurant Salsa getanzt."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Lukas bailó muy mal, ¡pero bailó mucho!",
+   "de": "Lukas hat sehr schlecht getanzt, aber viel!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Volvieron a Acarigua a las once de la noche.",
+   "de": "Um elf Uhr nachts sind sie nach Acarigua zurückgekommen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "El domingo, Ana le preguntó a Lukas: «¿Y bailaste bien?»",
+   "de": "Am Sonntag hat Ana Lukas gefragt: „Und, hast du gut getanzt?“"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Lukas pensó un momento: «Mmm… bailé mucho.»",
+   "de": "Lukas hat kurz nachgedacht: „Hmm … ich habe viel getanzt.“"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Wohin sind sie gefahren?",
+   "options": [
+    "An den Strand bei Puerto Cabello",
+    "In die Berge",
+    "Nach Caracas"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was hat Andrés gekauft?",
+   "options": [
+    "Zwei Kokosnüsse und zwei Empanadas",
+    "Zwei Säfte",
+    "Arepas für alle"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie hat Lukas getanzt?",
+   "options": [
+    "Schlecht, aber viel",
+    "Sehr gut",
+    "Gar nicht"
+   ],
+   "answer": 0,
+   "explanation": "Bailó muy mal, ¡pero bailó mucho!"
+  },
+  {
+   "question": "Wann sind sie zurückgekommen?",
+   "options": [
+    "Um elf Uhr nachts",
+    "Um elf Uhr früh",
+    "Am Sonntag"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "fueron",
+   "de": "sie gingen / fuhren"
+  },
+  {
+   "es": "el coco",
+   "de": "die Kokosnuss"
+  },
+  {
+   "es": "volvieron",
+   "de": "sie kamen zurück"
+  },
+  {
+   "es": "pensó",
+   "de": "er dachte nach"
+  }
+ ]
+}

@@ -1,0 +1,1019 @@
+{
+ "id": "l21",
+ "number": 21,
+ "title": "¿Qué tiempo hace?",
+ "subtitle": "Wetter, Kleidung, gerade jetzt",
+ "minutes": 20,
+ "cover": "🌦️",
+ "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
+ "goals": [
+  "Ich kann über das Wetter sprechen.",
+  "Ich kann sagen, was ich gerade mache: estoy + -ando.",
+  "Ich kann sagen, was ich brauche und anziehe."
+ ],
+ "homework": "Sag deiner Frau morgens auf Spanisch, wie das Wetter ist und was du anziehst: Hoy hace frío, llevo una chaqueta.",
+ "travel": [
+  {
+   "es": "¿Qué tiempo hace?",
+   "de": "Wie ist das Wetter?"
+  },
+  {
+   "es": "Hace mucho calor.",
+   "de": "Es ist sehr heiß."
+  },
+  {
+   "es": "Está lloviendo.",
+   "de": "Es regnet gerade."
+  },
+  {
+   "es": "Necesito un paraguas.",
+   "de": "Ich brauche einen Regenschirm."
+  },
+  {
+   "es": "¿Dónde puedo comprar protector solar?",
+   "de": "Wo kann ich Sonnencreme kaufen?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Es ist kalt.",
+   "es": "Hace ___.",
+   "options": [
+    "frío",
+    "fría"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Es regnet gerade.",
+   "es": "Está ___.",
+   "options": [
+    "lloviendo",
+    "llueve"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich esse gerade.",
+   "es": "Estoy ___.",
+   "options": [
+    "comiendo",
+    "comando"
+   ],
+   "answer": 0,
+   "explanation": "Bei -er-Verben: -iendo."
+  },
+  {
+   "type": "gap",
+   "de": "Ich brauche eine Jacke.",
+   "es": "___ una chaqueta.",
+   "options": [
+    "Necesito",
+    "Necesitas"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina fragt am Telefon nach dem Wetter.",
+   "speaker": "Valentina",
+   "prompt": "¿Qué tiempo hace allá?",
+   "accepted": [
+    "hace",
+    "llueve",
+    "lloviendo",
+    "nublado",
+    "sol"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Aquí hace sol y mucho calor."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés ruft an.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué estás haciendo?",
+   "accepted": [
+    "estoy"
+   ],
+   "tip": "Zum Beispiel: Estoy estudiando español."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Haben Sie das in Blau?",
+   "es": "¿Tiene esto en azul?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist mir zu groß.",
+   "es": "Me queda grande."
+  },
+  {
+   "type": "practice",
+   "de": "Bringen Sie mir die Rechnung?",
+   "es": "¿Me trae la cuenta?"
+  },
+  {
+   "type": "practice",
+   "de": "Halten Sie hier, bitte.",
+   "es": "Pare aquí, por favor."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Heiß und kalt",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "¡Aló, Andrés! ¿Qué estás haciendo?",
+     "de": "Hallo, Andrés! Was machst du gerade?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estoy trabajando. ¡Y hace un calor terrible! ¿Y en Mérida?",
+     "de": "Ich arbeite gerade. Und es ist schrecklich heiß! Und in Mérida?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Aquí hace frío. Está lloviendo y estoy tomando un chocolate caliente.",
+     "de": "Hier ist es kalt. Es regnet und ich trinke gerade eine heiße Schokolade."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Frío en Venezuela? ¡Necesitas una chaqueta!",
+     "de": "Kalt in Venezuela? Du brauchst eine Jacke!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, ya compré una. Es azul.",
+     "de": "Ja, ich habe schon eine gekauft. Sie ist blau."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué bien! El sábado va a hacer sol en Mérida.",
+     "de": "Wie gut! Am Samstag wird es in Mérida sonnig."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! El sábado voy a subir a la montaña.",
+     "de": "Perfekt! Am Samstag gehe ich auf den Berg."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "¿Qué tiempo hace?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wie ist das Wetter?"
+    },
+    {
+     "es": "¿Qué tiempo hace?"
+    },
+    {
+     "de": "Es ist heiß:"
+    },
+    {
+     "es": "Hace calor."
+    },
+    {
+     "de": "Kalt:"
+    },
+    {
+     "es": "Hace frío."
+    },
+    {
+     "de": "Sonnig:"
+    },
+    {
+     "es": "Hace sol."
+    },
+    {
+     "de": "Wörtlich: Es macht Hitze!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie ist das Wetter?",
+   "es": "¿Qué tiempo hace?"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist heiß.",
+   "es": "Hace calor."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist sehr heiß.",
+   "es": "Hace mucho calor."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist kalt.",
+   "es": "Hace frío."
+  },
+  {
+   "type": "practice",
+   "de": "Heute ist es sonnig.",
+   "es": "Hoy hace sol."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Es regnet:"
+    },
+    {
+     "es": "Llueve."
+    },
+    {
+     "de": "Bewölkt:"
+    },
+    {
+     "es": "Está nublado."
+    },
+    {
+     "de": "Und immer:"
+    },
+    {
+     "es": "siempre."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet.",
+   "es": "Llueve."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist bewölkt.",
+   "es": "Está nublado."
+  },
+  {
+   "type": "practice",
+   "de": "In Mérida ist es kalt.",
+   "es": "En Mérida hace frío."
+  },
+  {
+   "type": "practice",
+   "de": "In Acarigua ist es immer heiß.",
+   "es": "En Acarigua siempre hace calor."
+  },
+  {
+   "type": "section",
+   "title": "Gerade jetzt"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Llueve.",
+     "de": "Es regnet. (allgemein)"
+    },
+    {
+     "es": "Está lloviendo.",
+     "de": "Es regnet gerade."
+    },
+    {
+     "es": "Trabajo.",
+     "de": "Ich arbeite."
+    },
+    {
+     "es": "Estoy trabajando.",
+     "de": "Ich arbeite gerade."
+    }
+   ],
+   "question": "Was drückt estoy + -ando aus?",
+   "options": [
+    "Was gerade in diesem Moment passiert",
+    "Was gestern war",
+    "Was ich morgen tue"
+   ],
+   "answer": 0,
+   "explanation": "Estar plus Verb mit -ando oder -iendo: genau jetzt. Wie das englische -ing."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Gerade jetzt? Dann"
+    },
+    {
+     "es": "estar"
+    },
+    {
+     "de": "plus Verb mit -ando:"
+    },
+    {
+     "es": "Estoy trabajando."
+    },
+    {
+     "de": "Bei -er und -ir mit -iendo:"
+    },
+    {
+     "es": "Estoy comiendo. Está lloviendo."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet gerade.",
+   "es": "Está lloviendo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite gerade.",
+   "es": "Estoy trabajando."
+  },
+  {
+   "type": "practice",
+   "de": "Was machst du gerade?",
+   "es": "¿Qué estás haciendo?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich esse gerade.",
+   "es": "Estoy comiendo."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés schläft gerade.",
+   "es": "Andrés está durmiendo.",
+   "note": "dormir wird zu durmiendo: Das o wird zu u."
+  },
+  {
+   "type": "practice",
+   "de": "Wir lernen gerade Spanisch.",
+   "es": "Estamos estudiando español."
+  },
+  {
+   "type": "grammar",
+   "title": "Gerade jetzt: estar + -ando / -iendo",
+   "header": [
+    "Verb",
+    "gerade jetzt",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "trabajar",
+     "estoy trabajando",
+     "ich arbeite gerade"
+    ],
+    [
+     "comer",
+     "estoy comiendo",
+     "ich esse gerade"
+    ],
+    [
+     "escribir",
+     "estoy escribiendo",
+     "ich schreibe gerade"
+    ],
+    [
+     "llover",
+     "está lloviendo",
+     "es regnet gerade"
+    ],
+    [
+     "dormir",
+     "está durmiendo",
+     "er schläft gerade"
+    ]
+   ],
+   "note": "-ar wird zu -ando, -er und -ir zu -iendo. Die Person zeigt estar: estoy, estás, está, estamos, están.",
+   "speak": [
+    1
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Was machst du gerade?",
+   "formula": "estar + -ando/-iendo + Ort",
+   "es": "{x} {place}.",
+   "de": "{x} {place}.",
+   "slots": {
+    "x": [
+     {
+      "es": "estoy trabajando",
+      "de": "ich arbeite gerade"
+     },
+     {
+      "es": "estoy comiendo",
+      "de": "ich esse gerade"
+     },
+     {
+      "es": "Andrés está durmiendo",
+      "de": "Andrés schläft gerade"
+     },
+     {
+      "es": "mi esposa está leyendo",
+      "de": "meine Frau liest gerade"
+     },
+     {
+      "es": "estamos bailando",
+      "de": "wir tanzen gerade"
+     }
+    ],
+    "place": [
+     {
+      "es": "en casa",
+      "de": "zu Hause"
+     },
+     {
+      "es": "en la playa",
+      "de": "am Strand"
+     },
+     {
+      "es": "en la posada",
+      "de": "in der Posada"
+     },
+     {
+      "es": "en el restaurante",
+      "de": "im Restaurant"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "pattern",
+   "title": "Wetter in Lateinamerika",
+   "formula": "En + Stadt + Wetter",
+   "es": "En {place} {weather}.",
+   "de": "In {place} {weather}.",
+   "slots": {
+    "place": [
+     {
+      "es": "Mérida",
+      "de": "Mérida"
+     },
+     {
+      "es": "Caracas",
+      "de": "Caracas"
+     },
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Bogotá",
+      "de": "Bogotá"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     }
+    ],
+    "weather": [
+     {
+      "es": "hace calor",
+      "de": "ist es heiß"
+     },
+     {
+      "es": "hace frío",
+      "de": "ist es kalt"
+     },
+     {
+      "es": "está lloviendo",
+      "de": "regnet es gerade"
+     },
+     {
+      "es": "hace sol",
+      "de": "ist es sonnig"
+     },
+     {
+      "es": "está nublado",
+      "de": "ist es bewölkt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Was ziehe ich an?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich brauche:"
+    },
+    {
+     "es": "necesito."
+    },
+    {
+     "de": "Eine Jacke:"
+    },
+    {
+     "es": "una chaqueta."
+    },
+    {
+     "de": "Einen Regenschirm:"
+    },
+    {
+     "es": "un paraguas."
+    },
+    {
+     "de": "Und tragen heißt wieder:"
+    },
+    {
+     "es": "llevar."
+    },
+    {
+     "es": "Llevo una camiseta."
+    },
+    {
+     "de": "Ich trage ein T-Shirt."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich brauche eine Jacke.",
+   "es": "Necesito una chaqueta."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist kalt, ich brauche eine Jacke.",
+   "es": "Hace frío, necesito una chaqueta."
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet, ich brauche einen Regenschirm.",
+   "es": "Está lloviendo, necesito un paraguas."
+  },
+  {
+   "type": "practice",
+   "de": "Ich trage ein T-Shirt.",
+   "es": "Llevo una camiseta."
+  },
+  {
+   "type": "practice",
+   "de": "Heute trage ich kurze Hosen.",
+   "es": "Hoy llevo pantalones cortos."
+  },
+  {
+   "type": "build",
+   "de": "Es regnet gerade.",
+   "es": "Está lloviendo.",
+   "extra": [
+    "llueve"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Hoy hace mucho calor, pero en Mérida está lloviendo.",
+   "options": [
+    "Heute ist es sehr heiß, aber in Mérida regnet es gerade.",
+    "Heute regnet es überall.",
+    "In Mérida ist es heiß."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "hace calor",
+     "de": "es ist heiß"
+    },
+    {
+     "es": "hace frío",
+     "de": "es ist kalt"
+    },
+    {
+     "es": "llueve",
+     "de": "es regnet"
+    },
+    {
+     "es": "la chaqueta",
+     "de": "die Jacke"
+    },
+    {
+     "es": "el paraguas",
+     "de": "der Regenschirm"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Vier Jahreszeiten? Gibt's in Venezuela nicht."
+    },
+    {
+     "de": "Trotzdem sagt man"
+    },
+    {
+     "es": "invierno,"
+    },
+    {
+     "de": "Winter. Gemeint ist die Regenzeit!"
+    },
+    {
+     "de": "Und"
+    },
+    {
+     "es": "verano,"
+    },
+    {
+     "de": "Sommer, ist die Trockenzeit."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Es ist Regenzeit. (Venezuela)",
+   "es": "Estamos en invierno."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In den Anden hängt das Wetter vor allem von der Höhe ab."
+    },
+    {
+     "de": "Unten ist es heiß, oben kühl."
+    },
+    {
+     "de": "Mérida liegt auf etwa 1600 Metern. Und der Pico Bolívar daneben ist fast 5000 Meter hoch."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wovon hängt das Klima in den Anden vor allem ab?",
+   "options": [
+    "Von der Jahreszeit",
+    "Von der Höhe",
+    "Vom Wochentag"
+   ],
+   "answer": 1,
+   "explanation": "Je höher, desto kühler, das ganze Jahr über."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "En Mérida hace frío por la noche, necesitas una chaqueta.",
+   "options": [
+    "In Mérida ist es nachts kalt, du brauchst eine Jacke.",
+    "In Mérida ist es heiß, du brauchst Sonnencreme.",
+    "In Mérida regnet es immer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "No puedo hablar ahora, estoy comiendo.",
+   "options": [
+    "Ich kann jetzt nicht reden, ich esse gerade.",
+    "Ich esse jetzt nicht, ich rede.",
+    "Ich habe keinen Hunger."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich arbeite gerade.",
+   "es": "Estoy ___.",
+   "options": [
+    "trabajando",
+    "trabajo",
+    "trabajé"
+   ],
+   "answer": 0,
+   "explanation": "estar + -ando."
+  },
+  {
+   "type": "gap",
+   "de": "Es ist heiß.",
+   "es": "___ calor.",
+   "options": [
+    "Hace",
+    "Está",
+    "Es"
+   ],
+   "answer": 0,
+   "explanation": "Wetter mit hacer: hace calor."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés ruft dich an.",
+   "speaker": "Andrés",
+   "prompt": "¡Epa! ¿Qué estás haciendo?",
+   "accepted": [
+    "estoy"
+   ],
+   "tip": "Zum Beispiel: Estoy estudiando español. ¿Y tú?"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist heiß, ich fahre an den Strand.",
+   "es": "Hace calor, voy a la playa.",
+   "note": "🔁 Lektion 10 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet, ich muss einen Regenschirm kaufen.",
+   "es": "Está lloviendo, tengo que comprar un paraguas.",
+   "note": "🔁 Lektion 12 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Ich trage gern Shorts, in Acarigua ist es immer heiß.",
+   "es": "Me gusta llevar pantalones cortos, en Acarigua siempre hace calor.",
+   "note": "🔁 Lektion 8 + 21"
+  },
+  {
+   "type": "practice",
+   "de": "Meine Schwester lernt gerade Deutsch.",
+   "es": "Mi hermana está estudiando alemán.",
+   "note": "🔁 Lektion 4 + 7 + 21"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Trabajo.",
+   "task": "Sag: gerade jetzt",
+   "es": "Estoy trabajando.",
+   "de": "Ich arbeite gerade."
+  },
+  {
+   "type": "transform",
+   "from": "Como.",
+   "task": "Sag: gerade jetzt",
+   "es": "Estoy comiendo.",
+   "de": "Ich esse gerade.",
+   "hint": "-er → -iendo"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy estudiando.",
+   "task": "Sag es über Andrés",
+   "es": "Andrés está estudiando.",
+   "de": "Andrés lernt gerade."
+  },
+  {
+   "type": "transform",
+   "from": "Hace calor.",
+   "task": "Sag das Gegenteil",
+   "es": "Hace frío.",
+   "de": "Es ist kalt."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy trabajando.",
+   "task": "Frag dein Gegenüber, was es gerade macht",
+   "es": "¿Qué estás haciendo?",
+   "de": "Was machst du gerade?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du eine Jacke brauchst.",
+   "speaker": "Andrés",
+   "prompt": "¿Necesitas una chaqueta?",
+   "accepted": [
+    "si",
+    "no",
+    "necesito",
+    "hace frio",
+    "hace calor"
+   ],
+   "tip": "Zum Beispiel: No, hace mucho calor. Necesito agua."
+  },
+  {
+   "type": "speak",
+   "situation": "Ruf Valentina an: Wie ist das Wetter bei dir, was machst du gerade, und was ziehst du an oder brauchst du?",
+   "checks": [
+    {
+     "label": "Wetter",
+     "keywords": [
+      "hace",
+      "llueve",
+      "lloviendo",
+      "nublado"
+     ]
+    },
+    {
+     "label": "Gerade jetzt",
+     "keywords": [
+      "estoy"
+     ]
+    },
+    {
+     "label": "Kleidung oder Bedarf",
+     "keywords": [
+      "llevo",
+      "necesito",
+      "chaqueta",
+      "camiseta",
+      "paraguas"
+     ]
+    }
+   ],
+   "example": "Aquí hace frío y está lloviendo. Estoy tomando un café en la posada. Necesito un paraguas y llevo una chaqueta."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¿qué tiempo hace?",
+     "de": "wie ist das Wetter?"
+    },
+    {
+     "es": "hace calor / frío",
+     "de": "es ist heiß / kalt"
+    },
+    {
+     "es": "hace sol",
+     "de": "es ist sonnig"
+    },
+    {
+     "es": "llueve",
+     "de": "es regnet"
+    },
+    {
+     "es": "está nublado",
+     "de": "es ist bewölkt"
+    },
+    {
+     "es": "siempre",
+     "de": "immer"
+    },
+    {
+     "es": "estoy + -ando / -iendo",
+     "de": "ich … gerade"
+    },
+    {
+     "es": "¿qué estás haciendo?",
+     "de": "was machst du gerade?"
+    },
+    {
+     "es": "necesito",
+     "de": "ich brauche"
+    },
+    {
+     "es": "llevar",
+     "de": "tragen"
+    },
+    {
+     "es": "la chaqueta",
+     "de": "die Jacke"
+    },
+    {
+     "es": "la camiseta",
+     "de": "das T-Shirt"
+    },
+    {
+     "es": "los pantalones cortos",
+     "de": "kurze Hosen"
+    },
+    {
+     "es": "el paraguas",
+     "de": "der Regenschirm"
+    },
+    {
+     "es": "el protector solar",
+     "de": "die Sonnencreme"
+    },
+    {
+     "es": "el invierno",
+     "de": "die Regenzeit",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el verano",
+     "de": "die Trockenzeit",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Heiß und kalt",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés ruft Lukas an, der gerade in Mérida ist.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Lukas",
+     "es": "¡Aló, Andrés! ¿Qué estás haciendo?",
+     "de": "Hallo, Andrés! Was machst du gerade?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Estoy trabajando. ¡Y hace un calor terrible! ¿Y en Mérida?",
+     "de": "Ich arbeite gerade. Und es ist schrecklich heiß! Und in Mérida?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Aquí hace frío. Está lloviendo y estoy tomando un chocolate caliente.",
+     "de": "Hier ist es kalt. Es regnet und ich trinke gerade eine heiße Schokolade."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Frío en Venezuela? ¡Necesitas una chaqueta!",
+     "de": "Kalt in Venezuela? Du brauchst eine Jacke!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, ya compré una. Es azul.",
+     "de": "Ja, ich habe schon eine gekauft. Sie ist blau."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Qué bien! El sábado va a hacer sol en Mérida.",
+     "de": "Wie gut! Am Samstag wird es in Mérida sonnig."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! El sábado voy a subir a la montaña.",
+     "de": "Perfekt! Am Samstag gehe ich auf den Berg."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was macht Andrés gerade?",
+   "options": [
+    "Er arbeitet",
+    "Er schläft",
+    "Er trinkt Schokolade"
+   ],
+   "answer": 0,
+   "explanation": "„Estoy trabajando.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie ist das Wetter in Mérida?",
+   "options": [
+    "Heiß und sonnig",
+    "Kalt und regnerisch",
+    "Bewölkt und warm"
+   ],
+   "answer": 1,
+   "explanation": "„Hace frío. Está lloviendo.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 21 ist geschafft."
+    },
+    {
+     "de": "Du sprichst übers Wetter und erzählst, was du gerade machst."
+    },
+    {
+     "de": "In Lektion 22 geht's zum Arzt. Hoffentlich nur zum Üben!"
+    }
+   ]
+  }
+ ]
+}

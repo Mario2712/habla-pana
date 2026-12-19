@@ -1,0 +1,934 @@
+{
+ "id": "l28",
+ "number": 28,
+ "title": "Creo que …",
+ "subtitle": "Meinung sagen, zustimmen, widersprechen",
+ "minutes": 20,
+ "cover": "💭",
+ "chapter": "Kapitel 6 · Erzählen",
+ "goals": [
+  "Ich kann meine Meinung sagen und begründen.",
+  "Ich kann zustimmen und höflich widersprechen.",
+  "Ich kann nach der Meinung fragen: ¿Qué te parece?"
+ ],
+ "homework": "Diskutiert beim Abendessen auf Spanisch eine einfache Frage: ¿Playa o montaña? ¿Café o té? Jeder sagt seine Meinung mit porque.",
+ "travel": [
+  {
+   "es": "¿Qué te parece?",
+   "de": "Was hältst du davon?"
+  },
+  {
+   "es": "Me parece bien.",
+   "de": "Ich finde das gut."
+  },
+  {
+   "es": "Estoy de acuerdo.",
+   "de": "Ich bin einverstanden."
+  },
+  {
+   "es": "Creo que sí. / Creo que no.",
+   "de": "Ich glaube schon. / Ich glaube nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich glaube, dass es teuer ist.",
+   "es": "Creo ___ es caro.",
+   "options": [
+    "que",
+    "de",
+    "porque"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Was hältst du davon?",
+   "es": "¿Qué te ___?",
+   "options": [
+    "parece",
+    "parezco",
+    "pareces"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich bin nicht einverstanden.",
+   "es": "No estoy de ___.",
+   "options": [
+    "acuerdo",
+    "razón",
+    "verdad"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Du hast recht.",
+   "es": "Tienes ___.",
+   "options": [
+    "razón",
+    "acuerdo",
+    "verdad"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Meinung.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué te parece el español?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "es"
+   ],
+   "tip": "Zum Beispiel: Me parece muy bonito, pero un poco difícil."
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina will wissen, ob du zustimmst.",
+   "speaker": "Valentina",
+   "prompt": "¿Estás de acuerdo?",
+   "accepted": [
+    "estoy de acuerdo",
+    "no estoy",
+    "depende",
+    "tienes razon",
+    "si",
+    "no"
+   ],
+   "female": true,
+   "tip": "Zum Beispiel: Sí, tienes razón."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Caracas ist größer als Acarigua.",
+   "es": "Caracas es más grande que Acarigua."
+  },
+  {
+   "type": "practice",
+   "de": "Sie ist sehr sympathisch.",
+   "es": "Es muy simpática."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist die beste Arepa der Welt!",
+   "es": "¡Es la mejor arepa del mundo!"
+  },
+  {
+   "type": "practice",
+   "de": "Früher wohnte ich auf dem Land.",
+   "es": "Antes vivía en el campo."
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Strand oder Berge?",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Para mí, la playa es mejor que la montaña.",
+     "de": "Für mich ist der Strand besser als die Berge."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "No estoy de acuerdo. Me parece que la montaña es más bonita.",
+     "de": "Da bin ich nicht einverstanden. Ich finde die Berge schöner."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Más bonita? ¡Pero en la montaña hace frío!",
+     "de": "Schöner? Aber in den Bergen ist es kalt!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Por eso. No me gusta el calor.",
+     "de": "Eben deshalb. Ich mag die Hitze nicht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Bueno, depende. Creo que las dos son geniales.",
+     "de": "Na ja, kommt drauf an. Ich finde beides toll."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas, siempre tan diplomático!",
+     "de": "Lukas, immer so diplomatisch!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Meine Meinung"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ich glaube, dass:"
+    },
+    {
+     "es": "Creo que …"
+    },
+    {
+     "de": "Ich finde, dass:"
+    },
+    {
+     "es": "Me parece que …"
+    },
+    {
+     "de": "Oder einfach:"
+    },
+    {
+     "es": "Para mí …"
+    },
+    {
+     "de": "Und begründen mit:"
+    },
+    {
+     "es": "porque."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "Creo que es una buena idea."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, Acarigua ist sehr ruhig.",
+   "es": "Me parece que Acarigua es muy tranquila."
+  },
+  {
+   "type": "practice",
+   "de": "Für mich ist der Kaffee besser.",
+   "es": "Para mí, el café es mejor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube schon.",
+   "es": "Creo que sí."
+  },
+  {
+   "type": "practice",
+   "de": "Ich glaube nicht.",
+   "es": "Creo que no."
+  },
+  {
+   "type": "practice",
+   "de": "Weil es billig ist.",
+   "es": "Porque es barato."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me gusta el café.",
+     "de": "Ich mag Kaffee."
+    },
+    {
+     "es": "Me parece bien.",
+     "de": "Ich finde das gut."
+    },
+    {
+     "es": "Me parece caro.",
+     "de": "Ich finde es teuer."
+    },
+    {
+     "es": "¿Qué te parece?",
+     "de": "Was hältst du davon?"
+    }
+   ],
+   "question": "Wie funktioniert me parece?",
+   "options": [
+    "Wie gustar: me, te, le + parece",
+    "Wie ser: soy, eres",
+    "Es ist Vergangenheit"
+   ],
+   "answer": 0,
+   "explanation": "Wörtlich: Es scheint mir gut. Genau das Muster von me gusta."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Was hältst du davon?"
+    },
+    {
+     "es": "¿Qué te parece?"
+    },
+    {
+     "de": "Die Antwort:"
+    },
+    {
+     "es": "Me parece bien."
+    },
+    {
+     "de": "Oder:"
+    },
+    {
+     "es": "Me parece genial. Me parece caro."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was hältst du davon?",
+   "es": "¿Qué te parece?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde das gut.",
+   "es": "Me parece bien."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde es zu teuer.",
+   "es": "Me parece muy caro."
+  },
+  {
+   "type": "practice",
+   "de": "Was hältst du von Mérida?",
+   "es": "¿Qué te parece Mérida?"
+  },
+  {
+   "type": "pattern",
+   "title": "Meinung sagen",
+   "formula": "creo que / me parece que + Aussage",
+   "es": "{op} {claim}.",
+   "de": "{op} {claim}.",
+   "slots": {
+    "op": [
+     {
+      "es": "creo que",
+      "de": "ich glaube,"
+     },
+     {
+      "es": "me parece que",
+      "de": "ich finde,"
+     }
+    ],
+    "claim": [
+     {
+      "es": "Mérida es más bonita que Caracas",
+      "de": "Mérida ist schöner als Caracas"
+     },
+     {
+      "es": "el café de Venezuela es el mejor",
+      "de": "der Kaffee aus Venezuela ist der beste"
+     },
+     {
+      "es": "el español no es tan difícil",
+      "de": "Spanisch ist nicht so schwer"
+     },
+     {
+      "es": "la playa es mejor que la montaña",
+      "de": "der Strand ist besser als die Berge"
+     }
+    ]
+   },
+   "count": 6
+  },
+  {
+   "type": "section",
+   "title": "Zustimmen und widersprechen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Einverstanden:"
+    },
+    {
+     "es": "Estoy de acuerdo."
+    },
+    {
+     "de": "Nicht einverstanden:"
+    },
+    {
+     "es": "No estoy de acuerdo."
+    },
+    {
+     "de": "Du hast recht:"
+    },
+    {
+     "es": "Tienes razón."
+    },
+    {
+     "de": "Kommt drauf an:"
+    },
+    {
+     "es": "Depende."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin einverstanden.",
+   "es": "Estoy de acuerdo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin nicht einverstanden.",
+   "es": "No estoy de acuerdo."
+  },
+  {
+   "type": "practice",
+   "de": "Du hast recht.",
+   "es": "Tienes razón."
+  },
+  {
+   "type": "practice",
+   "de": "Kommt drauf an.",
+   "es": "Depende."
+  },
+  {
+   "type": "practice",
+   "de": "Stimmt!",
+   "es": "¡Es verdad!"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin nicht einverstanden, weil es zu teuer ist.",
+   "es": "No estoy de acuerdo, porque es muy caro."
+  },
+  {
+   "type": "grammar",
+   "title": "Meinungen",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "creo que …",
+     "ich glaube, dass …"
+    ],
+    [
+     "me parece que …",
+     "ich finde, dass …"
+    ],
+    [
+     "para mí …",
+     "für mich …"
+    ],
+    [
+     "(no) estoy de acuerdo",
+     "ich bin (nicht) einverstanden"
+    ],
+    [
+     "tienes razón",
+     "du hast recht"
+    ],
+    [
+     "depende",
+     "kommt drauf an"
+    ],
+    [
+     "porque …",
+     "weil …"
+    ]
+   ],
+   "note": "Im Spanischen bleibt nach que und porque die normale Satzstellung: Creo que es caro. Kein Verb am Ende wie im Deutschen!"
+  },
+  {
+   "type": "pattern",
+   "title": "Reagieren mit Grund",
+   "formula": "Reaktion + porque + Grund",
+   "es": "{react}, {reason}.",
+   "de": "{react}, {reason}.",
+   "slots": {
+    "react": [
+     {
+      "es": "estoy de acuerdo",
+      "de": "ich bin einverstanden"
+     },
+     {
+      "es": "no estoy de acuerdo",
+      "de": "ich bin nicht einverstanden"
+     },
+     {
+      "es": "tienes razón",
+      "de": "du hast recht"
+     }
+    ],
+    "reason": [
+     {
+      "es": "porque es más barato",
+      "de": "weil es billiger ist"
+     },
+     {
+      "es": "porque hace mucho calor",
+      "de": "weil es sehr heiß ist"
+     },
+     {
+      "es": "porque me gusta más",
+      "de": "weil es mir besser gefällt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "Creo que es una buena idea.",
+   "extra": [
+    "parece"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Me parece que el español es fácil, pero mi esposa no está de acuerdo.",
+   "options": [
+    "Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden.",
+    "Meine Frau findet Spanisch leicht.",
+    "Ich finde Spanisch schwer."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "creo que",
+     "de": "ich glaube, dass"
+    },
+    {
+     "es": "me parece",
+     "de": "ich finde"
+    },
+    {
+     "es": "estoy de acuerdo",
+     "de": "ich bin einverstanden"
+    },
+    {
+     "es": "tienes razón",
+     "de": "du hast recht"
+    },
+    {
+     "es": "porque",
+     "de": "weil"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Und wenn dich etwas umhaut? Im Westen Venezuelas, in Lara, sagt man:"
+    },
+    {
+     "es": "¡Na' guará!"
+    },
+    {
+     "de": "Wow! Krass! Ein echtes Erkennungszeichen."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Krass! (Venezuela)",
+   "es": "¡Na' guará!",
+   "alt": [
+    "¡Naguará!"
+   ]
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Über Politik und Fußball wird in Lateinamerika gern und laut diskutiert."
+    },
+    {
+     "de": "Als Gast: lieber erst zuhören und Fragen stellen."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Höflich widersprechen? Statt einem harten No sagt man oft:"
+    },
+    {
+     "es": "Sí, pero …"
+    },
+    {
+     "de": "Oder:"
+    },
+    {
+     "es": "Bueno, depende …"
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie widerspricht man höflich?",
+   "options": [
+    "Sí, pero …",
+    "¡No!",
+    "¡Nada!"
+   ],
+   "answer": 0,
+   "explanation": "Erst zustimmen, dann einschränken: Sí, pero …"
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung",
+   "text": "Hören, ergänzen, reagieren: der Stoff dieser Lektion in neuen Situationen."
+  },
+  {
+   "type": "listen",
+   "es": "Creo que Mérida es más bonita, pero Caracas es más interesante.",
+   "options": [
+    "Ich finde Mérida schöner, aber Caracas interessanter.",
+    "Ich finde Caracas schöner als Mérida.",
+    "Mérida und Caracas sind gleich schön."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "No estoy de acuerdo, porque el bus es más barato.",
+   "options": [
+    "Ich bin nicht einverstanden, weil der Bus billiger ist.",
+    "Ich stimme zu, der Bus ist billiger.",
+    "Der Bus ist teurer als das Taxi."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich glaube, das ist eine gute Idee.",
+   "es": "___ que es una buena idea.",
+   "options": [
+    "Creo",
+    "Creer",
+    "Cree"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Du hast recht.",
+   "es": "___ razón.",
+   "options": [
+    "Tienes",
+    "Eres",
+    "Estás"
+   ],
+   "answer": 0,
+   "explanation": "Recht haben = tener razón."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deiner Meinung.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué te parece Acarigua?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "para mi"
+   ],
+   "tip": "Zum Beispiel: Me parece muy tranquila, y la gente es muy amable."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich finde, Spanisch ist nicht so schwer wie Russisch.",
+   "es": "Creo que el español no es tan difícil como el ruso.",
+   "note": "🔁 Lektion 27 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Einverstanden, morgen fahren wir an den Strand.",
+   "es": "Estoy de acuerdo, mañana vamos a la playa.",
+   "note": "🔁 Lektion 10 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Ich nehme ein Taxi, weil es regnet.",
+   "es": "Tomo un taxi porque está lloviendo.",
+   "note": "🔁 Lektion 17 + 21 + 28"
+  },
+  {
+   "type": "practice",
+   "de": "Früher mochte ich keinen Kaffee, jetzt liebe ich ihn.",
+   "es": "Antes no me gustaba el café, ahora me encanta.",
+   "note": "🔁 Lektion 8 + 26"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen",
+   "text": "Ein Satz, eine kleine Änderung. Achte auf das Muster!"
+  },
+  {
+   "type": "transform",
+   "from": "Es una buena idea.",
+   "task": "Sag es als Meinung mit creo que",
+   "es": "Creo que es una buena idea.",
+   "de": "Ich glaube, das ist eine gute Idee."
+  },
+  {
+   "type": "transform",
+   "from": "Estoy de acuerdo.",
+   "task": "Verneine den Satz",
+   "es": "No estoy de acuerdo.",
+   "de": "Ich bin nicht einverstanden."
+  },
+  {
+   "type": "transform",
+   "from": "Creo que sí.",
+   "task": "Sag das Gegenteil",
+   "es": "Creo que no.",
+   "de": "Ich glaube nicht."
+  },
+  {
+   "type": "transform",
+   "from": "Es caro.",
+   "task": "Sag es mit me parece",
+   "es": "Me parece caro.",
+   "de": "Ich finde es teuer.",
+   "alt": [
+    "Me parece que es caro."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Me gusta Mérida.",
+   "task": "Frag nach der Meinung zu Mérida",
+   "es": "¿Qué te parece Mérida?",
+   "de": "Wie findest du Mérida?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du",
+   "text": "Jetzt sprichst du frei."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés hat eine Idee.",
+   "speaker": "Andrés",
+   "prompt": "¿Vamos a la playa mañana? ¿Qué te parece?",
+   "accepted": [
+    "me parece",
+    "creo que",
+    "si",
+    "no",
+    "depende",
+    "buena idea"
+   ],
+   "tip": "Zum Beispiel: ¡Me parece una buena idea!"
+  },
+  {
+   "type": "speak",
+   "situation": "Andrés und du diskutiert: Strand oder Berge? Sag deine Meinung, begründe sie, und reagiere auf seine.",
+   "checks": [
+    {
+     "label": "Meinung",
+     "keywords": [
+      "creo que",
+      "me parece",
+      "para mi"
+     ]
+    },
+    {
+     "label": "Grund",
+     "keywords": [
+      "porque"
+     ]
+    },
+    {
+     "label": "Vergleich",
+     "keywords": [
+      "mas",
+      "mejor",
+      "menos"
+     ]
+    },
+    {
+     "label": "Reaktion",
+     "keywords": [
+      "de acuerdo",
+      "tienes razon",
+      "depende",
+      "es verdad"
+     ]
+    }
+   ],
+   "example": "Para mí, la montaña es mejor que la playa, porque no me gusta el calor. Pero tienes razón, la playa es muy bonita. Depende."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "creo que …",
+     "de": "ich glaube, dass …"
+    },
+    {
+     "es": "creo que sí / no",
+     "de": "ich glaube schon / nicht"
+    },
+    {
+     "es": "me parece que …",
+     "de": "ich finde, dass …"
+    },
+    {
+     "es": "¿qué te parece?",
+     "de": "was hältst du davon?"
+    },
+    {
+     "es": "para mí",
+     "de": "für mich, meiner Meinung nach"
+    },
+    {
+     "es": "porque",
+     "de": "weil"
+    },
+    {
+     "es": "por eso",
+     "de": "deshalb"
+    },
+    {
+     "es": "estoy de acuerdo",
+     "de": "ich bin einverstanden"
+    },
+    {
+     "es": "tienes razón",
+     "de": "du hast recht"
+    },
+    {
+     "es": "depende",
+     "de": "kommt drauf an"
+    },
+    {
+     "es": "es verdad",
+     "de": "stimmt"
+    },
+    {
+     "es": "una buena idea",
+     "de": "eine gute Idee"
+    },
+    {
+     "es": "fácil",
+     "de": "leicht"
+    },
+    {
+     "es": "difícil",
+     "de": "schwer"
+    },
+    {
+     "es": "¡na' guará!",
+     "de": "wow! krass!",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Strand oder Berge?",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés, Valentina und Lukas planen einen Ausflug.",
+   "voices": {
+    "Andrés": "m",
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "Para mí, la playa es mejor que la montaña.",
+     "de": "Für mich ist der Strand besser als die Berge."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "No estoy de acuerdo. Me parece que la montaña es más bonita.",
+     "de": "Da bin ich nicht einverstanden. Ich finde die Berge schöner."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Más bonita? ¡Pero en la montaña hace frío!",
+     "de": "Schöner? Aber in den Bergen ist es kalt!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Por eso. No me gusta el calor.",
+     "de": "Eben deshalb. Ich mag die Hitze nicht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Bueno, depende. Creo que las dos son geniales.",
+     "de": "Na ja, kommt drauf an. Ich finde beides toll."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas, siempre tan diplomático!",
+     "de": "Lukas, immer so diplomatisch!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was findet Valentina schöner?",
+   "options": [
+    "Die Berge",
+    "Den Strand"
+   ],
+   "answer": 0,
+   "explanation": "„Me parece que la montaña es más bonita.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was sagt Lukas?",
+   "options": [
+    "Der Strand ist besser",
+    "Kommt drauf an, beides ist toll",
+    "Die Berge sind besser"
+   ],
+   "answer": 1,
+   "explanation": "„Depende. Creo que las dos son geniales.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "¡Muy bien! Lektion 28 ist geschafft."
+    },
+    {
+     "de": "Du sagst deine Meinung, begründest sie und reagierst auf andere."
+    },
+    {
+     "de": "In Lektion 29 erzählst du richtige Geschichten!"
+    }
+   ]
+  }
+ ]
+}

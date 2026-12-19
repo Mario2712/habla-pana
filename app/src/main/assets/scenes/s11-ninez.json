@@ -1,0 +1,242 @@
+{
+ "id": "s11-ninez",
+ "title": "Wie war es früher?",
+ "subtitle": "Von der Kindheit erzählen",
+ "cover": "🧒",
+ "after": 26,
+ "setting": "Nach dem Essen sitzt du mit Rosa im Patio. Sie will alles über deine Kindheit wissen.",
+ "voices": {
+  "Rosa": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Rosa",
+   "es": "Cuéntame, mijo, ¿dónde vivías cuando eras niño?",
+   "de": "Erzähl mal, mein Lieber, wo hast du als Kind gewohnt?",
+   "task": "Sag, wo du als Kind gewohnt hast.",
+   "options": [
+    {
+     "label": "Ort nennen",
+     "keywords": [
+      "vivia",
+      "viviamos",
+      "de nino",
+      "cuando era"
+     ],
+     "example": "De niño vivía en un pueblo cerca de Linz.",
+     "exampleDe": "Als Kind wohnte ich in einem Dorf bei Linz.",
+     "next": "lugar"
+    }
+   ]
+  },
+  "lugar": {
+   "speaker": "Rosa",
+   "es": "¿Y era en el campo o en la ciudad?",
+   "de": "Und war das auf dem Land oder in der Stadt?",
+   "task": "Sag: auf dem Land oder in der Stadt.",
+   "options": [
+    {
+     "label": "Auf dem Land",
+     "keywords": [
+      "campo",
+      "pueblo"
+     ],
+     "example": "Era en el campo, con muchos animales.",
+     "exampleDe": "Auf dem Land, mit vielen Tieren.",
+     "next": "campo"
+    },
+    {
+     "label": "In der Stadt",
+     "keywords": [
+      "ciudad"
+     ],
+     "example": "Era en la ciudad, en un apartamento.",
+     "exampleDe": "In der Stadt, in einer Wohnung.",
+     "next": "ciudad"
+    }
+   ]
+  },
+  "campo": {
+   "speaker": "Rosa",
+   "es": "¡Qué bonito! ¿Y qué hacías todo el día?",
+   "de": "Wie schön! Und was hast du den ganzen Tag gemacht?",
+   "task": "Erzähl, was du gespielt oder gemacht hast.",
+   "options": [
+    {
+     "label": "Erzählen",
+     "keywords": [
+      "jugaba",
+      "iba",
+      "nadaba",
+      "me gustaba",
+      "ayudaba"
+     ],
+     "example": "Jugaba fútbol con mis amigos todos los días.",
+     "exampleDe": "Ich spielte jeden Tag Fußball mit meinen Freunden.",
+     "next": "caracter"
+    }
+   ]
+  },
+  "ciudad": {
+   "speaker": "Rosa",
+   "es": "¿Y qué hacías después de la escuela?",
+   "de": "Und was hast du nach der Schule gemacht?",
+   "task": "Erzähl, was du gespielt oder gemacht hast.",
+   "options": [
+    {
+     "label": "Erzählen",
+     "keywords": [
+      "jugaba",
+      "iba",
+      "nadaba",
+      "me gustaba",
+      "veia"
+     ],
+     "example": "Iba al parque y jugaba fútbol.",
+     "exampleDe": "Ich ging in den Park und spielte Fußball.",
+     "next": "caracter"
+    }
+   ]
+  },
+  "caracter": {
+   "speaker": "Rosa",
+   "es": "¿Y cómo eras? ¿Tímido o travieso?",
+   "de": "Und wie warst du? Schüchtern oder frech?",
+   "task": "Sag, wie du als Kind warst.",
+   "options": [
+    {
+     "label": "Schüchtern",
+     "keywords": [
+      "timido"
+     ],
+     "example": "Era muy tímido.",
+     "exampleDe": "Ich war sehr schüchtern.",
+     "next": "timido"
+    },
+    {
+     "label": "Frech",
+     "keywords": [
+      "travieso"
+     ],
+     "example": "¡Era muy travieso!",
+     "exampleDe": "Ich war sehr frech!",
+     "next": "travieso"
+    }
+   ]
+  },
+  "timido": {
+   "speaker": "Rosa",
+   "es": "¡No te creo! Ahora hablas con todo el mundo.",
+   "de": "Das glaub ich dir nicht! Jetzt redest du mit allen.",
+   "task": "Sag, dass du früher schüchtern warst, aber jetzt nicht mehr.",
+   "options": [
+    {
+     "label": "Früher und heute",
+     "keywords": [
+      "antes",
+      "ahora",
+      "ya no",
+      "pero"
+     ],
+     "example": "Antes era tímido, pero ahora no.",
+     "exampleDe": "Früher war ich schüchtern, aber jetzt nicht mehr.",
+     "next": "ahora"
+    }
+   ]
+  },
+  "travieso": {
+   "speaker": "Rosa",
+   "es": "¡Igualito que Andrés! Él rompía todo.",
+   "de": "Genau wie Andrés! Der hat alles kaputt gemacht.",
+   "task": "Frag, wie Andrés als Kind war.",
+   "options": [
+    {
+     "label": "Nach Andrés fragen",
+     "keywords": [
+      "como era",
+      "andres"
+     ],
+     "example": "¿Y cómo era Andrés de niño?",
+     "exampleDe": "Und wie war Andrés als Kind?",
+     "next": "andres"
+    }
+   ]
+  },
+  "andres": {
+   "speaker": "Rosa",
+   "es": "Muy travieso, pero muy cariñoso. Siempre me ayudaba en la cocina.",
+   "de": "Sehr frech, aber sehr lieb. Er half mir immer in der Küche.",
+   "task": "Frag, was er gern gegessen hat – oder sag etwas Nettes.",
+   "options": [
+    {
+     "label": "Was aß er gern?",
+     "keywords": [
+      "que le gustaba",
+      "comer",
+      "comia"
+     ],
+     "example": "¿Y qué le gustaba comer?",
+     "exampleDe": "Und was hat er gern gegessen?",
+     "next": "comida"
+    },
+    {
+     "label": "Etwas Nettes",
+     "keywords": [
+      "que lindo",
+      "que bonito",
+      "que bueno",
+      "carinoso"
+     ],
+     "example": "¡Qué lindo!",
+     "exampleDe": "Wie süß!",
+     "next": "ahora"
+    }
+   ]
+  },
+  "comida": {
+   "speaker": "Rosa",
+   "es": "¡Arepas, claro! Todos los días.",
+   "de": "Arepas, natürlich! Jeden Tag.",
+   "task": "Sag, was du als Kind gern gegessen hast.",
+   "options": [
+    {
+     "label": "Lieblingsessen",
+     "keywords": [
+      "me gustaba",
+      "comia",
+      "de nino"
+     ],
+     "example": "A mí me gustaba mucho el chocolate.",
+     "exampleDe": "Ich mochte Schokolade sehr.",
+     "next": "ahora"
+    }
+   ]
+  },
+  "ahora": {
+   "speaker": "Rosa",
+   "es": "Y ahora, ¿qué es diferente en tu vida?",
+   "de": "Und was ist heute anders in deinem Leben?",
+   "task": "Sag, was heute anders ist als früher.",
+   "options": [
+    {
+     "label": "Früher und heute",
+     "keywords": [
+      "ahora",
+      "antes",
+      "ya no",
+      "diferente"
+     ],
+     "example": "Antes vivía en Linz, ahora vivo en Viena con mi esposa.",
+     "exampleDe": "Früher wohnte ich in Linz, jetzt in Wien mit meiner Frau.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Rosa",
+   "es": "¡Qué bonito, mijo! La vida cambia, pero la familia queda.",
+   "de": "Wie schön, mein Lieber! Das Leben ändert sich, aber die Familie bleibt."
+  }
+ }
+}
