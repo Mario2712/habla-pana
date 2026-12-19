@@ -36,6 +36,7 @@ import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
 import app.hablapana.core.DailyMix
+import app.hablapana.core.Dictation
 import app.hablapana.core.DailyTask
 import app.hablapana.core.Exercises
 import app.hablapana.core.Lesson
@@ -63,6 +64,18 @@ fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         title = "🧱 Satzbaukasten · alle Muster",
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = { Patterns.mixAll(lessons) },
+        onExit = onExit,
+    )
+}
+
+/** Diktat: zehn Sätze aus den abgeschlossenen Lektionen hören und zusammensetzen. */
+@Composable
+fun DictationScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = "✍️ Diktat",
+        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        makeTasks = { Dictation.pick(lessons) },
         onExit = onExit,
     )
 }

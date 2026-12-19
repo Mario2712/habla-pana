@@ -142,6 +142,7 @@ internal fun ChoiceButton(text: String, state: Boolean?, onClick: () -> Unit) {
 @Composable
 fun BuildStep(step: Step.Build, names: Set<String>, speaker: Speaker, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     val player = rememberPlayer()
+    LaunchedEffect(Unit) { if (step.listen) player.play { speaker.speak(step.es, Lang.ES) } }
     val pool = remember { (Exercises.tiles(step.es, names) + step.extra).shuffled() }
     val chosen = remember { mutableStateListOf<Int>() }
     var checked by remember { mutableStateOf<Boolean?>(null) }
@@ -163,8 +164,16 @@ fun BuildStep(step: Step.Build, names: Set<String>, speaker: Speaker, onResult: 
             }
         }
     }) {
-        Label("🧩 Satzbau · tippe die Wörter in der richtigen Reihenfolge")
-        Text(step.de, style = MaterialTheme.typography.headlineSmall)
+        if (step.listen) {
+            Label("✍️ Diktat · hör zu und setz den Satz zusammen")
+            ButtonRow {
+                SmallButton("🔊 Nochmal", { player.play { speaker.speak(step.es, Lang.ES) } }, Modifier.weight(1f))
+                SmallButton("🐢 Langsam", { player.play { speaker.speak(step.es, Lang.ES, slow = true) } }, Modifier.weight(1f))
+            }
+        } else {
+            Label("🧩 Satzbau · tippe die Wörter in der richtigen Reihenfolge")
+            Text(step.de, style = MaterialTheme.typography.headlineSmall)
+        }
         Card(Modifier.fillMaxWidth().heightIn(min = 72.dp)) {
             FlowRow(Modifier.padding(10.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 chosen.forEachIndexed { pos, i ->
@@ -180,6 +189,7 @@ fun BuildStep(step: Step.Build, names: Set<String>, speaker: Speaker, onResult: 
         checked?.let { ok ->
             ResultLine(ok, bad = "❌ Nicht ganz. So ist's richtig:")
             SolutionCard(step.es)
+            if (step.listen) Text(step.de, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }

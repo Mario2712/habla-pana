@@ -70,6 +70,9 @@ fun HomeScreen(
     openScenes: () -> Unit,
     openStories: () -> Unit,
     openShadow: () -> Unit,
+    openDictation: () -> Unit,
+    openSpeaking: () -> Unit,
+    openStats: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -88,6 +91,7 @@ fun HomeScreen(
             TopAppBar(
                 title = { Text("Habla Pana", fontWeight = FontWeight.Bold) },
                 actions = {
+                    TextButton(onClick = openStats) { Text("📊", fontSize = 20.sp) }
                     IconButton(onClick = openSettings) { Icon(Icons.Filled.Settings, contentDescription = "Einstellungen") }
                 },
             )
@@ -138,7 +142,11 @@ fun HomeScreen(
                         val all = app.scenes.all
                         all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
                     }
-                    Tile("🗣️", "Nachsprechen · Satz hören, sofort mitsprechen", Modifier.fillMaxWidth(), onClick = openShadow)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Tile("🗣️", "Nachsprechen", Modifier.weight(1f), onClick = openShadow)
+                        Tile("✍️", "Diktat", Modifier.weight(1f), onClick = openDictation)
+                    }
+                    Tile("🎙️", "Sprechprobe · eine Minute frei sprechen, pro Kapitel", Modifier.fillMaxWidth(), onClick = openSpeaking)
                     val storyInfo = remember(progress) {
                         val all = app.stories.all
                         all.count { progress.isStoryUnlocked(it, lessons) } to all.count { it.id in progress.stories }

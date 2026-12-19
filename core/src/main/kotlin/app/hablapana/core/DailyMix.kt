@@ -85,16 +85,16 @@ object DailyMix {
         return vary(chosen.values.toList(), pool, random).shuffled(random)
     }
 
-    /** Jeder vierte Übungssatz wird als Satzbau gestellt: gleicher Inhalt, andere Übungsart. */
+    /** Übungssätze werden ab und zu als Satzbau oder Diktat gestellt: gleicher Inhalt, andere Übungsart. */
     private fun vary(tasks: List<DailyTask>, pool: List<DailyTask>, random: Random): List<DailyTask> {
         val words = pool.mapNotNull { (it.step as? Step.Practice)?.es }
             .flatMap { Exercises.tiles(it, emptySet()) }.distinct()
         return tasks.mapIndexed { i, t ->
             val p = t.step as? Step.Practice
-            if (p != null && i % 4 == 1 && words(p.es) in 3..9) {
+            if (p != null && (i % 4 == 1 || i % 4 == 3) && words(p.es) in 3..9) {
                 val own = Exercises.tiles(p.es, emptySet()).map { it.lowercase() }.toSet()
                 val extra = words.filter { it.lowercase() !in own }.shuffled(random).take(2)
-                t.copy(step = Step.Build(p.de, p.es, extra))
+                t.copy(step = Step.Build(p.de, p.es, extra, listen = i % 4 == 3))
             } else t
         }
     }

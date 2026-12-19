@@ -9,9 +9,9 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 3. [x] **Geschichten in normalem Tempo:** kurze Hörgeschichten pro Kapitel mit Verständnisfragen
 4. [x] **Nachsprechen (Shadowing):** Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert
 5. [x] **„Stimmt nicht“-Knopf:** Fehler in Sätzen markieren; die App sammelt sie in einer Liste für Korrekturen
-6. [ ] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
-7. [ ] **Sprechprobe pro Kapitel:** eine Minute frei sprechen und aufnehmen, später alte Aufnahmen anhören
-8. [ ] **Statistik:** Lernminuten pro Woche, sichere Wörter, gespielte Szenen, Fehlerquote im Mix
+6. [x] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
+7. [x] **Sprechprobe pro Kapitel:** eine Minute frei sprechen und aufnehmen, später alte Aufnahmen anhören
+8. [x] **Statistik:** Lernminuten pro Woche, sichere Wörter, gespielte Szenen, Fehlerquote im Mix
 9. [ ] **Übernahme in `main`:** Pull Request vom Branch `claude/app-v0.1`
 
 ## Laufend

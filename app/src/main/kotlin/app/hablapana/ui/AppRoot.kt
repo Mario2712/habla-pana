@@ -31,6 +31,9 @@ sealed interface Screen {
     data object Scenes : Screen
     data object Stories : Screen
     data object Shadow : Screen
+    data object Dictation : Screen
+    data object Speaking : Screen
+    data object Stats : Screen
     data class Story(val id: String) : Screen
     data class Scene(val id: String) : Screen
     data object Book : Screen
@@ -81,6 +84,9 @@ private fun AppContent(app: HablaApp) {
             openScenes = { screen = Screen.Scenes },
             openStories = { screen = Screen.Stories },
             openShadow = { screen = Screen.Shadow },
+            openDictation = { screen = Screen.Dictation },
+            openSpeaking = { screen = Screen.Speaking },
+            openStats = { screen = Screen.Stats },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -105,6 +111,16 @@ private fun AppContent(app: HablaApp) {
             StudyTimer(app)
             PatternMixScreen(app, app.lessons.everything.filter { progress.isCompleted(it.id) }, onExit = home)
         }
+        Screen.Dictation -> {
+            StudyTimer(app)
+            val done = app.lessons.everything.filter { progress.isCompleted(it.id) }
+            DictationScreen(app, done.ifEmpty { app.lessons.all.take(1) }, onExit = home)
+        }
+        Screen.Speaking -> {
+            StudyTimer(app)
+            SpeakingScreen(app, onBack = home)
+        }
+        Screen.Stats -> StatsScreen(app, onBack = home)
         Screen.Shadow -> {
             StudyTimer(app)
             val done = app.lessons.everything.filter { progress.isCompleted(it.id) }

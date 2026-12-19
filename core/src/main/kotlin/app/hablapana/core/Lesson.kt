@@ -97,7 +97,13 @@ sealed class Step {
     /** Satzbau: Wortkärtchen in die richtige Reihenfolge tippen. [extra] = Ablenkwörter. */
     @Serializable
     @SerialName("build")
-    data class Build(val de: String, val es: String, val extra: List<String> = emptyList()) : Step()
+    data class Build(
+        val de: String,
+        val es: String,
+        val extra: List<String> = emptyList(),
+        /** Diktat: Der Satz wird nur vorgespielt, die Übersetzung erst nach dem Prüfen gezeigt */
+        val listen: Boolean = false,
+    ) : Step()
 
     /** Paare finden: spanische und deutsche Wörter einander zuordnen. */
     @Serializable
