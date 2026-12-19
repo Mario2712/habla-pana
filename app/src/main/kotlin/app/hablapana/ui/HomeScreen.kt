@@ -74,6 +74,7 @@ fun HomeScreen(
     openSpeaking: () -> Unit,
     openStats: () -> Unit,
     openGrammar: () -> Unit,
+    openTraining: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -143,6 +144,8 @@ fun HomeScreen(
                         val all = app.scenes.all
                         all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
                     }
+                    Tile("🎯", "Training · Fragen stellen, andere Personen, Zahlen hören, Fehlerjagd", Modifier.fillMaxWidth(),
+                        enabled = progress.completed.isNotEmpty(), onClick = openTraining)
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Tile("🗣️", "Nachsprechen", Modifier.weight(1f), onClick = openShadow)
                         Tile("✍️", "Diktat", Modifier.weight(1f), onClick = openDictation)

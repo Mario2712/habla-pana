@@ -39,6 +39,8 @@ sealed interface Screen {
     data object Verbs : Screen
     data class VerbPage(val infinitive: String) : Screen
     data object Conjugation : Screen
+    data object Training : Screen
+    data class TrainingRound(val kind: String) : Screen
     data class Story(val id: String) : Screen
     data class Scene(val id: String) : Screen
     data object Book : Screen
@@ -76,7 +78,7 @@ private fun AppContent(app: HablaApp) {
             }
         }
     }
-    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; is Screen.Topic, Screen.Verbs, Screen.Conjugation -> Screen.Grammar; is Screen.VerbPage -> Screen.Verbs; else -> Screen.Home } }
+    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; is Screen.Topic, Screen.Verbs, Screen.Conjugation -> Screen.Grammar; is Screen.VerbPage -> Screen.Verbs; is Screen.TrainingRound -> Screen.Training; else -> Screen.Home } }
     val home = { screen = Screen.Home }
 
     when (val s = screen) {
@@ -93,6 +95,7 @@ private fun AppContent(app: HablaApp) {
             openSpeaking = { screen = Screen.Speaking },
             openStats = { screen = Screen.Stats },
             openGrammar = { screen = Screen.Grammar },
+            openTraining = { screen = Screen.Training },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -145,6 +148,13 @@ private fun AppContent(app: HablaApp) {
         is Screen.VerbPage -> {
             val verb = app.grammar.verb(s.infinitive)
             if (verb == null) LaunchedEffect(s) { screen = Screen.Verbs } else VerbScreen(app, verb, onBack = { screen = Screen.Verbs })
+        }
+        Screen.Training -> TrainingScreen(app, openRound = { screen = Screen.TrainingRound(it) }, onBack = home)
+        is Screen.TrainingRound -> {
+            StudyTimer(app)
+            val kind = TRAINING_KINDS.firstOrNull { it.id == s.kind }
+            TrainingRoundScreen(app, s.kind, "${kind?.icon ?: "🎯"} ${kind?.title ?: "Training"}",
+                progress.reachedLesson(app.lessons.all).coerceAtLeast(1), onExit = { screen = Screen.Training })
         }
         Screen.Conjugation -> {
             StudyTimer(app)

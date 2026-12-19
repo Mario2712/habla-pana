@@ -209,6 +209,8 @@ Abstimmung.
 | AP23 | Nachsprechen (Shadowing) | Satz in normalem Tempo hören, sofort mitsprechen, erkannte Wörter grün, fehlende rot. Stand: umgesetzt | V2 |
 | AP24 | „Stimmt nicht“-Knopf | ⚑ in Lektionen, Übungen, Szenen und Geschichten; Meldungen mit Grund und Notiz, in den Einstellungen als Liste zum Teilen. Stand: umgesetzt | V2 |
 | AP25 | Diktat, Sprechprobe, Statistik | Diktat (hören und zusammensetzen, auch im täglichen Mix), Sprechprobe pro Kapitel (1 Minute aufnehmen, später anhören), Statistik (Wochenminuten, Serien, Fortschritt, Wortschatz, Mix). Stand: umgesetzt | V2 |
+| AP26 | Grammatikecke | 14 Themen zum Nachschlagen mit Kurztest, Verbtabellen (25 Verben), Konjugationstrainer. Stand: umgesetzt | V2 |
+| AP27 | Training | Fragen stellen, andere Personen, Zahlen hören (generiert), Fehlerjagd; Fragen und Personen auch im täglichen Mix. Stand: umgesetzt | V2 |
 | AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 

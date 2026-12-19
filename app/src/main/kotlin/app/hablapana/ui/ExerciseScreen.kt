@@ -37,6 +37,8 @@ import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
 import app.hablapana.core.ConjugationTrainer
 import app.hablapana.core.DailyMix
+import app.hablapana.core.NumberDrills
+import app.hablapana.core.Training
 import app.hablapana.core.Dictation
 import app.hablapana.core.DailyTask
 import app.hablapana.core.Exercises
@@ -65,6 +67,21 @@ fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         title = "🧱 Satzbaukasten · alle Muster",
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = { Patterns.mixAll(lessons) },
+        onExit = onExit,
+    )
+}
+
+/** Training: eine Runde aus einer Kategorie (Fragen, Personen, Zahlen, Fehlerjagd). */
+@Composable
+fun TrainingRoundScreen(app: HablaApp, category: String, title: String, reached: Int, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = title,
+        names = emptySet(),
+        makeTasks = {
+            if (category == "zahlen") NumberDrills.round(reached)
+            else Training.round(app.training.drills, category, reached)
+        },
         onExit = onExit,
     )
 }
@@ -106,7 +123,8 @@ fun DailyMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         title = "☀️ Täglicher Mix",
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = {
-            val mix = DailyMix.build(lessons, app.progress.state.value.items, today)
+            val reached = app.progress.state.value.reachedLesson(app.lessons.all)
+            val mix = DailyMix.build(lessons + Training.asLesson(app.training.drills, reached), app.progress.state.value.items, today)
             current.clear()
             current.addAll(mix)
             mix.map { it.step }

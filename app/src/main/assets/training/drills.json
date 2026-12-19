@@ -1,0 +1,1650 @@
+[
+ {
+  "category": "fragen",
+  "after": 1,
+  "step": {
+   "type": "transform",
+   "from": "Me llamo Lukas.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cómo te llamas?",
+   "de": "Wie heißt du?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cómo …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 2,
+  "step": {
+   "type": "transform",
+   "from": "Soy de Austria.",
+   "task": "Stell die passende Frage",
+   "es": "¿De dónde eres?",
+   "de": "Woher bist du?",
+   "label": "❓ Frag danach",
+   "hint": "¿De dónde …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 3,
+  "step": {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué quieres?",
+   "de": "Was möchtest du?",
+   "label": "❓ Frag danach",
+   "hint": "¿Qué …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 4,
+  "step": {
+   "type": "transform",
+   "from": "Mi mamá se llama Rosa.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cómo se llama tu mamá?",
+   "de": "Wie heißt deine Mama?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 4,
+  "step": {
+   "type": "transform",
+   "from": "Sí, tengo dos hermanos.",
+   "task": "Stell die passende Frage",
+   "es": "¿Tienes hermanos?",
+   "de": "Hast du Geschwister?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Cuántos hermanos tienes?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 5,
+  "step": {
+   "type": "transform",
+   "from": "Tengo treinta años.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuántos años tienes?",
+   "de": "Wie alt bist du?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cuántos …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 5,
+  "step": {
+   "type": "transform",
+   "from": "Cuesta diez pesos.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuánto cuesta?",
+   "de": "Was kostet das?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cuánto …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 6,
+  "step": {
+   "type": "transform",
+   "from": "El baño está a la derecha.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde está el baño?",
+   "de": "Wo ist das Bad?",
+   "label": "❓ Frag danach",
+   "hint": "¿Dónde …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Vivo en Viena.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde vives?",
+   "de": "Wo wohnst du?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Trabajo en un banco.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde trabajas?",
+   "de": "Wo arbeitest du?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Soy ingeniero.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué haces?",
+   "de": "Was machst du (beruflich)?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿En qué trabajas?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 8,
+  "step": {
+   "type": "transform",
+   "from": "Me gusta bailar.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué te gusta?",
+   "de": "Was gefällt dir?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Te gusta bailar?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 9,
+  "step": {
+   "type": "transform",
+   "from": "Son las tres.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué hora es?",
+   "de": "Wie spät ist es?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 9,
+  "step": {
+   "type": "transform",
+   "from": "Trabajo a las ocho.",
+   "task": "Stell die passende Frage",
+   "es": "¿A qué hora trabajas?",
+   "de": "Um wie viel Uhr arbeitest du?",
+   "label": "❓ Frag danach",
+   "hint": "¿A qué hora …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 10,
+  "step": {
+   "type": "transform",
+   "from": "Voy al mercado.",
+   "task": "Stell die passende Frage",
+   "es": "¿Adónde vas?",
+   "de": "Wohin gehst du?",
+   "label": "❓ Frag danach",
+   "hint": "¿Adónde …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 10,
+  "step": {
+   "type": "transform",
+   "from": "El sábado voy a bailar.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué vas a hacer el sábado?",
+   "de": "Was machst du am Samstag?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 11,
+  "step": {
+   "type": "transform",
+   "from": "Me levanto a las seis.",
+   "task": "Stell die passende Frage",
+   "es": "¿A qué hora te levantas?",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 12,
+  "step": {
+   "type": "transform",
+   "from": "Sí, quiero ir al cine.",
+   "task": "Stell die passende Frage",
+   "es": "¿Quieres ir al cine?",
+   "de": "Willst du ins Kino gehen?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 13,
+  "step": {
+   "type": "transform",
+   "from": "Ayer fui a la playa.",
+   "task": "Stell die passende Frage",
+   "es": "¿Adónde fuiste ayer?",
+   "de": "Wo warst du gestern?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Qué hiciste ayer?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 13,
+  "step": {
+   "type": "transform",
+   "from": "Hablé con mi mamá.",
+   "task": "Stell die passende Frage",
+   "es": "¿Con quién hablaste?",
+   "de": "Mit wem hast du gesprochen?",
+   "label": "❓ Frag danach",
+   "hint": "¿Con quién …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 15,
+  "step": {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuánto tiempo te quedas?",
+   "de": "Wie lange bleibst du?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 15,
+  "step": {
+   "type": "transform",
+   "from": "Vengo de Viena.",
+   "task": "Stell die passende Frage",
+   "es": "¿De dónde vienes?",
+   "de": "Woher kommst du?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "El desayuno es a las siete.",
+   "task": "Stell die passende Frage",
+   "es": "¿A qué hora es el desayuno?",
+   "de": "Um wie viel Uhr ist das Frühstück?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "La clave es solysol.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuál es la clave del wifi?",
+   "de": "Wie ist das WLAN-Passwort?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cuál …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 17,
+  "step": {
+   "type": "transform",
+   "from": "El bus sale a las ocho.",
+   "task": "Stell die passende Frage",
+   "es": "¿A qué hora sale el bus?",
+   "de": "Um wie viel Uhr fährt der Bus?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 17,
+  "step": {
+   "type": "transform",
+   "from": "La parada está en la esquina.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde está la parada?",
+   "de": "Wo ist die Haltestelle?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 18,
+  "step": {
+   "type": "transform",
+   "from": "Le recomiendo el pescado.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué me recomienda?",
+   "de": "Was empfehlen Sie mir?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 19,
+  "step": {
+   "type": "transform",
+   "from": "La camisa cuesta treinta dólares.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuánto cuesta la camisa?",
+   "de": "Was kostet das Hemd?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 21,
+  "step": {
+   "type": "transform",
+   "from": "Hace mucho calor.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué tiempo hace?",
+   "de": "Wie ist das Wetter?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 21,
+  "step": {
+   "type": "transform",
+   "from": "Estoy estudiando.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué estás haciendo?",
+   "de": "Was machst du gerade?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 22,
+  "step": {
+   "type": "transform",
+   "from": "Me duele la cabeza.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué te duele?",
+   "de": "Was tut dir weh?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 22,
+  "step": {
+   "type": "transform",
+   "from": "Desde ayer.",
+   "task": "Stell die passende Frage",
+   "es": "¿Desde cuándo?",
+   "de": "Seit wann?",
+   "label": "❓ Frag danach",
+   "hint": "¿Desde cuándo …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 23,
+  "step": {
+   "type": "transform",
+   "from": "Me robaron el celular.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué pasó?",
+   "de": "Was ist passiert?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Qué te pasó?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 24,
+  "step": {
+   "type": "transform",
+   "from": "Habla Valentina.",
+   "task": "Stell die passende Frage",
+   "es": "¿Quién habla?",
+   "de": "Wer spricht da?",
+   "label": "❓ Frag danach",
+   "hint": "¿Quién …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 24,
+  "step": {
+   "type": "transform",
+   "from": "Mi número es cero cuatro catorce …",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuál es tu número?",
+   "de": "Wie ist deine Nummer?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 25,
+  "step": {
+   "type": "transform",
+   "from": "Ayer estuve en Mérida.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde estuviste ayer?",
+   "de": "Wo warst du gestern?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 26,
+  "step": {
+   "type": "transform",
+   "from": "De niño vivía en Linz.",
+   "task": "Stell die passende Frage",
+   "es": "¿Dónde vivías de niño?",
+   "de": "Wo hast du als Kind gewohnt?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 27,
+  "step": {
+   "type": "transform",
+   "from": "Andrés es alto y simpático.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cómo es Andrés?",
+   "de": "Wie ist Andrés?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 28,
+  "step": {
+   "type": "transform",
+   "from": "Me parece muy bonita.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué te parece?",
+   "de": "Wie findest du sie?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 28,
+  "step": {
+   "type": "transform",
+   "from": "Porque es barato.",
+   "task": "Stell die passende Frage",
+   "es": "¿Por qué?",
+   "de": "Warum?",
+   "label": "❓ Frag danach",
+   "hint": "¿Por qué …? – Porque …"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 29,
+  "step": {
+   "type": "transform",
+   "from": "Porque estaba lloviendo.",
+   "task": "Stell die passende Frage",
+   "es": "¿Por qué llegaste tarde?",
+   "de": "Warum bist du zu spät gekommen?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 31,
+  "step": {
+   "type": "transform",
+   "from": "Te recomiendo Mérida.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué me recomiendas?",
+   "de": "Was empfiehlst du mir?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 33,
+  "step": {
+   "type": "transform",
+   "from": "Cumplo cuarenta años.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuántos años cumples?",
+   "de": "Wie alt wirst du?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 34,
+  "step": {
+   "type": "transform",
+   "from": "El próximo año viajaré a Venezuela.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué harás el próximo año?",
+   "de": "Was machst du nächstes Jahr?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Qué vas a hacer el próximo año?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 36,
+  "step": {
+   "type": "transform",
+   "from": "Estoy un poco triste.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cómo te sientes?",
+   "de": "Wie fühlst du dich?",
+   "label": "❓ Frag danach",
+   "alt": [
+    "¿Qué te pasa?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 39,
+  "step": {
+   "type": "transform",
+   "from": "Estudio español desde hace un año.",
+   "task": "Stell die passende Frage",
+   "es": "¿Desde cuándo estudias español?",
+   "de": "Seit wann lernst du Spanisch?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 2,
+  "step": {
+   "type": "transform",
+   "from": "Soy de Austria.",
+   "task": "Sag es für „wir“",
+   "es": "Somos de Austria.",
+   "de": "Wir sind aus Österreich.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 2,
+  "step": {
+   "type": "transform",
+   "from": "Es de Venezuela.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Son de Venezuela.",
+   "de": "Sie sind aus Venezuela.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 3,
+  "step": {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es für „wir“",
+   "es": "Queremos un café.",
+   "de": "Wir möchten einen Kaffee.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 4,
+  "step": {
+   "type": "transform",
+   "from": "Tengo un hijo.",
+   "task": "Sag es für „wir“",
+   "es": "Tenemos un hijo.",
+   "de": "Wir haben einen Sohn.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 4,
+  "step": {
+   "type": "transform",
+   "from": "¿Tienes hijos?",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "¿Ustedes tienen hijos?",
+   "de": "Habt ihr Kinder?",
+   "label": "👥 Andere Person",
+   "alt": [
+    "¿Tienen hijos?"
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 6,
+  "step": {
+   "type": "transform",
+   "from": "Estoy aquí.",
+   "task": "Sag es für „wir“",
+   "es": "Estamos aquí.",
+   "de": "Wir sind hier.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Vivo en Viena.",
+   "task": "Sag es für „wir“",
+   "es": "Vivimos en Viena.",
+   "de": "Wir wohnen in Wien.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Trabajas mucho.",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "Ustedes trabajan mucho.",
+   "de": "Ihr arbeitet viel.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Trabajan mucho."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 7,
+  "step": {
+   "type": "transform",
+   "from": "Habla español.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Hablan español.",
+   "de": "Sie sprechen Spanisch.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 8,
+  "step": {
+   "type": "transform",
+   "from": "Me gusta bailar.",
+   "task": "Sag: Wir tanzen gern",
+   "es": "Nos gusta bailar.",
+   "de": "Wir tanzen gern.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 8,
+  "step": {
+   "type": "transform",
+   "from": "¿Te gusta el café?",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "¿Les gusta el café?",
+   "de": "Mögt ihr Kaffee?",
+   "label": "👥 Andere Person",
+   "alt": [
+    "¿A ustedes les gusta el café?"
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 9,
+  "step": {
+   "type": "transform",
+   "from": "Trabajo a las ocho.",
+   "task": "Sag es für „wir“",
+   "es": "Trabajamos a las ocho.",
+   "de": "Wir arbeiten um acht.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 10,
+  "step": {
+   "type": "transform",
+   "from": "Voy a la playa.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Van a la playa.",
+   "de": "Sie fahren an den Strand.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 10,
+  "step": {
+   "type": "transform",
+   "from": "¿Vas al cine?",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "¿Ustedes van al cine?",
+   "de": "Geht ihr ins Kino?",
+   "label": "👥 Andere Person",
+   "alt": [
+    "¿Van al cine?"
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 11,
+  "step": {
+   "type": "transform",
+   "from": "Me levanto temprano.",
+   "task": "Sag es für „wir“",
+   "es": "Nos levantamos temprano.",
+   "de": "Wir stehen früh auf.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 12,
+  "step": {
+   "type": "transform",
+   "from": "Puedo mañana.",
+   "task": "Sag es für „wir“",
+   "es": "Podemos mañana.",
+   "de": "Wir können morgen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 12,
+  "step": {
+   "type": "transform",
+   "from": "Tengo que trabajar.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Tienen que trabajar.",
+   "de": "Sie müssen arbeiten.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 13,
+  "step": {
+   "type": "transform",
+   "from": "Ayer trabajé.",
+   "task": "Sag es für „wir“",
+   "es": "Ayer trabajamos.",
+   "de": "Gestern haben wir gearbeitet.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 13,
+  "step": {
+   "type": "transform",
+   "from": "Fui a la playa.",
+   "task": "Sag es für „wir“",
+   "es": "Fuimos a la playa.",
+   "de": "Wir waren am Strand.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 13,
+  "step": {
+   "type": "transform",
+   "from": "¿Bailaste?",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "¿Ustedes bailaron?",
+   "de": "Habt ihr getanzt?",
+   "label": "👥 Andere Person",
+   "alt": [
+    "¿Bailaron?"
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 15,
+  "step": {
+   "type": "transform",
+   "from": "Vengo de Viena.",
+   "task": "Sag es für „wir“",
+   "es": "Venimos de Viena.",
+   "de": "Wir kommen aus Wien.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 15,
+  "step": {
+   "type": "transform",
+   "from": "Me quedo dos semanas.",
+   "task": "Sag es für „wir“",
+   "es": "Nos quedamos dos semanas.",
+   "de": "Wir bleiben zwei Wochen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 17,
+  "step": {
+   "type": "transform",
+   "from": "¿Me lleva al centro?",
+   "task": "Frag für euch beide: Bringen Sie uns …?",
+   "es": "¿Nos lleva al centro?",
+   "de": "Bringen Sie uns ins Zentrum?",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 18,
+  "step": {
+   "type": "transform",
+   "from": "No como carne.",
+   "task": "Sag es für „wir“",
+   "es": "No comemos carne.",
+   "de": "Wir essen kein Fleisch.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 21,
+  "step": {
+   "type": "transform",
+   "from": "Estoy comiendo.",
+   "task": "Sag es für „wir“",
+   "es": "Estamos comiendo.",
+   "de": "Wir essen gerade.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 22,
+  "step": {
+   "type": "transform",
+   "from": "Me duele la cabeza.",
+   "task": "Sag es für „ihnen“ (mehrere)",
+   "es": "Les duele la cabeza.",
+   "de": "Ihnen tut der Kopf weh.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 23,
+  "step": {
+   "type": "transform",
+   "from": "Perdí el pasaporte.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Perdieron el pasaporte.",
+   "de": "Sie haben den Pass verloren.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 23,
+  "step": {
+   "type": "transform",
+   "from": "Comí pabellón.",
+   "task": "Sag es für „wir“",
+   "es": "Comimos pabellón.",
+   "de": "Wir haben Pabellón gegessen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 25,
+  "step": {
+   "type": "transform",
+   "from": "Estuve en Mérida.",
+   "task": "Sag es für „wir“",
+   "es": "Estuvimos en Mérida.",
+   "de": "Wir waren in Mérida.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 25,
+  "step": {
+   "type": "transform",
+   "from": "Tuve un viaje largo.",
+   "task": "Sag es für „sie“ (mehrere)",
+   "es": "Tuvieron un viaje largo.",
+   "de": "Sie hatten eine lange Reise.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 26,
+  "step": {
+   "type": "transform",
+   "from": "De niño vivía en el campo.",
+   "task": "Sag es für „wir“: als Kinder …",
+   "es": "De niños vivíamos en el campo.",
+   "de": "Als Kinder lebten wir auf dem Land.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 26,
+  "step": {
+   "type": "transform",
+   "from": "Iba a la playa.",
+   "task": "Sag es für „wir“",
+   "es": "Íbamos a la playa.",
+   "de": "Wir gingen an den Strand.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 29,
+  "step": {
+   "type": "transform",
+   "from": "Estaba en casa.",
+   "task": "Sag es für „wir“",
+   "es": "Estábamos en casa.",
+   "de": "Wir waren zu Hause.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 31,
+  "step": {
+   "type": "transform",
+   "from": "Deberías descansar.",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "Ustedes deberían descansar.",
+   "de": "Ihr solltet euch ausruhen.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Deberían descansar."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 32,
+  "step": {
+   "type": "transform",
+   "from": "Ojalá puedas venir.",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "Ojalá puedan venir.",
+   "de": "Hoffentlich könnt ihr kommen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 34,
+  "step": {
+   "type": "transform",
+   "from": "Viajaré a Venezuela.",
+   "task": "Sag es für „wir“",
+   "es": "Viajaremos a Venezuela.",
+   "de": "Wir werden nach Venezuela reisen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 34,
+  "step": {
+   "type": "transform",
+   "from": "Tendrás tiempo.",
+   "task": "Sag es für „ihr“ (ustedes)",
+   "es": "Ustedes tendrán tiempo.",
+   "de": "Ihr werdet Zeit haben.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Tendrán tiempo."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 36,
+  "step": {
+   "type": "transform",
+   "from": "Estoy contento.",
+   "task": "Sag es für „wir“",
+   "es": "Estamos contentos.",
+   "de": "Wir sind froh.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 2,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Estoy de Austria.“ Wie ist es richtig?",
+   "options": [
+    "Estoy en Austria de.",
+    "Soy de Austria.",
+    "Es de Austria."
+   ],
+   "answer": 1,
+   "explanation": "Herkunft: ser."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 3,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Quiero una café.“ Wie ist es richtig?",
+   "options": [
+    "Quiero la café.",
+    "Quiero un café.",
+    "Quiero uno café."
+   ],
+   "answer": 1,
+   "explanation": "el café ist männlich."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 4,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Mi hermanos son de Viena.“ Wie ist es richtig?",
+   "options": [
+    "Mi hermanos es de Viena.",
+    "Mis hermano son de Viena.",
+    "Mis hermanos son de Viena."
+   ],
+   "answer": 2,
+   "explanation": "Mehrere: mis."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 5,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Soy treinta años.“ Wie ist es richtig?",
+   "options": [
+    "Tengo treinta años viejo.",
+    "Tengo treinta años.",
+    "Estoy treinta años."
+   ],
+   "answer": 1,
+   "explanation": "Alter mit tener."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 6,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „¿Dónde es el baño?“ Wie ist es richtig?",
+   "options": [
+    "¿Dónde son el baño?",
+    "¿Dónde está el baño?",
+    "¿Dónde hay el baño?"
+   ],
+   "answer": 1,
+   "explanation": "Ort: estar."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 6,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „El problema es la baño.“ Wie ist es richtig?",
+   "options": [
+    "La problema es el baño.",
+    "La problema es la baño.",
+    "El problema es el baño."
+   ],
+   "answer": 2,
+   "explanation": "el problema und el baño sind beide männlich."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 8,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Yo gusto el café.“ Wie ist es richtig?",
+   "options": [
+    "Me gusta el café.",
+    "Yo gusta el café.",
+    "Me gusto el café."
+   ],
+   "answer": 0,
+   "explanation": "gustar: Das Ding gefällt mir."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 8,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me gusta las arepas.“ Wie ist es richtig?",
+   "options": [
+    "Me gustas las arepas.",
+    "Me gusto las arepas.",
+    "Me gustan las arepas."
+   ],
+   "answer": 2,
+   "explanation": "Mehrere Dinge: gustan."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 9,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Es las tres.“ Wie ist es richtig?",
+   "options": [
+    "Son la tres.",
+    "Está las tres.",
+    "Son las tres."
+   ],
+   "answer": 2,
+   "explanation": "Ab zwei Uhr: son las …"
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 10,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Voy a el mercado.“ Wie ist es richtig?",
+   "options": [
+    "Voy en el mercado.",
+    "Voy el mercado.",
+    "Voy al mercado."
+   ],
+   "answer": 2,
+   "explanation": "a + el = al."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 12,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Tengo trabajar.“ Wie ist es richtig?",
+   "options": [
+    "Tengo a trabajar.",
+    "Tengo de trabajar.",
+    "Tengo que trabajar."
+   ],
+   "answer": 2,
+   "explanation": "müssen: tener que + Infinitiv."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 12,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Podo ir mañana.“ Wie ist es richtig?",
+   "options": [
+    "Puedo ir mañana.",
+    "Pueda ir mañana.",
+    "Podo a ir mañana."
+   ],
+   "answer": 0,
+   "explanation": "poder: o → ue."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 13,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Ayer yo trabajo mucho.“ Wie ist es richtig?",
+   "options": [
+    "Ayer trabajó mucho yo.",
+    "Ayer trabajaba mucho ayer.",
+    "Ayer trabajé mucho."
+   ],
+   "answer": 2,
+   "explanation": "Abgeschlossen, gestern: Indefinido."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 13,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Cuesta un mil dólares.“ Wie ist es richtig?",
+   "options": [
+    "Cuesta uno mil dólares.",
+    "Cuesta miles dólares.",
+    "Cuesta mil dólares."
+   ],
+   "answer": 2,
+   "explanation": "Tausend ohne un: mil."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 13,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Cuesta cien veinte pesos.“ Wie ist es richtig?",
+   "options": [
+    "Cuesta ciento veinte pesos.",
+    "Cuesta cientos veinte pesos.",
+    "Cuesta cien y veinte pesos."
+   ],
+   "answer": 0,
+   "explanation": "Über 100: ciento."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 15,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Visito mi familia.“ Wie ist es richtig?",
+   "options": [
+    "Visito en mi familia.",
+    "Visito de mi familia.",
+    "Visito a mi familia."
+   ],
+   "answer": 2,
+   "explanation": "Persönliches a vor Personen."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 19,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Una camisa blanco.“ Wie ist es richtig?",
+   "options": [
+    "Una camisa blanca.",
+    "Un camisa blanca.",
+    "Una camisa blancos."
+   ],
+   "answer": 0,
+   "explanation": "la camisa → blanca."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 19,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Los zapatos negro.“ Wie ist es richtig?",
+   "options": [
+    "Las zapatos negros.",
+    "Los zapatos negros.",
+    "Los zapato negros."
+   ],
+   "answer": 1,
+   "explanation": "Mehrzahl, männlich: negros."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 19,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Lo escribo a Andrés.“ Wie ist es richtig?",
+   "options": [
+    "La escribo a Andrés.",
+    "Me escribo a Andrés.",
+    "Le escribo a Andrés."
+   ],
+   "answer": 2,
+   "explanation": "Wem? → le."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 21,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Estoy trabajo.“ Wie ist es richtig?",
+   "options": [
+    "Estoy trabajar.",
+    "Estoy trabajando.",
+    "Soy trabajando."
+   ],
+   "answer": 1,
+   "explanation": "estar + -ando."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 21,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Es calor.“ Wie ist es richtig?",
+   "options": [
+    "Está calor.",
+    "Hace calor.",
+    "Hay calor."
+   ],
+   "answer": 1,
+   "explanation": "Wetter mit hacer."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 22,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me duele mi cabeza.“ Wie ist es richtig?",
+   "options": [
+    "Me duelo la cabeza.",
+    "Me duele la cabeza.",
+    "Mi cabeza me duelo."
+   ],
+   "answer": 1,
+   "explanation": "Körperteile mit Artikel, nicht mi."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 22,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me duele los pies.“ Wie ist es richtig?",
+   "options": [
+    "Me duelo los pies.",
+    "Me duelen los pies.",
+    "Me dolen los pies."
+   ],
+   "answer": 1,
+   "explanation": "Mehrere: duelen."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 24,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Gracias para todo.“ Wie ist es richtig?",
+   "options": [
+    "Gracias por todo.",
+    "Gracias a todo.",
+    "Gracias de todo."
+   ],
+   "answer": 0,
+   "explanation": "Danke für: gracias por."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 24,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Un regalo por ti.“ Wie ist es richtig?",
+   "options": [
+    "Un regalo para ti.",
+    "Un regalo de ti.",
+    "Un regalo a ti."
+   ],
+   "answer": 0,
+   "explanation": "Empfänger: para."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 25,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me gustaría a bailar.“ Wie ist es richtig?",
+   "options": [
+    "Me gustaría bailar.",
+    "Me gustaría de bailar.",
+    "Me gustaría que bailar."
+   ],
+   "answer": 0,
+   "explanation": "Kein a nach gustaría."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 26,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „De niño viví en Linz.“ Wie ist es richtig?",
+   "options": [
+    "De niño vivía en Linz.",
+    "De niño viviré en Linz.",
+    "De niño vivo en Linz."
+   ],
+   "answer": 0,
+   "explanation": "Wie es früher war: Imperfekt."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 27,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Es más grande como Acarigua.“ Wie ist es richtig?",
+   "options": [
+    "Es más grande de Acarigua.",
+    "Es tan grande que Acarigua.",
+    "Es más grande que Acarigua."
+   ],
+   "answer": 2,
+   "explanation": "Vergleich: más … que."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 27,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Soy cansado.“ Wie ist es richtig?",
+   "options": [
+    "Es cansado yo.",
+    "Estoy cansado.",
+    "Tengo cansado."
+   ],
+   "answer": 1,
+   "explanation": "Zustand: estar."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 32,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Ojalá no llueve.“ Wie ist es richtig?",
+   "options": [
+    "Ojalá no llovió.",
+    "Ojalá no lloverá.",
+    "Ojalá no llueva."
+   ],
+   "answer": 2,
+   "explanation": "Nach ojalá: Wunschform."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 34,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Mañana teneré tiempo.“ Wie ist es richtig?",
+   "options": [
+    "Mañana tendré tiempo.",
+    "Mañana tenré tiempo.",
+    "Mañana tuve tiempo."
+   ],
+   "answer": 0,
+   "explanation": "Futur von tener: tendré."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 5,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „embarazada“?",
+   "options": [
+    "schwanger",
+    "peinlich",
+    "verlegen"
+   ],
+   "answer": 0,
+   "explanation": "Verlegen sein heißt: tener vergüenza."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 5,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „el éxito“?",
+   "options": [
+    "die Aufregung",
+    "der Erfolg",
+    "der Ausgang"
+   ],
+   "answer": 1,
+   "explanation": "Der Ausgang heißt la salida."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 5,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „largo“?",
+   "options": [
+    "breit",
+    "groß",
+    "lang"
+   ],
+   "answer": 2,
+   "explanation": "Groß heißt grande."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 7,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „el vaso“?",
+   "options": [
+    "das Fass",
+    "die Vase",
+    "das Trinkglas"
+   ],
+   "answer": 2,
+   "explanation": "Die Vase heißt el florero."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 7,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „sensible“?",
+   "options": [
+    "sinnvoll",
+    "vernünftig",
+    "empfindlich, sensibel"
+   ],
+   "answer": 2,
+   "explanation": "Vernünftig heißt sensato."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 17,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „la carpeta“?",
+   "options": [
+    "der Karpfen",
+    "die Mappe",
+    "der Teppich"
+   ],
+   "answer": 1,
+   "explanation": "Der Teppich heißt la alfombra."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 18,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „la carta“?",
+   "options": [
+    "die Kreditkarte",
+    "die Speisekarte (oder der Brief)",
+    "die Landkarte"
+   ],
+   "answer": 1,
+   "explanation": "Die Kreditkarte heißt la tarjeta, die Landkarte el mapa."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 19,
+  "step": {
+   "type": "quiz",
+   "question": "Falscher Freund: Was heißt „la tarjeta“?",
+   "options": [
+    "die Karte (Bank, Visitenkarte)",
+    "die Torte",
+    "die Tasche"
+   ],
+   "answer": 0,
+   "explanation": "Die Torte heißt la torta."
+  }
+ }
+]

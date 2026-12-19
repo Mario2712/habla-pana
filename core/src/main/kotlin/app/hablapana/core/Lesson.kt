@@ -206,6 +206,8 @@ sealed class Step {
         val de: String = "",
         val alt: List<String> = emptyList(),
         val hint: String? = null,
+        /** Überschrift statt „🔄 Umbauen“, z. B. „❓ Frag danach“ */
+        val label: String? = null,
     ) : Step() {
         val accepted: List<String> get() = listOf(es) + alt
     }

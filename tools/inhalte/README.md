@@ -27,6 +27,7 @@ python3 tools/inhalte/werkzeug.py     # Werkzeugkasten (assets/toolbox), Nummern
 python3 tools/inhalte/geschichten.py  # Hörgeschichten (assets/stories)
 python3 tools/inhalte/verben.py       # Verbtabellen (assets/grammar/verbs.json)
 python3 tools/inhalte/grammatik.py    # Grammatikthemen (assets/grammar/topics.json)
+python3 tools/inhalte/training.py     # Training: Fragen, Personen, Fehlerjagd (assets/training)
 python3 tools/inhalte/szenen.py       # Szenen (assets/scenes)
 python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen
 ```

@@ -15,14 +15,14 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 9. [x] **Übernahme in `main`:** Pull Request #1 übernommen
 
 10. [x] **Grammatikecke und Konjugationstrainer:** Nachschlagewerk nach Themen (Verben, ser/estar, Pronomen, Präpositionen …), vollständige Tabellen der wichtigsten 25 Verben, Kurztest pro Thema, Trainer für Verbformen
-11. [ ] **Fragen stellen:** Antwort vorgegeben, Frage bilden (Vivo en Viena → ¿Dónde vives?)
-12. [ ] **Mehr Personen:** zusätzliche Umbau-Aufgaben mit nosotros, ustedes, ellos
-13. [ ] **Zahlen hören:** Preise, Uhrzeiten, Telefonnummern, Daten in normalem Tempo heraushören
-14. [ ] **Fehlerjagd:** typische Fehler Deutschsprachiger finden (ser/estar, gustar, Artikel, falsche Freunde)
+11. [x] **Fragen stellen:** Antwort vorgegeben, Frage bilden (Vivo en Viena → ¿Dónde vives?)
+12. [x] **Mehr Personen:** zusätzliche Umbau-Aufgaben mit nosotros, ustedes, ellos
+13. [x] **Zahlen hören:** Preise, Uhrzeiten, Telefonnummern, Daten in normalem Tempo heraushören
+14. [x] **Fehlerjagd:** typische Fehler Deutschsprachiger finden (ser/estar, gustar, Artikel, falsche Freunde)
 
 ## Laufend
 
-- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`) und Geschichten (`geschichten.md`)
+- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)
 - [ ] Rückmeldung aus dem Test am Pixel: Hörlektion (Tempo, Pausen, Stimmen), täglicher Mix, Szenen (werden Antworten erkannt?)
 
 ## Erledigt

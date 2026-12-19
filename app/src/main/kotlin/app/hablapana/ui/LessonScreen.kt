@@ -211,7 +211,7 @@ internal fun StepView(
             listener = listener,
             autoPlay = settings.autoPlay,
             onNext = onNext,
-            label = "🔄 Umbauen",
+            label = step.label ?: "🔄 Umbauen",
             from = step.from,
             onResult = onResult,
         )
