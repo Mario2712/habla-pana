@@ -64,7 +64,7 @@ fun AppRoot(app: HablaApp) {
 
 @Composable
 private fun AppContent(app: HablaApp) {
-    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    val screenState = remember { mutableStateOf<Screen>(Screen.Home) }
     val progress by app.progress.state.collectAsState()
     LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
     val context = LocalContext.current
@@ -79,6 +79,16 @@ private fun AppContent(app: HablaApp) {
             }
         }
     }
+    val attempts: (String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit = remember {
+        { es, de, r -> app.progress.update { it.withAttempt(es, de, r.verdict, r.heard) } }
+    }
+    androidx.compose.runtime.CompositionLocalProvider(LocalAttempts provides attempts) { Screens(app, screenState) }
+}
+
+@Composable
+private fun Screens(app: HablaApp, screenState: androidx.compose.runtime.MutableState<Screen>) {
+    var screen by screenState
+    val progress by app.progress.state.collectAsState()
     BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; is Screen.Topic, Screen.Verbs, Screen.Conjugation -> Screen.Grammar; is Screen.VerbPage -> Screen.Verbs; is Screen.TrainingRound -> Screen.Training; else -> Screen.Home } }
     val home = { screen = Screen.Home }
 

@@ -409,6 +409,7 @@ internal fun PracticeStep(
     var listenJob by remember { mutableStateOf<Job?>(null) }
     val canListen = remember { listener.isAvailable() }
     var reported by remember { mutableStateOf(false) }
+    val recordAttempt = LocalAttempts.current
 
     fun report(ok: Boolean) {
         if (!reported) {
@@ -444,6 +445,7 @@ internal fun PracticeStep(
                 is Heard.Text -> {
                     val r = AnswerMatcher.check(heard.alternatives, step.accepted)
                     result = r
+                    recordAttempt(step.es, step.de, r)
                     report(r.verdict == AnswerMatcher.Verdict.CORRECT)
                     buzz(r.verdict != AnswerMatcher.Verdict.WRONG)
                     reveal()

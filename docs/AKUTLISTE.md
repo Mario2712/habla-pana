@@ -41,7 +41,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 31. [x] **Zahlen und Uhrzeiten beim Sprechen:** Ziffern bis 999 999 und Uhrzeiten (3:15 = tres y cuarto) richtig erkennen
 32. [x] **Mehrdeutige Aufgaben:** beide Formen gegenseitig erlauben (¿Qué vas a hacer? / ¿Qué harás?, Es / Esto es para usted)
 33. [x] **Fehlender Beispiel-Tipp** bei einer „Antworten“-Übung
-34. [ ] **Problemstellen automatisch sammeln:** hartnäckig gescheiterte Sätze mit dem Gehörten, teilbar zusammen mit den ⚑-Meldungen
+34. [x] **Problemstellen automatisch sammeln:** hartnäckig gescheiterte Sätze mit dem Gehörten, teilbar zusammen mit den ⚑-Meldungen
 
 ## Laufend
 

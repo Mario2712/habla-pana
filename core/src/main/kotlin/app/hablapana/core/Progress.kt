@@ -54,11 +54,23 @@ data class Progress(
     val chapterTests: Map<String, Int> = emptyMap(),
     /** Lektion → tatsächlich darin verbrachte Zeit in Sekunden */
     val lessonSeconds: Map<String, Long> = emptyMap(),
+    /** Sprechübung (spanischer Satz) → Versuche, für die automatische Liste der Problemstellen */
+    val attempts: Map<String, Attempts> = emptyMap(),
     /** Gemeldete Stellen („Stimmt nicht“) */
     val reports: List<Report> = emptyList(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
+    fun withAttempt(es: String, de: String, verdict: AnswerMatcher.Verdict, heard: String): Progress {
+        val old = attempts[es] ?: Attempts(es, de)
+        val next = when (verdict) {
+            AnswerMatcher.Verdict.CORRECT -> old.copy(right = old.right + 1)
+            AnswerMatcher.Verdict.ALMOST -> old.copy(almost = old.almost + 1, heard = (old.heard + heard).takeLast(3))
+            AnswerMatcher.Verdict.WRONG -> old.copy(wrong = old.wrong + 1, heard = (old.heard + heard).takeLast(3))
+        }
+        return copy(attempts = attempts + (es to next))
+    }
+
     fun withLessonTime(lessonId: String, seconds: Long): Progress {
         if (seconds <= 0) return this
         val capped = seconds.coerceAtMost(90 * 60)
