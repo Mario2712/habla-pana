@@ -142,7 +142,7 @@ Gilt als richtig, wenn die Antwort enthält: porque / estaba / perdi / empezo. Z
 ## 💬 Jetzt du
 
 💬 **Antworten:** Lukas erzählt dir etwas Unglaubliches. Lukas: **¡No me vas a creer lo que pasó!**  
-Gilt als richtig, wenn die Antwort enthält: que paso / de verdad / cuentame / y. Zum Beispiel: ¿Qué pasó? ¡Cuéntame!
+Gilt als richtig, wenn die Antwort enthält: que paso / de verdad / cuentame / en serio / y que / que te paso. Zum Beispiel: ¿Qué pasó? ¡Cuéntame!
 
 🗣️ **Erzähl mal:** Erzähl eine kleine Geschichte von deiner letzten Reise: Wo warst du, wie war das Wetter, was passierte plötzlich, und wie ging es aus?  
 Checkliste: Die Bühne (estaba, hacia, habia, era); Was passierte (llego, empezo, vi, fuimos, comimos, fui); Verbindung (primero, luego, de repente, por eso, cuando); Das Ende (al final)  

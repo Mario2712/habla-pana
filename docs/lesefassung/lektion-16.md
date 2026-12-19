@@ -182,6 +182,7 @@ Beispiel: **Buenas noches. Tengo una reserva para tres noches. ¿A qué hora es 
 | **la ducha** | die Dusche |  |
 | **el agua caliente** | warmes Wasser |  |
 | **la posada** | kleines Gästehaus | Venezuela |
+| **¿cuál?** | welcher, welche, welches | ¿Cuál es la clave del wifi? |
 
 ### Dialog: In der Posada
 

@@ -187,6 +187,9 @@ Beispiel: **Mi esposa es muy divertida y tiene el pelo negro. Viena es más frí
 | **mejor / peor** | besser / schlechter |  |
 | **el mejor / la mejor** | der / die beste |  |
 | **catire / catira** | blond | Venezuela |
+| **difícil** | schwierig |  |
+| **el mundo** | die Welt |  |
+| **el ruso** | Russisch (die Sprache) |  |
 
 ### Dialog: Wie ist deine Frau?
 

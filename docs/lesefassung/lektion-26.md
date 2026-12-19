@@ -170,6 +170,7 @@ Beispiel: **De niño vivía en un pueblo pequeño. Jugaba fútbol todos los día
 | **diferente** | anders |  |
 | **las metras** | Murmeln | Venezuela |
 | **el papagayo** | der Drachen (Spielzeug) | Venezuela |
+| **el mar** | das Meer |  |
 
 ### Dialog: Als Andrés klein war
 

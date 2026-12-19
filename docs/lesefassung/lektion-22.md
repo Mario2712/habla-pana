@@ -179,6 +179,7 @@ Beispiel: **Me duele mucho la garganta y tengo tos. Tengo fiebre desde ayer. ¿T
 | **soy alérgico a …** | ich bin allergisch gegen … |  |
 | **el repelente** | der Mückenschutz |  |
 | **tener un ratón** | einen Kater haben | Venezuela |
+| **todo** | alles | Me duele todo. |
 
 ### Dialog: In der Apotheke
 

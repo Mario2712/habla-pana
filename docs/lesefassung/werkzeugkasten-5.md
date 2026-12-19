@@ -146,7 +146,7 @@ Gilt als richtig, wenn die Antwort enthält: me prestas / necesito / me regalas 
 Gilt als richtig, wenn die Antwort enthält: vivo en / tiene / apartamento / casa / cuarto. Zum Beispiel: Vivo en un apartamento. Tiene dos cuartos y un balcón.
 
 🗣️ **Erzähl mal:** Beschreib deine Wohnung in Wien.  
-Checkliste: Wohnung oder Haus (apartamento, casa); Zimmer (cuarto, cocina, sala, bano, balcon, comedor); Wo oder wie (arriba, abajo, al lado, grande, pequen, bonit)  
+Checkliste: Wohnung oder Haus (apartamento, casa); Zimmer (cuarto, cocina, sala, bano, balcon, comedor); Wo oder wie (arriba, abajo, al lado, grande, pequen*, bonit*)  
 Beispiel: **Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina pequeña y un balcón. El baño está al lado de la cocina.**
 
 ### Vokabeln

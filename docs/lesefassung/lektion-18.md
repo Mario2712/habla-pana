@@ -183,6 +183,7 @@ Beispiel: **¿Me trae la carta, por favor? ¿Qué me recomienda? Para mí, el pe
 | **¡buen provecho!** | guten Appetit! |  |
 | **el mesonero** | der Kellner | Venezuela |
 | **el pabellón criollo** | Nationalgericht | Venezuela |
+| **esto** | das (hier) | ¿Qué es esto? |
 
 ### Dialog: Im Restaurant
 

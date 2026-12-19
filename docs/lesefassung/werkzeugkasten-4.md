@@ -138,7 +138,7 @@ Bausteine: {dia}: **mañana** = morgen / **el lunes** = am Montag / **el sábado
 Gilt als richtig, wenn die Antwort enthält: para. Zum Beispiel: Para hablar con la familia de mi esposa.
 
 💬 **Antworten:** Andrés wartet schon. Andrés: **¿Por qué llegaste tarde?**  
-Gilt als richtig, wenn die Antwort enthält: porque / por . Zum Beispiel: Porque había mucho tráfico.
+Gilt als richtig, wenn die Antwort enthält: porque / por el / por la / por eso. Zum Beispiel: Porque había mucho tráfico.
 
 🗣️ **Erzähl mal:** Erzähl: Wofür lernst du Spanisch, und wann übst du?  
 Checkliste: para … (para); por … (Tageszeit, Mittel) (por la manana, por la tarde, por la noche, por whatsapp, por eso, por telefono)  

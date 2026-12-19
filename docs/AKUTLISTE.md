@@ -23,7 +23,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 15. [x] **„Antworten“ fair bewerten:** Stichwörter als ganze Wörter (bisher zählte „bueno“ als „no“)
 16. [x] **Sprechübungen toleranter:** Pronomen am Satzanfang, „por favor“, Füllwörter wie „bueno“ oder „pues“ nicht als Fehler werten
 17. [x] **Richtige Zeitangaben:** Dauer aus dem Inhalt berechnen und mit deinem eigenen Tempo abgleichen (Lektionen werden nicht gekürzt)
-18. [ ] **Unerklärte Wörter:** in die Vokabellisten aufnehmen
+18. [x] **Unerklärte Wörter:** in die Vokabellisten aufnehmen
 19. [ ] **Fehler sofort wiederholen:** am Lektionsende „Deine schwierigen Sätze“
 20. [ ] **Genaueres Feedback beim Sprechen:** Wort für Wort zeigen, was fehlte
 21. [ ] **Aussprache-Reihe:** r/rr, ll/y, weiches d, b/v, venezolanisches s
