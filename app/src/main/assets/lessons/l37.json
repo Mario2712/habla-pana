@@ -945,6 +945,15 @@
     {
      "es": "hueco / hueca",
      "de": "hohl"
+    },
+    {
+     "es": "la sartén",
+     "de": "die Pfanne"
+    },
+    {
+     "es": "estar listo / lista",
+     "de": "fertig sein",
+     "note": "La arepa está lista."
     }
    ]
   },

@@ -181,6 +181,8 @@ Beispiel: **Primero mezcla dos tazas de harina con agua y un poco de sal. Luego 
 | **¡listo!** | fertig! |  |
 | **el budare** | Eisenplatte für Arepas | Venezuela |
 | **hueco / hueca** | hohl |  |
+| **la sartén** | die Pfanne |  |
+| **estar listo / lista** | fertig sein | La arepa está lista. |
 
 ### Dialog: Arepas mit Rosa
 

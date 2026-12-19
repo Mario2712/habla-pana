@@ -172,6 +172,7 @@ Beispiel: **¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria.
 | **picar la torta** | die Torte anschneiden | Venezuela |
 | **las gaitas** | Weihnachtsmusik | Venezuela |
 | **el pan de jamón** | Weihnachtsbrot | Venezuela |
+| **el año pasado** | letztes Jahr |  |
 
 ### Dialog: Rosas Geburtstag
 

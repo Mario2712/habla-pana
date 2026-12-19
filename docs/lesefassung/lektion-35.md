@@ -142,6 +142,12 @@ Gilt als richtig, wenn die Antwort enthält: te recomiendo / deberias / por que 
 Checkliste: Danke (gracias); Erinnerung (fue, fuimos, estuve, comimos, bailamos, era); Rat (deberias, te recomiendo, hay que); Wunsch (ojala, que te vaya, espero que, que tengan); Zukunft (volvere, viajare, el proximo ano, algun dia); Anstoßen (salud)  
 Beispiel: **Muchas gracias por todo. El sábado fuimos a la playa y bailamos toda la noche. ¡Fue increíble! Andrés, deberías visitarme en Viena. Ojalá nos veamos pronto. Volveré el próximo año. ¡Salud!**
 
+### Vokabeln
+
+| Spanisch | Deutsch | Hinweis |
+|---|---|---|
+| **precioso / preciosa** | wunderschön |  |
+
 > ¡Felicidades! Kapitel 7 ist rund. Du rätst, wünschst, feierst und planst, auf Spanisch. Noch fünf Lektionen bis zum großen Abschluss!
 
 ## Zusatzaufgaben für den Übungsmix
