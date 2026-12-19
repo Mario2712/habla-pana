@@ -4,7 +4,7 @@ import kotlin.random.Random
 
 /** Satzbaukasten: erzeugt aus Mustern mit Platzhaltern immer neue Übungssätze. */
 object Patterns {
-    private val slot = Regex("\\{(\\w+)}")
+    private val slot = Regex("\\{(\\w+)\\}")
 
     fun placeholders(template: String): Set<String> = slot.findAll(template).map { it.groupValues[1] }.toSet()
 
