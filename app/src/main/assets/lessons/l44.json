@@ -619,7 +619,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Spanisch hat viele Höflichkeitsstufen. Mit Konditional und Wunschform klingen Bitten weicher. In Lateinamerika ist man dabei im Schnitt etwas förmlicher als in Spanien: Usted ist häufiger, und Bitten werden öfter abgefedert."
+     "de": "Spanisch hat viele Höflichkeitsstufen. Mit Konditional und Wunschform klingen Bitten weicher. In Lateinamerika ist man dabei im Schnitt etwas förmlicher als in Spanien."
+    },
+    {
+     "es": "Usted"
+    },
+    {
+     "de": "ist häufiger, und Bitten werden öfter abgefedert."
     }
    ],
    "badge": "🌎 Gut zu wissen"

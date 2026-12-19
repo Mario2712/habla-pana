@@ -46,7 +46,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 🔍 **Entdecke das Muster:** **Cuando llego a casa, me ducho.** (Wenn ich nach Hause komme, dusche ich. (jedes Mal)) · **Cuando llegue a casa, me voy a duchar.** (Wenn ich nach Hause komme, werde ich duschen. (heute, später)) · **Cuando tenga tiempo, te llamo.** (Wenn ich Zeit habe, rufe ich dich an. (irgendwann))  
 Frage: Wann steht nach cuando die Wunschform (llegue, tenga)? → Wenn es um etwas Künftiges geht. Gewohnheit oder Tatsache: normale Gegenwart. Etwas, das erst noch passieren wird: Wunschform.
 
-> Das ist eine der wichtigsten Regeln im Spanischen und eine Riesenhilfe im Alltag. Die Wunschform kennst du schon von **¡Ojalá!** und **¡Que te vaya bien!** Nach cuando benutzt du sie immer, wenn etwas noch nicht passiert ist.
+> Das ist eine der wichtigsten Regeln im Spanischen und eine Riesenhilfe im Alltag. Die Wunschform kennst du schon von **¡Ojalá!** und **¡Que te vaya bien!** Nach **cuando** benutzt du sie immer, wenn etwas noch nicht passiert ist.
 
 📐 **Grammatik kompakt: cuando: Gewohnheit oder Zukunft?**
 
@@ -76,7 +76,7 @@ Bausteine: {evento}: **llegue a casa** = ich nach Hause komme / **tenga tiempo**
 
 ## Bitten mit cuando
 
-> Mit dem Befehl kombiniert **¡Llámame cuando llegues!** Ruf mich an, wenn du ankommst! Und noch ein paar Verwandte von cuando, alle mit Wunschform **en cuanto pueda** sobald ich kann **hasta que vuelvas** bis du zurückkommst.
+> Mit dem Befehl kombiniert **¡Llámame cuando llegues!** Ruf mich an, wenn du ankommst! Und noch ein paar Verwandte von **cuando,** alle mit Wunschform **en cuanto pueda** sobald ich kann **hasta que vuelvas** bis du zurückkommst.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

@@ -202,7 +202,7 @@ Beispiel: **Ayer hablé con el tío Ramón. Me contó que su hijo vive en Chile.
 
 > **🇻🇪 Typisch Venezuela** Die **sobremesa** ist in Lateinamerika fast heilig: Nach dem Essen steht niemand sofort auf. Man bleibt sitzen, trinkt Kaffee und redet, oft länger als das Essen selbst gedauert hat.
 
-> **¡Felicidades!** Du hast Teil 4 geschafft. Du kannst jetzt Wörter umschreiben, nachhaken, Missverständnisse klären, höflich bitten, beschreiben und weitererzählen. Das sind genau die Werkzeuge, die ein echtes Gespräch am Laufen halten. Jetzt heißt es: üben, üben, üben, am besten in jeder Sobremesa!
+> **¡Felicidades!** Du hast Teil 4 geschafft. Du kannst jetzt Wörter umschreiben, nachhaken, Missverständnisse klären, höflich bitten, beschreiben und weitererzählen. Das sind genau die Werkzeuge, die ein echtes Gespräch am Laufen halten. Jetzt heißt es: üben, üben, üben, am besten in jeder **sobremesa.**
 
 ## Zusatzaufgaben für den Übungsmix
 

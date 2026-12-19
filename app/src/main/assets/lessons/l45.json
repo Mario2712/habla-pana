@@ -413,7 +413,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Lo que heißt: das, was."
+     "es": "Lo que"
+    },
+    {
+     "de": "heißt: das, was."
     },
     {
      "es": "Lo que más me gusta es la gente."

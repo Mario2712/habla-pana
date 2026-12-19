@@ -53,6 +53,8 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 41. [x] **Satzbaukasten in Lektion 47:** natürliche deutsche Sätze
 42. [x] **Training für Teil 4:** Fehlerjagd, Andere Personen und Fragen stellen für Lektion 41–48
 
+43. [x] **Aussprache in Teil 4:** spanische Wörter in deutschen Erklärungen (Este, cuando, usted, lo que, sobremesa) von der spanischen Stimme sprechen lassen
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

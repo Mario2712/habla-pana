@@ -80,7 +80,7 @@ Bausteine: {accion}: **está a la derecha** = rechts steht / **vende empanadas**
 
 ## Das, was: lo que
 
-> Lo que heißt: das, was. **Lo que más me gusta es la gente.** Was mir am besten gefällt, sind die Menschen. Und **No entiendo lo que dices.** Ich verstehe nicht, was du sagst.
+> **Lo que** heißt: das, was. **Lo que más me gusta es la gente.** Was mir am besten gefällt, sind die Menschen. Und **No entiendo lo que dices.** Ich verstehe nicht, was du sagst.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

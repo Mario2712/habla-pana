@@ -118,7 +118,7 @@ Bausteine: {consejo}: **iría al médico** = würde zum Arzt gehen / **descansar
 
 👂 **Hören:** **Yo que tú, no saldría de noche.** → Ich an deiner Stelle würde nachts nicht rausgehen.  (Auswahl: Ich an deiner Stelle würde nachts nicht rausgehen. / Ich bin gestern Nacht nicht ausgegangen. / Du solltest heute Nacht ausgehen.)
 
-> **🌎 Gut zu wissen** Spanisch hat viele Höflichkeitsstufen. Mit Konditional und Wunschform klingen Bitten weicher. In Lateinamerika ist man dabei im Schnitt etwas förmlicher als in Spanien: Usted ist häufiger, und Bitten werden öfter abgefedert.
+> **🌎 Gut zu wissen** Spanisch hat viele Höflichkeitsstufen. Mit Konditional und Wunschform klingen Bitten weicher. In Lateinamerika ist man dabei im Schnitt etwas förmlicher als in Spanien. **Usted** ist häufiger, und Bitten werden öfter abgefedert.
 
 **Frage:** Was sagt man in Venezuela besonders freundlich statt „¿Puedes ayudarme?“  
 ✔ ¿Será que me puedes ayudar? · ¡Ayúdame ya! · ¿Ayudas o no?

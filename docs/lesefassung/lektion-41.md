@@ -45,7 +45,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Zeit gewinnen
 
-> Im echten Gespräch bleibt man nicht stumm, sondern füllt die Pause. Am häufigsten hörst du **Bueno…** **A ver…** und in Lateinamerika vor allem **Este…** Das ist das spanische „ähm“. Wer Este… sagt, klingt sofort viel natürlicher.
+> Im echten Gespräch bleibt man nicht stumm, sondern füllt die Pause. Am häufigsten hörst du **Bueno…** **A ver…** und in Lateinamerika vor allem **Este…** Das ist das spanische „ähm“. Wer **este** sagt, klingt sofort viel natürlicher.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
