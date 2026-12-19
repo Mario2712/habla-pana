@@ -143,6 +143,8 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
             HorizontalDivider()
             BackupSection(app)
             HorizontalDivider()
+            ReportsSection(app)
+            HorizontalDivider()
             Text("Habla Pana ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodySmall)
         }
     }

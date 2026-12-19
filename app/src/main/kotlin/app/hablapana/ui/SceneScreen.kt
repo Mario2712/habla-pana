@@ -188,7 +188,10 @@ fun SceneScreen(app: HablaApp, scene: Scene, onExit: () -> Unit) {
             TopAppBar(
                 navigationIcon = { IconButton(onClick = onExit) { Icon(Icons.Filled.Close, contentDescription = "Schließen") } },
                 title = { Text("${scene.cover} ${scene.title}", style = MaterialTheme.typography.titleMedium) },
-                actions = { ToggleChip("DE", showDe) { showDe = !showDe } },
+                actions = {
+                    ReportButton(app, "Szene „${scene.title}“ (${nodeId})", node.es, node.de)
+                    ToggleChip("DE", showDe) { showDe = !showDe }
+                },
             )
         },
     ) { padding ->

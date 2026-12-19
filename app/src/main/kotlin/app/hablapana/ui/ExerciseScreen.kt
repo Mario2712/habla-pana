@@ -41,6 +41,7 @@ import app.hablapana.core.Exercises
 import app.hablapana.core.Lesson
 import app.hablapana.core.Patterns
 import app.hablapana.core.Step
+import app.hablapana.core.Reports
 
 /** Übungsmix einer Lektion: abwechslungsreiche Aufgaben, jedes Mal neu gemischt. */
 @Composable
@@ -117,6 +118,12 @@ private fun TaskScreen(
         topBar = {
             TopAppBar(
                 navigationIcon = { IconButton(onClick = onExit) { Icon(Icons.Filled.Close, contentDescription = "Schließen") } },
+                actions = {
+                    if (!finished && tasks.isNotEmpty()) {
+                        val (es, de) = Reports.describe(tasks[index])
+                        ReportButton(app, "$title, Aufgabe ${index + 1}", es, de)
+                    }
+                },
                 title = {
                     Column {
                         Text(title, style = MaterialTheme.typography.titleMedium)

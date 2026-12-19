@@ -145,6 +145,10 @@ fun StoryScreen(app: HablaApp, story: Story, onExit: () -> Unit) {
             TopAppBar(
                 navigationIcon = { IconButton(onClick = onExit) { Icon(Icons.Filled.Close, contentDescription = "Schließen") } },
                 title = { Text("${story.cover} ${story.title}", style = MaterialTheme.typography.titleMedium) },
+                actions = {
+                    val line = story.lines.getOrNull(current)
+                    ReportButton(app, "Geschichte „${story.title}“" + if (line != null) ", Satz ${current + 1}" else "", line?.es ?: "", line?.de ?: "")
+                },
             )
         },
     ) { padding ->

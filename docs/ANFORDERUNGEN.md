@@ -207,6 +207,7 @@ Abstimmung.
 | AP21 | Geschichten | Acht Hörgeschichten in normalem Tempo, eine pro Kapitel: erst hören, dann Fragen, dann mitlesen. Stand: umgesetzt | V2 |
 | AP22 | Sicherung und Erinnerung | Lernstand als Datei sichern und wiederherstellen; tägliche Erinnerung. Stand: umgesetzt | V2 |
 | AP23 | Nachsprechen (Shadowing) | Satz in normalem Tempo hören, sofort mitsprechen, erkannte Wörter grün, fehlende rot. Stand: umgesetzt | V2 |
+| AP24 | „Stimmt nicht“-Knopf | ⚑ in Lektionen, Übungen, Szenen und Geschichten; Meldungen mit Grund und Notiz, in den Einstellungen als Liste zum Teilen. Stand: umgesetzt | V2 |
 | AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 

@@ -95,6 +95,7 @@ import app.hablapana.core.Lang
 import app.hablapana.core.Lesson
 import app.hablapana.core.Settings
 import app.hablapana.core.Step
+import app.hablapana.core.Reports
 import app.hablapana.data.ProgressRepository
 import app.hablapana.ui.theme.Feedback
 import kotlinx.coroutines.Job
@@ -148,6 +149,10 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                     }
                 },
                 actions = {
+                    if (!finished) {
+                        val (es, de) = Reports.describe(lesson.steps[index])
+                        ReportButton(app, "${lesson.label} (${lesson.title}), Schritt ${index + 1}", es, de)
+                    }
                     if (!finished && index > 0) TextButton(onClick = { goTo(index - 1) }) { Text("Zurück") }
                 },
             )

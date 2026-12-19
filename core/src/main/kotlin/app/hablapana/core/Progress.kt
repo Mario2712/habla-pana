@@ -46,6 +46,8 @@ data class Progress(
     val scenes: Map<String, Long> = emptyMap(),
     /** Geschichte → Tag, an dem sie zuletzt gehört wurde */
     val stories: Map<String, Long> = emptyMap(),
+    /** Gemeldete Stellen („Stimmt nicht“) */
+    val reports: List<Report> = emptyList(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
