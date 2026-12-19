@@ -7,7 +7,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 1. [x] **Sicherung des Lernstands:** Export und Import als Datei (z. B. auf Google Drive), damit bei Verlust oder neuem Handy nichts verloren geht
 2. [x] **Tägliche Erinnerung:** Benachrichtigung zur gewählten Uhrzeit, nur wenn an dem Tag noch nicht gelernt wurde
 3. [x] **Geschichten in normalem Tempo:** kurze Hörgeschichten pro Kapitel mit Verständnisfragen
-4. [ ] **Nachsprechen (Shadowing):** Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert
+4. [x] **Nachsprechen (Shadowing):** Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert
 5. [ ] **„Stimmt nicht“-Knopf:** Fehler in Sätzen markieren; die App sammelt sie in einer Liste für Korrekturen
 6. [ ] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
 7. [ ] **Sprechprobe pro Kapitel:** eine Minute frei sprechen und aufnehmen, später alte Aufnahmen anhören

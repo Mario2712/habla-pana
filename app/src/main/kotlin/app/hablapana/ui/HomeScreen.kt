@@ -69,6 +69,7 @@ fun HomeScreen(
     openDaily: () -> Unit,
     openScenes: () -> Unit,
     openStories: () -> Unit,
+    openShadow: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -137,6 +138,7 @@ fun HomeScreen(
                         val all = app.scenes.all
                         all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
                     }
+                    Tile("🗣️", "Nachsprechen · Satz hören, sofort mitsprechen", Modifier.fillMaxWidth(), onClick = openShadow)
                     val storyInfo = remember(progress) {
                         val all = app.stories.all
                         all.count { progress.isStoryUnlocked(it, lessons) } to all.count { it.id in progress.stories }

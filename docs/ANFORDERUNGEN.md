@@ -206,6 +206,7 @@ Abstimmung.
 | AP19 | Werkzeugkasten-Lektionen | Monate und Datum (nach L9), große Zahlen und Preise (nach L13), lo/la/le (nach L19), por/para (nach L24), Wohnen (nach L25). Eigene Reihe, Nummern 101–105. Stand: umgesetzt, Gegenlesen offen | V2 |
 | AP21 | Geschichten | Acht Hörgeschichten in normalem Tempo, eine pro Kapitel: erst hören, dann Fragen, dann mitlesen. Stand: umgesetzt | V2 |
 | AP22 | Sicherung und Erinnerung | Lernstand als Datei sichern und wiederherstellen; tägliche Erinnerung. Stand: umgesetzt | V2 |
+| AP23 | Nachsprechen (Shadowing) | Satz in normalem Tempo hören, sofort mitsprechen, erkannte Wörter grün, fehlende rot. Stand: umgesetzt | V2 |
 | AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 
