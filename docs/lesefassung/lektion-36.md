@@ -155,7 +155,7 @@ Gilt als richtig, wenn die Antwort enthält: que te pasa / por que / no te preoc
 
 🗣️ **Erzähl mal:** Andrés wirkt traurig. Frag, was los ist, sag, wie du dich fühlst, und muntere ihn auf.  
 Checkliste: Nachfragen (que te pasa, como te sientes); Eigene Gefühle (estoy, me siento); Trösten (no te preocupes, tranquilo, animo, ojala); Grund (porque)  
-Beispiel: **Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!**
+Beispiel: **Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti, porque estás muy callado. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!**
 
 ### Vokabeln
 

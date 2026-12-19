@@ -149,7 +149,7 @@ Gilt als richtig, wenn die Antwort enthält: mas bonito / el lugar / la playa / 
 Gilt als richtig, wenn die Antwort enthält: me gusta / me encanta / bonitisimo / precioso / que paisaje. Zum Beispiel: ¡Me encanta! ¡Qué paisaje tan bonito!
 
 🗣️ **Erzähl mal:** Erzähl Valentina von deinem schönsten Ausflug in die Natur: wo du warst, wie es aussah, was du gesehen und gemacht hast.  
-Checkliste: Wo (fui, estuve, en); Wie es aussah (era, habia, bonito, bonita, bonitisimo, bonitisima, altisimo, grandisimo); Was du gemacht hast (vi, subi, nade, comi, caminamos); Steigerung (el mas, la mas, el mejor, la mejor)  
+Checkliste: Wo (fui, estuve, en); Wie es aussah (era, habia, bonito, bonita, bonitisimo, bonitisima, altisimo, grandisimo); Was du gemacht hast (vi, subi, nade, comi, caminamos); Steigerung (el mas, la mas, el mejor, la mejor, mas bonito, mas bonita, mas alto, mas alta, mas grande, mas lindo, mas linda)  
 Beispiel: **El año pasado fui a los Alpes. El paisaje era bonitísimo y había un lago tranquilísimo. Subí una montaña y vi muchos pájaros. Es el lugar más bonito que conozco.**
 
 ### Vokabeln
