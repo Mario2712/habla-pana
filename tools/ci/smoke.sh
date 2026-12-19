@@ -30,7 +30,7 @@ import re, html
 try: x = open("ui.xml", encoding="utf-8").read()
 except OSError: x = ""
 t = [html.unescape(m) for m in re.findall(r' text="([^"]+)"', x)]
-print(" | ".join(t[:14]))
+print(" | ".join(t[:int(__import__("os").environ.get("N", "14"))]))
 PY
 }
 
@@ -55,7 +55,9 @@ scroll_to() { # wischt nach oben, bis der Text sichtbar ist
   for _ in 1 2 3 4 5 6; do
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml ui.xml >/dev/null 2>&1
     grep -q "$1" ui.xml && return 0
-    adb shell input swipe 540 1600 540 600 300; sleep 1
+    local wh; wh=$(adb shell wm size | tr -d '\r' | awk -F'[ x]' '/size/ {print $(NF-1), $NF}' | tail -1)
+    local w=${wh% *} h=${wh#* }
+    adb shell input swipe $((w / 2)) $((h * 3 / 4)) $((w / 2)) $((h / 4)) 300; sleep 1
   done
   return 1
 }
@@ -63,8 +65,9 @@ scroll_to() { # wischt nach oben, bis der Text sichtbar ist
 run_mode() { # paket name: Lauf-Modus öffnen, Hörlektion und Satztraining starten
   local pkg=$1 name=$2
   adb shell am force-stop "$pkg"; adb shell am start -W -n "$pkg/$ACT" >/dev/null; sleep 4
-  scroll_to "Lauf-Modus" || true
-  if ! tap_text "Lauf-Modus"; then echo "::warning::$name: Lauf-Modus nicht gefunden"; return; fi
+  note "$name vor Lauf-Modus" "$(ui_texts)"
+  scroll_to "Lauf-Modus" || { adb shell input keyevent KEYCODE_BACK; sleep 2; scroll_to "Lauf-Modus"; } || true
+  if ! tap_text "Lauf-Modus"; then echo "::warning::$name: Lauf-Modus nicht gefunden: $(ui_texts)"; return; fi
   note "$name Lauf-Modus" "$(ui_texts)"
   scroll_to "Loslaufen" || true
   tap_text "Loslaufen" 3 || echo "::warning::$name: Loslaufen nicht gefunden"
