@@ -68,6 +68,7 @@ fun HomeScreen(
     openPatterns: () -> Unit,
     openDaily: () -> Unit,
     openScenes: () -> Unit,
+    openStories: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -136,6 +137,18 @@ fun HomeScreen(
                         val all = app.scenes.all
                         all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
                     }
+                    val storyInfo = remember(progress) {
+                        val all = app.stories.all
+                        all.count { progress.isStoryUnlocked(it, lessons) } to all.count { it.id in progress.stories }
+                    }
+                    Tile(
+                        "🎧",
+                        if (storyInfo.first == 0) "Geschichten · Hören in normalem Tempo, ab Lektion ${app.stories.all.firstOrNull()?.after ?: 1}"
+                        else "Geschichten · Hören in normalem Tempo · ${storyInfo.second} von ${app.stories.all.size} gehört",
+                        Modifier.fillMaxWidth(),
+                        enabled = storyInfo.first > 0,
+                        onClick = openStories,
+                    )
                     Tile(
                         "🎭",
                         if (sceneInfo.first == 0) "Szenen · ganze Gespräche durchspielen, ab Lektion ${app.scenes.all.firstOrNull()?.after ?: 1}"

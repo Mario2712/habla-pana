@@ -1,0 +1,135 @@
+{
+ "id": "g5-lluvia",
+ "title": "Un día de lluvia",
+ "subtitle": "Krank in der Posada",
+ "cover": "🌧️",
+ "after": 25,
+ "intro": "Es regnet, und Lukas geht es nicht gut. Er ruft Valentina an.",
+ "voices": {
+  "Erzähler": "m",
+  "Lukas": "m",
+  "Valentina": "f"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Hoy está lloviendo mucho en Acarigua.",
+   "de": "Heute regnet es stark in Acarigua."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Lukas no puede ir a la playa. Está en la posada.",
+   "de": "Lukas kann nicht an den Strand. Er ist in der Posada."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Además, le duele la garganta y tiene un poco de fiebre.",
+   "de": "Außerdem tut ihm der Hals weh und er hat etwas Fieber."
+  },
+  {
+   "speaker": "Lukas",
+   "es": "¿Aló? Valentina, estoy enfermo.",
+   "de": "Hallo? Valentina, ich bin krank."
+  },
+  {
+   "speaker": "Valentina",
+   "es": "¡Ay, pobrecito! ¿Y qué estás haciendo?",
+   "de": "Oh, du Armer! Und was machst du gerade?"
+  },
+  {
+   "speaker": "Lukas",
+   "es": "Estoy en la cama, viendo una película.",
+   "de": "Ich liege im Bett und schaue einen Film."
+  },
+  {
+   "speaker": "Valentina",
+   "es": "¿Tienes algo para la fiebre?",
+   "de": "Hast du etwas gegen das Fieber?"
+  },
+  {
+   "speaker": "Lukas",
+   "es": "No, no tengo nada.",
+   "de": "Nein, ich habe nichts."
+  },
+  {
+   "speaker": "Valentina",
+   "es": "Tranquilo. Te llevo unas pastillas y una sopa de pollo de mi mamá.",
+   "de": "Keine Sorge. Ich bring dir Tabletten und eine Hühnersuppe von meiner Mama."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Una hora después, Valentina llega con la sopa.",
+   "de": "Eine Stunde später kommt Valentina mit der Suppe."
+  },
+  {
+   "speaker": "Lukas",
+   "es": "¡Gracias! Está deliciosa. Me gustaría invitarte a cenar mañana.",
+   "de": "Danke! Die ist köstlich. Ich würde dich morgen gern zum Abendessen einladen."
+  },
+  {
+   "speaker": "Valentina",
+   "es": "¡Dale! Pero primero, ¡que te mejores!",
+   "de": "Gern! Aber zuerst: gute Besserung!"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Warum ist Lukas in der Posada?",
+   "options": [
+    "Es regnet und er ist krank",
+    "Er muss arbeiten",
+    "Es fährt kein Bus"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was tut ihm weh?",
+   "options": [
+    "Der Hals",
+    "Der Kopf",
+    "Der Bauch"
+   ],
+   "answer": 0,
+   "explanation": "Le duele la garganta."
+  },
+  {
+   "question": "Was bringt Valentina?",
+   "options": [
+    "Tabletten und Hühnersuppe",
+    "Arepas",
+    "Einen Regenschirm"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wozu lädt Lukas sie ein?",
+   "options": [
+    "Zum Abendessen",
+    "An den Strand",
+    "Ins Kino"
+   ],
+   "answer": 0,
+   "explanation": "Invitarte a cenar."
+  }
+ ],
+ "words": [
+  {
+   "es": "además",
+   "de": "außerdem"
+  },
+  {
+   "es": "pobrecito",
+   "de": "du Armer"
+  },
+  {
+   "es": "la película",
+   "de": "der Film"
+  },
+  {
+   "es": "te llevo",
+   "de": "ich bringe dir"
+  }
+ ]
+}

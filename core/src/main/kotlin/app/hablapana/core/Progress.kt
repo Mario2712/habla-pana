@@ -44,6 +44,8 @@ data class Progress(
     val dailyDone: Long = -1,
     /** Szene → Tag, an dem sie zuletzt zu Ende gespielt wurde */
     val scenes: Map<String, Long> = emptyMap(),
+    /** Geschichte → Tag, an dem sie zuletzt gehört wurde */
+    val stories: Map<String, Long> = emptyMap(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
@@ -53,6 +55,10 @@ data class Progress(
     /** Werkzeugkasten-Lektionen sind nach der angegebenen Lektion freigeschaltet. */
     fun isToolboxUnlocked(lesson: Lesson, lessons: List<Lesson>): Boolean =
         settings.unlockAll || lessons.getOrNull(lesson.after - 1)?.let { isCompleted(it.id) } == true
+
+    /** Geschichten sind nach der angegebenen Lektion freigeschaltet. */
+    fun isStoryUnlocked(story: Story, lessons: List<Lesson>): Boolean =
+        settings.unlockAll || lessons.getOrNull(story.after - 1)?.let { isCompleted(it.id) } == true
 
     /** Szenen sind nach der angegebenen Lektion freigeschaltet. */
     fun isSceneUnlocked(scene: Scene, lessons: List<Lesson>): Boolean =

@@ -1,0 +1,124 @@
+{
+ "id": "g1-familia",
+ "title": "La familia de Andrés",
+ "subtitle": "Andrés stellt sich und seine Familie vor",
+ "cover": "👨‍👩‍👧",
+ "after": 4,
+ "intro": "Andrés erzählt von sich, seiner Familie und seinem Freund Lukas.",
+ "voices": {
+  "Andrés": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Andrés",
+   "es": "¡Hola! Me llamo Andrés y soy de Acarigua, en Venezuela.",
+   "de": "Hallo! Ich heiße Andrés und bin aus Acarigua, in Venezuela."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Tengo una familia grande.",
+   "de": "Ich habe eine große Familie."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Mi mamá se llama Rosa y mi papá se llama Luis.",
+   "de": "Meine Mama heißt Rosa und mein Papa heißt Luis."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Tengo dos hermanas: Daniela y Mariana.",
+   "de": "Ich habe zwei Schwestern: Daniela und Mariana."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Daniela es de Acarigua, pero ahora está en Caracas.",
+   "de": "Daniela ist aus Acarigua, aber jetzt ist sie in Caracas."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Mariana no tiene hijos, pero Daniela tiene una hija.",
+   "de": "Mariana hat keine Kinder, aber Daniela hat eine Tochter."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Mi pana Lukas es de Austria.",
+   "de": "Mein Kumpel Lukas ist aus Österreich."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Su esposa se llama Ana y es venezolana.",
+   "de": "Seine Frau heißt Ana und ist Venezolanerin."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Lukas siempre quiere un café con leche.",
+   "de": "Lukas will immer einen Kaffee mit Milch."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "¡Y yo siempre quiero una arepa de queso!",
+   "de": "Und ich will immer eine Käse-Arepa!"
+  },
+  {
+   "speaker": "Andrés",
+   "es": "¿Y tú? ¿Tienes hermanos?",
+   "de": "Und du? Hast du Geschwister?"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Woher kommt Andrés?",
+   "options": [
+    "Aus Acarigua",
+    "Aus Caracas",
+    "Aus Österreich"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie viele Schwestern hat Andrés?",
+   "options": [
+    "Zwei",
+    "Eine",
+    "Keine"
+   ],
+   "answer": 0,
+   "explanation": "Tengo dos hermanas."
+  },
+  {
+   "question": "Wer hat eine Tochter?",
+   "options": [
+    "Daniela",
+    "Mariana",
+    "Rosa"
+   ],
+   "answer": 0,
+   "explanation": "Daniela tiene una hija."
+  },
+  {
+   "question": "Was trinkt Lukas immer?",
+   "options": [
+    "Kaffee mit Milch",
+    "Saft",
+    "Tee ohne Zucker"
+   ],
+   "answer": 0,
+   "explanation": "Un café con leche."
+  }
+ ],
+ "words": [
+  {
+   "es": "grande",
+   "de": "groß"
+  },
+  {
+   "es": "ahora",
+   "de": "jetzt"
+  },
+  {
+   "es": "siempre",
+   "de": "immer"
+  }
+ ]
+}

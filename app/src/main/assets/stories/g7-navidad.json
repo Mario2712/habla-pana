@@ -1,0 +1,135 @@
+{
+ "id": "g7-navidad",
+ "title": "Navidad en Acarigua",
+ "subtitle": "Hallacas, Gaitas und gute Wünsche",
+ "cover": "🎄",
+ "after": 35,
+ "intro": "Weihnachten bei Rosa: Die ganze Familie kocht, singt und feiert, Lukas und Ana sind dabei.",
+ "voices": {
+  "Erzähler": "m",
+  "Rosa": "f",
+  "Andrés": "m",
+  "Lukas": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "En Venezuela, diciembre es el mes más bonito del año.",
+   "de": "In Venezuela ist der Dezember der schönste Monat des Jahres."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "En la casa de Rosa, toda la familia hace hallacas.",
+   "de": "In Rosas Haus macht die ganze Familie Hallacas."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Se necesitan muchas horas y muchas manos.",
+   "de": "Man braucht viele Stunden und viele Hände."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Mientras trabajan, escuchan gaitas y hablan de todo.",
+   "de": "Während sie arbeiten, hören sie Gaitas und reden über alles."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Este año, Lukas y Ana también están en Acarigua.",
+   "de": "Dieses Jahr sind auch Lukas und Ana in Acarigua."
+  },
+  {
+   "speaker": "Rosa",
+   "es": "Lukas, te recomiendo el pan de jamón. ¡El mío es el mejor!",
+   "de": "Lukas, ich empfehle dir das Schinkenbrot. Meins ist das beste!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "El veinticuatro de diciembre, a medianoche, todos se abrazan.",
+   "de": "Am 24. Dezember um Mitternacht umarmen sich alle."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "«¡Feliz Navidad!» «¡Que Dios te bendiga!» «¡Ojalá estemos juntos el próximo año!»",
+   "de": "„Frohe Weihnachten!“ „Gott segne dich!“ „Hoffentlich sind wir nächstes Jahr wieder zusammen!“"
+  },
+  {
+   "speaker": "Andrés",
+   "es": "Oye, Lukas, ¿qué harás el próximo año?",
+   "de": "Sag mal, Lukas, was machst du nächstes Jahr?"
+  },
+  {
+   "speaker": "Lukas",
+   "es": "Estudiaré más español y volveré en verano.",
+   "de": "Ich werde mehr Spanisch lernen und im Sommer wiederkommen."
+  },
+  {
+   "speaker": "Andrés",
+   "es": "¡Será un año buenísimo! ¡Salud!",
+   "de": "Das wird ein super Jahr! Prost!"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Was macht die Familie zusammen?",
+   "options": [
+    "Hallacas",
+    "Arepas",
+    "Torten"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was empfiehlt Rosa?",
+   "options": [
+    "Ihr Schinkenbrot (Pan de jamón)",
+    "Früh schlafen zu gehen",
+    "Gaitas zu singen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was passiert am 24. um Mitternacht?",
+   "options": [
+    "Alle umarmen sich",
+    "Alle gehen schlafen",
+    "Alle fahren an den Strand"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was plant Lukas fürs nächste Jahr?",
+   "options": [
+    "Mehr Spanisch lernen und im Sommer zurückkommen",
+    "Nach Chile ziehen",
+    "Ein Restaurant eröffnen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "mientras",
+   "de": "während"
+  },
+  {
+   "es": "las manos",
+   "de": "die Hände"
+  },
+  {
+   "es": "a medianoche",
+   "de": "um Mitternacht"
+  },
+  {
+   "es": "se abrazan",
+   "de": "sie umarmen sich"
+  },
+  {
+   "es": "juntos",
+   "de": "zusammen"
+  }
+ ]
+}

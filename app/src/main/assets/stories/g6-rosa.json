@@ -1,0 +1,137 @@
+{
+ "id": "g6-rosa",
+ "title": "Cuando Rosa era niña",
+ "subtitle": "Eine Geschichte aus dem Patio",
+ "cover": "👧",
+ "after": 30,
+ "intro": "Rosa erzählt eine Geschichte aus ihrer Kindheit auf dem Land.",
+ "voices": {
+  "Erzähler": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Cuando Rosa era niña, vivía en el campo, cerca de Acarigua.",
+   "de": "Als Rosa ein Kind war, lebte sie auf dem Land, in der Nähe von Acarigua."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Su casa era pequeña y tenía un patio con muchas plantas.",
+   "de": "Ihr Haus war klein und hatte einen Innenhof mit vielen Pflanzen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Todos los días, Rosa se levantaba a las cinco.",
+   "de": "Jeden Tag stand Rosa um fünf auf."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Ayudaba a su mamá en la cocina y después iba a la escuela.",
+   "de": "Sie half ihrer Mama in der Küche und ging dann zur Schule."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "La escuela estaba lejos, y Rosa caminaba una hora.",
+   "de": "Die Schule war weit weg, und Rosa ging eine Stunde zu Fuß."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Una noche, Rosa estaba sola en el patio.",
+   "de": "Eines Nachts war Rosa allein im Innenhof."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "De repente, escuchó un ruido muy extraño.",
+   "de": "Plötzlich hörte sie ein sehr seltsames Geräusch."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Tenía mucho miedo y corrió a la casa.",
+   "de": "Sie hatte große Angst und rannte ins Haus."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Su papá salió con una linterna… y encontró un chigüire.",
+   "de": "Ihr Papa ging mit einer Taschenlampe hinaus … und fand ein Wasserschwein."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "¡El chigüire estaba comiendo las plantas del patio!",
+   "de": "Das Wasserschwein fraß gerade die Pflanzen im Hof!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Desde ese día, Rosa no le tiene miedo a la noche.",
+   "de": "Seit diesem Tag hat Rosa keine Angst mehr vor der Nacht."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Pero los chigüires… ¡todavía no le gustan!",
+   "de": "Aber Wasserschweine … mag sie bis heute nicht!"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Wo wohnte Rosa als Kind?",
+   "options": [
+    "Auf dem Land bei Acarigua",
+    "In Caracas",
+    "In einer Wohnung in der Stadt"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie kam sie zur Schule?",
+   "options": [
+    "Eine Stunde zu Fuß",
+    "Mit dem Bus",
+    "Mit dem Auto ihres Papas"
+   ],
+   "answer": 0,
+   "explanation": "Caminaba una hora."
+  },
+  {
+   "question": "Was hörte sie eines Nachts?",
+   "options": [
+    "Ein seltsames Geräusch",
+    "Musik",
+    "Ihren Papa rufen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was war es?",
+   "options": [
+    "Ein Wasserschwein",
+    "Ein Hund",
+    "Die Sayona"
+   ],
+   "answer": 0,
+   "explanation": "Un chigüire."
+  }
+ ],
+ "words": [
+  {
+   "es": "sola",
+   "de": "allein"
+  },
+  {
+   "es": "el ruido",
+   "de": "das Geräusch"
+  },
+  {
+   "es": "extraño",
+   "de": "seltsam"
+  },
+  {
+   "es": "la linterna",
+   "de": "die Taschenlampe"
+  },
+  {
+   "es": "el chigüire",
+   "de": "das Wasserschwein"
+  }
+ ]
+}

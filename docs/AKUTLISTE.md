@@ -6,7 +6,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 1. [x] **Sicherung des Lernstands:** Export und Import als Datei (z. B. auf Google Drive), damit bei Verlust oder neuem Handy nichts verloren geht
 2. [x] **Tägliche Erinnerung:** Benachrichtigung zur gewählten Uhrzeit, nur wenn an dem Tag noch nicht gelernt wurde
-3. [ ] **Geschichten in normalem Tempo:** kurze Hörgeschichten pro Kapitel mit Verständnisfragen
+3. [x] **Geschichten in normalem Tempo:** kurze Hörgeschichten pro Kapitel mit Verständnisfragen
 4. [ ] **Nachsprechen (Shadowing):** Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert
 5. [ ] **„Stimmt nicht“-Knopf:** Fehler in Sätzen markieren; die App sammelt sie in einer Liste für Korrekturen
 6. [ ] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
@@ -16,7 +16,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 ## Laufend
 
-- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`) und Szenen (`szenen.md`)
+- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`) und Geschichten (`geschichten.md`)
 - [ ] Rückmeldung aus dem Test am Pixel: Hörlektion (Tempo, Pausen, Stimmen), täglicher Mix, Szenen (werden Antworten erkannt?)
 
 ## Erledigt

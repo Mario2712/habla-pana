@@ -108,7 +108,8 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
         if (id != null) pending.remove(id)?.complete(Unit)
     }
 
-    suspend fun speak(text: String, lang: Lang, slow: Boolean = false, pitch: Float = 1f) {
+    /** @param speed festes Tempo statt der Einstellung, z. B. 1.0 für Geschichten in normalem Tempo */
+    suspend fun speak(text: String, lang: Lang, slow: Boolean = false, pitch: Float = 1f, speed: Float? = null) {
         if (text.isBlank() || !ready.await()) return
         val locale = when (lang) {
             Lang.ES -> spanish ?: Locale.forLanguageTag("es")
@@ -124,7 +125,7 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
         }?.let { voicesByName[it] }
         if (chosen != null) tts.setVoice(chosen) else tts.setLanguage(locale)
         val base = if (lang == Lang.DE) germanRate else rate
-        tts.setSpeechRate(if (slow) base * 0.65f else base)
+        tts.setSpeechRate(speed ?: if (slow) base * 0.65f else base)
         tts.setPitch(pitch)
         if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) != TextToSpeech.SUCCESS) {
             pending.remove(id)

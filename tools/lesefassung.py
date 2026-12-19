@@ -116,3 +116,20 @@ if scenes:
                 md += [""]
     (out / "szenen.md").write_text("\n".join(md), encoding="utf-8")
     print("geschrieben:", out / "szenen.md")
+
+# Geschichten
+stories = sorted((root / "app/src/main/assets/stories").glob("*.json"))
+if stories:
+    md = ["# Geschichten", "", "Hörgeschichten in normalem Tempo. Bitte prüfen: Klingt das natürlich?", ""]
+    for f in stories:
+        S = json.loads(f.read_text(encoding="utf-8"))
+        md += [f"## {S['cover']} {S['title']} (ab Lektion {S['after']})", "", f"*{S['intro']}*", "",
+               "| Wer | Spanisch | Deutsch |", "|---|---|---|"]
+        md += [f"| {l['speaker']} | **{cell(l['es'])}** | {cell(l['de'])} |" for l in S["lines"]]
+        md += ["", "**Fragen:**", ""]
+        md += [f"- {q['question']} → **{q['options'][q['answer']]}** (sonst: {', '.join(o for i, o in enumerate(q['options']) if i != q['answer'])})" for q in S["questions"]]
+        if S.get("words"):
+            md += ["", "**Worthilfen:** " + " · ".join(f"**{w['es']}** = {w['de']}" for w in S["words"])]
+        md += [""]
+    (out / "geschichten.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / "geschichten.md")
