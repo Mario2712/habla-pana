@@ -129,7 +129,7 @@ Bausteine: {verbo}: **Llámame** = Ruf mich an / **Escríbeme** = Schreib mir / 
 ✏️ **Lücke:** Ich warte, bis du zurückkommst. → **Te espero hasta que ___.**  (Auswahl: vuelvas / vuelves / volviste; richtig: vuelvas)
 
 💬 **Antworten:** Andrés fragt, wann du ihn anrufst. Andrés: **¿Cuándo me llamas?**  
-Gilt als richtig, wenn die Antwort enthält: cuando / en cuanto. Zum Beispiel: En cuanto llegue a casa, te llamo.
+Gilt als richtig, wenn die Antwort enthält: cuando llegue / cuando tenga / cuando pueda / cuando termine / cuando este / en cuanto. Zum Beispiel: En cuanto llegue a casa, te llamo.
 
 ## 🔁 Von früher
 
@@ -177,6 +177,7 @@ Beispiel: **Cuando lleguemos a Caracas, vamos a tomar un café. Cuando estemos e
 | **pueda** | (dass) ich kann | Wunschform von poder |
 | **termine** | (dass) ich beende |  |
 | **enseñar** | zeigen, beibringen |  |
+| **nadie** | niemand |  |
 | **ser grande** | groß sein (erwachsen) |  |
 | **gracias a Dios** | Gott sei Dank |  |
 | **el terminal** | der Busbahnhof | Venezuela: el terminal de pasajeros |

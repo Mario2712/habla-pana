@@ -164,6 +164,7 @@ Beispiel: **Ayer hablé con el tío Ramón. Me contó que su hijo vive en Chile.
 | **contar que** | erzählen, dass |  |
 | **preguntar si** | fragen, ob |  |
 | **mandar saludos** | grüßen lassen |  |
+| **tener hambre** | Hunger haben |  |
 | **al día siguiente** | am nächsten Tag |  |
 | **la política** | die Politik |  |
 | **la situación** | die Lage |  |

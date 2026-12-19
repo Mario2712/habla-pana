@@ -673,7 +673,11 @@
    "speaker": "Andrés",
    "prompt": "¿Cuándo me llamas?",
    "accepted": [
-    "cuando",
+    "cuando llegue",
+    "cuando tenga",
+    "cuando pueda",
+    "cuando termine",
+    "cuando este",
     "en cuanto"
    ],
    "tip": "Zum Beispiel: En cuanto llegue a casa, te llamo."
@@ -872,6 +876,10 @@
     {
      "es": "enseñar",
      "de": "zeigen, beibringen"
+    },
+    {
+     "es": "nadie",
+     "de": "niemand"
     },
     {
      "es": "ser grande",

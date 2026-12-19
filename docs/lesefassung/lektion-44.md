@@ -132,7 +132,7 @@ Bausteine: {consejo}: **iría al médico** = würde zum Arzt gehen / **descansar
 ✏️ **Lücke:** Wir würden gern kommen. → **Nos ___ venir.**  (Auswahl: gustaría / gustaríamos / gusta; richtig: gustaría)
 
 💬 **Antworten:** Ein Freund lädt dich zum Grillen ein, aber du hast schon etwas vor. Andrés: **¿Vienes el domingo a la parrilla?**  
-Gilt als richtig, wenn die Antwort enthält: me encantaria / me gustaria / pero. Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!
+Gilt als richtig, wenn die Antwort enthält: me encantaria / me gustaria. Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!
 
 ## 🔁 Von früher
 
@@ -180,6 +180,8 @@ Beispiel: **Buenas tardes. Me gustaría reservar una habitación doble. ¿Sería
 | **en tu lugar** | an deiner Stelle |  |
 | **¿Será que…?** | ob wohl …? (freundliche Bitte) | Venezuela |
 | **prestar** | leihen |  |
+| **la ventana** | das Fenster |  |
+| **posible** | möglich |  |
 | **la reserva** | die Reservierung |  |
 | **la habitación** | das Zimmer |  |
 | **la posada** | die Pension | in den Anden sehr typisch |

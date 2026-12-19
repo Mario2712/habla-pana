@@ -73,9 +73,9 @@ Frage: Welcher Satz klingt eher nach einem Versehen? → Se me olvidaron las lla
 | 10 | Ihr ist der Kaffee runtergefallen. | **Se le cayó el café.** |  |  |
 | 11 | Ich habe den Regenschirm im Bus liegen lassen. | **Se me quedó el paraguas en el autobús.** |  | quedarse = liegen bleiben |
 
-🧱 **Satzbaukasten „Missgeschicke“:** Se me …  
-Muster: **Se me {verbo} {cosa}.** = Mir {verbo} {cosa}.  
-Bausteine: {verbo}: **cayó** = ist runtergefallen: / **rompió** = ist kaputtgegangen: / **perdió** = ist verloren gegangen: / **olvidó** = ist entfallen:; {cosa}: **el teléfono** = das Handy / **la cartera** = die Geldbörse / **el vaso** = das Glas / **la llave** = der Schlüssel / **el pasaporte** = der Pass
+🧱 **Satzbaukasten „Missgeschicke“:** ¡Ay! Se me …  
+Muster: **¡Ay! Se me {suceso}.** = Oje! {suceso}.  
+Bausteine: {suceso}: **cayó el teléfono** = Mir ist das Handy runtergefallen / **rompió el vaso** = Mir ist das Glas zerbrochen / **perdió la cartera** = Ich habe die Geldbörse verloren / **olvidó el pasaporte** = Ich habe den Pass vergessen / **cayeron las llaves** = Mir sind die Schlüssel runtergefallen / **acabó el dinero** = Mir ist das Geld ausgegangen / **quedó el paraguas en el autobús** = Ich habe den Schirm im Bus liegen lassen
 
 🔗 **Paare finden:** **se me olvidó** = ich habe vergessen · **se me cayó** = mir ist runtergefallen · **se me rompió** = mir ist kaputtgegangen · **se me perdió** = ich habe verloren · **se nos acabó** = uns ist ausgegangen
 
@@ -137,7 +137,7 @@ Gilt als richtig, wenn die Antwort enthält: se me descargo / se me olvido / se 
 ## 💬 Jetzt du
 
 💬 **Antworten:** Du kommst zu spät zu Andrés. Andrés: **¡Chamo, llegas una hora tarde! ¿Qué pasó?**  
-Gilt als richtig, wenn die Antwort enthält: se me / se fue / se daño / perdon. Zum Beispiel: ¡Perdón, chamo! Se me dañó el carro y se me descargó el teléfono.
+Gilt als richtig, wenn die Antwort enthält: se me / se fue / se daño. Zum Beispiel: ¡Perdón, chamo! Se me dañó el carro y se me descargó el teléfono.
 
 🗣️ **Erzähl mal:** Erzähl von deinem chaotischsten Tag: Was ist dir runtergefallen, was hast du vergessen, was ist kaputtgegangen? Und was ist ausgefallen?  
 Checkliste: Runtergefallen (se me cayo, se me cayeron); Vergessen (se me olvido, se me olvidaron, se me quedo); Kaputt (se me rompio, se dano, se me dano, se rompio); Ausgefallen (se fue la luz, se fue el agua)  
@@ -197,7 +197,7 @@ Beispiel: **¡Qué día! Primero se me cayó el café en la camisa. Después se 
 ✏️ **Lücke:** Der Strom ist weg! → **¡Se ___ la luz!**  (Auswahl: fue / fui / va; richtig: fue)
 
 💬 **Antworten:** Rosa fragt nach dem Brot. Rosa: **¿Y el pan, mijo?**  
-Gilt als richtig, wenn die Antwort enthält: se me olvido / lo siento / perdon / voy. Zum Beispiel: ¡Ay, Rosa, se me olvidó! Perdón, voy ahorita.
+Gilt als richtig, wenn die Antwort enthält: se me olvido / se me paso / se me fue. Zum Beispiel: ¡Ay, Rosa, se me olvidó! Perdón, voy ahorita.
 
 💬 **Antworten:** Andrés sieht dein kaputtes Handy. Andrés: **¡Naguará! ¿Qué le pasó a tu teléfono?**  
 Gilt als richtig, wenn die Antwort enthält: se me cayo / se me rompio / se cayo. Zum Beispiel: Se me cayó en la calle y se rompió la pantalla.

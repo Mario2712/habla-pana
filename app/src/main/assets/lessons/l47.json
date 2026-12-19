@@ -86,9 +86,8 @@
    "prompt": "¿Y el pan, mijo?",
    "accepted": [
     "se me olvido",
-    "lo siento",
-    "perdon",
-    "voy"
+    "se me paso",
+    "se me fue"
    ],
    "tip": "Zum Beispiel: ¡Ay, Rosa, se me olvidó! Perdón, voy ahorita.",
    "female": true
@@ -342,48 +341,38 @@
   {
    "type": "pattern",
    "title": "Missgeschicke",
-   "formula": "Se me …",
-   "es": "Se me {verbo} {cosa}.",
-   "de": "Mir {verbo} {cosa}.",
+   "formula": "¡Ay! Se me …",
+   "es": "¡Ay! Se me {suceso}.",
+   "de": "Oje! {suceso}.",
    "slots": {
-    "verbo": [
+    "suceso": [
      {
-      "es": "cayó",
-      "de": "ist runtergefallen:"
+      "es": "cayó el teléfono",
+      "de": "Mir ist das Handy runtergefallen"
      },
      {
-      "es": "rompió",
-      "de": "ist kaputtgegangen:"
+      "es": "rompió el vaso",
+      "de": "Mir ist das Glas zerbrochen"
      },
      {
-      "es": "perdió",
-      "de": "ist verloren gegangen:"
+      "es": "perdió la cartera",
+      "de": "Ich habe die Geldbörse verloren"
      },
      {
-      "es": "olvidó",
-      "de": "ist entfallen:"
-     }
-    ],
-    "cosa": [
-     {
-      "es": "el teléfono",
-      "de": "das Handy"
+      "es": "olvidó el pasaporte",
+      "de": "Ich habe den Pass vergessen"
      },
      {
-      "es": "la cartera",
-      "de": "die Geldbörse"
+      "es": "cayeron las llaves",
+      "de": "Mir sind die Schlüssel runtergefallen"
      },
      {
-      "es": "el vaso",
-      "de": "das Glas"
+      "es": "acabó el dinero",
+      "de": "Mir ist das Geld ausgegangen"
      },
      {
-      "es": "la llave",
-      "de": "der Schlüssel"
-     },
-     {
-      "es": "el pasaporte",
-      "de": "der Pass"
+      "es": "quedó el paraguas en el autobús",
+      "de": "Ich habe den Schirm im Bus liegen lassen"
      }
     ]
    },
@@ -676,8 +665,7 @@
    "accepted": [
     "se me",
     "se fue",
-    "se daño",
-    "perdon"
+    "se daño"
    ],
    "tip": "Zum Beispiel: ¡Perdón, chamo! Se me dañó el carro y se me descargó el teléfono."
   },

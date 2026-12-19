@@ -678,8 +678,7 @@
    "prompt": "¿Vienes el domingo a la parrilla?",
    "accepted": [
     "me encantaria",
-    "me gustaria",
-    "pero"
+    "me gustaria"
    ],
    "tip": "Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!"
   },
@@ -860,6 +859,14 @@
     {
      "es": "prestar",
      "de": "leihen"
+    },
+    {
+     "es": "la ventana",
+     "de": "das Fenster"
+    },
+    {
+     "es": "posible",
+     "de": "möglich"
     },
     {
      "es": "la reserva",

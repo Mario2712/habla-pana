@@ -1646,5 +1646,511 @@
    "answer": 0,
    "explanation": "Die Torte heißt la torta."
   }
+ },
+ {
+  "category": "fragen",
+  "after": 41,
+  "step": {
+   "type": "transform",
+   "from": "Se dice „colador“.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cómo se dice en español?",
+   "de": "Wie sagt man das auf Spanisch?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cómo se …?",
+   "alt": [
+    "¿Cómo se dice?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 42,
+  "step": {
+   "type": "transform",
+   "from": "„Conuco“ significa un campo pequeño.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué significa „conuco“?",
+   "de": "Was bedeutet „conuco“?",
+   "label": "❓ Frag danach",
+   "hint": "¿Qué significa …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 43,
+  "step": {
+   "type": "transform",
+   "from": "Te llamo cuando llegue a casa.",
+   "task": "Stell die passende Frage",
+   "es": "¿Cuándo me llamas?",
+   "de": "Wann rufst du mich an?",
+   "label": "❓ Frag danach",
+   "hint": "¿Cuándo …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 44,
+  "step": {
+   "type": "transform",
+   "from": "Sí, claro, le ayudo con mucho gusto.",
+   "task": "Stell die passende Frage",
+   "es": "¿Podría ayudarme?",
+   "de": "Könnten Sie mir helfen?",
+   "label": "❓ Frag danach",
+   "hint": "Höflich mit podría",
+   "alt": [
+    "¿Podría ayudarme, por favor?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 45,
+  "step": {
+   "type": "transform",
+   "from": "Lo que más me gusta es la gente.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué es lo que más te gusta?",
+   "de": "Was gefällt dir am besten?",
+   "label": "❓ Frag danach",
+   "hint": "¿Qué es lo que …?",
+   "alt": [
+    "¿Qué es lo que más te gusta de Venezuela?",
+    "¿Qué te gusta más?"
+   ]
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 46,
+  "step": {
+   "type": "transform",
+   "from": "Sí, acabo de llegar.",
+   "task": "Stell die passende Frage",
+   "es": "¿Acabas de llegar?",
+   "de": "Bist du gerade angekommen?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 46,
+  "step": {
+   "type": "transform",
+   "from": "Sí, sigo trabajando en Viena.",
+   "task": "Stell die passende Frage",
+   "es": "¿Sigues trabajando en Viena?",
+   "de": "Arbeitest du immer noch in Wien?",
+   "label": "❓ Frag danach"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 47,
+  "step": {
+   "type": "transform",
+   "from": "Se me olvidaron las llaves.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué se te olvidó?",
+   "de": "Was hast du vergessen?",
+   "label": "❓ Frag danach",
+   "hint": "¿Qué se te …?"
+  }
+ },
+ {
+  "category": "fragen",
+  "after": 48,
+  "step": {
+   "type": "transform",
+   "from": "Me dijo que venía el sábado.",
+   "task": "Stell die passende Frage",
+   "es": "¿Qué te dijo?",
+   "de": "Was hat er/sie dir gesagt?",
+   "label": "❓ Frag danach",
+   "hint": "¿Qué te …?"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 43,
+  "step": {
+   "type": "transform",
+   "from": "Cuando llegue, te llamo.",
+   "task": "Mach daraus „wir“.",
+   "es": "Cuando lleguemos, te llamamos.",
+   "de": "Wenn wir ankommen, rufen wir dich an.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 43,
+  "step": {
+   "type": "transform",
+   "from": "¡Avísame cuando llegues!",
+   "task": "Sprich Rosa mit usted an.",
+   "es": "¡Avíseme cuando llegue!",
+   "de": "Sagen Sie mir Bescheid, wenn Sie ankommen!",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 44,
+  "step": {
+   "type": "transform",
+   "from": "Me gustaría viajar.",
+   "task": "Mach daraus „wir“.",
+   "es": "Nos gustaría viajar.",
+   "de": "Wir würden gern reisen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 44,
+  "step": {
+   "type": "transform",
+   "from": "¿Podrías ayudarme?",
+   "task": "Sprich mit usted.",
+   "es": "¿Podría ayudarme?",
+   "de": "Könnten Sie mir helfen?",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 44,
+  "step": {
+   "type": "transform",
+   "from": "Yo viviría en la playa.",
+   "task": "Mach daraus „sie“ (Mehrzahl).",
+   "es": "Ellos vivirían en la playa.",
+   "de": "Sie würden am Strand wohnen.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Vivirían en la playa."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 46,
+  "step": {
+   "type": "transform",
+   "from": "Acabo de comer.",
+   "task": "Mach daraus „wir“.",
+   "es": "Acabamos de comer.",
+   "de": "Wir haben gerade gegessen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 46,
+  "step": {
+   "type": "transform",
+   "from": "Sigo estudiando español.",
+   "task": "Erzähl es von Andrés.",
+   "es": "Andrés sigue estudiando español.",
+   "de": "Andrés lernt immer noch Spanisch.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Sigue estudiando español."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 46,
+  "step": {
+   "type": "transform",
+   "from": "Volví a llamar.",
+   "task": "Mach daraus „sie“ (Mehrzahl).",
+   "es": "Volvieron a llamar.",
+   "de": "Sie haben nochmal angerufen.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Ellos volvieron a llamar."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 47,
+  "step": {
+   "type": "transform",
+   "from": "Se me olvidó.",
+   "task": "Mach daraus „uns“.",
+   "es": "Se nos olvidó.",
+   "de": "Wir haben es vergessen.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 47,
+  "step": {
+   "type": "transform",
+   "from": "Se me cayeron las llaves.",
+   "task": "Erzähl es von Rosa.",
+   "es": "A Rosa se le cayeron las llaves.",
+   "de": "Rosa sind die Schlüssel runtergefallen.",
+   "label": "👥 Andere Person",
+   "alt": [
+    "Se le cayeron las llaves."
+   ]
+  }
+ },
+ {
+  "category": "personen",
+  "after": 47,
+  "step": {
+   "type": "transform",
+   "from": "Se me perdió la cartera.",
+   "task": "Frag dein Gegenüber (tú).",
+   "es": "¿Se te perdió la cartera?",
+   "de": "Hast du die Geldbörse verloren?",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "personen",
+  "after": 48,
+  "step": {
+   "type": "transform",
+   "from": "Me dijo que estaba cansado.",
+   "task": "Erzähl es von „uns“: Er hat uns gesagt …",
+   "es": "Nos dijo que estaba cansado.",
+   "de": "Er hat uns gesagt, dass er müde war.",
+   "label": "👥 Andere Person"
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 41,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Es una cosa que sirve por abrir botellas.“ Wie ist es richtig?",
+   "options": [
+    "Es una cosa que sirve para abrir botellas.",
+    "Es una cosa que sirve a abrir botellas.",
+    "Es una cosa que sirve de abrir botellas."
+   ],
+   "answer": 0,
+   "explanation": "servir para + Infinitiv."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 42,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „¡No me dices!“ Wie ist es richtig?",
+   "options": [
+    "¡No me digas!",
+    "¡No me dice!",
+    "¡No me dijes!"
+   ],
+   "answer": 0,
+   "explanation": "Feste Wendung mit der Wunschform: ¡No me digas!"
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 43,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Cuando llegas mañana, llámame.“ Wie ist es richtig?",
+   "options": [
+    "Cuando llegues mañana, llámame.",
+    "Cuando llegarás mañana, llámame.",
+    "Cuando llegaste mañana, llámame."
+   ],
+   "answer": 0,
+   "explanation": "Zukunft nach cuando: Wunschform."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 43,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Cuando tendré tiempo, te escribo.“ Wie ist es richtig?",
+   "options": [
+    "Cuando tengo tiempo mañana, te escribo.",
+    "Cuando tuve tiempo, te escribo.",
+    "Cuando tenga tiempo, te escribo."
+   ],
+   "answer": 2,
+   "explanation": "Nach cuando kein Futur, sondern Wunschform."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 44,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „¿Poderías ayudarme?“ Wie ist es richtig?",
+   "options": [
+    "¿Podrías ayudarme?",
+    "¿Puedrías ayudarme?",
+    "¿Pudrías ayudarme?"
+   ],
+   "answer": 0,
+   "explanation": "poder → podr- + ías."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 44,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Nos gustaríamos venir.“ Wie ist es richtig?",
+   "options": [
+    "Nosotros gustaríamos venir.",
+    "Nos gustaría venir.",
+    "Nos gustarían venir."
+   ],
+   "answer": 1,
+   "explanation": "gustar richtet sich nach dem, was gefällt: venir → gustaría."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 45,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „La señora quien vende arepas es amable.“ Wie ist es richtig?",
+   "options": [
+    "La señora donde vende arepas es amable.",
+    "La señora cual vende arepas es amable.",
+    "La señora que vende arepas es amable."
+   ],
+   "answer": 2,
+   "explanation": "Im Alltag: que, auch für Personen."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 45,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Que más me gusta es la gente.“ Wie ist es richtig?",
+   "options": [
+    "Lo que más me gusta es la gente.",
+    "El más me gusta es la gente.",
+    "Qué más me gusta es la gente."
+   ],
+   "answer": 0,
+   "explanation": "„Das, was“: lo que."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 46,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Acabo llegar.“ Wie ist es richtig?",
+   "options": [
+    "Acabo de llegar.",
+    "Acabo llegando.",
+    "Acabo a llegar."
+   ],
+   "answer": 0,
+   "explanation": "acabar de + Infinitiv."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 46,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Sigo a trabajar.“ Wie ist es richtig?",
+   "options": [
+    "Sigo trabajando.",
+    "Sigo de trabajar.",
+    "Sigo trabajar."
+   ],
+   "answer": 0,
+   "explanation": "seguir + -ando."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 46,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Dejé fumar.“ Wie ist es richtig?",
+   "options": [
+    "Dejé fumando.",
+    "Dejé a fumar.",
+    "Dejé de fumar."
+   ],
+   "answer": 2,
+   "explanation": "dejar de + Infinitiv."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 47,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me se olvidó.“ Wie ist es richtig?",
+   "options": [
+    "Me olvidó se.",
+    "Se me olvidó.",
+    "Se olvidó me."
+   ],
+   "answer": 1,
+   "explanation": "Immer zuerst se, dann me."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 47,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Se me cayó las llaves.“ Wie ist es richtig?",
+   "options": [
+    "Se me caí las llaves.",
+    "Se me cayeron las llaves.",
+    "Me cayeron las llaves."
+   ],
+   "answer": 1,
+   "explanation": "Mehrere Schlüssel: cayeron."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 48,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me preguntó que si quería café.“ Wie ist es richtig?",
+   "options": [
+    "Me preguntó quería café.",
+    "Me preguntó si quería café.",
+    "Me preguntó sí quería café."
+   ],
+   "answer": 1,
+   "explanation": "Ja/Nein-Frage: einfach si (ohne Akzent)."
+  }
+ },
+ {
+  "category": "fehler",
+  "after": 48,
+  "step": {
+   "type": "quiz",
+   "question": "Fehler gesucht: „Me dijo que está cansado ayer.“ Wie ist es richtig?",
+   "options": [
+    "Ayer me dice que estaba cansado.",
+    "Ayer me dijo que esté cansado.",
+    "Ayer me dijo que estaba cansado."
+   ],
+   "answer": 2,
+   "explanation": "Nach dijo que rückt die Gegenwart ins Imperfekt."
+  }
  }
 ]

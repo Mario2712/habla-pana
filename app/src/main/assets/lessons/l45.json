@@ -98,9 +98,7 @@
    "speaker": "Andrés",
    "prompt": "¿Te acuerdas de este sitio?",
    "accepted": [
-    "donde",
-    "que",
-    "es el lugar"
+    "donde"
    ],
    "tip": "Zum Beispiel: ¡Claro! Es el lugar donde comimos cachapas."
   }
@@ -550,8 +548,8 @@
    "es": "Lo que más me gusta de Acarigua es la gente.",
    "options": [
     "Was mir an Acarigua am besten gefällt, sind die Menschen.",
-    "Die Menschen in Acarigua mögen mich sehr.",
-    "In Acarigua gefällt mir nur das Essen."
+    "Was mir an Acarigua am wenigsten gefällt, ist die Hitze.",
+    "Was mir an Acarigua am besten gefällt, ist das Essen."
    ],
    "answer": 0
   },
@@ -623,10 +621,9 @@
    "speaker": "Rosa",
    "prompt": "¿Necesitas algo, mijo?",
    "accepted": [
-    "lo que",
-    "nada",
-    "tengo todo",
-    "gracias"
+    "lo que necesito",
+    "todo lo que",
+    "lo que me hace falta"
    ],
    "tip": "Zum Beispiel: No, gracias, Rosa. Tengo todo lo que necesito.",
    "female": true
@@ -709,9 +706,12 @@
    "speaker": "Carmen",
    "prompt": "¿Y quién es la señora que está contigo?",
    "accepted": [
-    "es",
-    "que",
-    "mi"
+    "la persona que",
+    "la senora que",
+    "que mas quiero",
+    "que vive",
+    "que esta",
+    "que trabaja"
    ],
    "tip": "Zum Beispiel: Es mi mamá. Es la persona que más quiero.",
    "female": true
@@ -787,6 +787,14 @@
     {
      "es": "regalar",
      "de": "schenken"
+    },
+    {
+     "es": "el libro",
+     "de": "das Buch"
+    },
+    {
+     "es": "el primo, la prima",
+     "de": "der Cousin, die Cousine"
     },
     {
      "es": "la muchacha",

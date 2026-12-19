@@ -589,19 +589,25 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Vaina ist in Venezuela das Allzweckwort für alles: ein Ding, eine Sache, eine Situation."
-    },
-    {
-     "es": "¡Pásame esa vaina!"
-    },
-    {
-     "de": "heißt: Gib mir mal das Ding!"
+     "de": "Aus Lektion 29 kennst du schon"
     },
     {
      "es": "¡Qué vaina!"
     },
     {
-     "de": "heißt: So ein Mist! Unter Freunden und in der Familie hörst du es ständig. In formellen Situationen sagt man lieber"
+     "de": "So ein Mist! Dabei ist"
+    },
+    {
+     "es": "vaina"
+    },
+    {
+     "de": "in Venezuela das Allzweckwort für alles: ein Ding, eine Sache, eine Situation. Fehlt dir ein Wort, hilft es sofort"
+    },
+    {
+     "es": "¡Pásame esa vaina!"
+    },
+    {
+     "de": "Gib mir mal das Ding! Unter Freunden und in der Familie hörst du es ständig. In formellen Situationen sagt man lieber"
     },
     {
      "es": "cosa."
@@ -616,8 +622,8 @@
   },
   {
    "type": "practice",
-   "de": "So ein Mist! (Venezuela, locker)",
-   "es": "¡Qué vaina!"
+   "de": "Wie heißt das Ding? (Venezuela, locker)",
+   "es": "¿Cómo se llama esa vaina?"
   },
   {
    "type": "explain",
@@ -630,14 +636,14 @@
   },
   {
    "type": "quiz",
-   "question": "Was meint ein Venezolaner mit „¡Qué vaina!“?",
+   "question": "Was meint ein Venezolaner mit „¡Pásame esa vaina!“?",
    "options": [
-    "So ein Mist!",
-    "Was für eine schöne Vase!",
-    "Wie heißt das?"
+    "Gib mir mal das Ding!",
+    "Gib mir mal die Vase!",
+    "Lass mich in Ruhe!"
    ],
    "answer": 0,
-   "explanation": "Vaina ist das venezolanische Allzweckwort. ¡Qué vaina! drückt Ärger oder Pech aus."
+   "explanation": "Vaina ist das venezolanische Allzweckwort für alles, dessen Namen man gerade nicht sagen will oder kann."
   },
   {
    "type": "section",
@@ -880,6 +886,14 @@
     {
      "es": "la botella",
      "de": "die Flasche"
+    },
+    {
+     "es": "la palabra",
+     "de": "das Wort"
+    },
+    {
+     "es": "la pregunta",
+     "de": "die Frage"
     },
     {
      "es": "cortar",

@@ -105,7 +105,7 @@ Bausteine: {lugar}: **Venezuela** = Venezuela / **Viena** = Wien / **Acarigua** 
 
 💡 Mit diesen drei Wörtern baust du fast jeden Relativsatz.
 
-👂 **Hören:** **Lo que más me gusta de Acarigua es la gente.** → Was mir an Acarigua am besten gefällt, sind die Menschen.  (Auswahl: Was mir an Acarigua am besten gefällt, sind die Menschen. / Die Menschen in Acarigua mögen mich sehr. / In Acarigua gefällt mir nur das Essen.)
+👂 **Hören:** **Lo que más me gusta de Acarigua es la gente.** → Was mir an Acarigua am besten gefällt, sind die Menschen.  (Auswahl: Was mir an Acarigua am besten gefällt, sind die Menschen. / Was mir an Acarigua am wenigsten gefällt, ist die Hitze. / Was mir an Acarigua am besten gefällt, ist das Essen.)
 
 > **🇻🇪 Typisch Venezuela** Acarigua liegt im Bundesstaat Portuguesa, im flachen Land der Llanos. Portuguesa nennt man **el granero de Venezuela,** die Kornkammer: Hier wachsen viel Mais, Reis und Zuckerrohr. Aus dem Mais wird auch das Mehl für die Arepas.
 
@@ -121,7 +121,7 @@ Bausteine: {lugar}: **Venezuela** = Venezuela / **Viena** = Wien / **Acarigua** 
 ✏️ **Lücke:** Das ist der Strand, wo wir uns kennengelernt haben. → **Esta es la playa ___ nos conocimos.**  (Auswahl: donde / que / lo que; richtig: donde)
 
 💬 **Antworten:** Deine Schwiegermutter fragt, was du brauchst. Rosa: **¿Necesitas algo, mijo?**  
-Gilt als richtig, wenn die Antwort enthält: lo que / nada / tengo todo / gracias. Zum Beispiel: No, gracias, Rosa. Tengo todo lo que necesito.
+Gilt als richtig, wenn die Antwort enthält: lo que necesito / todo lo que / lo que me hace falta. Zum Beispiel: No, gracias, Rosa. Tengo todo lo que necesito.
 
 ## 🔁 Von früher
 
@@ -147,7 +147,7 @@ Gilt als richtig, wenn die Antwort enthält: lo que / nada / tengo todo / gracia
 ## 💬 Jetzt du
 
 💬 **Antworten:** Carmen sieht ein Foto auf deinem Handy. Carmen: **¿Y quién es la señora que está contigo?**  
-Gilt als richtig, wenn die Antwort enthält: es / que / mi. Zum Beispiel: Es mi mamá. Es la persona que más quiero.
+Gilt als richtig, wenn die Antwort enthält: la persona que / la senora que / que mas quiero / que vive / que esta / que trabaja. Zum Beispiel: Es mi mamá. Es la persona que más quiero.
 
 🗣️ **Erzähl mal:** Zeig Carmen drei Fotos: eine Person, einen Ort und etwas, das dir gefällt. Benutze que, donde und lo que.  
 Checkliste: Person mit que (que esta, que vive, que trabaja, que es, la persona que, el senor que, la senora que); Ort mit donde (donde); Was dir gefällt (lo que mas me gusta, lo que me gusta, lo que menos)  
@@ -166,6 +166,8 @@ Beispiel: **Mira, la señora que está a la derecha es mi mamá. Esta es la casa
 | **el suegro** | der Schwiegervater |  |
 | **nacer** | geboren werden |  |
 | **regalar** | schenken |  |
+| **el libro** | das Buch |  |
+| **el primo, la prima** | der Cousin, die Cousine |  |
 | **la muchacha** | das Mädchen, die junge Frau |  |
 | **la gorra** | die Kappe |  |
 | **el río** | der Fluss |  |
@@ -209,4 +211,4 @@ Beispiel: **Mira, la señora que está a la derecha es mi mamá. Esta es la casa
 Gilt als richtig, wenn die Antwort enthält: lo que mas me gusta / me gusta / me encanta. Zum Beispiel: Lo que más me gusta es la gente. Son muy cariñosos.
 
 💬 **Antworten:** Andrés zeigt dir ein Foto und fragt. Andrés: **¿Te acuerdas de este sitio?**  
-Gilt als richtig, wenn die Antwort enthält: donde / que / es el lugar. Zum Beispiel: ¡Claro! Es el lugar donde comimos cachapas.
+Gilt als richtig, wenn die Antwort enthält: donde. Zum Beispiel: ¡Claro! Es el lugar donde comimos cachapas.

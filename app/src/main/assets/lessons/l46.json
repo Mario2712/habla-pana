@@ -86,9 +86,8 @@
    "prompt": "¿Qué haces? ¿Te agarré ocupado?",
    "accepted": [
     "acabo de",
-    "sigo",
-    "estoy",
-    "no"
+    "a punto de",
+    "sigo"
    ],
    "tip": "Zum Beispiel: No, tranquila. Acabo de llegar a casa.",
    "female": true
@@ -100,8 +99,6 @@
    "prompt": "¿Y sigues estudiando español todos los días?",
    "accepted": [
     "sigo",
-    "si",
-    "todavia",
     "deje de"
    ],
    "tip": "Zum Beispiel: ¡Sí! Sigo estudiando todos los días, hasta cuando corro."
@@ -636,10 +633,7 @@
    "speaker": "Rosa",
    "prompt": "¿Ya te vas, mijo?",
    "accepted": [
-    "a punto de",
-    "si",
-    "ya me voy",
-    "acabo de"
+    "a punto de"
    ],
    "tip": "Zum Beispiel: Sí, Rosa, estoy a punto de salir.",
    "female": true
@@ -727,9 +721,9 @@
    "accepted": [
     "acabo de",
     "volvi a",
-    "todavia",
-    "la vi",
-    "no"
+    "volver a",
+    "sigo",
+    "todavia no"
    ],
    "tip": "Zum Beispiel: ¡Sí, acabo de verla! Y quiero volver a verla."
   },
@@ -811,6 +805,10 @@
     {
      "es": "otra vez",
      "de": "noch einmal"
+    },
+    {
+     "es": "la película",
+     "de": "der Film"
     },
     {
      "es": "el juego",

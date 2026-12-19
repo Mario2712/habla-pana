@@ -50,6 +50,15 @@ Zusatzaufgaben. Bitte prüfen: Stimmen Fragen, Formen und Korrekturen?
 - ab L34: *El próximo año viajaré a Venezuela.* → Stell die passende Frage → **¿Qué harás el próximo año?** (auch: ¿Qué vas a hacer el próximo año?) = Was machst du nächstes Jahr?
 - ab L36: *Estoy un poco triste.* → Stell die passende Frage → **¿Cómo te sientes?** (auch: ¿Qué te pasa?) = Wie fühlst du dich?
 - ab L39: *Estudio español desde hace un año.* → Stell die passende Frage → **¿Desde cuándo estudias español?** = Seit wann lernst du Spanisch?
+- ab L41: *Se dice „colador“.* → Stell die passende Frage → **¿Cómo se dice en español?** (auch: ¿Cómo se dice?) = Wie sagt man das auf Spanisch?
+- ab L42: *„Conuco“ significa un campo pequeño.* → Stell die passende Frage → **¿Qué significa „conuco“?** = Was bedeutet „conuco“?
+- ab L43: *Te llamo cuando llegue a casa.* → Stell die passende Frage → **¿Cuándo me llamas?** = Wann rufst du mich an?
+- ab L44: *Sí, claro, le ayudo con mucho gusto.* → Stell die passende Frage → **¿Podría ayudarme?** (auch: ¿Podría ayudarme, por favor?) = Könnten Sie mir helfen?
+- ab L45: *Lo que más me gusta es la gente.* → Stell die passende Frage → **¿Qué es lo que más te gusta?** (auch: ¿Qué es lo que más te gusta de Venezuela? / ¿Qué te gusta más?) = Was gefällt dir am besten?
+- ab L46: *Sí, acabo de llegar.* → Stell die passende Frage → **¿Acabas de llegar?** = Bist du gerade angekommen?
+- ab L46: *Sí, sigo trabajando en Viena.* → Stell die passende Frage → **¿Sigues trabajando en Viena?** = Arbeitest du immer noch in Wien?
+- ab L47: *Se me olvidaron las llaves.* → Stell die passende Frage → **¿Qué se te olvidó?** = Was hast du vergessen?
+- ab L48: *Me dijo que venía el sábado.* → Stell die passende Frage → **¿Qué te dijo?** = Was hat er/sie dir gesagt?
 
 ## Andere Personen
 
@@ -91,6 +100,18 @@ Zusatzaufgaben. Bitte prüfen: Stimmen Fragen, Formen und Korrekturen?
 - ab L34: *Viajaré a Venezuela.* → Sag es für „wir“ → **Viajaremos a Venezuela.** = Wir werden nach Venezuela reisen.
 - ab L34: *Tendrás tiempo.* → Sag es für „ihr“ (ustedes) → **Ustedes tendrán tiempo.** (auch: Tendrán tiempo.) = Ihr werdet Zeit haben.
 - ab L36: *Estoy contento.* → Sag es für „wir“ → **Estamos contentos.** = Wir sind froh.
+- ab L43: *Cuando llegue, te llamo.* → Mach daraus „wir“. → **Cuando lleguemos, te llamamos.** = Wenn wir ankommen, rufen wir dich an.
+- ab L43: *¡Avísame cuando llegues!* → Sprich Rosa mit usted an. → **¡Avíseme cuando llegue!** = Sagen Sie mir Bescheid, wenn Sie ankommen!
+- ab L44: *Me gustaría viajar.* → Mach daraus „wir“. → **Nos gustaría viajar.** = Wir würden gern reisen.
+- ab L44: *¿Podrías ayudarme?* → Sprich mit usted. → **¿Podría ayudarme?** = Könnten Sie mir helfen?
+- ab L44: *Yo viviría en la playa.* → Mach daraus „sie“ (Mehrzahl). → **Ellos vivirían en la playa.** (auch: Vivirían en la playa.) = Sie würden am Strand wohnen.
+- ab L46: *Acabo de comer.* → Mach daraus „wir“. → **Acabamos de comer.** = Wir haben gerade gegessen.
+- ab L46: *Sigo estudiando español.* → Erzähl es von Andrés. → **Andrés sigue estudiando español.** (auch: Sigue estudiando español.) = Andrés lernt immer noch Spanisch.
+- ab L46: *Volví a llamar.* → Mach daraus „sie“ (Mehrzahl). → **Volvieron a llamar.** (auch: Ellos volvieron a llamar.) = Sie haben nochmal angerufen.
+- ab L47: *Se me olvidó.* → Mach daraus „uns“. → **Se nos olvidó.** = Wir haben es vergessen.
+- ab L47: *Se me cayeron las llaves.* → Erzähl es von Rosa. → **A Rosa se le cayeron las llaves.** (auch: Se le cayeron las llaves.) = Rosa sind die Schlüssel runtergefallen.
+- ab L47: *Se me perdió la cartera.* → Frag dein Gegenüber (tú). → **¿Se te perdió la cartera?** = Hast du die Geldbörse verloren?
+- ab L48: *Me dijo que estaba cansado.* → Erzähl es von „uns“: Er hat uns gesagt … → **Nos dijo que estaba cansado.** = Er hat uns gesagt, dass er müde war.
 
 ## Fehlerjagd
 
@@ -133,3 +154,18 @@ Zusatzaufgaben. Bitte prüfen: Stimmen Fragen, Formen und Korrekturen?
 - ab L17: Falscher Freund: Was heißt „la carpeta“? → **die Mappe** (Der Teppich heißt la alfombra.)
 - ab L18: Falscher Freund: Was heißt „la carta“? → **die Speisekarte (oder der Brief)** (Die Kreditkarte heißt la tarjeta, die Landkarte el mapa.)
 - ab L19: Falscher Freund: Was heißt „la tarjeta“? → **die Karte (Bank, Visitenkarte)** (Die Torte heißt la torta.)
+- ab L41: Fehler gesucht: „Es una cosa que sirve por abrir botellas.“ Wie ist es richtig? → **Es una cosa que sirve para abrir botellas.** (servir para + Infinitiv.)
+- ab L42: Fehler gesucht: „¡No me dices!“ Wie ist es richtig? → **¡No me digas!** (Feste Wendung mit der Wunschform: ¡No me digas!)
+- ab L43: Fehler gesucht: „Cuando llegas mañana, llámame.“ Wie ist es richtig? → **Cuando llegues mañana, llámame.** (Zukunft nach cuando: Wunschform.)
+- ab L43: Fehler gesucht: „Cuando tendré tiempo, te escribo.“ Wie ist es richtig? → **Cuando tenga tiempo, te escribo.** (Nach cuando kein Futur, sondern Wunschform.)
+- ab L44: Fehler gesucht: „¿Poderías ayudarme?“ Wie ist es richtig? → **¿Podrías ayudarme?** (poder → podr- + ías.)
+- ab L44: Fehler gesucht: „Nos gustaríamos venir.“ Wie ist es richtig? → **Nos gustaría venir.** (gustar richtet sich nach dem, was gefällt: venir → gustaría.)
+- ab L45: Fehler gesucht: „La señora quien vende arepas es amable.“ Wie ist es richtig? → **La señora que vende arepas es amable.** (Im Alltag: que, auch für Personen.)
+- ab L45: Fehler gesucht: „Que más me gusta es la gente.“ Wie ist es richtig? → **Lo que más me gusta es la gente.** („Das, was“: lo que.)
+- ab L46: Fehler gesucht: „Acabo llegar.“ Wie ist es richtig? → **Acabo de llegar.** (acabar de + Infinitiv.)
+- ab L46: Fehler gesucht: „Sigo a trabajar.“ Wie ist es richtig? → **Sigo trabajando.** (seguir + -ando.)
+- ab L46: Fehler gesucht: „Dejé fumar.“ Wie ist es richtig? → **Dejé de fumar.** (dejar de + Infinitiv.)
+- ab L47: Fehler gesucht: „Me se olvidó.“ Wie ist es richtig? → **Se me olvidó.** (Immer zuerst se, dann me.)
+- ab L47: Fehler gesucht: „Se me cayó las llaves.“ Wie ist es richtig? → **Se me cayeron las llaves.** (Mehrere Schlüssel: cayeron.)
+- ab L48: Fehler gesucht: „Me preguntó que si quería café.“ Wie ist es richtig? → **Me preguntó si quería café.** (Ja/Nein-Frage: einfach si (ohne Akzent).)
+- ab L48: Fehler gesucht: „Me dijo que está cansado ayer.“ Wie ist es richtig? → **Ayer me dijo que estaba cansado.** (Nach dijo que rückt die Gegenwart ins Imperfekt.)

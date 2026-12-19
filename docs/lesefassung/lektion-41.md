@@ -116,17 +116,17 @@ Bausteine: {cosa}: **una silla** = ein Stuhl / **una bolsa** = eine Tasche / **u
 
 ✏️ **Lücke:** Was bedeutet „colador“? → **¿Qué ___ „colador“?**  (Auswahl: significa / dice / llama; richtig: significa)
 
-> **🇻🇪 Typisch Venezuela** Vaina ist in Venezuela das Allzweckwort für alles: ein Ding, eine Sache, eine Situation. **¡Pásame esa vaina!** heißt: Gib mir mal das Ding! **¡Qué vaina!** heißt: So ein Mist! Unter Freunden und in der Familie hörst du es ständig. In formellen Situationen sagt man lieber **cosa.**
+> **🇻🇪 Typisch Venezuela** Aus Lektion 29 kennst du schon **¡Qué vaina!** So ein Mist! Dabei ist **vaina** in Venezuela das Allzweckwort für alles: ein Ding, eine Sache, eine Situation. Fehlt dir ein Wort, hilft es sofort **¡Pásame esa vaina!** Gib mir mal das Ding! Unter Freunden und in der Familie hörst du es ständig. In formellen Situationen sagt man lieber **cosa.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 26 | Gib mir mal das Ding! (Venezuela, locker) | **¡Pásame esa vaina!** |  |  |
-| 27 | So ein Mist! (Venezuela, locker) | **¡Qué vaina!** |  |  |
+| 27 | Wie heißt das Ding? (Venezuela, locker) | **¿Cómo se llama esa vaina?** |  |  |
 
 > **🌎 Gut zu wissen** Die Methode heißt in der Sprachdidaktik Umschreibungsstrategie. Untersuchungen zeigen: Wer umschreibt, statt zu schweigen, bleibt länger im Gespräch und lernt dabei mehr Wörter. Muttersprachler machen das übrigens ständig.
 
-**Frage:** Was meint ein Venezolaner mit „¡Qué vaina!“?  
-✔ So ein Mist! · Was für eine schöne Vase! · Wie heißt das?
+**Frage:** Was meint ein Venezolaner mit „¡Pásame esa vaina!“?  
+✔ Gib mir mal das Ding! · Gib mir mal die Vase! · Lass mich in Ruhe!
 
 ## 🎯 Noch mehr Übung
 
@@ -188,6 +188,8 @@ Beispiel: **A ver… Primero: es una cosa que sirve para hacer café. Segundo: e
 | **el colador** | das Sieb, der Kaffeefilter |  |
 | **la lata** | die Dose |  |
 | **la botella** | die Flasche |  |
+| **la palabra** | das Wort |  |
+| **la pregunta** | die Frage |  |
 | **cortar** | schneiden |  |
 | **la vaina** | das Ding | Venezuela, locker |
 

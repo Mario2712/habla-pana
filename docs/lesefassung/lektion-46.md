@@ -122,7 +122,7 @@ Frage: Welche Sätze bedeuten fast dasselbe? → Sigo trabajando und Todavía tr
 ✏️ **Lücke:** Hast du wieder angefangen zu laufen? → **¿Volviste ___ correr?**  (Auswahl: a / de / en; richtig: a)
 
 💬 **Antworten:** Rosa sieht, dass du die Jacke anhast. Rosa: **¿Ya te vas, mijo?**  
-Gilt als richtig, wenn die Antwort enthält: a punto de / si / ya me voy / acabo de. Zum Beispiel: Sí, Rosa, estoy a punto de salir.
+Gilt als richtig, wenn die Antwort enthält: a punto de. Zum Beispiel: Sí, Rosa, estoy a punto de salir.
 
 ## 🔁 Von früher
 
@@ -148,7 +148,7 @@ Gilt als richtig, wenn die Antwort enthält: a punto de / si / ya me voy / acabo
 ## 💬 Jetzt du
 
 💬 **Antworten:** Andrés fragt, ob du den Film schon gesehen hast. Andrés: **¿Viste la película que te recomendé?**  
-Gilt als richtig, wenn die Antwort enthält: acabo de / volvi a / todavia / la vi / no. Zum Beispiel: ¡Sí, acabo de verla! Y quiero volver a verla.
+Gilt als richtig, wenn die Antwort enthält: acabo de / volvi a / volver a / sigo / todavia no. Zum Beispiel: ¡Sí, acabo de verla! Y quiero volver a verla.
 
 🗣️ **Erzähl mal:** Erzähl, was sich bei dir im letzten Jahr verändert hat: etwas, das du gerade gemacht hast, etwas, das du immer noch tust, etwas, womit du aufgehört hast, und etwas, das du wieder tun willst.  
 Checkliste: Gerade eben (acabo de, acabamos de); Immer noch (sigo, seguimos); Aufgehört (deje de, dejamos de); Wieder (volver a, volvi a, vuelvo a)  
@@ -168,6 +168,7 @@ Beispiel: **Acabo de terminar un curso de español. Sigo corriendo tres veces po
 | **molestar** | ärgern, stören |  |
 | **despertarse** | aufwachen |  |
 | **otra vez** | noch einmal |  |
+| **la película** | der Film |  |
 | **el juego** | das Spiel |  |
 | **el béisbol** | der Baseball |  |
 | **agarrar** | erwischen, packen | Lateinamerika |
@@ -205,7 +206,7 @@ Beispiel: **Acabo de terminar un curso de español. Sigo corriendo tres veces po
 ✏️ **Lücke:** Sie hat aufgehört zu rauchen. → **Dejó ___ fumar.**  (Auswahl: de / a / que; richtig: de)
 
 💬 **Antworten:** Valentina ruft an. Valentina: **¿Qué haces? ¿Te agarré ocupado?**  
-Gilt als richtig, wenn die Antwort enthält: acabo de / sigo / estoy / no. Zum Beispiel: No, tranquila. Acabo de llegar a casa.
+Gilt als richtig, wenn die Antwort enthält: acabo de / a punto de / sigo. Zum Beispiel: No, tranquila. Acabo de llegar a casa.
 
 💬 **Antworten:** Andrés fragt nach deinem Spanisch. Andrés: **¿Y sigues estudiando español todos los días?**  
-Gilt als richtig, wenn die Antwort enthält: sigo / si / todavia / deje de. Zum Beispiel: ¡Sí! Sigo estudiando todos los días, hasta cuando corro.
+Gilt als richtig, wenn die Antwort enthält: sigo / deje de. Zum Beispiel: ¡Sí! Sigo estudiando todos los días, hasta cuando corro.

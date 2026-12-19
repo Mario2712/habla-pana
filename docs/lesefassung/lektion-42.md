@@ -114,7 +114,7 @@ Bausteine: {reaccion}: **No me digas** = Was du nicht sagst! / **Qué bueno** = 
 
 💡 querer decir heißt wörtlich „sagen wollen“, also: meinen, bedeuten.
 
-👂 **Hören:** **¿Cómo así? ¿Quieres decir que no te gustó?** → Wie meinst du das? Willst du sagen, es hat dir nicht gefallen?  (Auswahl: Wie meinst du das? Willst du sagen, es hat dir nicht gefallen? / Wie war das? Hat es dir gefallen? / Warum so? Willst du nicht mehr?)
+👂 **Hören:** **¿Cómo así? ¿Quieres decir que no te gustó?** → Wie meinst du das? Willst du sagen, es hat dir nicht gefallen?  (Auswahl: Wie meinst du das? Willst du sagen, es hat dir nicht gefallen? / Wie war das? Willst du sagen, es hat dir sehr gut gefallen? / Wie bitte? Willst du sagen, dass du nicht mehr kommen willst?)
 
 ✏️ **Lücke:** Ich habe dich nicht gut verstanden. → **No te ___ bien.**  (Auswahl: entendí / entiendo / entiende; richtig: entendí)
 

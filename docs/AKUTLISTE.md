@@ -45,6 +45,14 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 35. [x] **Teil 4 „Gespräche meistern“ (Lektion 41–48):** Gesprächsstrategien (Zeit gewinnen, umschreiben, nachhaken, Missverständnisse klären), cuando + Wunschform, höfliche Möglichkeitsform (podría, sería), Relativsätze (que, donde, lo que), Verbgruppen (acabar de, volver a, seguir + -ando), Zufalls-se (se me olvidó), Weitererzählen (me dijo que); dazu Szenen, eine Geschichte, Grammatik, Sprechprobe und Kapiteltest; Kulturthema: heikle Gesprächsthemen in Venezuela
 
+36. [x] **Strengere Bewertung bei „Antworten“ in Teil 4:** Stichwörter verlangen das Muster der Lektion statt Einzelwörtern wie sí, no, es, perdón
+37. [x] **Fehlende Vokabeln in Teil 4:** palabra, pregunta, nadie, ventana, posible, libro, primo, película, tener hambre
+38. [x] **„¡Qué vaina!“ in Lektion 41** als bekannt aus Lektion 29 behandeln
+39. [x] **Hören in L42 und L45:** gleich lange Ablenker
+40. [x] **Kurztest „Relativsätze“:** mehrdeutigen Ablenker ersetzen
+41. [x] **Satzbaukasten in Lektion 47:** natürliche deutsche Sätze
+42. [x] **Training für Teil 4:** Fehlerjagd, Andere Personen und Fragen stellen für Lektion 41–48
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

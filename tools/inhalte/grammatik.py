@@ -280,7 +280,7 @@ topic("relativ", "Relativsätze: que, donde, lo que", "🔗", 45,
 ], [41, 45], [
     Q("„Die Frau, die Arepas verkauft“", ["la señora que vende arepas", "la señora quien vende arepas", "la señora donde vende arepas"], 0),
     Q("„Das Dorf, wo sie geboren wurde“", ["el pueblo donde nació", "el pueblo que nació", "el pueblo lo que nació"], 0),
-    Q("„Was mir am besten gefällt …“", ["Lo que más me gusta …", "Que más me gusta …", "El que más me gusta es la gente."], 0),
+    Q("„Was mir am besten gefällt …“", ["Lo que más me gusta …", "Que más me gusta …", "Lo cual más me gusta …"], 0),
     Q("„Das Buch, das du mir geschenkt hast“", ["el libro que me regalaste", "el libro que me regalaste lo", "el libro lo que me regalaste"], 0),
     Q("„Alles, was du brauchst“", ["todo lo que necesitas", "todo que necesitas", "todo lo necesitas"], 0),
 ])
