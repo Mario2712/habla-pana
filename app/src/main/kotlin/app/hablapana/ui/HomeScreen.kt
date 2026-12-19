@@ -204,7 +204,7 @@ fun HomeScreen(
                     Column(Modifier.padding(top = 6.dp, start = 4.dp)) {
                         Text("🧰 WERKZEUGKASTEN", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
                             color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Text("Zusatzlektionen für den Alltag: Datum, große Zahlen, lo/la/le, por/para, Wohnen.",
+                        Text("Zusatzlektionen: Datum, große Zahlen, lo/la/le, por/para, Wohnen und eine Aussprache-Reihe.",
                             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }

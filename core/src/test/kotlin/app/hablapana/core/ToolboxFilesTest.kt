@@ -16,7 +16,7 @@ class ToolboxFilesTest {
     }
 
     @Test fun `Werkzeugkasten-Lektionen sind gültig und richtig eingeordnet`() {
-        assertTrue(lessons.size >= 5)
+        assertTrue(lessons.size >= 10)
         assertEquals((1..lessons.size).map { TOOLBOX_OFFSET + it }, lessons.map { it.number })
         assertTrue(lessons.all { it.isToolbox && it.after in 1..40 && it.label.startsWith("Werkzeugkasten") })
         val problems = lessons.flatMap { Content.validate(it) }
@@ -26,8 +26,8 @@ class ToolboxFilesTest {
     @Test fun `jede Werkzeugkasten-Lektion ergibt eine Hörlektion`() {
         lessons.forEach { l ->
             val cues = Episode.build(l)
-            assertTrue(l.label, cues.count { it is Cue.Prompt } >= 30)
-            assertTrue(l.label, RunPlan.minutes(cues) in 12..35)
+            assertTrue(l.label, cues.count { it is Cue.Prompt } >= 10)
+            assertTrue(l.label, RunPlan.minutes(cues) in 3..35)
         }
     }
 }

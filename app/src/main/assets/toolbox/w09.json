@@ -1,0 +1,195 @@
+{
+ "id": "w09",
+ "number": 109,
+ "after": 13,
+ "title": "La d suave",
+ "subtitle": "Aussprache: weiches D, Vokale, Betonung",
+ "minutes": 8,
+ "cover": "🎵",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich spreche die Vokale kurz und klar.",
+  "Ich spreche das d zwischen Vokalen weich.",
+  "Ich weiß, welche Silbe betont wird."
+ ],
+ "homework": "Lies deiner Frau „¿Verdad? Todo está cansado en la ciudad.“ vor und achte auf das weiche d.",
+ "travel": [],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze, klare Vokale",
+   "text": "a, e, i, o, u"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen:"
+    },
+    {
+     "es": "noche, leche, tarde."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "die Nacht",
+   "es": "la noche"
+  },
+  {
+   "type": "practice",
+   "de": "die Milch",
+   "es": "la leche"
+  },
+  {
+   "type": "practice",
+   "de": "spät",
+   "es": "tarde"
+  },
+  {
+   "type": "section",
+   "title": "Das weiche D",
+   "text": "Zwischen Vokalen und am Ende"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“:"
+    },
+    {
+     "es": "nada, todo, cansado, usted, ciudad."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "nichts",
+   "es": "nada"
+  },
+  {
+   "type": "practice",
+   "de": "alles",
+   "es": "todo"
+  },
+  {
+   "type": "practice",
+   "de": "müde",
+   "es": "cansado"
+  },
+  {
+   "type": "practice",
+   "de": "Sie",
+   "es": "usted"
+  },
+  {
+   "type": "practice",
+   "de": "die Stadt",
+   "es": "la ciudad"
+  },
+  {
+   "type": "practice",
+   "de": "Stimmt's?",
+   "es": "¿Verdad?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In der Umgangssprache fällt es oft fast ganz weg: cansado klingt wie „cansao“. Das musst du nicht nachmachen, aber erkennen."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Die Betonung",
+   "text": "Wo liegt der Ton?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont: ca-sa, ha-blan. Alle anderen auf der letzten: ha-blar, ciu-dad. Ein Akzent zeigt Ausnahmen: ca-fé, mú-si-ca."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "das Haus",
+   "es": "la casa"
+  },
+  {
+   "type": "practice",
+   "de": "sprechen",
+   "es": "hablar"
+  },
+  {
+   "type": "practice",
+   "de": "der Kaffee",
+   "es": "el café"
+  },
+  {
+   "type": "practice",
+   "de": "die Musik",
+   "es": "la música"
+  },
+  {
+   "type": "listen",
+   "es": "hablo",
+   "options": [
+    "hablo (ich spreche)",
+    "habló (er sprach)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "habló",
+   "options": [
+    "habló (er sprach)",
+    "hablo (ich spreche)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "papá",
+   "options": [
+    "papá (Papa)",
+    "papa (Kartoffel)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "papa",
+   "options": [
+    "papa (Kartoffel)",
+    "papá (Papa)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "quiz",
+   "question": "Wo liegt die Betonung bei „trabajan“?",
+   "options": [
+    "tra-BA-jan",
+    "TRA-ba-jan",
+    "tra-ba-JAN"
+   ],
+   "answer": 0,
+   "explanation": "Endet auf n: vorletzte Silbe."
+  },
+  {
+   "type": "practice",
+   "de": "Ich spreche mit Ihnen.",
+   "es": "Hablo con usted."
+  },
+  {
+   "type": "practice",
+   "de": "Gestern hat er mit mir gesprochen.",
+   "es": "Ayer habló conmigo."
+  }
+ ],
+ "exercises": []
+}
