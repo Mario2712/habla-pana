@@ -12,7 +12,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 6. [x] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
 7. [x] **Sprechprobe pro Kapitel:** eine Minute frei sprechen und aufnehmen, später alte Aufnahmen anhören
 8. [x] **Statistik:** Lernminuten pro Woche, sichere Wörter, gespielte Szenen, Fehlerquote im Mix
-9. [ ] **Übernahme in `main`:** Pull Request vom Branch `claude/app-v0.1`
+9. [x] **Übernahme in `main`:** Pull Request #1 übernommen
 
 ## Laufend
 
