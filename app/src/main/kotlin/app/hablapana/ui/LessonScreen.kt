@@ -95,6 +95,12 @@ import app.hablapana.core.Lang
 import app.hablapana.core.Lesson
 import app.hablapana.core.Settings
 import app.hablapana.core.Step
+import app.hablapana.core.Shadowing
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.AnnotatedString
 import app.hablapana.core.Reports
 import app.hablapana.data.ProgressRepository
 import app.hablapana.ui.theme.Feedback
@@ -121,17 +127,37 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
         app.progress.update { it.withPosition(lesson.id, i) }
     }
 
+    // Schritte, die beim ersten Versuch nicht geklappt haben; am Ende kommen sie nochmal
+    val failed = remember(lesson.id) { mutableStateListOf<Int>() }
+    var review by remember(lesson.id) { mutableStateOf<List<Int>?>(null) }
+    var reviewPos by remember(lesson.id) { mutableIntStateOf(-1) }
+
+    fun complete() {
+        val today = ProgressRepository.today()
+        app.progress.update { it.withWords(lesson.words, today, lesson).withCompleted(lesson.id, today) }
+        finished = true
+    }
+
     fun next() {
         val today = ProgressRepository.today()
         val step = lesson.steps[index]
         if (step is Step.Vocab) app.progress.update { it.withWords(step.words, today, lesson) }
         if (index < last) {
             goTo(index + 1)
+        } else if (review == null && failed.isNotEmpty()) {
+            review = failed.distinct().sorted()
+            reviewPos = -1
         } else {
-            app.progress.update { it.withWords(lesson.words, today, lesson).withCompleted(lesson.id, today) }
-            finished = true
+            complete()
         }
     }
+
+    fun nextReview() {
+        val r = review ?: return
+        if (reviewPos < r.lastIndex) reviewPos++ else complete()
+    }
+
+    val reviewStep = review?.getOrNull(reviewPos)?.let { lesson.steps[it] }
 
     Scaffold(
         topBar = {
@@ -143,29 +169,44 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                     Column {
                         Text("${lesson.label} · ${lesson.title}", style = MaterialTheme.typography.titleMedium)
                         LinearProgressIndicator(
-                            progress = { if (finished) 1f else (index + 1f) / lesson.steps.size },
+                            progress = { if (finished || review != null) 1f else (index + 1f) / lesson.steps.size },
                             modifier = Modifier.fillMaxWidth().padding(top = 6.dp, end = 16.dp),
                         )
                     }
                 },
                 actions = {
                     if (!finished) {
-                        val (es, de) = Reports.describe(lesson.steps[index])
+                        val (es, de) = Reports.describe(reviewStep ?: lesson.steps[index])
                         ReportButton(app, "${lesson.label} (${lesson.title}), Schritt ${index + 1}", es, de)
                     }
-                    if (!finished && index > 0) TextButton(onClick = { goTo(index - 1) }) { Text("Zurück") }
+                    if (!finished && review == null && index > 0) TextButton(onClick = { goTo(index - 1) }) { Text("Zurück") }
                 },
             )
         },
     ) { padding ->
         Box(Modifier.fillMaxSize().padding(padding)) {
+            val r = review
             if (finished) {
                 Finished(lesson, onExit, onExercises)
+            } else if (r != null && reviewPos < 0) {
+                StepLayout(buttons = {
+                    BigButton("Los geht's", { reviewPos = 0 })
+                    SmallButton("Überspringen", ::complete, Modifier.fillMaxWidth())
+                }) {
+                    Spacer(Modifier.height(40.dp))
+                    Text("🔁 Deine schwierigen Sätze", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+                    Text("${r.size} ${if (r.size == 1) "Aufgabe hat" else "Aufgaben haben"} beim ersten Mal nicht geklappt. Gleich nochmal, solange es frisch ist. Danach ist die Lektion geschafft.")
+                }
+            } else if (r != null && reviewStep != null) {
+                key("review", reviewPos) {
+                    StepView(reviewStep, app.speaker, listener, settings, names, onResult = {}, onNext = ::nextReview)
+                }
             } else {
                 key(index) {
                     StepView(
                         lesson.steps[index], app.speaker, listener, settings, names,
-                        onResult = {}, onNext = ::next,
+                        onResult = { ok -> if (!ok && lesson.steps[index].isRetryable) failed += index },
+                        onNext = ::next,
                         goals = if (index == 0) lesson.goals else emptyList(),
                     )
                 }
@@ -567,11 +608,26 @@ private fun ResultSheet(
         result?.let {
             Text("Gehört: „${it.heard}“", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
         }
+        val marked = result?.takeIf { it.verdict != AnswerMatcher.Verdict.CORRECT && it.heard.isNotBlank() }
+            ?.let { Shadowing.compare(es, listOf(it.heard)) }
+            ?.takeIf { words -> words.any { !it.heard } && words.any { it.heard } }
         Box(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White.copy(alpha = 0.14f))
                 .clickable(onClick = onReplay).padding(12.dp),
         ) {
-            Text(es, color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+            Text(
+                if (marked == null) AnnotatedString(es) else buildAnnotatedString {
+                    marked.forEachIndexed { i, w ->
+                        if (i > 0) append(" ")
+                        if (w.heard) append(w.text)
+                        else withStyle(SpanStyle(color = Brand.sun, textDecoration = TextDecoration.Underline)) { append(w.text) }
+                    }
+                },
+                color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold,
+            )
+        }
+        if (marked != null) {
+            Text("Gelb unterstrichen: hat gefehlt oder klang anders.", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
         }
         note?.let { Text(it, color = Color.White, style = MaterialTheme.typography.bodyMedium) }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 4.dp)) {
@@ -823,3 +879,8 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         }
     }
 }
+
+/** Aufgaben, die am Lektionsende wiederholt werden, wenn sie nicht geklappt haben. */
+private val Step.isRetryable: Boolean
+    get() = this is Step.Practice || this is Step.Transform || this is Step.Build || this is Step.Gap ||
+        this is Step.Listen || this is Step.Respond
