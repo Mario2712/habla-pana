@@ -262,6 +262,9 @@ const val GAP = "___"
 
 const val TOOLBOX_OFFSET = 100
 
+/** Höchste Lektionsnummer der Hauptlektionen (für Prüfungen von Querverweisen) */
+const val LAST_LESSON = 48
+
 /** Abzeichen für Wissenswertes (Gesellschaft, Geschichte, Gepflogenheiten); zählt nicht als Lernstoff. */
 const val CULTURE_BADGE = "🌎 Gut zu wissen"
 

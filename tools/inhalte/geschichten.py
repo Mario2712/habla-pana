@@ -179,6 +179,32 @@ story("g8-un-ano", "Un año después", "Was sich verändert hat", "🌅", 40,
 ], [("comete errores", "er macht Fehler"), ("no le importa", "es ist ihm egal"), ("solo", "allein"), ("el próximo paso", "der nächste Schritt")],
    voices={N: "m", "Rosa": "f", "Lukas": "m"})
 
+story("g9-sobremesa", "Lo que me contó Ramón", "Lukas erzählt von einem langen Nachmittag", "🗣️", 48,
+      "Lukas schreibt am Abend in sein Notizbuch, was er heute bei Rosa erlebt hat. Diese Geschichte ist in normalem Tempo, mit allem aus Teil 4.", [
+    (N, "Hoy almorzamos en casa de Rosa. Éramos como quince personas.", "Heute haben wir bei Rosa zu Mittag gegessen. Wir waren etwa fünfzehn Leute."),
+    (N, "Antes de comer se fue la luz, y a Rosa casi se le quemaron las arepas.", "Vor dem Essen fiel der Strom aus, und Rosa sind fast die Arepas angebrannt."),
+    (N, "Después de comer, nadie se levantó. Así es la sobremesa: café, cuentos y risas.", "Nach dem Essen ist niemand aufgestanden. So ist die Sobremesa: Kaffee, Geschichten und Lachen."),
+    (N, "El tío Ramón me preguntó si en Austria la gente también conversaba tanto.", "Onkel Ramón hat mich gefragt, ob die Leute in Österreich auch so viel reden."),
+    (N, "Le dije que sí, pero que hablaban más bajito.", "Ich habe ihm gesagt, ja, aber leiser."),
+    (N, "Luego me contó que su hijo vive en Chile desde hace cinco años.", "Dann hat er mir erzählt, dass sein Sohn seit fünf Jahren in Chile lebt."),
+    (N, "Me dijo que al principio iba por un año, pero que ahora tiene trabajo y una novia chilena.", "Er hat gesagt, dass er anfangs für ein Jahr ging, aber jetzt Arbeit und eine chilenische Freundin hat."),
+    (N, "No supe qué decir. Al final solo dije: «Debe ser muy difícil». Y él sonrió.", "Ich wusste nicht, was ich sagen sollte. Am Ende sagte ich nur: „Das muss sehr schwer sein.“ Und er lächelte."),
+    (N, "Lo que más me gustó fue cuando Andrés contó la historia de su primer viaje en avión.", "Am besten hat mir gefallen, als Andrés die Geschichte von seinem ersten Flug erzählte."),
+    (N, "Se le perdió la maleta, y tuvo que pasar tres días con la misma camisa.", "Sein Koffer ging verloren, und er musste drei Tage im selben Hemd herumlaufen."),
+    (N, "Todos se reían. Yo también, aunque no entendí todos los chistes.", "Alle haben gelacht. Ich auch, obwohl ich nicht alle Witze verstanden habe."),
+    (N, "Cuando no sabía una palabra, decía «este…» y la explicaba con otras.", "Wenn ich ein Wort nicht wusste, sagte ich „este …“ und erklärte es mit anderen Wörtern."),
+    (N, "Rosa me dijo que hablaba como un venezolano. ¡Qué exagerada!", "Rosa hat gesagt, dass ich wie ein Venezolaner spreche. Sie übertreibt!"),
+    (N, "Cuando volvamos en diciembre, quiero conocer al hijo de Ramón. Dice que también viene.", "Wenn wir im Dezember wiederkommen, will ich Ramóns Sohn kennenlernen. Er sagt, dass er auch kommt."),
+], [
+    ("Was ist vor dem Essen passiert?", ["Der Strom ist ausgefallen", "Es hat stark geregnet", "Andrés ist zu spät gekommen"], "„Se fue la luz.“"),
+    ("Was hat Onkel Ramón Lukas gefragt?", ["Ob man in Österreich auch so viel redet", "Ob er Arepas mag", "Wann er nach Wien zurückfliegt"], ""),
+    ("Was hat Lukas geantwortet, als Ramón von seinem Sohn erzählte?", ["Das muss sehr schwer sein", "Er sollte zurückkommen", "Chile ist ein schönes Land"], ""),
+    ("Was ist Andrés bei seinem ersten Flug passiert?", ["Sein Koffer ging verloren", "Er hat den Flug verpasst", "Ihm wurde schlecht"], ""),
+    ("Was will Lukas im Dezember?", ["Ramóns Sohn kennenlernen", "In Chile Urlaub machen", "Eine Sobremesa in Wien machen"], ""),
+], [("la sobremesa", "das Sitzenbleiben nach dem Essen"), ("bajito", "leise"), ("al principio", "anfangs"), ("sonreír", "lächeln"), ("la maleta", "der Koffer"),
+    ("el chiste", "der Witz"), ("aunque", "obwohl"), ("exagerado", "übertreibend")],
+   voices={N: "m"})
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for s in STORIES:

@@ -161,7 +161,12 @@ topic("wunsch", "Wunschform (subjuntivo)", "🌠", 32,
         ("nosotros", "hablemos", "tengamos", "seamos", "vayamos"), ("ellos / ustedes", "hablen", "tengan", "sean", "vayan")], speak=(1, 2, 3, 4)),
     EX(("¡Ojalá haga sol!", "Hoffentlich scheint die Sonne!"), ("Espero que estés bien.", "Ich hoffe, es geht dir gut."), ("¡Que te mejores!", "Gute Besserung!"), ("¡Que tengas un buen día!", "Hab einen schönen Tag!")),
     TX("Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, ¡Que disfrutes!, ¡Que descanses!"),
-], [32, 35], [
+    TX("Nach cuando, en cuanto und hasta que steht die Wunschform, wenn es um etwas Künftiges geht. Bei Gewohnheiten und in der Vergangenheit nicht.", after=43),
+    TB(["Gewohnheit", "Zukunft", "Vergangenheit"], [("Cuando llego, …", "Cuando llegue, …", "Cuando llegué, …"), ("Cuando tengo tiempo, …", "Cuando tenga tiempo, …", "Cuando tuve tiempo, …")],
+       speak=(0, 1, 2), after=43),
+    EX(("¡Avísame cuando llegues!", "Sag Bescheid, wenn du ankommst!"), ("En cuanto pueda, te llamo.", "Sobald ich kann, rufe ich dich an."), ("Te espero hasta que vuelvas.", "Ich warte, bis du zurückkommst."), after=43),
+    TX("Auch eine Bitte weitererzählen geht mit der Wunschform: Rosa dice que la llames. (Rosa sagt, du sollst sie anrufen.)", after=48),
+], [32, 35, 43, 48], [
     Q("„Hoffentlich regnet es nicht!“", ["¡Ojalá no llueva!", "¡Ojalá no llueve!"], 0),
     Q("„Ich hoffe, es gefällt dir.“", ["Espero que te guste.", "Espero que te gusta."], 0),
     Q("Wunschform von „tener“, tú:", ["tengas", "tienes", "tenes"], 0),
@@ -245,6 +250,89 @@ topic("gerundium", "Gerade jetzt: estar + -ando", "⏳", 21,
     Q("„Was machst du gerade?“", ["¿Qué estás haciendo?", "¿Qué eres haciendo?", "¿Qué haces haciendo?"], 0),
     Q("Gerundium von „leer“:", ["leyendo", "leiendo", "leendo"], 0),
     Q("„Ich arbeite (immer) in einer Bank.“", ["Trabajo en un banco.", "Estoy trabajando en un banco siempre."], 0),
+])
+
+topic("konditional", "Möglichkeitsform (würde)", "🎩", 44,
+      "Mit der Möglichkeitsform bittest du höflich, gibst Ratschläge und träumst: Ich würde …, könnten Sie …?", [
+    TX("Bildung: an den ganzen Infinitiv kommen die Endungen -ía, -ías, -ía, -íamos, -ían. Gleich für alle Verben."),
+    TB(["", "hablar", "comer", "vivir"], [("yo", "hablaría", "comería", "viviría"), ("tú", "hablarías", "comerías", "vivirías"), ("él / ella / usted", "hablaría", "comería", "viviría"),
+        ("nosotros", "hablaríamos", "comeríamos", "viviríamos"), ("ellos / ustedes", "hablarían", "comerían", "vivirían")], speak=(1, 2, 3)),
+    TX("Unregelmäßig sind genau die Stämme aus dem Futur: poder → podría, tener → tendría, hacer → haría, decir → diría, querer → querría, salir → saldría, venir → vendría, saber → sabría, poner → pondría."),
+    EX(("¿Podría ayudarme, por favor?", "Könnten Sie mir bitte helfen?"), ("Me gustaría reservar una habitación.", "Ich würde gern ein Zimmer reservieren."),
+       ("¿Sería posible llegar más tarde?", "Wäre es möglich, später anzukommen?"), ("Yo que tú, iría al médico.", "Ich an deiner Stelle würde zum Arzt gehen.")),
+    TX("Venezolanische Höflichkeit ohne Konditional: ¿Será que me puedes ayudar? Klingt genauso freundlich."),
+], [44], [
+    Q("„Könnten Sie mir helfen?“", ["¿Podría ayudarme?", "¿Podería ayudarme?", "¿Pudiera ayudarme?"], 0, "poder → podr- + ía"),
+    Q("„Ich hätte mehr Zeit.“", ["Tendría más tiempo.", "Tenería más tiempo.", "Tenía más tiempo."], 0, "tener → tendr-"),
+    Q("„Was würdest du tun?“", ["¿Qué harías?", "¿Qué hacerías?", "¿Qué hacías?"], 0, "hacer → har-"),
+    Q("„Wir würden gern kommen.“", ["Nos gustaría venir.", "Nos gustaríamos venir.", "Gustaríamos venir."], 0, "gustar richtet sich nach dem, was gefällt."),
+    Q("„Ich an deiner Stelle würde nicht fahren.“", ["Yo que tú, no iría.", "Yo que tú, no iré.", "Yo que tú, no voy a ir nunca."], 0),
+])
+
+topic("relativ", "Relativsätze: que, donde, lo que", "🔗", 45,
+      "Mit einem Relativsatz beschreibst du Personen, Dinge und Orte genauer: die Frau, die …, das Dorf, wo …", [
+    TB(["Wort", "Wofür", "Beispiel"], [("que", "Personen und Dinge", "la señora que vende arepas"), ("donde", "Orte", "el pueblo donde nació"), ("lo que", "das, was", "lo que más me gusta")], speak=(2,)),
+    TX("Anders als im Deutschen ändert sich que nicht: der, die, das, den, dem heißen alle que. Und das Verb steht nicht am Ende."),
+    EX(("El chamo que está a la derecha es mi primo.", "Der Typ, der rechts steht, ist mein Cousin."), ("El libro que me regalaste es muy bueno.", "Das Buch, das du mir geschenkt hast, ist sehr gut."),
+       ("Esta es la casa donde vivo.", "Das ist das Haus, wo ich wohne."), ("No entiendo lo que dices.", "Ich verstehe nicht, was du sagst.")),
+    TX("Mit Artikel betont man, wer gemeint ist: el que, la que (der/die, welcher/welche): Es el tío Ramón, el que hace el mejor queso."),
+    TX("Zum Umschreiben eines fehlenden Wortes: Es una cosa que sirve para … / Es un lugar donde … / Es una persona que …", after=41),
+], [41, 45], [
+    Q("„Die Frau, die Arepas verkauft“", ["la señora que vende arepas", "la señora quien vende arepas", "la señora donde vende arepas"], 0),
+    Q("„Das Dorf, wo sie geboren wurde“", ["el pueblo donde nació", "el pueblo que nació", "el pueblo lo que nació"], 0),
+    Q("„Was mir am besten gefällt …“", ["Lo que más me gusta …", "Que más me gusta …", "El que más me gusta es la gente."], 0),
+    Q("„Das Buch, das du mir geschenkt hast“", ["el libro que me regalaste", "el libro que me regalaste lo", "el libro lo que me regalaste"], 0),
+    Q("„Alles, was du brauchst“", ["todo lo que necesitas", "todo que necesitas", "todo lo necesitas"], 0),
+])
+
+topic("verbgruppen", "Verbgruppen: acabar de, volver a, seguir …", "🔄", 46,
+      "Viele deutsche Wörter wie gerade, wieder, immer noch oder aufhören drückt das Spanische mit einem Hilfsverb aus.", [
+    TB(["Spanisch", "Bedeutung", "Beispiel"], [("acabar de + Infinitiv", "gerade eben", "Acabo de llegar."), ("volver a + Infinitiv", "wieder", "Volví a llamar."),
+        ("seguir + -ando/-iendo", "immer noch", "Sigo esperando."), ("dejar de + Infinitiv", "aufhören", "Dejé de fumar."), ("empezar a + Infinitiv", "anfangen", "Empecé a correr."),
+        ("estar a punto de + Infinitiv", "kurz davor sein", "Estoy a punto de salir.")], speak=(2,)),
+    TX("Das erste Verb wird ganz normal gebeugt, in jeder Zeit: Acabamos de comer. Volvió a llover. Seguía lloviendo."),
+    TX("Die kleinen Wörter sind fest: acabar de, volver a, dejar de, empezar a. Nur seguir steht ohne Präposition, dafür mit der -ando-Form."),
+    EX(("Rosa sigue viviendo en Acarigua.", "Rosa wohnt immer noch in Acarigua."), ("Quiero volver a ir a Venezuela.", "Ich will wieder nach Venezuela fahren."),
+       ("Dejó de llover.", "Es hat aufgehört zu regnen.")),
+], [46], [
+    Q("„Ich bin gerade angekommen.“", ["Acabo de llegar.", "Acabo a llegar.", "Acabo llegando."], 0),
+    Q("„Es regnet immer noch.“", ["Sigue lloviendo.", "Sigue a llover.", "Sigue de llover."], 0),
+    Q("„Ich habe nochmal angerufen.“", ["Volví a llamar.", "Volví de llamar.", "Volví llamando."], 0),
+    Q("„Sie hat aufgehört zu rauchen.“", ["Dejó de fumar.", "Dejó a fumar.", "Dejó fumando."], 0),
+    Q("„Der Film fängt gleich an.“", ["La película está a punto de empezar.", "La película acaba de empezar.", "La película sigue empezando."], 0),
+])
+
+topic("zufall", "Missgeschicke: se me olvidó", "🙈", 47,
+      "Wenn einem etwas passiert, ohne dass man es wollte, sagt man: Es hat sich mir … Das Ding ist das Subjekt.", [
+    TB(["Wem?", "Ein Ding", "Mehrere Dinge"], [("mir", "se me cayó", "se me cayeron"), ("dir", "se te cayó", "se te cayeron"), ("ihm, ihr, Ihnen", "se le cayó", "se le cayeron"),
+        ("uns", "se nos cayó", "se nos cayeron"), ("ihnen, euch", "se les cayó", "se les cayeron")], speak=(1, 2)),
+    TX("Reihenfolge: se + me/te/le/nos/les + Verb. Das Verb richtet sich nach dem Ding, nicht nach der Person: Se me cayó el vaso. Se me cayeron las llaves."),
+    EX(("Se me olvidó.", "Ich habe es vergessen."), ("Se me perdió la cartera.", "Ich habe die Geldbörse verloren."), ("Se nos acabó el dinero.", "Uns ist das Geld ausgegangen."),
+       ("Se me quedó el paraguas en el autobús.", "Ich habe den Schirm im Bus liegen lassen.")),
+    TX("Ohne Person: Se fue la luz (Stromausfall), Se dañó la nevera (der Kühlschrank ist kaputt, Venezuela)."),
+], [47], [
+    Q("„Mir sind die Schlüssel runtergefallen.“", ["Se me cayeron las llaves.", "Se me cayó las llaves.", "Me se cayeron las llaves."], 0, "Mehrere Schlüssel: cayeron. Und immer se vor me."),
+    Q("„Hast du es vergessen?“", ["¿Se te olvidó?", "¿Te se olvidó?", "¿Se olvidaste?"], 0),
+    Q("„Ihm ist das Handy kaputtgegangen.“", ["Se le rompió el teléfono.", "Se lo rompió el teléfono.", "Se me rompió el teléfono a él."], 0),
+    Q("„Der Strom ist weg!“", ["¡Se fue la luz!", "¡Se cayó la luz!", "¡Se me rompió la luz!"], 0),
+    Q("„Uns ist das Geld ausgegangen.“", ["Se nos acabó el dinero.", "Se nos acabamos el dinero.", "Nos se acabó el dinero."], 0),
+])
+
+topic("rede", "Weitererzählen: me dijo que …", "🗣️", 48,
+      "Was jemand gesagt oder gefragt hat, gibst du mit dice que, dijo que oder preguntó si weiter.", [
+    TB(["Gesagt", "Er sagt, dass …", "Er hat gesagt, dass …"], [("Estoy cansado.", "dice que está cansado", "dijo que estaba cansado"), ("Tengo hambre.", "dice que tiene hambre", "dijo que tenía hambre"),
+        ("Voy a llamar.", "dice que va a llamar", "dijo que iba a llamar"), ("¿Quieres café?", "pregunta si quiero café", "preguntó si quería café")], speak=(1, 2)),
+    TX("Nach dice que bleibt die Zeit gleich. Nach dijo que rückt die Gegenwart ins Imperfekt: está → estaba, va a → iba a."),
+    TX("Ja-Nein-Fragen mit si (ob, ohne Akzent): Me preguntó si quería café. Andere Fragen behalten ihr Fragewort: Me preguntó dónde vivía."),
+    EX(("Andrés me dijo que venía el sábado.", "Andrés hat mir gesagt, dass er am Samstag kommt."), ("Valentina dice que te manda saludos.", "Valentina lässt dich grüßen."),
+       ("Me contó que vivía en España.", "Er hat mir erzählt, dass er in Spanien gewohnt hat.")),
+    TX("Im Alltag bleibt nach dijo que oft die Gegenwart, wenn es noch stimmt: Me dijo que viene mañana. Auch das ist richtig."),
+], [48], [
+    Q("„Er hat gesagt, dass er müde ist.“", ["Dijo que estaba cansado.", "Dijo que esté cansado.", "Dijo si estaba cansado."], 0),
+    Q("„Sie hat mich gefragt, ob ich Kaffee will.“", ["Me preguntó si quería café.", "Me preguntó que quería café.", "Me preguntó sí quería café."], 0, "si = ob, ohne Akzent"),
+    Q("„Er hat gesagt, dass es regnen wird.“", ["Dijo que iba a llover.", "Dijo que fue a llover.", "Dijo que vaya a llover."], 0),
+    Q("„Rosa sagt, dass sie Hunger hat.“", ["Rosa dice que tiene hambre.", "Rosa dice que tenía hambre.", "Rosa dijo si tiene hambre."], 0),
+    Q("„Er hat mich gefragt, wo ich wohne.“", ["Me preguntó dónde vivía.", "Me preguntó si dónde vivía.", "Me preguntó que vivía."], 0),
 ])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)

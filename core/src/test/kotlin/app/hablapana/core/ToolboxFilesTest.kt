@@ -18,7 +18,7 @@ class ToolboxFilesTest {
     @Test fun `Werkzeugkasten-Lektionen sind gültig und richtig eingeordnet`() {
         assertTrue(lessons.size >= 10)
         assertEquals((1..lessons.size).map { TOOLBOX_OFFSET + it }, lessons.map { it.number })
-        assertTrue(lessons.all { it.isToolbox && it.after in 1..40 && it.label.startsWith("Werkzeugkasten") })
+        assertTrue(lessons.all { it.isToolbox && it.after in 1..LAST_LESSON && it.label.startsWith("Werkzeugkasten") })
         val problems = lessons.flatMap { Content.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
     }

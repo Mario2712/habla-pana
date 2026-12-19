@@ -53,7 +53,7 @@ class DrillFilesTest {
     @Test fun `Trainingsaufgaben sind gültig`() {
         val problems = drills.flatMapIndexed { i, d -> Content.checkStep(d.step, "Training ${i + 1} (${d.category})") }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
-        assertTrue(drills.all { it.after in 1..40 })
+        assertTrue(drills.all { it.after in 1..LAST_LESSON })
         mapOf(Training.QUESTIONS to 40, Training.PERSONS to 35, Training.MISTAKES to 35).forEach { (c, min) ->
             assertTrue("$c: ${drills.count { it.category == c }}", drills.count { it.category == c } >= min)
         }

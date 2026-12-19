@@ -95,9 +95,9 @@ data class Progress(
     fun minutesFor(lesson: Lesson, lessons: List<Lesson>): Int =
         (lesson.estimatedSeconds * pace(lessons) / 60).let { kotlin.math.round(it).toInt() }.coerceAtLeast(1)
 
-    /** Höchste abgeschlossene Hauptlektion (für Trainer und Grammatikecke); 40, wenn alles freigeschaltet ist */
+    /** Höchste abgeschlossene Hauptlektion (für Trainer und Grammatikecke); die letzte, wenn alles freigeschaltet ist */
     fun reachedLesson(lessons: List<Lesson>): Int =
-        if (settings.unlockAll) 40 else lessons.filter { isCompleted(it.id) && !it.isToolbox }.maxOfOrNull { it.number } ?: 0
+        if (settings.unlockAll) lessons.filter { !it.isToolbox }.maxOfOrNull { it.number } ?: LAST_LESSON else lessons.filter { isCompleted(it.id) && !it.isToolbox }.maxOfOrNull { it.number } ?: 0
 
     /** Sicherung empfohlen: schon etwas gelernt und seit 30 Tagen (oder nie) gesichert */
     fun backupDue(today: Long): Boolean = completed.size >= 2 && (lastBackup < 0 || today - lastBackup >= 30)

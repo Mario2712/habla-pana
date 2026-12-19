@@ -12,9 +12,9 @@ class ChapterTestTest {
         dir.listFiles { f -> f.extension == "json" }!!.sortedBy { it.name }.map { Content.parseLesson(it.readText()) }
     }
 
-    @Test fun `acht Kapitel, jeder Test deckt alle Lektionen ab`() {
+    @Test fun `neun Kapitel, jeder Test deckt alle Lektionen ab`() {
         val chapters = ChapterTests.chapters(lessons)
-        assertEquals(8, chapters.size)
+        assertEquals(9, chapters.size)
         chapters.forEach { (name, ls) ->
             val test = ChapterTests.build(ls, Random(1))
             assertEquals(name, ChapterTests.SIZE, test.size)

@@ -82,8 +82,8 @@ object Grammar {
         }
         if (topic.quiz.size != 5) p += "$at: Kurztest braucht 5 Fragen"
         topic.quiz.forEachIndexed { i, q -> if (q.answer !in q.options.indices) p += "$at, Frage ${i + 1}: Antwort außerhalb" }
-        if (topic.lessons.any { it !in 1..40 } || topic.after !in 1..40) p += "$at: Lektionsnummer außerhalb 1–40"
-        if (topic.blocks.any { it.after !in 0..40 }) p += "$at: Abschnitt mit Lektionsnummer außerhalb 0–40"
+        if (topic.lessons.any { it !in 1..LAST_LESSON } || topic.after !in 1..LAST_LESSON) p += "$at: Lektionsnummer außerhalb 1–$LAST_LESSON"
+        if (topic.blocks.any { it.after !in 0..LAST_LESSON }) p += "$at: Abschnitt mit Lektionsnummer außerhalb 0–$LAST_LESSON"
         if (topic.blocks.none { it.after == 0 || it.after <= topic.after }) p += "$at: beim Freischalten ist noch kein Abschnitt sichtbar"
         return p
     }
@@ -92,7 +92,7 @@ object Grammar {
 /** Konjugationstrainer: Verb, Person und Zeit vorgegeben, die Form wird gesprochen. */
 object ConjugationTrainer {
     const val ROUND = 12
-    val TRAINABLE = listOf("presente", "indefinido", "imperfecto", "futuro")
+    val TRAINABLE = listOf("presente", "indefinido", "imperfecto", "futuro", "condicional")
     private val PRONOUNS = listOf("yo", "tú", "él", "nosotros", "ellos")
     private val ALT_PRONOUNS = mapOf(2 to listOf("ella", "usted"), 4 to listOf("ellas", "ustedes"))
 

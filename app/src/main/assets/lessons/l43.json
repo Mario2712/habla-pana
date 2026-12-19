@@ -1,0 +1,966 @@
+{
+ "id": "l43",
+ "number": 43,
+ "title": "Cuando llegues",
+ "subtitle": "Wenn …: Zukunft mit cuando",
+ "minutes": 30,
+ "cover": "🛬",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann sagen, was ich tue, wenn etwas passiert.",
+  "Ich weiß, wann nach cuando die Wunschform kommt.",
+  "Ich kann jemanden bitten, sich zu melden, wenn er ankommt."
+ ],
+ "homework": "Schreib deiner Frau heute eine Nachricht auf Spanisch mit drei Plänen: Cuando llegue a casa, … Cuando tenga tiempo, … Cuando vayamos a Venezuela, …",
+ "travel": [
+  {
+   "es": "¡Avísame cuando llegues!",
+   "de": "Sag Bescheid, wenn du ankommst!"
+  },
+  {
+   "es": "Cuando tenga tiempo, te llamo.",
+   "de": "Wenn ich Zeit habe, rufe ich dich an."
+  },
+  {
+   "es": "Cuando vaya a Venezuela, …",
+   "de": "Wenn ich nach Venezuela fahre, …"
+  },
+  {
+   "es": "en cuanto pueda",
+   "de": "sobald ich kann"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Wenn du ankommst, ruf mich an.",
+   "es": "Cuando ___, llámame.",
+   "options": [
+    "llegues",
+    "llegas",
+    "llegaste"
+   ],
+   "answer": 0,
+   "explanation": "Zukunft nach cuando: Wunschform."
+  },
+  {
+   "type": "gap",
+   "de": "Wenn ich nach Hause komme, dusche ich immer.",
+   "es": "Cuando ___ a casa, siempre me ducho.",
+   "options": [
+    "llego",
+    "llegue",
+    "llegaré"
+   ],
+   "answer": 0,
+   "explanation": "Gewohnheit: normale Gegenwart."
+  },
+  {
+   "type": "gap",
+   "de": "Wenn ich Zeit habe, schreibe ich dir.",
+   "es": "Cuando ___ tiempo, te escribo.",
+   "options": [
+    "tenga",
+    "tengo",
+    "tendré"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Sobald ich kann, rufe ich dich an.",
+   "es": "En cuanto ___, te llamo.",
+   "options": [
+    "pueda",
+    "puedo",
+    "podré"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa verabschiedet dich am Busbahnhof.",
+   "speaker": "Rosa",
+   "prompt": "¡Que tengas buen viaje, mijo!",
+   "accepted": [
+    "cuando llegue",
+    "te aviso",
+    "te escribo",
+    "te llamo"
+   ],
+   "tip": "Zum Beispiel: ¡Gracias, Rosa! Te escribo cuando llegue.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinen Plänen.",
+   "speaker": "Andrés",
+   "prompt": "¿Qué vas a hacer cuando vuelvas a Viena?",
+   "accepted": [
+    "cuando vuelva",
+    "voy a",
+    "cuando llegue"
+   ],
+   "tip": "Zum Beispiel: Cuando vuelva a Viena, voy a cocinar arepas para mis amigos."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was du nicht sagst! Und was ist dann passiert?",
+   "es": "¡No me digas! ¿Y qué pasó después?"
+  },
+  {
+   "type": "build",
+   "de": "Wie meinst du das?",
+   "es": "¿Cómo así?",
+   "extra": [
+    "que",
+    "dices"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Hoffentlich hast du eine gute Reise!",
+   "es": "¡Ojalá tengas un buen viaje!",
+   "alt": [
+    "¡Que tengas buen viaje!"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Perdón, me expresé mal.",
+   "options": [
+    "Entschuldige, ich habe mich falsch ausgedrückt.",
+    "Entschuldige, ich habe dich falsch verstanden.",
+    "Entschuldige, ich habe zu schnell gesprochen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: En el terminal",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Mijo, ¿llevas todo? ¿Pasaporte, teléfono, la comida?",
+     "de": "Mein Lieber, hast du alles? Pass, Handy, das Essen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, Rosa, todo. ¡Y gracias por las empanadas!",
+     "de": "Ja, Rosa, alles. Und danke für die Empanadas!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Avísame cuando llegues a Caracas! No se te olvide.",
+     "de": "Sag Bescheid, wenn du in Caracas ankommst! Vergiss es nicht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Claro. En cuanto llegue, te escribo.",
+     "de": "Klar. Sobald ich ankomme, schreibe ich dir."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Y cuando estés en Viena, mándame fotos de la nieve.",
+     "de": "Und wenn du in Wien bist, schick mir Fotos vom Schnee."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Hecho! Y cuando vengas a Austria, te enseño a esquiar.",
+     "de": "Abgemacht! Und wenn du nach Österreich kommst, bringe ich dir Skifahren bei."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Naguará! ¿Yo esquiando? Cuando vaya, vamos a ver.",
+     "de": "Meine Güte! Ich beim Skifahren? Wenn ich komme, schauen wir mal."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Que Dios te bendiga, mijo!",
+     "de": "Gott segne dich, mein Lieber!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wenn …, dann …",
+   "text": "Ein kleines Wort, zwei Bedeutungen."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Cuando llego a casa, me ducho.",
+     "de": "Wenn ich nach Hause komme, dusche ich. (jedes Mal)"
+    },
+    {
+     "es": "Cuando llegue a casa, me voy a duchar.",
+     "de": "Wenn ich nach Hause komme, werde ich duschen. (heute, später)"
+    },
+    {
+     "es": "Cuando tenga tiempo, te llamo.",
+     "de": "Wenn ich Zeit habe, rufe ich dich an. (irgendwann)"
+    }
+   ],
+   "question": "Wann steht nach cuando die Wunschform (llegue, tenga)?",
+   "options": [
+    "Wenn es um etwas Künftiges geht",
+    "Immer",
+    "Wenn es um eine Gewohnheit geht"
+   ],
+   "answer": 0,
+   "explanation": "Gewohnheit oder Tatsache: normale Gegenwart. Etwas, das erst noch passieren wird: Wunschform."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das ist eine der wichtigsten Regeln im Spanischen und eine Riesenhilfe im Alltag. Die Wunschform kennst du schon von"
+    },
+    {
+     "es": "¡Ojalá!"
+    },
+    {
+     "de": "und"
+    },
+    {
+     "es": "¡Que te vaya bien!"
+    },
+    {
+     "de": "Nach cuando benutzt du sie immer, wenn etwas noch nicht passiert ist."
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "cuando: Gewohnheit oder Zukunft?",
+   "header": [
+    "Gewohnheit (Gegenwart)",
+    "Zukunft (Wunschform)"
+   ],
+   "rows": [
+    [
+     "Cuando llego …",
+     "Cuando llegue …"
+    ],
+    [
+     "Cuando tengo tiempo …",
+     "Cuando tenga tiempo …"
+    ],
+    [
+     "Cuando voy a Caracas …",
+     "Cuando vaya a Caracas …"
+    ],
+    [
+     "Cuando estoy cansado …",
+     "Cuando esté cansado …"
+    ],
+    [
+     "Cuando puedo …",
+     "Cuando pueda …"
+    ]
+   ],
+   "note": "Der Hauptsatz bleibt ganz normal: Gegenwart, ir a, Futur oder Befehl.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich nach Hause komme, rufe ich dich an.",
+   "es": "Cuando llegue a casa, te llamo."
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich Zeit habe, schreibe ich dir.",
+   "es": "Cuando tenga tiempo, te escribo."
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich nach Venezuela fahre, werde ich viele Arepas essen.",
+   "es": "Cuando vaya a Venezuela, voy a comer muchas arepas.",
+   "alt": [
+    "Cuando vaya a Venezuela, comeré muchas arepas."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich müde bin, trinke ich einen Kaffee. (immer)",
+   "es": "Cuando estoy cansado, tomo un café.",
+   "alt": [
+    "Cuando estoy cansada, tomo un café."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich müde bin, gehe ich schlafen. (heute Abend)",
+   "es": "Cuando esté cansado, me voy a dormir.",
+   "alt": [
+    "Cuando esté cansada, me voy a dormir."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich besser Spanisch spreche, …",
+   "es": "Cuando hable mejor español, …"
+  },
+  {
+   "type": "practice",
+   "de": "Wenn wir in Acarigua sind, besuchen wir Rosa.",
+   "es": "Cuando estemos en Acarigua, visitamos a Rosa.",
+   "alt": [
+    "Cuando estemos en Acarigua, vamos a visitar a Rosa."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Wenn …, dann …",
+   "formula": "Cuando + Wunschform, …",
+   "es": "Cuando {evento}, {accion}.",
+   "de": "Wenn {evento}, {accion}.",
+   "slots": {
+    "evento": [
+     {
+      "es": "llegue a casa",
+      "de": "ich nach Hause komme"
+     },
+     {
+      "es": "tenga tiempo",
+      "de": "ich Zeit habe"
+     },
+     {
+      "es": "vaya a Venezuela",
+      "de": "ich nach Venezuela fahre"
+     },
+     {
+      "es": "termine el trabajo",
+      "de": "ich mit der Arbeit fertig bin"
+     }
+    ],
+    "accion": [
+     {
+      "es": "te llamo",
+      "de": "rufe ich dich an"
+     },
+     {
+      "es": "te escribo",
+      "de": "schreibe ich dir"
+     },
+     {
+      "es": "voy a descansar",
+      "de": "werde ich mich ausruhen"
+     },
+     {
+      "es": "te cuento todo",
+      "de": "erzähle ich dir alles"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Bitten mit cuando",
+   "text": "Typisch beim Abschied."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Mit dem Befehl kombiniert"
+    },
+    {
+     "es": "¡Llámame cuando llegues!"
+    },
+    {
+     "de": "Ruf mich an, wenn du ankommst! Und noch ein paar Verwandte von cuando, alle mit Wunschform"
+    },
+    {
+     "es": "en cuanto pueda"
+    },
+    {
+     "de": "sobald ich kann"
+    },
+    {
+     "es": "hasta que vuelvas"
+    },
+    {
+     "de": "bis du zurückkommst."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ruf mich an, wenn du ankommst!",
+   "es": "¡Llámame cuando llegues!"
+  },
+  {
+   "type": "practice",
+   "de": "Sag Bescheid, wenn du ankommst!",
+   "es": "¡Avísame cuando llegues!"
+  },
+  {
+   "type": "practice",
+   "de": "Schreib mir, wenn du Zeit hast!",
+   "es": "¡Escríbeme cuando tengas tiempo!"
+  },
+  {
+   "type": "practice",
+   "de": "Sobald ich kann, rufe ich dich an.",
+   "es": "En cuanto pueda, te llamo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich warte, bis du zurückkommst.",
+   "es": "Te espero hasta que vuelvas."
+  },
+  {
+   "type": "practice",
+   "de": "Wenn du nach Wien kommst, zeige ich dir die Stadt.",
+   "es": "Cuando vengas a Viena, te enseño la ciudad.",
+   "alt": [
+    "Cuando vengas a Viena, te muestro la ciudad."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wenn du groß bist, was willst du werden?",
+   "es": "Cuando seas grande, ¿qué quieres ser?",
+   "hint": "So fragt man Kinder."
+  },
+  {
+   "type": "pattern",
+   "title": "Melde dich!",
+   "formula": "¡…me cuando …!",
+   "es": "¡{verbo} cuando {evento}!",
+   "de": "{verbo}, wenn {evento}!",
+   "slots": {
+    "verbo": [
+     {
+      "es": "Llámame",
+      "de": "Ruf mich an"
+     },
+     {
+      "es": "Escríbeme",
+      "de": "Schreib mir"
+     },
+     {
+      "es": "Avísame",
+      "de": "Sag mir Bescheid"
+     }
+    ],
+    "evento": [
+     {
+      "es": "llegues",
+      "de": "du ankommst"
+     },
+     {
+      "es": "tengas tiempo",
+      "de": "du Zeit hast"
+     },
+     {
+      "es": "estés en casa",
+      "de": "du zu Hause bist"
+     },
+     {
+      "es": "sepas algo",
+      "de": "du etwas weißt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Sag Bescheid, wenn du ankommst!",
+   "es": "¡Avísame cuando llegues!",
+   "extra": [
+    "llegas",
+    "si"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Cuando estés en Caracas, avísame.",
+   "options": [
+    "Wenn du in Caracas bist, sag mir Bescheid.",
+    "Als du in Caracas warst, hast du mir Bescheid gesagt.",
+    "Immer wenn du in Caracas bist, sagst du mir Bescheid."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "cuando llegues",
+     "de": "wenn du ankommst"
+    },
+    {
+     "es": "en cuanto pueda",
+     "de": "sobald ich kann"
+    },
+    {
+     "es": "hasta que vuelvas",
+     "de": "bis du zurückkommst"
+    },
+    {
+     "es": "cuando tenga tiempo",
+     "de": "wenn ich Zeit habe"
+    },
+    {
+     "es": "cuando seas grande",
+     "de": "wenn du groß bist"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Vergangenheit mit cuando",
+   "text": "Und wenn es schon passiert ist?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Dann ganz normal Vergangenheit"
+    },
+    {
+     "es": "Cuando llegué, me llamaste."
+    },
+    {
+     "de": "Als ich ankam, hast du mich angerufen. Also: Vergangenheit und Gewohnheit normal, nur die Zukunft mit Wunschform."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Als ich ankam, war niemand zu Hause.",
+   "es": "Cuando llegué, no había nadie en casa."
+  },
+  {
+   "type": "practice",
+   "de": "Als ich Kind war, lebte ich in Graz.",
+   "es": "Cuando era niño, vivía en Graz.",
+   "alt": [
+    "Cuando era niña, vivía en Graz."
+   ]
+  },
+  {
+   "type": "gap",
+   "de": "Als ich ankam, hast du mich angerufen.",
+   "es": "Cuando ___, me llamaste.",
+   "options": [
+    "llegué",
+    "llegue",
+    "llego"
+   ],
+   "answer": 0,
+   "explanation": "Schon passiert: Vergangenheit."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "„"
+    },
+    {
+     "es": "¡Avísame cuando llegues!"
+    },
+    {
+     "de": "“ hörst du in Venezuela bei jedem Abschied, auch nach einem kurzen Besuch in der Nachbarschaft. Wer heil angekommen ist, schreibt kurz"
+    },
+    {
+     "es": "¡Llegué!"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "Ya llegué, gracias a Dios."
+    },
+    {
+     "de": "Vergisst du das, macht sich die ganze Familie Sorgen."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin angekommen, Gott sei Dank.",
+   "es": "Ya llegué, gracias a Dios."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Wunschform heißt in der Grammatik Subjuntivo. Sie gibt es in allen romanischen Sprachen, und im Spanischen wird sie besonders viel benutzt. Kinder lernen sie erst mit drei bis vier Jahren richtig."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was erwartet eine venezolanische Familie, wenn du nach einem Besuch nach Hause fährst?",
+   "options": [
+    "Eine kurze Nachricht, dass du gut angekommen bist",
+    "Ein Dankesbrief",
+    "Einen Anruf am nächsten Morgen"
+   ],
+   "answer": 0,
+   "explanation": "„¡Avísame cuando llegues!“ ist ernst gemeint. Ein kurzes „¡Llegué!“ genügt."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "En cuanto termine el trabajo, te llamo.",
+   "options": [
+    "Sobald ich mit der Arbeit fertig bin, rufe ich dich an.",
+    "Als ich mit der Arbeit fertig war, rief ich dich an.",
+    "Immer wenn ich fertig bin, rufst du mich an."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Cuando era niña, iba a la playa todos los veranos.",
+   "options": [
+    "Als ich ein Kind war, fuhr ich jeden Sommer ans Meer.",
+    "Wenn ich ein Kind habe, fahre ich jeden Sommer ans Meer.",
+    "Als Kind wollte ich nie ans Meer fahren."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich warte, bis du zurückkommst.",
+   "es": "Te espero hasta que ___.",
+   "options": [
+    "vuelvas",
+    "vuelves",
+    "volviste"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, wann du ihn anrufst.",
+   "speaker": "Andrés",
+   "prompt": "¿Cuándo me llamas?",
+   "accepted": [
+    "cuando",
+    "en cuanto"
+   ],
+   "tip": "Zum Beispiel: En cuanto llegue a casa, te llamo."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich nach Mérida fahre, werde ich die Seilbahn nehmen.",
+   "es": "Cuando vaya a Mérida, voy a tomar el teleférico.",
+   "alt": [
+    "Cuando vaya a Mérida, tomaré el teleférico."
+   ],
+   "note": "🔁 Lektion 25 + 43"
+  },
+  {
+   "type": "practice",
+   "de": "Wenn du nach Wien kommst, kochen wir Arepas.",
+   "es": "Cuando vengas a Viena, cocinamos arepas.",
+   "alt": [
+    "Cuando vengas a Viena, vamos a cocinar arepas."
+   ],
+   "note": "🔁 Lektion 37 + 43"
+  },
+  {
+   "type": "practice",
+   "de": "Sobald ich Zeit habe, werde ich dir alles erzählen.",
+   "es": "En cuanto tenga tiempo, te contaré todo.",
+   "alt": [
+    "En cuanto tenga tiempo, te cuento todo."
+   ],
+   "note": "🔁 Lektion 34 + 43"
+  },
+  {
+   "type": "practice",
+   "de": "Als ich ankam, regnete es.",
+   "es": "Cuando llegué, estaba lloviendo.",
+   "alt": [
+    "Cuando llegué, llovía."
+   ],
+   "note": "🔁 Lektion 29 + 43"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "Cuando llego a casa, me ducho.",
+   "task": "Mach daraus einen Plan für heute.",
+   "es": "Cuando llegue a casa, me voy a duchar.",
+   "de": "Wenn ich nach Hause komme, werde ich duschen.",
+   "alt": [
+    "Cuando llegue a casa, me ducho."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Cuando tengo tiempo, leo.",
+   "task": "Mach daraus einen Plan für später.",
+   "es": "Cuando tenga tiempo, voy a leer.",
+   "de": "Wenn ich Zeit habe, werde ich lesen.",
+   "alt": [
+    "Cuando tenga tiempo, leo.",
+    "Cuando tenga tiempo, leeré."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¡Llámame cuando llegues!",
+   "task": "Sprich Rosa mit usted an.",
+   "es": "¡Llámeme cuando llegue!",
+   "de": "Rufen Sie mich an, wenn Sie ankommen!"
+  },
+  {
+   "type": "transform",
+   "from": "Cuando llegue, te llamo.",
+   "task": "Erzähl es als Vergangenheit.",
+   "es": "Cuando llegué, te llamé.",
+   "de": "Als ich ankam, habe ich dich angerufen."
+  },
+  {
+   "type": "transform",
+   "from": "Cuando vaya a Venezuela, …",
+   "task": "Mach daraus „wir“.",
+   "es": "Cuando vayamos a Venezuela, …",
+   "de": "Wenn wir nach Venezuela fahren, …"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau fragt dich nach euren Plänen für Venezuela.",
+   "speaker": "Ana",
+   "prompt": "¿Qué quieres hacer cuando estemos en Venezuela?",
+   "accepted": [
+    "cuando estemos",
+    "cuando lleguemos",
+    "cuando vayamos",
+    "quiero",
+    "vamos a"
+   ],
+   "tip": "Zum Beispiel: Cuando estemos en Acarigua, quiero conocer a toda tu familia.",
+   "female": true
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl von deinen Plänen für die nächste Reise: drei Dinge, die du tun wirst, wenn etwas passiert. Und bitte jemanden, sich zu melden.",
+   "checks": [
+    {
+     "label": "Wenn ich ankomme",
+     "keywords": [
+      "cuando llegue",
+      "cuando lleguemos",
+      "en cuanto llegue"
+     ]
+    },
+    {
+     "label": "Wenn ich dort bin",
+     "keywords": [
+      "cuando este",
+      "cuando estemos",
+      "cuando vaya",
+      "cuando vayamos"
+     ]
+    },
+    {
+     "label": "Bitte, dich zu melden",
+     "keywords": [
+      "avisame",
+      "llamame",
+      "escribeme",
+      "cuando llegues"
+     ]
+    }
+   ],
+   "example": "Cuando lleguemos a Caracas, vamos a tomar un café. Cuando estemos en Acarigua, quiero visitar a Rosa. Y cuando vaya a la playa, voy a nadar mucho. ¡Y tú, avísame cuando llegues a casa!"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "cuando",
+     "de": "wenn, als"
+    },
+    {
+     "es": "en cuanto",
+     "de": "sobald"
+    },
+    {
+     "es": "hasta que",
+     "de": "bis"
+    },
+    {
+     "es": "avisar",
+     "de": "Bescheid sagen"
+    },
+    {
+     "es": "¡Avísame!",
+     "de": "Sag Bescheid!"
+    },
+    {
+     "es": "llegue",
+     "de": "(dass) ich ankomme",
+     "note": "Wunschform von llegar"
+    },
+    {
+     "es": "tenga",
+     "de": "(dass) ich habe",
+     "note": "Wunschform von tener"
+    },
+    {
+     "es": "vaya",
+     "de": "(dass) ich gehe",
+     "note": "Wunschform von ir"
+    },
+    {
+     "es": "esté",
+     "de": "(dass) ich bin",
+     "note": "Wunschform von estar"
+    },
+    {
+     "es": "pueda",
+     "de": "(dass) ich kann",
+     "note": "Wunschform von poder"
+    },
+    {
+     "es": "termine",
+     "de": "(dass) ich beende"
+    },
+    {
+     "es": "enseñar",
+     "de": "zeigen, beibringen"
+    },
+    {
+     "es": "ser grande",
+     "de": "groß sein (erwachsen)"
+    },
+    {
+     "es": "gracias a Dios",
+     "de": "Gott sei Dank"
+    },
+    {
+     "es": "el terminal",
+     "de": "der Busbahnhof",
+     "note": "Venezuela: el terminal de pasajeros"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "En el terminal",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas fährt mit dem Bus nach Caracas. Rosa und Andrés bringen ihn zum Busbahnhof.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Mijo, ¿llevas todo? ¿Pasaporte, teléfono, la comida?",
+     "de": "Mein Lieber, hast du alles? Pass, Handy, das Essen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Sí, Rosa, todo. ¡Y gracias por las empanadas!",
+     "de": "Ja, Rosa, alles. Und danke für die Empanadas!"
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Avísame cuando llegues a Caracas! No se te olvide.",
+     "de": "Sag Bescheid, wenn du in Caracas ankommst! Vergiss es nicht."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Claro. En cuanto llegue, te escribo.",
+     "de": "Klar. Sobald ich ankomme, schreibe ich dir."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Y cuando estés en Viena, mándame fotos de la nieve.",
+     "de": "Und wenn du in Wien bist, schick mir Fotos vom Schnee."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Hecho! Y cuando vengas a Austria, te enseño a esquiar.",
+     "de": "Abgemacht! Und wenn du nach Österreich kommst, bringe ich dir Skifahren bei."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Naguará! ¿Yo esquiando? Cuando vaya, vamos a ver.",
+     "de": "Meine Güte! Ich beim Skifahren? Wenn ich komme, schauen wir mal."
+    },
+    {
+     "speaker": "Rosa",
+     "es": "¡Que Dios te bendiga, mijo!",
+     "de": "Gott segne dich, mein Lieber!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was soll Lukas tun, wenn er in Caracas ankommt?",
+   "options": [
+    "Rosa eine Nachricht schreiben",
+    "Andrés Fotos schicken",
+    "Empanadas kaufen"
+   ],
+   "answer": 0,
+   "explanation": "„En cuanto llegue, te escribo.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was will Lukas Andrés in Österreich beibringen?",
+   "options": [
+    "Skifahren",
+    "Deutsch",
+    "Kochen"
+   ],
+   "answer": 0,
+   "explanation": "„Te enseño a esquiar.“"
+  }
+ ]
+}

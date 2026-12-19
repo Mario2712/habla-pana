@@ -23,6 +23,7 @@ python3 tools/inhalte/lessons9.py $L    # Lektion 36 bis 40 (großer Abschluss)
 python3 tools/inhalte/erweiterung1.py   # Lektion 1–13: „Von früher“ und „Umbauen“
 python3 tools/inhalte/erweiterung2.py   # Lektion 14–25: dazu „Noch mehr Übung“
 python3 tools/inhalte/erweiterung3.py   # Lektion 26–40: dazu „Noch mehr Übung“
+python3 tools/inhalte/lessons10.py      # Teil 4: Lektion 41 bis 48 (Gespräche meistern)
 python3 tools/inhalte/werkzeug.py     # Werkzeugkasten (assets/toolbox), Nummern 101–105
 python3 tools/inhalte/geschichten.py  # Hörgeschichten (assets/stories)
 python3 tools/inhalte/verben.py       # Verbtabellen (assets/grammar/verbs.json)

@@ -1,0 +1,998 @@
+{
+ "id": "l41",
+ "number": 41,
+ "title": "¿Cómo se dice…?",
+ "subtitle": "Zeit gewinnen, umschreiben, nachfragen",
+ "minutes": 33,
+ "cover": "🧩",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann mir im Gespräch Zeit zum Nachdenken verschaffen.",
+  "Ich kann ein Wort umschreiben, das mir fehlt.",
+  "Ich kann fragen, wie etwas heißt."
+ ],
+ "homework": "Such dir heute drei Dinge in der Küche, deren spanisches Wort du nicht kennst, und beschreib sie deiner Frau: Es una cosa que sirve para … Sie soll raten!",
+ "travel": [
+  {
+   "es": "¿Cómo se dice … en español?",
+   "de": "Wie sagt man … auf Spanisch?"
+  },
+  {
+   "es": "Es una cosa que sirve para …",
+   "de": "Das ist ein Ding, mit dem man …"
+  },
+  {
+   "es": "A ver, déjame pensar.",
+   "de": "Moment, lass mich nachdenken."
+  },
+  {
+   "es": "¿Cómo se llama eso?",
+   "de": "Wie heißt das?"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Moment, lass mich nachdenken.",
+   "es": "A ver, ___ pensar.",
+   "options": [
+    "déjame",
+    "deja",
+    "dejo"
+   ],
+   "answer": 0,
+   "explanation": "déjame = lass mich"
+  },
+  {
+   "type": "gap",
+   "de": "Das ist ein Ding, mit dem man Kaffee macht.",
+   "es": "Es una cosa que sirve ___ hacer café.",
+   "options": [
+    "para",
+    "por",
+    "de"
+   ],
+   "answer": 0,
+   "explanation": "servir para + Infinitiv: zu etwas dienen"
+  },
+  {
+   "type": "gap",
+   "de": "Das ist ein Ort, wo man Brot kauft.",
+   "es": "Es un lugar ___ se compra pan.",
+   "options": [
+    "donde",
+    "que",
+    "como"
+   ],
+   "answer": 0,
+   "explanation": "Bei einem Ort: donde"
+  },
+  {
+   "type": "gap",
+   "de": "Wie sagt man „Sieb“?",
+   "es": "¿Cómo se ___ „Sieb“?",
+   "options": [
+    "dice",
+    "llama",
+    "habla"
+   ],
+   "answer": 0,
+   "explanation": "¿Cómo se dice …? fragt nach einem Wort."
+  },
+  {
+   "type": "respond",
+   "situation": "Du suchst im Laden ein Wort und der Verkäufer wartet.",
+   "speaker": "Vendedor",
+   "prompt": "¿Qué necesita?",
+   "accepted": [
+    "sirve para",
+    "es una cosa",
+    "es como",
+    "como se dice",
+    "como se llama"
+   ],
+   "tip": "Zum Beispiel: Este… ¿cómo se dice? Es una cosa que sirve para abrir botellas."
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich etwas Schwieriges über Österreich.",
+   "speaker": "Andrés",
+   "prompt": "¿Y cuántos habitantes tiene Austria?",
+   "accepted": [
+    "a ver",
+    "dejame pensar",
+    "buena pregunta",
+    "creo que",
+    "no estoy seguro"
+   ],
+   "tip": "Zum Beispiel: ¡Buena pregunta! A ver, déjame pensar… Creo que nueve millones."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was ist los mit dir?",
+   "es": "¿Qué te pasa?"
+  },
+  {
+   "type": "build",
+   "de": "Ich fühle mich viel besser.",
+   "es": "Me siento mucho mejor",
+   "extra": [
+    "siento",
+    "peor"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Früher habe ich nichts verstanden, jetzt verstehe ich fast alles.",
+   "es": "Antes no entendía nada, ahora entiendo casi todo."
+  },
+  {
+   "type": "listen",
+   "es": "Hace un año que estudio español.",
+   "options": [
+    "Ich lerne seit einem Jahr Spanisch.",
+    "Vor einem Jahr habe ich Spanisch gelernt.",
+    "In einem Jahr lerne ich Spanisch."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: El colador",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Vendedor": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, mijo, ¿me compras un colador en el mercado?",
+     "de": "Lukas, mein Lieber, kaufst du mir ein Sieb am Markt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro, Rosa! Ya vengo.",
+     "de": "Klar, Rosa! Bin gleich zurück."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "¡Buenas, mi pana! ¿Qué está buscando?",
+     "de": "Hallo, mein Freund! Was suchen Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Este… ¿cómo se dice? No me acuerdo de la palabra.",
+     "de": "Ähm … wie sagt man? Mir fällt das Wort nicht ein."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "Tranquilo. ¿Para qué sirve?",
+     "de": "Ganz ruhig. Wofür ist es?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es una cosa que sirve para hacer café. Es de tela.",
+     "de": "Ein Ding, mit dem man Kaffee macht. Es ist aus Stoff."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "¡Ah, un colador! ¿Grande o pequeño?",
+     "de": "Ah, ein Kaffeefilter! Groß oder klein?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "A ver, déjame pensar… Pequeño, para la casa.",
+     "de": "Moment, lass mich nachdenken … Klein, für zu Hause."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "Aquí tiene. ¡Ahora ya sabe cómo se llama!",
+     "de": "Bitte schön. Jetzt wissen Sie, wie es heißt!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Colador, colador! ¡Muchas gracias!",
+     "de": "Colador, colador! Vielen Dank!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Zeit gewinnen",
+   "text": "Niemand findet sofort jedes Wort, auch nicht auf Deutsch. Wichtig ist, dass du nicht verstummst."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Im echten Gespräch bleibt man nicht stumm, sondern füllt die Pause. Am häufigsten hörst du"
+    },
+    {
+     "es": "Bueno…"
+    },
+    {
+     "es": "A ver…"
+    },
+    {
+     "de": "und in Lateinamerika vor allem"
+    },
+    {
+     "es": "Este…"
+    },
+    {
+     "de": "Das ist das spanische „ähm“. Wer Este… sagt, klingt sofort viel natürlicher."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Also … (zum Überlegen)",
+   "es": "Bueno…"
+  },
+  {
+   "type": "practice",
+   "de": "Mal sehen …",
+   "es": "A ver…"
+  },
+  {
+   "type": "practice",
+   "de": "Ähm … (in Lateinamerika)",
+   "es": "Este…"
+  },
+  {
+   "type": "practice",
+   "de": "Lass mich nachdenken.",
+   "es": "Déjame pensar."
+  },
+  {
+   "type": "practice",
+   "de": "Gute Frage!",
+   "es": "¡Buena pregunta!"
+  },
+  {
+   "type": "practice",
+   "de": "Moment, lass mich nachdenken.",
+   "es": "A ver, déjame pensar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich weiß nicht, wie man das sagt.",
+   "es": "No sé cómo se dice."
+  },
+  {
+   "type": "practice",
+   "de": "Wie sagt man „Sieb“ auf Spanisch?",
+   "es": "¿Cómo se dice „Sieb“ en español?",
+   "hint": "Das deutsche Wort einfach auf Deutsch sagen"
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt das?",
+   "es": "¿Cómo se llama eso?"
+  },
+  {
+   "type": "practice",
+   "de": "Mir fällt das Wort nicht ein.",
+   "es": "No me acuerdo de la palabra.",
+   "hint": "acordarse de = sich erinnern an"
+  },
+  {
+   "type": "listen",
+   "es": "Este… ¿cómo se dice? No me acuerdo de la palabra.",
+   "options": [
+    "Ähm … wie sagt man? Mir fällt das Wort nicht ein.",
+    "Das hier … wie heißt es? Ich mag das Wort nicht.",
+    "Also … wie sagt man? Ich habe das Wort vergessen zu schreiben."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Umschreiben",
+   "text": "Dir fehlt ein Wort? Dann beschreib es mit Wörtern, die du kennst."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Es una cosa que sirve para abrir botellas.",
+     "de": "Das ist ein Ding, mit dem man Flaschen öffnet."
+    },
+    {
+     "es": "Es un lugar donde se compran medicinas.",
+     "de": "Das ist ein Ort, wo man Medikamente kauft."
+    },
+    {
+     "es": "Es una persona que trabaja en un hospital.",
+     "de": "Das ist eine Person, die in einem Spital arbeitet."
+    }
+   ],
+   "question": "Womit beginnt man die Beschreibung?",
+   "options": [
+    "Ding, Ort oder Person + que oder donde",
+    "Immer mit dem Verb",
+    "Mit dem deutschen Wort"
+   ],
+   "answer": 0,
+   "explanation": "Erst sagen, was es ist (cosa, lugar, persona), dann mit que oder donde beschreiben."
+  },
+  {
+   "type": "grammar",
+   "title": "Umschreiben",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "Es una cosa que sirve para …",
+     "Ein Ding, mit dem man …"
+    ],
+    [
+     "Es un lugar donde …",
+     "Ein Ort, wo …"
+    ],
+    [
+     "Es una persona que …",
+     "Eine Person, die …"
+    ],
+    [
+     "Es como un/una …, pero …",
+     "Wie ein/eine …, aber …"
+    ],
+    [
+     "Es lo contrario de …",
+     "Das Gegenteil von …"
+    ]
+   ],
+   "note": "Mehr braucht es nicht. Mit diesen fünf Sätzen kannst du fast alles beschreiben.",
+   "speak": [
+    0
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ding, mit dem man Flaschen öffnet.",
+   "es": "Es una cosa que sirve para abrir botellas."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ding, mit dem man Kaffee macht.",
+   "es": "Es una cosa que sirve para hacer café."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ort, wo man Medikamente kauft.",
+   "es": "Es un lugar donde se compran medicinas.",
+   "alt": [
+    "Es un lugar donde se compra medicina."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das ist eine Person, die Haare schneidet.",
+   "es": "Es una persona que corta el pelo."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist wie ein Tisch, aber kleiner.",
+   "es": "Es como una mesa, pero más pequeña."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist das Gegenteil von teuer.",
+   "es": "Es lo contrario de caro."
+  },
+  {
+   "type": "practice",
+   "de": "Man benutzt es in der Küche.",
+   "es": "Se usa en la cocina."
+  },
+  {
+   "type": "practice",
+   "de": "Es ist aus Stoff.",
+   "es": "Es de tela."
+  },
+  {
+   "type": "pattern",
+   "title": "Ein Ding, mit dem man …",
+   "formula": "Es una cosa que sirve para …",
+   "es": "Es una cosa que sirve para {verbo}.",
+   "de": "Das ist ein Ding, mit dem man {verbo}.",
+   "slots": {
+    "verbo": [
+     {
+      "es": "cortar pan",
+      "de": "Brot schneidet"
+     },
+     {
+      "es": "abrir latas",
+      "de": "Dosen öffnet"
+     },
+     {
+      "es": "colar el café",
+      "de": "Kaffee filtert"
+     },
+     {
+      "es": "limpiar la mesa",
+      "de": "den Tisch putzt"
+     },
+     {
+      "es": "medir la fiebre",
+      "de": "Fieber misst"
+     },
+     {
+      "es": "cargar el teléfono",
+      "de": "das Handy auflädt"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "pattern",
+   "title": "Wie …, aber …",
+   "formula": "Es como …, pero …",
+   "es": "Es como {cosa}, pero más {adj}.",
+   "de": "Es ist wie {cosa}, aber {adj}.",
+   "slots": {
+    "cosa": [
+     {
+      "es": "una silla",
+      "de": "ein Stuhl"
+     },
+     {
+      "es": "una bolsa",
+      "de": "eine Tasche"
+     },
+     {
+      "es": "un plato",
+      "de": "ein Teller"
+     },
+     {
+      "es": "una cama",
+      "de": "ein Bett"
+     }
+    ],
+    "adj": [
+     {
+      "es": "grande",
+      "de": "größer"
+     },
+     {
+      "es": "pequeño",
+      "de": "kleiner"
+     },
+     {
+      "es": "bajo",
+      "de": "niedriger"
+     },
+     {
+      "es": "blando",
+      "de": "weicher"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Das ist ein Ding, mit dem man Kaffee macht.",
+   "es": "Es una cosa que sirve para hacer café",
+   "extra": [
+    "por",
+    "donde"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "Es una cosa que…",
+     "de": "Ein Ding, das …"
+    },
+    {
+     "es": "Es un lugar donde…",
+     "de": "Ein Ort, wo …"
+    },
+    {
+     "es": "Es una persona que…",
+     "de": "Eine Person, die …"
+    },
+    {
+     "es": "Es lo contrario de…",
+     "de": "Das Gegenteil von …"
+    },
+    {
+     "es": "Se usa para…",
+     "de": "Man benutzt es, um …"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Nachfragen",
+   "text": "Und wenn du ein Wort hörst, das du nicht kennst?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Frag einfach nach"
+    },
+    {
+     "es": "¿Qué significa colador?"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "¿Qué es eso?"
+    },
+    {
+     "de": "Und wenn du das Wort endlich hast, sag es nach. So bleibt es hängen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was bedeutet „colador“?",
+   "es": "¿Qué significa „colador“?"
+  },
+  {
+   "type": "practice",
+   "de": "Was ist das?",
+   "es": "¿Qué es eso?"
+  },
+  {
+   "type": "practice",
+   "de": "Ah, so heißt das!",
+   "es": "¡Ah, así se llama!"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du mir das erklären?",
+   "es": "¿Me lo puedes explicar?"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du es mir aufschreiben?",
+   "es": "¿Me lo puedes escribir?"
+  },
+  {
+   "type": "gap",
+   "de": "Was bedeutet „colador“?",
+   "es": "¿Qué ___ „colador“?",
+   "options": [
+    "significa",
+    "dice",
+    "llama"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Vaina ist in Venezuela das Allzweckwort für alles: ein Ding, eine Sache, eine Situation."
+    },
+    {
+     "es": "¡Pásame esa vaina!"
+    },
+    {
+     "de": "heißt: Gib mir mal das Ding!"
+    },
+    {
+     "es": "¡Qué vaina!"
+    },
+    {
+     "de": "heißt: So ein Mist! Unter Freunden und in der Familie hörst du es ständig. In formellen Situationen sagt man lieber"
+    },
+    {
+     "es": "cosa."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Gib mir mal das Ding! (Venezuela, locker)",
+   "es": "¡Pásame esa vaina!"
+  },
+  {
+   "type": "practice",
+   "de": "So ein Mist! (Venezuela, locker)",
+   "es": "¡Qué vaina!"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Methode heißt in der Sprachdidaktik Umschreibungsstrategie. Untersuchungen zeigen: Wer umschreibt, statt zu schweigen, bleibt länger im Gespräch und lernt dabei mehr Wörter. Muttersprachler machen das übrigens ständig."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was meint ein Venezolaner mit „¡Qué vaina!“?",
+   "options": [
+    "So ein Mist!",
+    "Was für eine schöne Vase!",
+    "Wie heißt das?"
+   ],
+   "answer": 0,
+   "explanation": "Vaina ist das venezolanische Allzweckwort. ¡Qué vaina! drückt Ärger oder Pech aus."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "Es un lugar donde se compran medicinas.",
+   "options": [
+    "Ein Ort, wo man Medikamente kauft.",
+    "Eine Person, die Medikamente verkauft.",
+    "Ein Ding, mit dem man Medizin misst."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Es como una silla, pero más grande y más blanda.",
+   "options": [
+    "Wie ein Stuhl, aber größer und weicher.",
+    "Wie ein Tisch, aber kleiner und härter.",
+    "Wie eine Tasche, aber größer und weicher."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das ist eine Person, die im Spital arbeitet.",
+   "es": "Es una persona ___ trabaja en un hospital.",
+   "options": [
+    "que",
+    "donde",
+    "para"
+   ],
+   "answer": 0,
+   "explanation": "Bei einer Person: que"
+  },
+  {
+   "type": "respond",
+   "situation": "Eine Freundin aus Caracas spricht über eine „guayabera“.",
+   "speaker": "Valentina",
+   "prompt": "¡Te queda bien la guayabera!",
+   "accepted": [
+    "que significa",
+    "que es eso",
+    "guayabera"
+   ],
+   "tip": "Zum Beispiel: ¿Guayabera? ¿Qué significa eso?",
+   "female": true
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich weiß nicht, wie man das sagt, aber ich habe es gestern gekauft.",
+   "es": "No sé cómo se dice, pero lo compré ayer.",
+   "note": "🔁 Lektion 13 + 41"
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ort, wo ich als Kind gespielt habe.",
+   "es": "Es un lugar donde jugaba de niño.",
+   "note": "🔁 Lektion 26 + 41"
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ding, mit dem man Arepas macht.",
+   "es": "Es una cosa que sirve para hacer arepas.",
+   "note": "🔁 Lektion 37 + 41"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin nervös, weil mir das Wort nicht einfällt.",
+   "es": "Estoy nervioso porque no me acuerdo de la palabra.",
+   "alt": [
+    "Estoy nerviosa porque no me acuerdo de la palabra."
+   ],
+   "note": "🔁 Lektion 36 + 41"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "Es una cosa que sirve para abrir botellas.",
+   "task": "Mach daraus einen Ort, wo man Bier kauft.",
+   "es": "Es un lugar donde se compra cerveza.",
+   "de": "Das ist ein Ort, wo man Bier kauft."
+  },
+  {
+   "type": "transform",
+   "from": "Es una persona que corta el pelo.",
+   "task": "Ersetze „Haare schneiden“ durch „Brot backen“.",
+   "es": "Es una persona que hace pan.",
+   "de": "Das ist eine Person, die Brot backt."
+  },
+  {
+   "type": "transform",
+   "from": "¿Cómo se dice „Sieb“?",
+   "task": "Frag stattdessen, was „colador“ bedeutet.",
+   "es": "¿Qué significa „colador“?",
+   "de": "Was bedeutet „colador“?"
+  },
+  {
+   "type": "transform",
+   "from": "Es como una mesa, pero más pequeña.",
+   "task": "Aus dem Tisch wird ein Stuhl.",
+   "es": "Es como una silla, pero más pequeña.",
+   "de": "Es ist wie ein Stuhl, aber kleiner."
+  },
+  {
+   "type": "transform",
+   "from": "No sé cómo se dice.",
+   "task": "Sag es in der Vergangenheit: Ich wusste nicht, wie man das sagt.",
+   "es": "No sabía cómo se decía.",
+   "de": "Ich wusste nicht, wie man das sagt.",
+   "alt": [
+    "No sabía cómo se dice."
+   ]
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Im Supermarkt suchst du Frischhaltefolie, kennst aber das Wort nicht.",
+   "speaker": "Vendedor",
+   "prompt": "¿En qué le puedo ayudar?",
+   "accepted": [
+    "sirve para",
+    "es una cosa",
+    "es como",
+    "se usa"
+   ],
+   "tip": "Zum Beispiel: Este… busco una cosa que sirve para cubrir la comida. Es como plástico, pero muy fino."
+  },
+  {
+   "type": "speak",
+   "situation": "Beschreib drei Dinge, ohne ihren Namen zu sagen: ein Küchengerät, einen Ort und einen Beruf. Gewinn dir am Anfang mit einem Füllwort Zeit.",
+   "checks": [
+    {
+     "label": "Zeit gewinnen",
+     "keywords": [
+      "bueno",
+      "a ver",
+      "este",
+      "dejame pensar"
+     ]
+    },
+    {
+     "label": "Ein Ding",
+     "keywords": [
+      "una cosa que",
+      "sirve para",
+      "se usa"
+     ]
+    },
+    {
+     "label": "Ein Ort",
+     "keywords": [
+      "un lugar donde",
+      "lugar"
+     ]
+    },
+    {
+     "label": "Eine Person",
+     "keywords": [
+      "una persona que",
+      "persona"
+     ]
+    }
+   ],
+   "example": "A ver… Primero: es una cosa que sirve para hacer café. Segundo: es un lugar donde se compra pan. Y tercero: es una persona que trabaja en un restaurante y trae la comida."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "este…",
+     "de": "ähm …",
+     "note": "Füllwort in Lateinamerika"
+    },
+    {
+     "es": "a ver",
+     "de": "mal sehen"
+    },
+    {
+     "es": "déjame pensar",
+     "de": "lass mich nachdenken"
+    },
+    {
+     "es": "¿cómo se dice…?",
+     "de": "wie sagt man …?"
+    },
+    {
+     "es": "no me acuerdo de…",
+     "de": "mir fällt … nicht ein"
+    },
+    {
+     "es": "servir para",
+     "de": "dazu dienen, um"
+    },
+    {
+     "es": "una cosa",
+     "de": "ein Ding"
+    },
+    {
+     "es": "un lugar",
+     "de": "ein Ort"
+    },
+    {
+     "es": "lo contrario",
+     "de": "das Gegenteil"
+    },
+    {
+     "es": "significar",
+     "de": "bedeuten"
+    },
+    {
+     "es": "explicar",
+     "de": "erklären"
+    },
+    {
+     "es": "la tela",
+     "de": "der Stoff"
+    },
+    {
+     "es": "el colador",
+     "de": "das Sieb, der Kaffeefilter"
+    },
+    {
+     "es": "la lata",
+     "de": "die Dose"
+    },
+    {
+     "es": "la botella",
+     "de": "die Flasche"
+    },
+    {
+     "es": "cortar",
+     "de": "schneiden"
+    },
+    {
+     "es": "la vaina",
+     "de": "das Ding",
+     "note": "Venezuela, locker"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "El colador",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Rosa schickt Lukas zum Markt. Er soll etwas für den Kaffee kaufen, aber er hat das Wort vergessen.",
+   "voices": {
+    "Rosa": "f",
+    "Lukas": "m",
+    "Vendedor": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Rosa",
+     "es": "Lukas, mijo, ¿me compras un colador en el mercado?",
+     "de": "Lukas, mein Lieber, kaufst du mir ein Sieb am Markt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro, Rosa! Ya vengo.",
+     "de": "Klar, Rosa! Bin gleich zurück."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "¡Buenas, mi pana! ¿Qué está buscando?",
+     "de": "Hallo, mein Freund! Was suchen Sie?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Este… ¿cómo se dice? No me acuerdo de la palabra.",
+     "de": "Ähm … wie sagt man? Mir fällt das Wort nicht ein."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "Tranquilo. ¿Para qué sirve?",
+     "de": "Ganz ruhig. Wofür ist es?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es una cosa que sirve para hacer café. Es de tela.",
+     "de": "Ein Ding, mit dem man Kaffee macht. Es ist aus Stoff."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "¡Ah, un colador! ¿Grande o pequeño?",
+     "de": "Ah, ein Kaffeefilter! Groß oder klein?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "A ver, déjame pensar… Pequeño, para la casa.",
+     "de": "Moment, lass mich nachdenken … Klein, für zu Hause."
+    },
+    {
+     "speaker": "Vendedor",
+     "es": "Aquí tiene. ¡Ahora ya sabe cómo se llama!",
+     "de": "Bitte schön. Jetzt wissen Sie, wie es heißt!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Colador, colador! ¡Muchas gracias!",
+     "de": "Colador, colador! Vielen Dank!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was soll Lukas kaufen?",
+   "options": [
+    "Einen Kaffeefilter aus Stoff",
+    "Ein Kilo Kaffee",
+    "Eine Kaffeemaschine"
+   ],
+   "answer": 0,
+   "explanation": "Rosa braucht einen colador, einen Kaffeefilter aus Stoff."
+  },
+  {
+   "type": "quiz",
+   "question": "Wie hilft sich Lukas, als ihm das Wort fehlt?",
+   "options": [
+    "Er beschreibt, wofür man es braucht",
+    "Er zeigt ein Foto",
+    "Er fragt Rosa am Telefon"
+   ],
+   "answer": 0,
+   "explanation": "„Es una cosa que sirve para hacer café.“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In vielen venezolanischen Haushalten wird Kaffee noch mit dem"
+    },
+    {
+     "es": "colador de tela"
+    },
+    {
+     "de": "gemacht, einem Stoffsieb mit Griff. Das Wasser kocht im Topf, der Kaffee kommt hinein, und dann wird alles durch das Tuch gegossen. Den Kaffee nennt man dann"
+    },
+    {
+     "es": "café colado."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  }
+ ]
+}

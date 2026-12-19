@@ -31,6 +31,9 @@ class GrammarTest {
         assertEquals("tuvimos", form("tener", "indefinido", 3))
         assertEquals("iba", form("ir", "imperfecto", 0))
         assertEquals("podré", form("poder", "futuro", 0))
+        assertEquals("podría", form("poder", "condicional", 0))
+        assertEquals("haríamos", form("hacer", "condicional", 3))
+        assertEquals("serían", form("ser", "condicional", 4))
         assertEquals("pidió", form("pedir", "indefinido", 2))
         assertEquals("empecé", form("empezar", "indefinido", 0))
         assertEquals("busque", form("buscar", "subjuntivo", 0))
@@ -43,7 +46,7 @@ class GrammarTest {
     }
 
     @Test fun `Themen sind gültig`() {
-        assertEquals(14, topics.size)
+        assertEquals(19, topics.size)
         val problems = topics.flatMap { Grammar.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
     }

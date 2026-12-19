@@ -1,0 +1,908 @@
+{
+ "id": "l46",
+ "number": 46,
+ "title": "Acabo de llegar",
+ "subtitle": "gerade, wieder, immer noch, nicht mehr",
+ "minutes": 28,
+ "cover": "🔄",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann sagen, was gerade eben passiert ist.",
+  "Ich kann sagen, dass ich etwas wieder oder immer noch tue.",
+  "Ich kann sagen, womit ich aufgehört oder angefangen habe."
+ ],
+ "homework": "Erzähl deiner Frau heute Abend auf Spanisch: was du gerade gemacht hast (acabo de …), was du immer noch tust (sigo …) und womit du aufhören willst (quiero dejar de …).",
+ "travel": [
+  {
+   "es": "Acabo de llegar.",
+   "de": "Ich bin gerade angekommen."
+  },
+  {
+   "es": "Sigo trabajando.",
+   "de": "Ich arbeite immer noch."
+  },
+  {
+   "es": "Volví a llamar.",
+   "de": "Ich habe nochmal angerufen."
+  },
+  {
+   "es": "Dejé de fumar.",
+   "de": "Ich habe mit dem Rauchen aufgehört."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich bin gerade angekommen.",
+   "es": "Acabo ___ llegar.",
+   "options": [
+    "de",
+    "a",
+    "que"
+   ],
+   "answer": 0,
+   "explanation": "acabar de + Infinitiv = gerade eben"
+  },
+  {
+   "type": "gap",
+   "de": "Ich arbeite immer noch.",
+   "es": "Sigo ___.",
+   "options": [
+    "trabajando",
+    "trabajar",
+    "trabajado"
+   ],
+   "answer": 0,
+   "explanation": "seguir + -ando/-iendo = immer noch"
+  },
+  {
+   "type": "gap",
+   "de": "Ich habe nochmal angerufen.",
+   "es": "Volví ___ llamar.",
+   "options": [
+    "a",
+    "de",
+    "que"
+   ],
+   "answer": 0,
+   "explanation": "volver a + Infinitiv = wieder"
+  },
+  {
+   "type": "gap",
+   "de": "Sie hat aufgehört zu rauchen.",
+   "es": "Dejó ___ fumar.",
+   "options": [
+    "de",
+    "a",
+    "que"
+   ],
+   "answer": 0,
+   "explanation": "dejar de + Infinitiv = aufhören"
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina ruft an.",
+   "speaker": "Valentina",
+   "prompt": "¿Qué haces? ¿Te agarré ocupado?",
+   "accepted": [
+    "acabo de",
+    "sigo",
+    "estoy",
+    "no"
+   ],
+   "tip": "Zum Beispiel: No, tranquila. Acabo de llegar a casa.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt nach deinem Spanisch.",
+   "speaker": "Andrés",
+   "prompt": "¿Y sigues estudiando español todos los días?",
+   "accepted": [
+    "sigo",
+    "si",
+    "todavia",
+    "deje de"
+   ],
+   "tip": "Zum Beispiel: ¡Sí! Sigo estudiando todos los días, hasta cuando corro."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Was mir am besten gefällt, ist die Musik.",
+   "es": "Lo que más me gusta es la música."
+  },
+  {
+   "type": "build",
+   "de": "Das ist das Haus, wo ich wohne.",
+   "es": "Esta es la casa donde vivo",
+   "extra": [
+    "que",
+    "lo"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Ich arbeite gerade. (in diesem Moment)",
+   "es": "Estoy trabajando."
+  },
+  {
+   "type": "listen",
+   "es": "La señora que vende arepas es muy amable.",
+   "options": [
+    "Die Frau, die Arepas verkauft, ist sehr nett.",
+    "Die Frau verkauft sehr gute Arepas.",
+    "Die nette Frau kauft gern Arepas."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Una llamada de Valentina",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Lukas! ¿Cómo estás? ¿Te agarré ocupado?",
+     "de": "Lukas! Wie geht's? Störe ich gerade?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, tranquila. Acabo de llegar del trabajo.",
+     "de": "Nein, alles gut. Ich bin gerade von der Arbeit gekommen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y sigues estudiando español?",
+     "de": "Und lernst du immer noch Spanisch?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Todos los días. Y volví a ver el juego de los Leones por internet.",
+     "de": "Klar! Jeden Tag. Und ich habe mir wieder das Spiel der Leones im Internet angesehen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡No me digas! ¿Te volviste fanático del béisbol?",
+     "de": "Was du nicht sagst! Bist du Baseballfan geworden?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Andrés no deja de mandarme videos. ¡Ya no tengo opción!",
+     "de": "Andrés hört nicht auf, mir Videos zu schicken. Ich habe keine Wahl mehr!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Jajaja. Oye, estoy a punto de entrar a una reunión. ¿Hablamos el sábado?",
+     "de": "Haha. Hör mal, ich muss gleich in eine Besprechung. Reden wir am Samstag?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! Cuando salgas, escríbeme.",
+     "de": "Perfekt! Wenn du rauskommst, schreib mir."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Gerade eben: acabar de",
+   "text": "Etwas ist vor einem Moment passiert."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das deutsche „gerade eben“ ist im Spanischen ein Verb"
+    },
+    {
+     "es": "acabar de"
+    },
+    {
+     "de": "plus Infinitiv."
+    },
+    {
+     "es": "Acabo de llegar."
+    },
+    {
+     "de": "Ich bin gerade angekommen. Wörtlich: Ich beende anzukommen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin gerade angekommen.",
+   "es": "Acabo de llegar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe gerade gegessen.",
+   "es": "Acabo de comer."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat gerade angerufen.",
+   "es": "Andrés acaba de llamar."
+  },
+  {
+   "type": "practice",
+   "de": "Wir sind gerade aufgewacht.",
+   "es": "Acabamos de despertarnos.",
+   "alt": [
+    "Nos acabamos de despertar."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der Bus ist gerade abgefahren.",
+   "es": "El autobús acaba de salir."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du gerade „Arepas“ gesagt?",
+   "es": "¿Acabas de decir „arepas“?"
+  },
+  {
+   "type": "pattern",
+   "title": "Gerade eben",
+   "formula": "Acabo de …",
+   "es": "Acabo de {accion}.",
+   "de": "Ich habe gerade {accion}.",
+   "slots": {
+    "accion": [
+     {
+      "es": "comer",
+      "de": "gegessen"
+     },
+     {
+      "es": "hablar con Rosa",
+      "de": "mit Rosa gesprochen"
+     },
+     {
+      "es": "ver una película",
+      "de": "einen Film gesehen"
+     },
+     {
+      "es": "terminar el trabajo",
+      "de": "die Arbeit fertig gemacht"
+     },
+     {
+      "es": "leer tu mensaje",
+      "de": "deine Nachricht gelesen"
+     },
+     {
+      "es": "hacer café",
+      "de": "Kaffee gemacht"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Wieder und immer noch",
+   "text": "volver a und seguir"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wieder etwas tun"
+    },
+    {
+     "es": "volver a"
+    },
+    {
+     "de": "plus Infinitiv."
+    },
+    {
+     "es": "Volví a llamar."
+    },
+    {
+     "de": "Ich habe nochmal angerufen. Und immer noch"
+    },
+    {
+     "es": "seguir"
+    },
+    {
+     "de": "plus -ando oder -iendo."
+    },
+    {
+     "es": "Sigo esperando."
+    },
+    {
+     "de": "Ich warte immer noch."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe nochmal angerufen.",
+   "es": "Volví a llamar."
+  },
+  {
+   "type": "practice",
+   "de": "Ich will wieder nach Venezuela fahren.",
+   "es": "Quiero volver a ir a Venezuela."
+  },
+  {
+   "type": "practice",
+   "de": "Es hat wieder angefangen zu regnen.",
+   "es": "Volvió a llover."
+  },
+  {
+   "type": "practice",
+   "de": "Lies es nochmal!",
+   "es": "¡Vuelve a leerlo!",
+   "alt": [
+    "¡Léelo otra vez!"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich warte immer noch.",
+   "es": "Sigo esperando."
+  },
+  {
+   "type": "practice",
+   "de": "Arbeitest du immer noch in Wien?",
+   "es": "¿Sigues trabajando en Viena?"
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet immer noch.",
+   "es": "Sigue lloviendo."
+  },
+  {
+   "type": "practice",
+   "de": "Rosa wohnt immer noch in Acarigua.",
+   "es": "Rosa sigue viviendo en Acarigua."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Sigo trabajando.",
+     "de": "Ich arbeite immer noch."
+    },
+    {
+     "es": "Todavía trabajo.",
+     "de": "Ich arbeite noch."
+    },
+    {
+     "es": "Ya no trabajo.",
+     "de": "Ich arbeite nicht mehr."
+    }
+   ],
+   "question": "Welche Sätze bedeuten fast dasselbe?",
+   "options": [
+    "Sigo trabajando und Todavía trabajo",
+    "Sigo trabajando und Ya no trabajo",
+    "Alle drei"
+   ],
+   "answer": 0,
+   "explanation": "seguir + -ando ist die lebendigere Variante von todavía. Gegenteil: ya no."
+  },
+  {
+   "type": "build",
+   "de": "Es regnet immer noch.",
+   "es": "Sigue lloviendo",
+   "extra": [
+    "llover",
+    "volvió"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Aufhören und anfangen",
+   "text": "dejar de, empezar a, estar a punto de"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Aufhören"
+    },
+    {
+     "es": "dejar de"
+    },
+    {
+     "de": "plus Infinitiv."
+    },
+    {
+     "es": "Dejé de fumar."
+    },
+    {
+     "de": "Anfangen"
+    },
+    {
+     "es": "empezar a."
+    },
+    {
+     "de": "Und kurz davor sein"
+    },
+    {
+     "es": "estar a punto de."
+    },
+    {
+     "es": "Estoy a punto de salir."
+    },
+    {
+     "de": "Ich bin gerade dabei zu gehen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe mit dem Rauchen aufgehört.",
+   "es": "Dejé de fumar."
+  },
+  {
+   "type": "practice",
+   "de": "Hör auf, mich zu ärgern!",
+   "es": "¡Deja de molestarme!"
+  },
+  {
+   "type": "practice",
+   "de": "Es hat aufgehört zu regnen.",
+   "es": "Dejó de llover.",
+   "alt": [
+    "Paró de llover."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe angefangen, Gitarre zu lernen.",
+   "es": "Empecé a aprender guitarra.",
+   "alt": [
+    "Empecé a estudiar guitarra."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin gerade dabei zu gehen.",
+   "es": "Estoy a punto de salir."
+  },
+  {
+   "type": "practice",
+   "de": "Der Film fängt gleich an.",
+   "es": "La película está a punto de empezar."
+  },
+  {
+   "type": "grammar",
+   "title": "Verbgruppen",
+   "header": [
+    "Spanisch",
+    "Bedeutung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "acabar de + Infinitiv",
+     "gerade eben",
+     "Acabo de llegar."
+    ],
+    [
+     "volver a + Infinitiv",
+     "wieder",
+     "Volví a llamar."
+    ],
+    [
+     "seguir + -ando/-iendo",
+     "immer noch",
+     "Sigo esperando."
+    ],
+    [
+     "dejar de + Infinitiv",
+     "aufhören",
+     "Dejé de fumar."
+    ],
+    [
+     "empezar a + Infinitiv",
+     "anfangen",
+     "Empecé a correr."
+    ],
+    [
+     "estar a punto de + Infinitiv",
+     "kurz davor sein",
+     "Estoy a punto de salir."
+    ]
+   ],
+   "note": "Das erste Verb wird ganz normal gebeugt, in jeder Zeit. Das zweite bleibt im Infinitiv oder in der -ando-Form.",
+   "speak": [
+    2
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "acabo de",
+     "de": "ich habe gerade"
+    },
+    {
+     "es": "vuelvo a",
+     "de": "ich … wieder"
+    },
+    {
+     "es": "sigo",
+     "de": "ich … immer noch"
+    },
+    {
+     "es": "dejo de",
+     "de": "ich höre auf"
+    },
+    {
+     "es": "estoy a punto de",
+     "de": "ich bin kurz davor"
+    }
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Dejé de tomar café, pero sigo tomando mucho té.",
+   "options": [
+    "Ich trinke keinen Kaffee mehr, aber immer noch viel Tee.",
+    "Ich habe wieder angefangen, Kaffee und Tee zu trinken.",
+    "Ich trinke gerade einen Kaffee und dann einen Tee."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Von Oktober bis Jänner läuft in Venezuela die Baseball-Liga. Die größte Rivalität: die"
+    },
+    {
+     "es": "Leones del Caracas"
+    },
+    {
+     "de": "gegen die"
+    },
+    {
+     "es": "Navegantes del Magallanes."
+    },
+    {
+     "de": "Bei einem Spiel der beiden ist das halbe Land vor dem Fernseher. Baseball ist dort der Volkssport, nicht Fußball."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "quiz",
+   "question": "Welcher Sport ist in Venezuela der traditionelle Volkssport?",
+   "options": [
+    "Baseball",
+    "Fußball",
+    "Basketball"
+   ],
+   "answer": 0,
+   "explanation": "Baseball. Viele Venezolaner spielen sogar in der nordamerikanischen Profiliga."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "Acabo de hablar con Rosa. Sigue enferma.",
+   "options": [
+    "Ich habe gerade mit Rosa gesprochen. Sie ist immer noch krank.",
+    "Ich spreche gleich mit Rosa. Sie ist wieder krank.",
+    "Rosa hat mich angerufen. Sie ist nicht mehr krank."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Volvimos a ver el juego de los Leones.",
+   "options": [
+    "Wir haben uns das Spiel der Leones nochmal angesehen.",
+    "Wir haben aufgehört, die Leones zu sehen.",
+    "Wir sehen uns immer noch die Leones an."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Hast du wieder angefangen zu laufen?",
+   "es": "¿Volviste ___ correr?",
+   "options": [
+    "a",
+    "de",
+    "en"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa sieht, dass du die Jacke anhast.",
+   "speaker": "Rosa",
+   "prompt": "¿Ya te vas, mijo?",
+   "accepted": [
+    "a punto de",
+    "si",
+    "ya me voy",
+    "acabo de"
+   ],
+   "tip": "Zum Beispiel: Sí, Rosa, estoy a punto de salir.",
+   "female": true
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Früher habe ich geraucht, aber ich habe vor zwei Jahren aufgehört.",
+   "es": "Antes fumaba, pero dejé de fumar hace dos años.",
+   "note": "🔁 Lektion 39 + 46"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe gerade den besten Kaffee meines Lebens getrunken.",
+   "es": "Acabo de tomar el mejor café de mi vida.",
+   "note": "🔁 Lektion 38 + 46"
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich nach Wien zurückkomme, werde ich weiter Spanisch lernen.",
+   "es": "Cuando vuelva a Viena, voy a seguir estudiando español.",
+   "note": "🔁 Lektion 43 + 46"
+  },
+  {
+   "type": "practice",
+   "de": "Könntest du das nochmal sagen?",
+   "es": "¿Podrías volver a decirlo?",
+   "alt": [
+    "¿Podrías repetirlo?"
+   ],
+   "note": "🔁 Lektion 44 + 46"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "Llegué hace un momento.",
+   "task": "Sag es mit acabar de.",
+   "es": "Acabo de llegar.",
+   "de": "Ich bin gerade angekommen."
+  },
+  {
+   "type": "transform",
+   "from": "Todavía trabajo en Viena.",
+   "task": "Sag es mit seguir.",
+   "es": "Sigo trabajando en Viena.",
+   "de": "Ich arbeite immer noch in Wien."
+  },
+  {
+   "type": "transform",
+   "from": "Llamé otra vez.",
+   "task": "Sag es mit volver a.",
+   "es": "Volví a llamar.",
+   "de": "Ich habe nochmal angerufen."
+  },
+  {
+   "type": "transform",
+   "from": "Ya no fumo.",
+   "task": "Sag es mit dejar de, in der Vergangenheit.",
+   "es": "Dejé de fumar.",
+   "de": "Ich habe aufgehört zu rauchen."
+  },
+  {
+   "type": "transform",
+   "from": "Acabo de comer.",
+   "task": "Mach daraus „wir“.",
+   "es": "Acabamos de comer.",
+   "de": "Wir haben gerade gegessen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, ob du den Film schon gesehen hast.",
+   "speaker": "Andrés",
+   "prompt": "¿Viste la película que te recomendé?",
+   "accepted": [
+    "acabo de",
+    "volvi a",
+    "todavia",
+    "la vi",
+    "no"
+   ],
+   "tip": "Zum Beispiel: ¡Sí, acabo de verla! Y quiero volver a verla."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl, was sich bei dir im letzten Jahr verändert hat: etwas, das du gerade gemacht hast, etwas, das du immer noch tust, etwas, womit du aufgehört hast, und etwas, das du wieder tun willst.",
+   "checks": [
+    {
+     "label": "Gerade eben",
+     "keywords": [
+      "acabo de",
+      "acabamos de"
+     ]
+    },
+    {
+     "label": "Immer noch",
+     "keywords": [
+      "sigo",
+      "seguimos"
+     ]
+    },
+    {
+     "label": "Aufgehört",
+     "keywords": [
+      "deje de",
+      "dejamos de"
+     ]
+    },
+    {
+     "label": "Wieder",
+     "keywords": [
+      "volver a",
+      "volvi a",
+      "vuelvo a"
+     ]
+    }
+   ],
+   "example": "Acabo de terminar un curso de español. Sigo corriendo tres veces por semana. Dejé de comer tanto chocolate. Y quiero volver a ir a Venezuela el próximo año."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "acabar de",
+     "de": "gerade eben (etwas getan haben)"
+    },
+    {
+     "es": "volver a",
+     "de": "wieder, nochmal (tun)"
+    },
+    {
+     "es": "seguir + -ando",
+     "de": "immer noch (tun)"
+    },
+    {
+     "es": "dejar de",
+     "de": "aufhören zu"
+    },
+    {
+     "es": "empezar a",
+     "de": "anfangen zu"
+    },
+    {
+     "es": "estar a punto de",
+     "de": "kurz davor sein"
+    },
+    {
+     "es": "fumar",
+     "de": "rauchen"
+    },
+    {
+     "es": "molestar",
+     "de": "ärgern, stören"
+    },
+    {
+     "es": "despertarse",
+     "de": "aufwachen"
+    },
+    {
+     "es": "otra vez",
+     "de": "noch einmal"
+    },
+    {
+     "es": "el juego",
+     "de": "das Spiel"
+    },
+    {
+     "es": "el béisbol",
+     "de": "der Baseball"
+    },
+    {
+     "es": "agarrar",
+     "de": "erwischen, packen",
+     "note": "Lateinamerika"
+    },
+    {
+     "es": "ocupado",
+     "de": "beschäftigt"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Una llamada de Valentina",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas ist wieder in Wien. Valentina ruft aus Bogotá an.",
+   "voices": {
+    "Valentina": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Valentina",
+     "es": "¡Lukas! ¿Cómo estás? ¿Te agarré ocupado?",
+     "de": "Lukas! Wie geht's? Störe ich gerade?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, tranquila. Acabo de llegar del trabajo.",
+     "de": "Nein, alles gut. Ich bin gerade von der Arbeit gekommen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¿Y sigues estudiando español?",
+     "de": "Und lernst du immer noch Spanisch?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Claro! Todos los días. Y volví a ver el juego de los Leones por internet.",
+     "de": "Klar! Jeden Tag. Und ich habe mir wieder das Spiel der Leones im Internet angesehen."
+    },
+    {
+     "speaker": "Valentina",
+     "es": "¡No me digas! ¿Te volviste fanático del béisbol?",
+     "de": "Was du nicht sagst! Bist du Baseballfan geworden?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Andrés no deja de mandarme videos. ¡Ya no tengo opción!",
+     "de": "Andrés hört nicht auf, mir Videos zu schicken. Ich habe keine Wahl mehr!"
+    },
+    {
+     "speaker": "Valentina",
+     "es": "Jajaja. Oye, estoy a punto de entrar a una reunión. ¿Hablamos el sábado?",
+     "de": "Haha. Hör mal, ich muss gleich in eine Besprechung. Reden wir am Samstag?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Perfecto! Cuando salgas, escríbeme.",
+     "de": "Perfekt! Wenn du rauskommst, schreib mir."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum schaut Lukas jetzt Baseball?",
+   "options": [
+    "Andrés schickt ihm ständig Videos",
+    "Seine Frau ist ein großer Fan",
+    "Er spielt selbst in Wien"
+   ],
+   "answer": 0,
+   "explanation": "„Andrés no deja de mandarme videos.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum muss Valentina auflegen?",
+   "options": [
+    "Sie muss gleich in eine Besprechung",
+    "Ihr Akku ist leer",
+    "Sie fährt zum Flughafen"
+   ],
+   "answer": 0,
+   "explanation": "„Estoy a punto de entrar a una reunión.“"
+  }
+ ]
+}

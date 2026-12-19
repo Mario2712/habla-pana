@@ -1355,11 +1355,67 @@
    {
     "type": "text",
     "de": "Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, ¡Que disfrutes!, ¡Que descanses!"
+   },
+   {
+    "type": "text",
+    "de": "Nach cuando, en cuanto und hasta que steht die Wunschform, wenn es um etwas Künftiges geht. Bei Gewohnheiten und in der Vergangenheit nicht.",
+    "after": 43
+   },
+   {
+    "type": "table",
+    "header": [
+     "Gewohnheit",
+     "Zukunft",
+     "Vergangenheit"
+    ],
+    "rows": [
+     [
+      "Cuando llego, …",
+      "Cuando llegue, …",
+      "Cuando llegué, …"
+     ],
+     [
+      "Cuando tengo tiempo, …",
+      "Cuando tenga tiempo, …",
+      "Cuando tuve tiempo, …"
+     ]
+    ],
+    "speak": [
+     0,
+     1,
+     2
+    ],
+    "after": 43
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¡Avísame cuando llegues!",
+      "de": "Sag Bescheid, wenn du ankommst!"
+     },
+     {
+      "es": "En cuanto pueda, te llamo.",
+      "de": "Sobald ich kann, rufe ich dich an."
+     },
+     {
+      "es": "Te espero hasta que vuelvas.",
+      "de": "Ich warte, bis du zurückkommst."
+     }
+    ],
+    "after": 43
+   },
+   {
+    "type": "text",
+    "de": "Auch eine Bitte weitererzählen geht mit der Wunschform: Rosa dice que la llames. (Rosa sagt, du sollst sie anrufen.)",
+    "after": 48
    }
   ],
   "lessons": [
    32,
-   35
+   35,
+   43,
+   48
   ],
   "quiz": [
    {
@@ -2069,6 +2125,667 @@
     "options": [
      "Trabajo en un banco.",
      "Estoy trabajando en un banco siempre."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "konditional",
+  "title": "Möglichkeitsform (würde)",
+  "cover": "🎩",
+  "after": 44,
+  "intro": "Mit der Möglichkeitsform bittest du höflich, gibst Ratschläge und träumst: Ich würde …, könnten Sie …?",
+  "blocks": [
+   {
+    "type": "text",
+    "de": "Bildung: an den ganzen Infinitiv kommen die Endungen -ía, -ías, -ía, -íamos, -ían. Gleich für alle Verben."
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "hablar",
+     "comer",
+     "vivir"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablaría",
+      "comería",
+      "viviría"
+     ],
+     [
+      "tú",
+      "hablarías",
+      "comerías",
+      "vivirías"
+     ],
+     [
+      "él / ella / usted",
+      "hablaría",
+      "comería",
+      "viviría"
+     ],
+     [
+      "nosotros",
+      "hablaríamos",
+      "comeríamos",
+      "viviríamos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablarían",
+      "comerían",
+      "vivirían"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Unregelmäßig sind genau die Stämme aus dem Futur: poder → podría, tener → tendría, hacer → haría, decir → diría, querer → querría, salir → saldría, venir → vendría, saber → sabría, poner → pondría."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¿Podría ayudarme, por favor?",
+      "de": "Könnten Sie mir bitte helfen?"
+     },
+     {
+      "es": "Me gustaría reservar una habitación.",
+      "de": "Ich würde gern ein Zimmer reservieren."
+     },
+     {
+      "es": "¿Sería posible llegar más tarde?",
+      "de": "Wäre es möglich, später anzukommen?"
+     },
+     {
+      "es": "Yo que tú, iría al médico.",
+      "de": "Ich an deiner Stelle würde zum Arzt gehen."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Venezolanische Höflichkeit ohne Konditional: ¿Será que me puedes ayudar? Klingt genauso freundlich."
+   }
+  ],
+  "lessons": [
+   44
+  ],
+  "quiz": [
+   {
+    "question": "„Könnten Sie mir helfen?“",
+    "options": [
+     "¿Podría ayudarme?",
+     "¿Podería ayudarme?",
+     "¿Pudiera ayudarme?"
+    ],
+    "answer": 0,
+    "explanation": "poder → podr- + ía"
+   },
+   {
+    "question": "„Ich hätte mehr Zeit.“",
+    "options": [
+     "Tendría más tiempo.",
+     "Tenería más tiempo.",
+     "Tenía más tiempo."
+    ],
+    "answer": 0,
+    "explanation": "tener → tendr-"
+   },
+   {
+    "question": "„Was würdest du tun?“",
+    "options": [
+     "¿Qué harías?",
+     "¿Qué hacerías?",
+     "¿Qué hacías?"
+    ],
+    "answer": 0,
+    "explanation": "hacer → har-"
+   },
+   {
+    "question": "„Wir würden gern kommen.“",
+    "options": [
+     "Nos gustaría venir.",
+     "Nos gustaríamos venir.",
+     "Gustaríamos venir."
+    ],
+    "answer": 0,
+    "explanation": "gustar richtet sich nach dem, was gefällt."
+   },
+   {
+    "question": "„Ich an deiner Stelle würde nicht fahren.“",
+    "options": [
+     "Yo que tú, no iría.",
+     "Yo que tú, no iré.",
+     "Yo que tú, no voy a ir nunca."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "relativ",
+  "title": "Relativsätze: que, donde, lo que",
+  "cover": "🔗",
+  "after": 45,
+  "intro": "Mit einem Relativsatz beschreibst du Personen, Dinge und Orte genauer: die Frau, die …, das Dorf, wo …",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Wort",
+     "Wofür",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "que",
+      "Personen und Dinge",
+      "la señora que vende arepas"
+     ],
+     [
+      "donde",
+      "Orte",
+      "el pueblo donde nació"
+     ],
+     [
+      "lo que",
+      "das, was",
+      "lo que más me gusta"
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Anders als im Deutschen ändert sich que nicht: der, die, das, den, dem heißen alle que. Und das Verb steht nicht am Ende."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "El chamo que está a la derecha es mi primo.",
+      "de": "Der Typ, der rechts steht, ist mein Cousin."
+     },
+     {
+      "es": "El libro que me regalaste es muy bueno.",
+      "de": "Das Buch, das du mir geschenkt hast, ist sehr gut."
+     },
+     {
+      "es": "Esta es la casa donde vivo.",
+      "de": "Das ist das Haus, wo ich wohne."
+     },
+     {
+      "es": "No entiendo lo que dices.",
+      "de": "Ich verstehe nicht, was du sagst."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Mit Artikel betont man, wer gemeint ist: el que, la que (der/die, welcher/welche): Es el tío Ramón, el que hace el mejor queso."
+   },
+   {
+    "type": "text",
+    "de": "Zum Umschreiben eines fehlenden Wortes: Es una cosa que sirve para … / Es un lugar donde … / Es una persona que …",
+    "after": 41
+   }
+  ],
+  "lessons": [
+   41,
+   45
+  ],
+  "quiz": [
+   {
+    "question": "„Die Frau, die Arepas verkauft“",
+    "options": [
+     "la señora que vende arepas",
+     "la señora quien vende arepas",
+     "la señora donde vende arepas"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Das Dorf, wo sie geboren wurde“",
+    "options": [
+     "el pueblo donde nació",
+     "el pueblo que nació",
+     "el pueblo lo que nació"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Was mir am besten gefällt …“",
+    "options": [
+     "Lo que más me gusta …",
+     "Que más me gusta …",
+     "El que más me gusta es la gente."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Das Buch, das du mir geschenkt hast“",
+    "options": [
+     "el libro que me regalaste",
+     "el libro que me regalaste lo",
+     "el libro lo que me regalaste"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Alles, was du brauchst“",
+    "options": [
+     "todo lo que necesitas",
+     "todo que necesitas",
+     "todo lo necesitas"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "verbgruppen",
+  "title": "Verbgruppen: acabar de, volver a, seguir …",
+  "cover": "🔄",
+  "after": 46,
+  "intro": "Viele deutsche Wörter wie gerade, wieder, immer noch oder aufhören drückt das Spanische mit einem Hilfsverb aus.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Spanisch",
+     "Bedeutung",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "acabar de + Infinitiv",
+      "gerade eben",
+      "Acabo de llegar."
+     ],
+     [
+      "volver a + Infinitiv",
+      "wieder",
+      "Volví a llamar."
+     ],
+     [
+      "seguir + -ando/-iendo",
+      "immer noch",
+      "Sigo esperando."
+     ],
+     [
+      "dejar de + Infinitiv",
+      "aufhören",
+      "Dejé de fumar."
+     ],
+     [
+      "empezar a + Infinitiv",
+      "anfangen",
+      "Empecé a correr."
+     ],
+     [
+      "estar a punto de + Infinitiv",
+      "kurz davor sein",
+      "Estoy a punto de salir."
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Das erste Verb wird ganz normal gebeugt, in jeder Zeit: Acabamos de comer. Volvió a llover. Seguía lloviendo."
+   },
+   {
+    "type": "text",
+    "de": "Die kleinen Wörter sind fest: acabar de, volver a, dejar de, empezar a. Nur seguir steht ohne Präposition, dafür mit der -ando-Form."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Rosa sigue viviendo en Acarigua.",
+      "de": "Rosa wohnt immer noch in Acarigua."
+     },
+     {
+      "es": "Quiero volver a ir a Venezuela.",
+      "de": "Ich will wieder nach Venezuela fahren."
+     },
+     {
+      "es": "Dejó de llover.",
+      "de": "Es hat aufgehört zu regnen."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   46
+  ],
+  "quiz": [
+   {
+    "question": "„Ich bin gerade angekommen.“",
+    "options": [
+     "Acabo de llegar.",
+     "Acabo a llegar.",
+     "Acabo llegando."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Es regnet immer noch.“",
+    "options": [
+     "Sigue lloviendo.",
+     "Sigue a llover.",
+     "Sigue de llover."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich habe nochmal angerufen.“",
+    "options": [
+     "Volví a llamar.",
+     "Volví de llamar.",
+     "Volví llamando."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Sie hat aufgehört zu rauchen.“",
+    "options": [
+     "Dejó de fumar.",
+     "Dejó a fumar.",
+     "Dejó fumando."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Der Film fängt gleich an.“",
+    "options": [
+     "La película está a punto de empezar.",
+     "La película acaba de empezar.",
+     "La película sigue empezando."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "zufall",
+  "title": "Missgeschicke: se me olvidó",
+  "cover": "🙈",
+  "after": 47,
+  "intro": "Wenn einem etwas passiert, ohne dass man es wollte, sagt man: Es hat sich mir … Das Ding ist das Subjekt.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Wem?",
+     "Ein Ding",
+     "Mehrere Dinge"
+    ],
+    "rows": [
+     [
+      "mir",
+      "se me cayó",
+      "se me cayeron"
+     ],
+     [
+      "dir",
+      "se te cayó",
+      "se te cayeron"
+     ],
+     [
+      "ihm, ihr, Ihnen",
+      "se le cayó",
+      "se le cayeron"
+     ],
+     [
+      "uns",
+      "se nos cayó",
+      "se nos cayeron"
+     ],
+     [
+      "ihnen, euch",
+      "se les cayó",
+      "se les cayeron"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Reihenfolge: se + me/te/le/nos/les + Verb. Das Verb richtet sich nach dem Ding, nicht nach der Person: Se me cayó el vaso. Se me cayeron las llaves."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Se me olvidó.",
+      "de": "Ich habe es vergessen."
+     },
+     {
+      "es": "Se me perdió la cartera.",
+      "de": "Ich habe die Geldbörse verloren."
+     },
+     {
+      "es": "Se nos acabó el dinero.",
+      "de": "Uns ist das Geld ausgegangen."
+     },
+     {
+      "es": "Se me quedó el paraguas en el autobús.",
+      "de": "Ich habe den Schirm im Bus liegen lassen."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Ohne Person: Se fue la luz (Stromausfall), Se dañó la nevera (der Kühlschrank ist kaputt, Venezuela)."
+   }
+  ],
+  "lessons": [
+   47
+  ],
+  "quiz": [
+   {
+    "question": "„Mir sind die Schlüssel runtergefallen.“",
+    "options": [
+     "Se me cayeron las llaves.",
+     "Se me cayó las llaves.",
+     "Me se cayeron las llaves."
+    ],
+    "answer": 0,
+    "explanation": "Mehrere Schlüssel: cayeron. Und immer se vor me."
+   },
+   {
+    "question": "„Hast du es vergessen?“",
+    "options": [
+     "¿Se te olvidó?",
+     "¿Te se olvidó?",
+     "¿Se olvidaste?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ihm ist das Handy kaputtgegangen.“",
+    "options": [
+     "Se le rompió el teléfono.",
+     "Se lo rompió el teléfono.",
+     "Se me rompió el teléfono a él."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Der Strom ist weg!“",
+    "options": [
+     "¡Se fue la luz!",
+     "¡Se cayó la luz!",
+     "¡Se me rompió la luz!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Uns ist das Geld ausgegangen.“",
+    "options": [
+     "Se nos acabó el dinero.",
+     "Se nos acabamos el dinero.",
+     "Nos se acabó el dinero."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "rede",
+  "title": "Weitererzählen: me dijo que …",
+  "cover": "🗣️",
+  "after": 48,
+  "intro": "Was jemand gesagt oder gefragt hat, gibst du mit dice que, dijo que oder preguntó si weiter.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Gesagt",
+     "Er sagt, dass …",
+     "Er hat gesagt, dass …"
+    ],
+    "rows": [
+     [
+      "Estoy cansado.",
+      "dice que está cansado",
+      "dijo que estaba cansado"
+     ],
+     [
+      "Tengo hambre.",
+      "dice que tiene hambre",
+      "dijo que tenía hambre"
+     ],
+     [
+      "Voy a llamar.",
+      "dice que va a llamar",
+      "dijo que iba a llamar"
+     ],
+     [
+      "¿Quieres café?",
+      "pregunta si quiero café",
+      "preguntó si quería café"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Nach dice que bleibt die Zeit gleich. Nach dijo que rückt die Gegenwart ins Imperfekt: está → estaba, va a → iba a."
+   },
+   {
+    "type": "text",
+    "de": "Ja-Nein-Fragen mit si (ob, ohne Akzent): Me preguntó si quería café. Andere Fragen behalten ihr Fragewort: Me preguntó dónde vivía."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Andrés me dijo que venía el sábado.",
+      "de": "Andrés hat mir gesagt, dass er am Samstag kommt."
+     },
+     {
+      "es": "Valentina dice que te manda saludos.",
+      "de": "Valentina lässt dich grüßen."
+     },
+     {
+      "es": "Me contó que vivía en España.",
+      "de": "Er hat mir erzählt, dass er in Spanien gewohnt hat."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Im Alltag bleibt nach dijo que oft die Gegenwart, wenn es noch stimmt: Me dijo que viene mañana. Auch das ist richtig."
+   }
+  ],
+  "lessons": [
+   48
+  ],
+  "quiz": [
+   {
+    "question": "„Er hat gesagt, dass er müde ist.“",
+    "options": [
+     "Dijo que estaba cansado.",
+     "Dijo que esté cansado.",
+     "Dijo si estaba cansado."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Sie hat mich gefragt, ob ich Kaffee will.“",
+    "options": [
+     "Me preguntó si quería café.",
+     "Me preguntó que quería café.",
+     "Me preguntó sí quería café."
+    ],
+    "answer": 0,
+    "explanation": "si = ob, ohne Akzent"
+   },
+   {
+    "question": "„Er hat gesagt, dass es regnen wird.“",
+    "options": [
+     "Dijo que iba a llover.",
+     "Dijo que fue a llover.",
+     "Dijo que vaya a llover."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Rosa sagt, dass sie Hunger hat.“",
+    "options": [
+     "Rosa dice que tiene hambre.",
+     "Rosa dice que tenía hambre.",
+     "Rosa dijo si tiene hambre."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Er hat mich gefragt, wo ich wohne.“",
+    "options": [
+     "Me preguntó dónde vivía.",
+     "Me preguntó si dónde vivía.",
+     "Me preguntó que vivía."
     ],
     "answer": 0,
     "explanation": ""

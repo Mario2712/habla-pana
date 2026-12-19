@@ -1,0 +1,134 @@
+{
+ "id": "s20-ferreteria",
+ "title": "In der Eisenwarenhandlung",
+ "subtitle": "Ein fehlendes Wort umschreiben",
+ "cover": "🔧",
+ "after": 41,
+ "setting": "Bei Rosa tropft der Wasserhahn. Du sollst in der Ferretería etwas kaufen, aber du kennst kein einziges Wort dafür.",
+ "voices": {
+  "Ferretero": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Ferretero",
+   "es": "¡Buenas! ¿En qué le puedo ayudar?",
+   "de": "Hallo! Wie kann ich Ihnen helfen?",
+   "task": "Gewinn Zeit und sag, dass dir das Wort fehlt.",
+   "options": [
+    {
+     "label": "Zeit gewinnen",
+     "keywords": [
+      "este",
+      "a ver",
+      "como se dice",
+      "no se como",
+      "no me acuerdo"
+     ],
+     "example": "Este… no sé cómo se dice en español.",
+     "exampleDe": "Ähm … ich weiß nicht, wie man das auf Spanisch sagt.",
+     "next": "describir"
+    }
+   ]
+  },
+  "describir": {
+   "speaker": "Ferretero",
+   "es": "Tranquilo. Explíqueme para qué sirve.",
+   "de": "Keine Sorge. Erklären Sie mir, wofür es ist.",
+   "task": "Beschreib es: Es ist ein Ding, mit dem man …",
+   "options": [
+    {
+     "label": "Werkzeug",
+     "keywords": [
+      "sirve para",
+      "una cosa que",
+      "es como",
+      "se usa para"
+     ],
+     "example": "Es una cosa que sirve para cerrar bien el agua.",
+     "exampleDe": "Ein Ding, mit dem man das Wasser richtig zudreht.",
+     "next": "pregunta"
+    }
+   ]
+  },
+  "pregunta": {
+   "speaker": "Ferretero",
+   "es": "¿Una llave de paso? ¿O un empaque para el grifo?",
+   "de": "Einen Absperrhahn? Oder eine Dichtung für den Wasserhahn?",
+   "task": "Frag nach, was das zweite Wort bedeutet.",
+   "options": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "que significa",
+      "que es",
+      "como asi",
+      "empaque"
+     ],
+     "example": "¿Qué significa empaque?",
+     "exampleDe": "Was bedeutet empaque?",
+     "next": "explica"
+    }
+   ]
+  },
+  "explica": {
+   "speaker": "Ferretero",
+   "es": "Es una cosita de goma que va dentro del grifo. Cuando se daña, el grifo gotea.",
+   "de": "Ein kleines Gummiteil im Wasserhahn. Wenn es kaputt ist, tropft der Hahn.",
+   "task": "Sag, dass du genau das brauchst, und frag nach dem Preis.",
+   "options": [
+    {
+     "label": "Genau das",
+     "keywords": [
+      "lo que necesito",
+      "eso es",
+      "exacto",
+      "justo",
+      "cuanto",
+      "cuesta"
+     ],
+     "example": "¡Eso es justo lo que necesito! ¿Cuánto cuesta?",
+     "exampleDe": "Genau das brauche ich! Was kostet das?",
+     "next": "precio"
+    },
+    {
+     "label": "Lieber beides",
+     "keywords": [
+      "los dos",
+      "ambos",
+      "tambien",
+      "y la llave"
+     ],
+     "example": "Mejor me llevo los dos, por si acaso.",
+     "exampleDe": "Ich nehme lieber beides, sicherheitshalber.",
+     "next": "precio"
+    }
+   ]
+  },
+  "precio": {
+   "speaker": "Ferretero",
+   "es": "Son dos dólares. ¿Necesita algo más?",
+   "de": "Das macht zwei Dollar. Brauchen Sie noch etwas?",
+   "task": "Bedank dich und verabschiede dich.",
+   "options": [
+    {
+     "label": "Abschied",
+     "keywords": [
+      "nada mas",
+      "no gracias",
+      "gracias",
+      "eso es todo"
+     ],
+     "example": "No, gracias, eso es todo. ¡Muy amable!",
+     "exampleDe": "Nein danke, das ist alles. Sehr freundlich!",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Ferretero",
+   "es": "¡A la orden! Y ya sabe: empaque.",
+   "de": "Gern geschehen! Und jetzt wissen Sie's: empaque."
+  }
+ }
+}

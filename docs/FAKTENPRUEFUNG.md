@@ -28,6 +28,10 @@ Stand: 19.12.2026. Geprüft wurden alle Abschnitte mit Zahlen, Daten, Nummern od
 | L38 | Chigüire (Wasserschwein) größtes Nagetier; Amazonas über neun Länder | ✔ |
 | L39 | Ávila offiziell Waraira Repano seit 2010 | ✔ (Dekret 2010, Nationalpark 2011) |
 | L39 | Rund 80 % der Menschen leben in Städten, vor 70 Jahren weniger als die Hälfte | ✔ |
+| L45 | Portuguesa gilt als „granero de Venezuela“ (Mais, Reis, Zuckerrohr) | ✔ (gängige Bezeichnung, Agrarstaat der Llanos) |
+| L46 | Baseball-Saison Oktober bis Jänner, Rivalität Leones del Caracas – Navegantes del Magallanes | ✔ (LVBP) |
+| L47 | Landesweiter Stromausfall im März 2019 | ✔ (ab 7. März 2019, mehrere Tage) |
+| L48 | Rund 7,9 Millionen Menschen haben Venezuela verlassen | ✔ (UNHCR/R4V, wie L2) |
 
 ## Quellen der Websuche
 - [Venezuela: VEN 911 (lapatilla.com)](https://www.lapatilla.com/2019/09/20/regimen-de-maduro-crea-la-central-911-para-llamadas-de-emergencias/)

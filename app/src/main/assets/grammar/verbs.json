@@ -28,6 +28,11 @@
    "lesson": 34
   },
   {
+   "id": "condicional",
+   "de": "Möglichkeitsform (würde)",
+   "lesson": 44
+  },
+  {
    "id": "subjuntivo",
    "de": "Wunschform (nach ojalá, espero que)",
    "lesson": 32
@@ -85,6 +90,13 @@
      "seremos",
      "serán"
     ],
+    "condicional": [
+     "sería",
+     "serías",
+     "sería",
+     "seríamos",
+     "serían"
+    ],
     "imperativo_tu": [
      "sé"
     ],
@@ -133,6 +145,13 @@
      "estará",
      "estaremos",
      "estarán"
+    ],
+    "condicional": [
+     "estaría",
+     "estarías",
+     "estaría",
+     "estaríamos",
+     "estarían"
     ],
     "imperativo_tu": [
      "está"
@@ -183,6 +202,13 @@
      "tendremos",
      "tendrán"
     ],
+    "condicional": [
+     "tendría",
+     "tendrías",
+     "tendría",
+     "tendríamos",
+     "tendrían"
+    ],
     "imperativo_tu": [
      "ten"
     ],
@@ -231,6 +257,13 @@
      "irá",
      "iremos",
      "irán"
+    ],
+    "condicional": [
+     "iría",
+     "irías",
+     "iría",
+     "iríamos",
+     "irían"
     ],
     "imperativo_tu": [
      "ve"
@@ -281,6 +314,13 @@
      "haremos",
      "harán"
     ],
+    "condicional": [
+     "haría",
+     "harías",
+     "haría",
+     "haríamos",
+     "harían"
+    ],
     "imperativo_tu": [
      "haz"
     ],
@@ -329,6 +369,13 @@
      "podrá",
      "podremos",
      "podrán"
+    ],
+    "condicional": [
+     "podría",
+     "podrías",
+     "podría",
+     "podríamos",
+     "podrían"
     ],
     "imperativo_tu": [
      "puede"
@@ -379,6 +426,13 @@
      "querremos",
      "querrán"
     ],
+    "condicional": [
+     "querría",
+     "querrías",
+     "querría",
+     "querríamos",
+     "querrían"
+    ],
     "imperativo_tu": [
      "quiere"
     ],
@@ -427,6 +481,13 @@
      "vendrá",
      "vendremos",
      "vendrán"
+    ],
+    "condicional": [
+     "vendría",
+     "vendrías",
+     "vendría",
+     "vendríamos",
+     "vendrían"
     ],
     "imperativo_tu": [
      "ven"
@@ -477,6 +538,13 @@
      "diremos",
      "dirán"
     ],
+    "condicional": [
+     "diría",
+     "dirías",
+     "diría",
+     "diríamos",
+     "dirían"
+    ],
     "imperativo_tu": [
      "di"
     ],
@@ -525,6 +593,13 @@
      "dará",
      "daremos",
      "darán"
+    ],
+    "condicional": [
+     "daría",
+     "darías",
+     "daría",
+     "daríamos",
+     "darían"
     ],
     "imperativo_tu": [
      "da"
@@ -575,6 +650,13 @@
      "veremos",
      "verán"
     ],
+    "condicional": [
+     "vería",
+     "verías",
+     "vería",
+     "veríamos",
+     "verían"
+    ],
     "imperativo_tu": [
      "ve"
     ],
@@ -623,6 +705,13 @@
      "sabrá",
      "sabremos",
      "sabrán"
+    ],
+    "condicional": [
+     "sabría",
+     "sabrías",
+     "sabría",
+     "sabríamos",
+     "sabrían"
     ],
     "imperativo_tu": [
      "sabe"
@@ -673,6 +762,13 @@
      "pondremos",
      "pondrán"
     ],
+    "condicional": [
+     "pondría",
+     "pondrías",
+     "pondría",
+     "pondríamos",
+     "pondrían"
+    ],
     "imperativo_tu": [
      "pon"
     ],
@@ -721,6 +817,13 @@
      "saldrá",
      "saldremos",
      "saldrán"
+    ],
+    "condicional": [
+     "saldría",
+     "saldrías",
+     "saldría",
+     "saldríamos",
+     "saldrían"
     ],
     "imperativo_tu": [
      "sal"
@@ -771,6 +874,13 @@
      "conoceremos",
      "conocerán"
     ],
+    "condicional": [
+     "conocería",
+     "conocerías",
+     "conocería",
+     "conoceríamos",
+     "conocerían"
+    ],
     "imperativo_tu": [
      "conoce"
     ],
@@ -819,6 +929,13 @@
      "dormirá",
      "dormiremos",
      "dormirán"
+    ],
+    "condicional": [
+     "dormiría",
+     "dormirías",
+     "dormiría",
+     "dormiríamos",
+     "dormirían"
     ],
     "imperativo_tu": [
      "duerme"
@@ -869,6 +986,13 @@
      "pediremos",
      "pedirán"
     ],
+    "condicional": [
+     "pediría",
+     "pedirías",
+     "pediría",
+     "pediríamos",
+     "pedirían"
+    ],
     "imperativo_tu": [
      "pide"
     ],
@@ -917,6 +1041,13 @@
      "volverá",
      "volveremos",
      "volverán"
+    ],
+    "condicional": [
+     "volvería",
+     "volverías",
+     "volvería",
+     "volveríamos",
+     "volverían"
     ],
     "imperativo_tu": [
      "vuelve"
@@ -967,6 +1098,13 @@
      "empezaremos",
      "empezarán"
     ],
+    "condicional": [
+     "empezaría",
+     "empezarías",
+     "empezaría",
+     "empezaríamos",
+     "empezarían"
+    ],
     "imperativo_tu": [
      "empieza"
     ],
@@ -1015,6 +1153,13 @@
      "llegará",
      "llegaremos",
      "llegarán"
+    ],
+    "condicional": [
+     "llegaría",
+     "llegarías",
+     "llegaría",
+     "llegaríamos",
+     "llegarían"
     ],
     "imperativo_tu": [
      "llega"
@@ -1065,6 +1210,13 @@
      "pagaremos",
      "pagarán"
     ],
+    "condicional": [
+     "pagaría",
+     "pagarías",
+     "pagaría",
+     "pagaríamos",
+     "pagarían"
+    ],
     "imperativo_tu": [
      "paga"
     ],
@@ -1113,6 +1265,13 @@
      "buscará",
      "buscaremos",
      "buscarán"
+    ],
+    "condicional": [
+     "buscaría",
+     "buscarías",
+     "buscaría",
+     "buscaríamos",
+     "buscarían"
     ],
     "imperativo_tu": [
      "busca"
@@ -1163,6 +1322,13 @@
      "hablaremos",
      "hablarán"
     ],
+    "condicional": [
+     "hablaría",
+     "hablarías",
+     "hablaría",
+     "hablaríamos",
+     "hablarían"
+    ],
     "imperativo_tu": [
      "habla"
     ],
@@ -1212,6 +1378,13 @@
      "comeremos",
      "comerán"
     ],
+    "condicional": [
+     "comería",
+     "comerías",
+     "comería",
+     "comeríamos",
+     "comerían"
+    ],
     "imperativo_tu": [
      "come"
     ],
@@ -1260,6 +1433,13 @@
      "vivirá",
      "viviremos",
      "vivirán"
+    ],
+    "condicional": [
+     "viviría",
+     "vivirías",
+     "viviría",
+     "viviríamos",
+     "vivirían"
     ],
     "imperativo_tu": [
      "vive"

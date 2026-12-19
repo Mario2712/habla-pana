@@ -12,7 +12,7 @@ import kotlinx.coroutines.runBlocking
 class LessonRepository(private val context: Context) {
     val all: List<Lesson> by lazy {
         val files = context.assets.list("lessons").orEmpty().filter { it.endsWith(".json") }
-        // Die Dateien parallel einlesen: 40 Lektionen, auf allen Kernen verteilt
+        // Die Dateien parallel einlesen, auf allen Kernen verteilt
         runBlocking(Dispatchers.Default) {
             files.map { name ->
                 async {
@@ -29,7 +29,7 @@ class LessonRepository(private val context: Context) {
         }.sortedBy { it.number }
     }
 
-    /** Alle Lektionen: die 40 Hauptlektionen und der Werkzeugkasten */
+    /** Alle Lektionen: die Hauptlektionen und der Werkzeugkasten */
     val everything: List<Lesson> get() = all + toolbox
 
     /** Lektionen nach Kapitel gruppiert, einmal berechnet. */

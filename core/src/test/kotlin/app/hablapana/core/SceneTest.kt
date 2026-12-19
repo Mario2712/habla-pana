@@ -38,7 +38,7 @@ class SceneTest {
         val problems = scenes.flatMap { Scenes.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
         assertEquals(scenes.size, scenes.map { it.id }.toSet().size)
-        assertTrue(scenes.all { it.after in 1..40 })
+        assertTrue(scenes.all { it.after in 1..LAST_LESSON })
     }
 
     @Test fun `jede Szene hat mindestens vier Antworten bis zum Ende`() {

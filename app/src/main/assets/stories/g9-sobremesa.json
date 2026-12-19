@@ -1,0 +1,169 @@
+{
+ "id": "g9-sobremesa",
+ "title": "Lo que me contó Ramón",
+ "subtitle": "Lukas erzählt von einem langen Nachmittag",
+ "cover": "🗣️",
+ "after": 48,
+ "intro": "Lukas schreibt am Abend in sein Notizbuch, was er heute bei Rosa erlebt hat. Diese Geschichte ist in normalem Tempo, mit allem aus Teil 4.",
+ "voices": {
+  "Erzähler": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Erzähler",
+   "es": "Hoy almorzamos en casa de Rosa. Éramos como quince personas.",
+   "de": "Heute haben wir bei Rosa zu Mittag gegessen. Wir waren etwa fünfzehn Leute."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Antes de comer se fue la luz, y a Rosa casi se le quemaron las arepas.",
+   "de": "Vor dem Essen fiel der Strom aus, und Rosa sind fast die Arepas angebrannt."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Después de comer, nadie se levantó. Así es la sobremesa: café, cuentos y risas.",
+   "de": "Nach dem Essen ist niemand aufgestanden. So ist die Sobremesa: Kaffee, Geschichten und Lachen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "El tío Ramón me preguntó si en Austria la gente también conversaba tanto.",
+   "de": "Onkel Ramón hat mich gefragt, ob die Leute in Österreich auch so viel reden."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Le dije que sí, pero que hablaban más bajito.",
+   "de": "Ich habe ihm gesagt, ja, aber leiser."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Luego me contó que su hijo vive en Chile desde hace cinco años.",
+   "de": "Dann hat er mir erzählt, dass sein Sohn seit fünf Jahren in Chile lebt."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Me dijo que al principio iba por un año, pero que ahora tiene trabajo y una novia chilena.",
+   "de": "Er hat gesagt, dass er anfangs für ein Jahr ging, aber jetzt Arbeit und eine chilenische Freundin hat."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "No supe qué decir. Al final solo dije: «Debe ser muy difícil». Y él sonrió.",
+   "de": "Ich wusste nicht, was ich sagen sollte. Am Ende sagte ich nur: „Das muss sehr schwer sein.“ Und er lächelte."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Lo que más me gustó fue cuando Andrés contó la historia de su primer viaje en avión.",
+   "de": "Am besten hat mir gefallen, als Andrés die Geschichte von seinem ersten Flug erzählte."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Se le perdió la maleta, y tuvo que pasar tres días con la misma camisa.",
+   "de": "Sein Koffer ging verloren, und er musste drei Tage im selben Hemd herumlaufen."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Todos se reían. Yo también, aunque no entendí todos los chistes.",
+   "de": "Alle haben gelacht. Ich auch, obwohl ich nicht alle Witze verstanden habe."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Cuando no sabía una palabra, decía «este…» y la explicaba con otras.",
+   "de": "Wenn ich ein Wort nicht wusste, sagte ich „este …“ und erklärte es mit anderen Wörtern."
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Rosa me dijo que hablaba como un venezolano. ¡Qué exagerada!",
+   "de": "Rosa hat gesagt, dass ich wie ein Venezolaner spreche. Sie übertreibt!"
+  },
+  {
+   "speaker": "Erzähler",
+   "es": "Cuando volvamos en diciembre, quiero conocer al hijo de Ramón. Dice que también viene.",
+   "de": "Wenn wir im Dezember wiederkommen, will ich Ramóns Sohn kennenlernen. Er sagt, dass er auch kommt."
+  }
+ ],
+ "questions": [
+  {
+   "question": "Was ist vor dem Essen passiert?",
+   "options": [
+    "Der Strom ist ausgefallen",
+    "Es hat stark geregnet",
+    "Andrés ist zu spät gekommen"
+   ],
+   "answer": 0,
+   "explanation": "„Se fue la luz.“"
+  },
+  {
+   "question": "Was hat Onkel Ramón Lukas gefragt?",
+   "options": [
+    "Ob man in Österreich auch so viel redet",
+    "Ob er Arepas mag",
+    "Wann er nach Wien zurückfliegt"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was hat Lukas geantwortet, als Ramón von seinem Sohn erzählte?",
+   "options": [
+    "Das muss sehr schwer sein",
+    "Er sollte zurückkommen",
+    "Chile ist ein schönes Land"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was ist Andrés bei seinem ersten Flug passiert?",
+   "options": [
+    "Sein Koffer ging verloren",
+    "Er hat den Flug verpasst",
+    "Ihm wurde schlecht"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was will Lukas im Dezember?",
+   "options": [
+    "Ramóns Sohn kennenlernen",
+    "In Chile Urlaub machen",
+    "Eine Sobremesa in Wien machen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "words": [
+  {
+   "es": "la sobremesa",
+   "de": "das Sitzenbleiben nach dem Essen"
+  },
+  {
+   "es": "bajito",
+   "de": "leise"
+  },
+  {
+   "es": "al principio",
+   "de": "anfangs"
+  },
+  {
+   "es": "sonreír",
+   "de": "lächeln"
+  },
+  {
+   "es": "la maleta",
+   "de": "der Koffer"
+  },
+  {
+   "es": "el chiste",
+   "de": "der Witz"
+  },
+  {
+   "es": "aunque",
+   "de": "obwohl"
+  },
+  {
+   "es": "exagerado",
+   "de": "übertreibend"
+  }
+ ]
+}

@@ -299,6 +299,19 @@ Bildung: Ich-Form der Gegenwart, -o weg, dann die „falsche“ Endung: -ar → 
 
 Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, ¡Que disfrutes!, ¡Que descanses!
 
+Nach cuando, en cuanto und hasta que steht die Wunschform, wenn es um etwas Künftiges geht. Bei Gewohnheiten und in der Vergangenheit nicht.
+
+| Gewohnheit | Zukunft | Vergangenheit |
+|---|---|---|
+| Cuando llego, … | Cuando llegue, … | Cuando llegué, … |
+| Cuando tengo tiempo, … | Cuando tenga tiempo, … | Cuando tuve tiempo, … |
+
+- **¡Avísame cuando llegues!** – Sag Bescheid, wenn du ankommst!
+- **En cuanto pueda, te llamo.** – Sobald ich kann, rufe ich dich an.
+- **Te espero hasta que vuelvas.** – Ich warte, bis du zurückkommst.
+
+Auch eine Bitte weitererzählen geht mit der Wunschform: Rosa dice que la llames. (Rosa sagt, du sollst sie anrufen.)
+
 **Kurztest:**
 
 - „Hoffentlich regnet es nicht!“ → **¡Ojalá no llueva!**
@@ -450,3 +463,150 @@ Nur für das, was gerade läuft. Für Gewohnheiten die normale Gegenwart: Trabaj
 - „Was machst du gerade?“ → **¿Qué estás haciendo?**
 - Gerundium von „leer“: → **leyendo**
 - „Ich arbeite (immer) in einer Bank.“ → **Trabajo en un banco.**
+
+## 🎩 Möglichkeitsform (würde) (ab Lektion 44)
+
+*Mit der Möglichkeitsform bittest du höflich, gibst Ratschläge und träumst: Ich würde …, könnten Sie …?*
+
+Bildung: an den ganzen Infinitiv kommen die Endungen -ía, -ías, -ía, -íamos, -ían. Gleich für alle Verben.
+
+|  | hablar | comer | vivir |
+|---|---|---|---|
+| yo | hablaría | comería | viviría |
+| tú | hablarías | comerías | vivirías |
+| él / ella / usted | hablaría | comería | viviría |
+| nosotros | hablaríamos | comeríamos | viviríamos |
+| ellos / ustedes | hablarían | comerían | vivirían |
+
+Unregelmäßig sind genau die Stämme aus dem Futur: poder → podría, tener → tendría, hacer → haría, decir → diría, querer → querría, salir → saldría, venir → vendría, saber → sabría, poner → pondría.
+
+- **¿Podría ayudarme, por favor?** – Könnten Sie mir bitte helfen?
+- **Me gustaría reservar una habitación.** – Ich würde gern ein Zimmer reservieren.
+- **¿Sería posible llegar más tarde?** – Wäre es möglich, später anzukommen?
+- **Yo que tú, iría al médico.** – Ich an deiner Stelle würde zum Arzt gehen.
+
+Venezolanische Höflichkeit ohne Konditional: ¿Será que me puedes ayudar? Klingt genauso freundlich.
+
+**Kurztest:**
+
+- „Könnten Sie mir helfen?“ → **¿Podría ayudarme?**
+- „Ich hätte mehr Zeit.“ → **Tendría más tiempo.**
+- „Was würdest du tun?“ → **¿Qué harías?**
+- „Wir würden gern kommen.“ → **Nos gustaría venir.**
+- „Ich an deiner Stelle würde nicht fahren.“ → **Yo que tú, no iría.**
+
+## 🔗 Relativsätze: que, donde, lo que (ab Lektion 45)
+
+*Mit einem Relativsatz beschreibst du Personen, Dinge und Orte genauer: die Frau, die …, das Dorf, wo …*
+
+| Wort | Wofür | Beispiel |
+|---|---|---|
+| que | Personen und Dinge | la señora que vende arepas |
+| donde | Orte | el pueblo donde nació |
+| lo que | das, was | lo que más me gusta |
+
+Anders als im Deutschen ändert sich que nicht: der, die, das, den, dem heißen alle que. Und das Verb steht nicht am Ende.
+
+- **El chamo que está a la derecha es mi primo.** – Der Typ, der rechts steht, ist mein Cousin.
+- **El libro que me regalaste es muy bueno.** – Das Buch, das du mir geschenkt hast, ist sehr gut.
+- **Esta es la casa donde vivo.** – Das ist das Haus, wo ich wohne.
+- **No entiendo lo que dices.** – Ich verstehe nicht, was du sagst.
+
+Mit Artikel betont man, wer gemeint ist: el que, la que (der/die, welcher/welche): Es el tío Ramón, el que hace el mejor queso.
+
+Zum Umschreiben eines fehlenden Wortes: Es una cosa que sirve para … / Es un lugar donde … / Es una persona que …
+
+**Kurztest:**
+
+- „Die Frau, die Arepas verkauft“ → **la señora que vende arepas**
+- „Das Dorf, wo sie geboren wurde“ → **el pueblo donde nació**
+- „Was mir am besten gefällt …“ → **Lo que más me gusta …**
+- „Das Buch, das du mir geschenkt hast“ → **el libro que me regalaste**
+- „Alles, was du brauchst“ → **todo lo que necesitas**
+
+## 🔄 Verbgruppen: acabar de, volver a, seguir … (ab Lektion 46)
+
+*Viele deutsche Wörter wie gerade, wieder, immer noch oder aufhören drückt das Spanische mit einem Hilfsverb aus.*
+
+| Spanisch | Bedeutung | Beispiel |
+|---|---|---|
+| acabar de + Infinitiv | gerade eben | Acabo de llegar. |
+| volver a + Infinitiv | wieder | Volví a llamar. |
+| seguir + -ando/-iendo | immer noch | Sigo esperando. |
+| dejar de + Infinitiv | aufhören | Dejé de fumar. |
+| empezar a + Infinitiv | anfangen | Empecé a correr. |
+| estar a punto de + Infinitiv | kurz davor sein | Estoy a punto de salir. |
+
+Das erste Verb wird ganz normal gebeugt, in jeder Zeit: Acabamos de comer. Volvió a llover. Seguía lloviendo.
+
+Die kleinen Wörter sind fest: acabar de, volver a, dejar de, empezar a. Nur seguir steht ohne Präposition, dafür mit der -ando-Form.
+
+- **Rosa sigue viviendo en Acarigua.** – Rosa wohnt immer noch in Acarigua.
+- **Quiero volver a ir a Venezuela.** – Ich will wieder nach Venezuela fahren.
+- **Dejó de llover.** – Es hat aufgehört zu regnen.
+
+**Kurztest:**
+
+- „Ich bin gerade angekommen.“ → **Acabo de llegar.**
+- „Es regnet immer noch.“ → **Sigue lloviendo.**
+- „Ich habe nochmal angerufen.“ → **Volví a llamar.**
+- „Sie hat aufgehört zu rauchen.“ → **Dejó de fumar.**
+- „Der Film fängt gleich an.“ → **La película está a punto de empezar.**
+
+## 🙈 Missgeschicke: se me olvidó (ab Lektion 47)
+
+*Wenn einem etwas passiert, ohne dass man es wollte, sagt man: Es hat sich mir … Das Ding ist das Subjekt.*
+
+| Wem? | Ein Ding | Mehrere Dinge |
+|---|---|---|
+| mir | se me cayó | se me cayeron |
+| dir | se te cayó | se te cayeron |
+| ihm, ihr, Ihnen | se le cayó | se le cayeron |
+| uns | se nos cayó | se nos cayeron |
+| ihnen, euch | se les cayó | se les cayeron |
+
+Reihenfolge: se + me/te/le/nos/les + Verb. Das Verb richtet sich nach dem Ding, nicht nach der Person: Se me cayó el vaso. Se me cayeron las llaves.
+
+- **Se me olvidó.** – Ich habe es vergessen.
+- **Se me perdió la cartera.** – Ich habe die Geldbörse verloren.
+- **Se nos acabó el dinero.** – Uns ist das Geld ausgegangen.
+- **Se me quedó el paraguas en el autobús.** – Ich habe den Schirm im Bus liegen lassen.
+
+Ohne Person: Se fue la luz (Stromausfall), Se dañó la nevera (der Kühlschrank ist kaputt, Venezuela).
+
+**Kurztest:**
+
+- „Mir sind die Schlüssel runtergefallen.“ → **Se me cayeron las llaves.**
+- „Hast du es vergessen?“ → **¿Se te olvidó?**
+- „Ihm ist das Handy kaputtgegangen.“ → **Se le rompió el teléfono.**
+- „Der Strom ist weg!“ → **¡Se fue la luz!**
+- „Uns ist das Geld ausgegangen.“ → **Se nos acabó el dinero.**
+
+## 🗣️ Weitererzählen: me dijo que … (ab Lektion 48)
+
+*Was jemand gesagt oder gefragt hat, gibst du mit dice que, dijo que oder preguntó si weiter.*
+
+| Gesagt | Er sagt, dass … | Er hat gesagt, dass … |
+|---|---|---|
+| Estoy cansado. | dice que está cansado | dijo que estaba cansado |
+| Tengo hambre. | dice que tiene hambre | dijo que tenía hambre |
+| Voy a llamar. | dice que va a llamar | dijo que iba a llamar |
+| ¿Quieres café? | pregunta si quiero café | preguntó si quería café |
+
+Nach dice que bleibt die Zeit gleich. Nach dijo que rückt die Gegenwart ins Imperfekt: está → estaba, va a → iba a.
+
+Ja-Nein-Fragen mit si (ob, ohne Akzent): Me preguntó si quería café. Andere Fragen behalten ihr Fragewort: Me preguntó dónde vivía.
+
+- **Andrés me dijo que venía el sábado.** – Andrés hat mir gesagt, dass er am Samstag kommt.
+- **Valentina dice que te manda saludos.** – Valentina lässt dich grüßen.
+- **Me contó que vivía en España.** – Er hat mir erzählt, dass er in Spanien gewohnt hat.
+
+Im Alltag bleibt nach dijo que oft die Gegenwart, wenn es noch stimmt: Me dijo que viene mañana. Auch das ist richtig.
+
+**Kurztest:**
+
+- „Er hat gesagt, dass er müde ist.“ → **Dijo que estaba cansado.**
+- „Sie hat mich gefragt, ob ich Kaffee will.“ → **Me preguntó si quería café.**
+- „Er hat gesagt, dass es regnen wird.“ → **Dijo que iba a llover.**
+- „Rosa sagt, dass sie Hunger hat.“ → **Rosa dice que tiene hambre.**
+- „Er hat mich gefragt, wo ich wohne.“ → **Me preguntó dónde vivía.**

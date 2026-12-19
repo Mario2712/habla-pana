@@ -1376,3 +1376,157 @@ Genau! Und nächstes Mal komme ich nach Wien.
 
 **[fin] Rosa:** **¡Dios te bendiga, mijo! ¡Buen viaje!**  
 Gott segne dich, mein Lieber! Gute Reise!
+
+## 🔧 In der Eisenwarenhandlung (ab Lektion 41)
+
+*Bei Rosa tropft der Wasserhahn. Du sollst in der Ferretería etwas kaufen, aber du kennst kein einziges Wort dafür.*
+
+**[start] Ferretero:** **¡Buenas! ¿En qué le puedo ayudar?**  
+Hallo! Wie kann ich Ihnen helfen?
+
+👉 Gewinn Zeit und sag, dass dir das Wort fehlt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Zeit gewinnen | **Este… no sé cómo se dice en español.** (Ähm … ich weiß nicht, wie man das auf Spanisch sagt.) | este, a ver, como se dice, no se como, no me acuerdo | describir |
+
+**[describir] Ferretero:** **Tranquilo. Explíqueme para qué sirve.**  
+Keine Sorge. Erklären Sie mir, wofür es ist.
+
+👉 Beschreib es: Es ist ein Ding, mit dem man …
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Werkzeug | **Es una cosa que sirve para cerrar bien el agua.** (Ein Ding, mit dem man das Wasser richtig zudreht.) | sirve para, una cosa que, es como, se usa para | pregunta |
+
+**[pregunta] Ferretero:** **¿Una llave de paso? ¿O un empaque para el grifo?**  
+Einen Absperrhahn? Oder eine Dichtung für den Wasserhahn?
+
+👉 Frag nach, was das zweite Wort bedeutet.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nachfragen | **¿Qué significa empaque?** (Was bedeutet empaque?) | que significa, que es, como asi, empaque | explica |
+
+**[explica] Ferretero:** **Es una cosita de goma que va dentro del grifo. Cuando se daña, el grifo gotea.**  
+Ein kleines Gummiteil im Wasserhahn. Wenn es kaputt ist, tropft der Hahn.
+
+👉 Sag, dass du genau das brauchst, und frag nach dem Preis.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Genau das | **¡Eso es justo lo que necesito! ¿Cuánto cuesta?** (Genau das brauche ich! Was kostet das?) | lo que necesito, eso es, exacto, justo, cuanto, cuesta | precio |
+| Lieber beides | **Mejor me llevo los dos, por si acaso.** (Ich nehme lieber beides, sicherheitshalber.) | los dos, ambos, tambien, y la llave | precio |
+
+**[precio] Ferretero:** **Son dos dólares. ¿Necesita algo más?**  
+Das macht zwei Dollar. Brauchen Sie noch etwas?
+
+👉 Bedank dich und verabschiede dich.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Abschied | **No, gracias, eso es todo. ¡Muy amable!** (Nein danke, das ist alles. Sehr freundlich!) | nada mas, no gracias, gracias, eso es todo | fin |
+
+**[fin] Ferretero:** **¡A la orden! Y ya sabe: empaque.**  
+Gern geschehen! Und jetzt wissen Sie's: empaque.
+
+## 🙈 Ein Tag mit Pech (ab Lektion 47)
+
+*Du kommst eine Stunde zu spät zum Treffen mit Andrés. Er wartet schon an der Plaza Bolívar.*
+
+**[start] Andrés:** **¡Chamo, por fin! ¿Qué te pasó?**  
+Mann, endlich! Was ist dir passiert?
+
+👉 Entschuldige dich und erzähl das erste Missgeschick.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Vergessen | **¡Perdón! Se me olvidaron las llaves y tuve que volver.** (Entschuldige! Ich habe die Schlüssel vergessen und musste zurück.) | se me olvido, se me olvidaron, se me quedo, se me quedaron | otro |
+| Runtergefallen | **¡Perdón! Se me cayó el teléfono y se rompió la pantalla.** (Entschuldige! Mir ist das Handy runtergefallen und der Bildschirm ist kaputt.) | se me cayo, se me rompio | otro |
+
+**[otro] Andrés:** **¡No me digas! ¿Y por qué no me escribiste?**  
+Was du nicht sagst! Und warum hast du mir nicht geschrieben?
+
+👉 Erklär es: Der Akku war leer oder der Strom war weg.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Akku oder Strom | **Se me descargó el teléfono, y en la casa se fue la luz.** (Mein Akku war leer, und zu Hause war der Strom weg.) | se me descargo, se fue la luz, no tenia bateria, se me acabo | risa |
+
+**[risa] Andrés:** **Jajaja, ¡qué vaina! ¿Y ahora qué hacemos?**  
+Haha, so ein Mist! Und was machen wir jetzt?
+
+👉 Schlag etwas vor, höflich mit der Möglichkeitsform.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Vorschlag | **Podríamos ir a comer algo. Te invito, por la espera.** (Wir könnten etwas essen gehen. Ich lade dich ein, fürs Warten.) | podriamos, me gustaria, que tal si, vamos, te invito | cartera |
+
+**[cartera] Andrés:** **¡Eso sí! Pero… ¿trajiste la cartera, o también se te quedó?**  
+Das passt! Aber … hast du die Geldbörse dabei, oder hast du die auch liegen lassen?
+
+👉 Sag, dass du sie dabei hast, oder gesteh, dass du sie vergessen hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Dabei | **¡Sí, aquí la tengo! Por lo menos eso no se me olvidó.** (Ja, hier ist sie! Wenigstens die habe ich nicht vergessen.) | la traje, aqui esta, aqui la tengo, si | fin |
+| Vergessen | **Ay… creo que se me quedó en la casa.** (Oh … ich glaube, die liegt noch zu Hause.) | se me olvido, se me quedo, no la traje | fin2 |
+
+**[fin] Andrés:** **¡Menos mal! Vamos, que tengo un hambre…**  
+Gott sei Dank! Komm, ich habe solchen Hunger …
+
+**[fin2] Andrés:** **¡No puede ser! Tranquilo, hoy invito yo. Pero la próxima, pagas tú.**  
+Das gibt's doch nicht! Keine Sorge, heute lade ich ein. Aber nächstes Mal zahlst du.
+
+## 🗣️ Sobremesa mit der Familie (ab Lektion 48)
+
+*Nach dem Mittagessen bei Rosa bleiben alle sitzen. Onkel Ramón will wissen, was es Neues gibt.*
+
+**[start] Tío Ramón:** **Lukas, ¿qué te dijo Valentina por teléfono?**  
+Lukas, was hat dir Valentina am Telefon gesagt?
+
+👉 Erzähl weiter, was Valentina gesagt hat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Weitererzählen | **Me dijo que venía en diciembre y que les manda saludos.** (Sie hat gesagt, dass sie im Dezember kommt, und lässt euch grüßen.) | me dijo que, dice que, me conto que | pregunta |
+
+**[pregunta] Andrés:** **¿Y no te preguntó nada de mí?**  
+Und hat sie nichts über mich gefragt?
+
+👉 Erzähl, was sie gefragt hat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Gefragt | **Sí, me preguntó si seguías con la novia de Maracaibo.** (Doch, sie hat gefragt, ob du noch mit der Freundin aus Maracaibo zusammen bist.) | me pregunto si, pregunto si, me pregunto | politica |
+
+**[politica] Tío Ramón:** **Jajaja. Bueno, ¿y tú qué piensas de la situación del país, Lukas?**  
+Haha. Na, und was hältst du von der Lage im Land, Lukas?
+
+👉 Bleib taktvoll: Gib keine Meinung ab, frag lieber nach.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nachfragen | **La verdad, no sé mucho del tema. ¿Cómo lo vive usted?** (Ehrlich gesagt weiß ich nicht viel darüber. Wie erleben Sie das?) | como lo vive, como lo vives, que piensa usted, no se mucho | historia |
+| Ausweichen | **Prefiero no hablar de política. ¿Cambiamos de tema?** (Ich rede lieber nicht über Politik. Wechseln wir das Thema?) | prefiero no, cambiamos de tema, mejor hablemos | tema |
+
+**[historia] Tío Ramón:** **Ha sido duro. Mi hijo se fue a Chile, y lo extraño mucho.**  
+Es war hart. Mein Sohn ist nach Chile gegangen, und ich vermisse ihn sehr.
+
+👉 Zeig Mitgefühl und frag nach dem Sohn.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Mitgefühl | **Debe ser muy difícil. ¿Y cómo está él allá?** (Das muss sehr schwer sein. Und wie geht es ihm dort?) | debe ser, lo siento, te entiendo, lo entiendo, como esta | fin |
+
+**[tema] Tío Ramón:** **¡Tienes razón, mijo! Mejor cuéntame de Austria. ¿Es verdad que allá nieva?**  
+Du hast recht, mein Junge! Erzähl mir lieber von Österreich. Stimmt es, dass es dort schneit?
+
+👉 Antworte und erzähl etwas über den Winter.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Winter | **¡Sí! En invierno nieva mucho y hace mucho frío.** (Ja! Im Winter schneit es viel und es ist sehr kalt.) | nieva, nieve, frio, invierno, si | fin |
+
+**[fin] Tío Ramón:** **Me cae bien este muchacho. ¡Rosa, tráele otro cafecito!**  
+Der Junge gefällt mir. Rosa, bring ihm noch ein Käffchen!

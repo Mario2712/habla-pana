@@ -43,6 +43,8 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 33. [x] **Fehlender Beispiel-Tipp** bei einer „Antworten“-Übung
 34. [x] **Problemstellen automatisch sammeln:** hartnäckig gescheiterte Sätze mit dem Gehörten, teilbar zusammen mit den ⚑-Meldungen
 
+35. [x] **Teil 4 „Gespräche meistern“ (Lektion 41–48):** Gesprächsstrategien (Zeit gewinnen, umschreiben, nachhaken, Missverständnisse klären), cuando + Wunschform, höfliche Möglichkeitsform (podría, sería), Relativsätze (que, donde, lo que), Verbgruppen (acabar de, volver a, seguir + -ando), Zufalls-se (se me olvidó), Weitererzählen (me dijo que); dazu Szenen, eine Geschichte, Grammatik, Sprechprobe und Kapiteltest; Kulturthema: heikle Gesprächsthemen in Venezuela
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

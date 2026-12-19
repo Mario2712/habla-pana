@@ -1,0 +1,131 @@
+{
+ "id": "s22-sobremesa",
+ "title": "Sobremesa mit der Familie",
+ "subtitle": "Weitererzählen, nachhaken, taktvoll bleiben",
+ "cover": "🗣️",
+ "after": 48,
+ "setting": "Nach dem Mittagessen bei Rosa bleiben alle sitzen. Onkel Ramón will wissen, was es Neues gibt.",
+ "voices": {
+  "Tío Ramón": "m",
+  "Andrés": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Tío Ramón",
+   "es": "Lukas, ¿qué te dijo Valentina por teléfono?",
+   "de": "Lukas, was hat dir Valentina am Telefon gesagt?",
+   "task": "Erzähl weiter, was Valentina gesagt hat.",
+   "options": [
+    {
+     "label": "Weitererzählen",
+     "keywords": [
+      "me dijo que",
+      "dice que",
+      "me conto que"
+     ],
+     "example": "Me dijo que venía en diciembre y que les manda saludos.",
+     "exampleDe": "Sie hat gesagt, dass sie im Dezember kommt, und lässt euch grüßen.",
+     "next": "pregunta"
+    }
+   ]
+  },
+  "pregunta": {
+   "speaker": "Andrés",
+   "es": "¿Y no te preguntó nada de mí?",
+   "de": "Und hat sie nichts über mich gefragt?",
+   "task": "Erzähl, was sie gefragt hat.",
+   "options": [
+    {
+     "label": "Gefragt",
+     "keywords": [
+      "me pregunto si",
+      "pregunto si",
+      "me pregunto"
+     ],
+     "example": "Sí, me preguntó si seguías con la novia de Maracaibo.",
+     "exampleDe": "Doch, sie hat gefragt, ob du noch mit der Freundin aus Maracaibo zusammen bist.",
+     "next": "politica"
+    }
+   ]
+  },
+  "politica": {
+   "speaker": "Tío Ramón",
+   "es": "Jajaja. Bueno, ¿y tú qué piensas de la situación del país, Lukas?",
+   "de": "Haha. Na, und was hältst du von der Lage im Land, Lukas?",
+   "task": "Bleib taktvoll: Gib keine Meinung ab, frag lieber nach.",
+   "options": [
+    {
+     "label": "Nachfragen",
+     "keywords": [
+      "como lo vive",
+      "como lo vives",
+      "que piensa usted",
+      "no se mucho"
+     ],
+     "example": "La verdad, no sé mucho del tema. ¿Cómo lo vive usted?",
+     "exampleDe": "Ehrlich gesagt weiß ich nicht viel darüber. Wie erleben Sie das?",
+     "next": "historia"
+    },
+    {
+     "label": "Ausweichen",
+     "keywords": [
+      "prefiero no",
+      "cambiamos de tema",
+      "mejor hablemos"
+     ],
+     "example": "Prefiero no hablar de política. ¿Cambiamos de tema?",
+     "exampleDe": "Ich rede lieber nicht über Politik. Wechseln wir das Thema?",
+     "next": "tema"
+    }
+   ]
+  },
+  "historia": {
+   "speaker": "Tío Ramón",
+   "es": "Ha sido duro. Mi hijo se fue a Chile, y lo extraño mucho.",
+   "de": "Es war hart. Mein Sohn ist nach Chile gegangen, und ich vermisse ihn sehr.",
+   "task": "Zeig Mitgefühl und frag nach dem Sohn.",
+   "options": [
+    {
+     "label": "Mitgefühl",
+     "keywords": [
+      "debe ser",
+      "lo siento",
+      "te entiendo",
+      "lo entiendo",
+      "como esta"
+     ],
+     "example": "Debe ser muy difícil. ¿Y cómo está él allá?",
+     "exampleDe": "Das muss sehr schwer sein. Und wie geht es ihm dort?",
+     "next": "fin"
+    }
+   ]
+  },
+  "tema": {
+   "speaker": "Tío Ramón",
+   "es": "¡Tienes razón, mijo! Mejor cuéntame de Austria. ¿Es verdad que allá nieva?",
+   "de": "Du hast recht, mein Junge! Erzähl mir lieber von Österreich. Stimmt es, dass es dort schneit?",
+   "task": "Antworte und erzähl etwas über den Winter.",
+   "options": [
+    {
+     "label": "Winter",
+     "keywords": [
+      "nieva",
+      "nieve",
+      "frio",
+      "invierno",
+      "si"
+     ],
+     "example": "¡Sí! En invierno nieva mucho y hace mucho frío.",
+     "exampleDe": "Ja! Im Winter schneit es viel und es ist sehr kalt.",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Tío Ramón",
+   "es": "Me cae bien este muchacho. ¡Rosa, tráele otro cafecito!",
+   "de": "Der Junge gefällt mir. Rosa, bring ihm noch ein Käffchen!"
+  }
+ }
+}

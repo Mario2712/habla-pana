@@ -10,6 +10,7 @@ TENSES = [
     ("indefinido", "Vergangenheit (abgeschlossen)", 13),
     ("imperfecto", "Imperfekt (früher, Hintergrund)", 26),
     ("futuro", "Futur", 34),
+    ("condicional", "Möglichkeitsform (würde)", 44),
     ("subjuntivo", "Wunschform (nach ojalá, espero que)", 32),
     ("imperativo_tu", "Befehl (tú)", 24),
     ("imperativo_usted", "Befehl (usted)", 17),
@@ -21,11 +22,13 @@ END = {
     "subjuntivo": {"ar": ["e", "es", "e", "emos", "en"], "er": ["a", "as", "a", "amos", "an"], "ir": ["a", "as", "a", "amos", "an"]},
 }
 FUT = ["é", "ás", "á", "emos", "án"]
+COND = ["ía", "ías", "ía", "íamos", "ían"]
 
 def regular(inf):
     stem, g = inf[:-2], inf[-2:]
     t = {k: [stem + e for e in END[k][g]] for k in ("presente", "indefinido", "imperfecto", "subjuntivo")}
     t["futuro"] = [inf + e for e in FUT]
+    t["condicional"] = [inf + e for e in COND]
     return t
 
 # (Infinitiv, Deutsch, eingeführt in Lektion, Überschreibungen)
@@ -82,6 +85,7 @@ for inf, de, lesson, ov in V:
     for k, v in ov.items():
         if k == "fut":
             t["futuro"] = [v + e for e in FUT]
+            t["condicional"] = [v + e for e in COND]
         elif k != "imperativo_tu":
             t[k] = v.split()
     t["imperativo_tu"] = [ov.get("imperativo_tu", t["presente"][2])]

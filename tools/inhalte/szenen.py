@@ -641,6 +641,75 @@ scene("s19-despedida", "Abschied am Flughafen", "Danken, zurückblicken, wiederk
     "fin": n(RO, "¡Dios te bendiga, mijo! ¡Buen viaje!", "Gott segne dich, mein Lieber! Gute Reise!"),
 })
 
+
+FE = "Ferretero"
+scene("s20-ferreteria", "In der Eisenwarenhandlung", "Ein fehlendes Wort umschreiben", "🔧", 41,
+      "Bei Rosa tropft der Wasserhahn. Du sollst in der Ferretería etwas kaufen, aber du kennst kein einziges Wort dafür.",
+      {FE: "m"}, {
+    "start": n(FE, "¡Buenas! ¿En qué le puedo ayudar?", "Hallo! Wie kann ich Ihnen helfen?", "Gewinn Zeit und sag, dass dir das Wort fehlt.", [
+        o("Zeit gewinnen", ["este", "a ver", "como se dice", "no se como", "no me acuerdo"], "Este… no sé cómo se dice en español.", "Ähm … ich weiß nicht, wie man das auf Spanisch sagt.", "describir"),
+    ]),
+    "describir": n(FE, "Tranquilo. Explíqueme para qué sirve.", "Keine Sorge. Erklären Sie mir, wofür es ist.", "Beschreib es: Es ist ein Ding, mit dem man …", [
+        o("Werkzeug", ["sirve para", "una cosa que", "es como", "se usa para"], "Es una cosa que sirve para cerrar bien el agua.", "Ein Ding, mit dem man das Wasser richtig zudreht.", "pregunta"),
+    ]),
+    "pregunta": n(FE, "¿Una llave de paso? ¿O un empaque para el grifo?", "Einen Absperrhahn? Oder eine Dichtung für den Wasserhahn?", "Frag nach, was das zweite Wort bedeutet.", [
+        o("Nachfragen", ["que significa", "que es", "como asi", "empaque"], "¿Qué significa empaque?", "Was bedeutet empaque?", "explica"),
+    ]),
+    "explica": n(FE, "Es una cosita de goma que va dentro del grifo. Cuando se daña, el grifo gotea.", "Ein kleines Gummiteil im Wasserhahn. Wenn es kaputt ist, tropft der Hahn.", "Sag, dass du genau das brauchst, und frag nach dem Preis.", [
+        o("Genau das", ["lo que necesito", "eso es", "exacto", "justo", "cuanto", "cuesta"], "¡Eso es justo lo que necesito! ¿Cuánto cuesta?", "Genau das brauche ich! Was kostet das?", "precio"),
+        o("Lieber beides", ["los dos", "ambos", "tambien", "y la llave"], "Mejor me llevo los dos, por si acaso.", "Ich nehme lieber beides, sicherheitshalber.", "precio"),
+    ]),
+    "precio": n(FE, "Son dos dólares. ¿Necesita algo más?", "Das macht zwei Dollar. Brauchen Sie noch etwas?", "Bedank dich und verabschiede dich.", [
+        o("Abschied", ["nada mas", "no gracias", "gracias", "eso es todo"], "No, gracias, eso es todo. ¡Muy amable!", "Nein danke, das ist alles. Sehr freundlich!", "fin"),
+    ]),
+    "fin": n(FE, "¡A la orden! Y ya sabe: empaque.", "Gern geschehen! Und jetzt wissen Sie's: empaque."),
+})
+
+AN2 = "Andrés"
+scene("s21-mala-suerte", "Ein Tag mit Pech", "Von Missgeschicken erzählen", "🙈", 47,
+      "Du kommst eine Stunde zu spät zum Treffen mit Andrés. Er wartet schon an der Plaza Bolívar.",
+      {AN2: "m"}, {
+    "start": n(AN2, "¡Chamo, por fin! ¿Qué te pasó?", "Mann, endlich! Was ist dir passiert?", "Entschuldige dich und erzähl das erste Missgeschick.", [
+        o("Vergessen", ["se me olvido", "se me olvidaron", "se me quedo", "se me quedaron"], "¡Perdón! Se me olvidaron las llaves y tuve que volver.", "Entschuldige! Ich habe die Schlüssel vergessen und musste zurück.", "otro"),
+        o("Runtergefallen", ["se me cayo", "se me rompio"], "¡Perdón! Se me cayó el teléfono y se rompió la pantalla.", "Entschuldige! Mir ist das Handy runtergefallen und der Bildschirm ist kaputt.", "otro"),
+    ]),
+    "otro": n(AN2, "¡No me digas! ¿Y por qué no me escribiste?", "Was du nicht sagst! Und warum hast du mir nicht geschrieben?", "Erklär es: Der Akku war leer oder der Strom war weg.", [
+        o("Akku oder Strom", ["se me descargo", "se fue la luz", "no tenia bateria", "se me acabo"], "Se me descargó el teléfono, y en la casa se fue la luz.", "Mein Akku war leer, und zu Hause war der Strom weg.", "risa"),
+    ]),
+    "risa": n(AN2, "Jajaja, ¡qué vaina! ¿Y ahora qué hacemos?", "Haha, so ein Mist! Und was machen wir jetzt?", "Schlag etwas vor, höflich mit der Möglichkeitsform.", [
+        o("Vorschlag", ["podriamos", "me gustaria", "que tal si", "vamos", "te invito"], "Podríamos ir a comer algo. Te invito, por la espera.", "Wir könnten etwas essen gehen. Ich lade dich ein, fürs Warten.", "cartera"),
+    ]),
+    "cartera": n(AN2, "¡Eso sí! Pero… ¿trajiste la cartera, o también se te quedó?", "Das passt! Aber … hast du die Geldbörse dabei, oder hast du die auch liegen lassen?", "Sag, dass du sie dabei hast, oder gesteh, dass du sie vergessen hast.", [
+        o("Dabei", ["la traje", "aqui esta", "aqui la tengo", "si"], "¡Sí, aquí la tengo! Por lo menos eso no se me olvidó.", "Ja, hier ist sie! Wenigstens die habe ich nicht vergessen.", "fin"),
+        o("Vergessen", ["se me olvido", "se me quedo", "no la traje"], "Ay… creo que se me quedó en la casa.", "Oh … ich glaube, die liegt noch zu Hause.", "fin2"),
+    ]),
+    "fin": n(AN2, "¡Menos mal! Vamos, que tengo un hambre…", "Gott sei Dank! Komm, ich habe solchen Hunger …"),
+    "fin2": n(AN2, "¡No puede ser! Tranquilo, hoy invito yo. Pero la próxima, pagas tú.", "Das gibt's doch nicht! Keine Sorge, heute lade ich ein. Aber nächstes Mal zahlst du."),
+})
+
+AN3 = "Andrés"; TR2 = "Tío Ramón"
+scene("s22-sobremesa", "Sobremesa mit der Familie", "Weitererzählen, nachhaken, taktvoll bleiben", "🗣️", 48,
+      "Nach dem Mittagessen bei Rosa bleiben alle sitzen. Onkel Ramón will wissen, was es Neues gibt.",
+      {TR2: "m", AN3: "m"}, {
+    "start": n(TR2, "Lukas, ¿qué te dijo Valentina por teléfono?", "Lukas, was hat dir Valentina am Telefon gesagt?", "Erzähl weiter, was Valentina gesagt hat.", [
+        o("Weitererzählen", ["me dijo que", "dice que", "me conto que"], "Me dijo que venía en diciembre y que les manda saludos.", "Sie hat gesagt, dass sie im Dezember kommt, und lässt euch grüßen.", "pregunta"),
+    ]),
+    "pregunta": n(AN3, "¿Y no te preguntó nada de mí?", "Und hat sie nichts über mich gefragt?", "Erzähl, was sie gefragt hat.", [
+        o("Gefragt", ["me pregunto si", "pregunto si", "me pregunto"], "Sí, me preguntó si seguías con la novia de Maracaibo.", "Doch, sie hat gefragt, ob du noch mit der Freundin aus Maracaibo zusammen bist.", "politica"),
+    ]),
+    "politica": n(TR2, "Jajaja. Bueno, ¿y tú qué piensas de la situación del país, Lukas?", "Haha. Na, und was hältst du von der Lage im Land, Lukas?", "Bleib taktvoll: Gib keine Meinung ab, frag lieber nach.", [
+        o("Nachfragen", ["como lo vive", "como lo vives", "que piensa usted", "no se mucho"], "La verdad, no sé mucho del tema. ¿Cómo lo vive usted?", "Ehrlich gesagt weiß ich nicht viel darüber. Wie erleben Sie das?", "historia"),
+        o("Ausweichen", ["prefiero no", "cambiamos de tema", "mejor hablemos"], "Prefiero no hablar de política. ¿Cambiamos de tema?", "Ich rede lieber nicht über Politik. Wechseln wir das Thema?", "tema"),
+    ]),
+    "historia": n(TR2, "Ha sido duro. Mi hijo se fue a Chile, y lo extraño mucho.", "Es war hart. Mein Sohn ist nach Chile gegangen, und ich vermisse ihn sehr.", "Zeig Mitgefühl und frag nach dem Sohn.", [
+        o("Mitgefühl", ["debe ser", "lo siento", "te entiendo", "lo entiendo", "como esta"], "Debe ser muy difícil. ¿Y cómo está él allá?", "Das muss sehr schwer sein. Und wie geht es ihm dort?", "fin"),
+    ]),
+    "tema": n(TR2, "¡Tienes razón, mijo! Mejor cuéntame de Austria. ¿Es verdad que allá nieva?", "Du hast recht, mein Junge! Erzähl mir lieber von Österreich. Stimmt es, dass es dort schneit?", "Antworte und erzähl etwas über den Winter.", [
+        o("Winter", ["nieva", "nieve", "frio", "invierno", "si"], "¡Sí! En invierno nieva mucho y hace mucho frío.", "Ja! Im Winter schneit es viel und es ist sehr kalt.", "fin"),
+    ]),
+    "fin": n(TR2, "Me cae bien este muchacho. ¡Rosa, tráele otro cafecito!", "Der Junge gefällt mir. Rosa, bring ihm noch ein Käffchen!"),
+})
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for s in SCENES:

@@ -41,7 +41,7 @@ object Stories {
         story.questions.forEachIndexed { i, q ->
             if (q.options.size < 2 || q.answer !in q.options.indices) p += "$at, Frage ${i + 1}: Antworten fehlerhaft"
         }
-        if (story.after !in 1..40) p += "$at: after außerhalb 1–40"
+        if (story.after !in 1..LAST_LESSON) p += "$at: after außerhalb 1–$LAST_LESSON"
         return p
     }
 }

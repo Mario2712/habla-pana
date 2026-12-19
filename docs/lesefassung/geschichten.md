@@ -220,3 +220,34 @@ Hörgeschichten in normalem Tempo. Bitte prüfen: Klingt das natürlich?
 - Was ist sein nächstes Ziel? → **Ein Buch auf Spanisch lesen** (sonst: Nach Venezuela ziehen, Eine Prüfung machen)
 
 **Worthilfen:** **comete errores** = er macht Fehler · **no le importa** = es ist ihm egal · **solo** = allein · **el próximo paso** = der nächste Schritt
+
+## 🗣️ Lo que me contó Ramón (ab Lektion 48)
+
+*Lukas schreibt am Abend in sein Notizbuch, was er heute bei Rosa erlebt hat. Diese Geschichte ist in normalem Tempo, mit allem aus Teil 4.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Erzähler | **Hoy almorzamos en casa de Rosa. Éramos como quince personas.** | Heute haben wir bei Rosa zu Mittag gegessen. Wir waren etwa fünfzehn Leute. |
+| Erzähler | **Antes de comer se fue la luz, y a Rosa casi se le quemaron las arepas.** | Vor dem Essen fiel der Strom aus, und Rosa sind fast die Arepas angebrannt. |
+| Erzähler | **Después de comer, nadie se levantó. Así es la sobremesa: café, cuentos y risas.** | Nach dem Essen ist niemand aufgestanden. So ist die Sobremesa: Kaffee, Geschichten und Lachen. |
+| Erzähler | **El tío Ramón me preguntó si en Austria la gente también conversaba tanto.** | Onkel Ramón hat mich gefragt, ob die Leute in Österreich auch so viel reden. |
+| Erzähler | **Le dije que sí, pero que hablaban más bajito.** | Ich habe ihm gesagt, ja, aber leiser. |
+| Erzähler | **Luego me contó que su hijo vive en Chile desde hace cinco años.** | Dann hat er mir erzählt, dass sein Sohn seit fünf Jahren in Chile lebt. |
+| Erzähler | **Me dijo que al principio iba por un año, pero que ahora tiene trabajo y una novia chilena.** | Er hat gesagt, dass er anfangs für ein Jahr ging, aber jetzt Arbeit und eine chilenische Freundin hat. |
+| Erzähler | **No supe qué decir. Al final solo dije: «Debe ser muy difícil». Y él sonrió.** | Ich wusste nicht, was ich sagen sollte. Am Ende sagte ich nur: „Das muss sehr schwer sein.“ Und er lächelte. |
+| Erzähler | **Lo que más me gustó fue cuando Andrés contó la historia de su primer viaje en avión.** | Am besten hat mir gefallen, als Andrés die Geschichte von seinem ersten Flug erzählte. |
+| Erzähler | **Se le perdió la maleta, y tuvo que pasar tres días con la misma camisa.** | Sein Koffer ging verloren, und er musste drei Tage im selben Hemd herumlaufen. |
+| Erzähler | **Todos se reían. Yo también, aunque no entendí todos los chistes.** | Alle haben gelacht. Ich auch, obwohl ich nicht alle Witze verstanden habe. |
+| Erzähler | **Cuando no sabía una palabra, decía «este…» y la explicaba con otras.** | Wenn ich ein Wort nicht wusste, sagte ich „este …“ und erklärte es mit anderen Wörtern. |
+| Erzähler | **Rosa me dijo que hablaba como un venezolano. ¡Qué exagerada!** | Rosa hat gesagt, dass ich wie ein Venezolaner spreche. Sie übertreibt! |
+| Erzähler | **Cuando volvamos en diciembre, quiero conocer al hijo de Ramón. Dice que también viene.** | Wenn wir im Dezember wiederkommen, will ich Ramóns Sohn kennenlernen. Er sagt, dass er auch kommt. |
+
+**Fragen:**
+
+- Was ist vor dem Essen passiert? → **Der Strom ist ausgefallen** (sonst: Es hat stark geregnet, Andrés ist zu spät gekommen)
+- Was hat Onkel Ramón Lukas gefragt? → **Ob man in Österreich auch so viel redet** (sonst: Ob er Arepas mag, Wann er nach Wien zurückfliegt)
+- Was hat Lukas geantwortet, als Ramón von seinem Sohn erzählte? → **Das muss sehr schwer sein** (sonst: Er sollte zurückkommen, Chile ist ein schönes Land)
+- Was ist Andrés bei seinem ersten Flug passiert? → **Sein Koffer ging verloren** (sonst: Er hat den Flug verpasst, Ihm wurde schlecht)
+- Was will Lukas im Dezember? → **Ramóns Sohn kennenlernen** (sonst: In Chile Urlaub machen, Eine Sobremesa in Wien machen)
+
+**Worthilfen:** **la sobremesa** = das Sitzenbleiben nach dem Essen · **bajito** = leise · **al principio** = anfangs · **sonreír** = lächeln · **la maleta** = der Koffer · **el chiste** = der Witz · **aunque** = obwohl · **exagerado** = übertreibend

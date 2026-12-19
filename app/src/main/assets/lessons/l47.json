@@ -1,0 +1,871 @@
+{
+ "id": "l47",
+ "number": 47,
+ "title": "Se me olvidó",
+ "subtitle": "Missgeschicke: Es ist mir passiert",
+ "minutes": 26,
+ "cover": "🙈",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann von kleinen Missgeschicken erzählen: se me olvidó, se me cayó.",
+  "Ich weiß, wann das Verb in der Mehrzahl steht.",
+  "Ich kann über Stromausfälle und andere Pannen reden."
+ ],
+ "homework": "Erzähl deiner Frau von drei kleinen Missgeschicken der letzten Woche, auf Spanisch: Se me olvidó … Se me cayó … Se me perdió …",
+ "travel": [
+  {
+   "es": "Se me olvidó.",
+   "de": "Ich habe es vergessen."
+  },
+  {
+   "es": "Se me cayó el teléfono.",
+   "de": "Mir ist das Handy runtergefallen."
+  },
+  {
+   "es": "Se me perdieron las llaves.",
+   "de": "Ich habe die Schlüssel verloren."
+  },
+  {
+   "es": "¡Se fue la luz!",
+   "de": "Der Strom ist weg!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Ich habe es vergessen.",
+   "es": "Se me ___.",
+   "options": [
+    "olvidó",
+    "olvidé",
+    "olvida"
+   ],
+   "answer": 0,
+   "explanation": "Das Verb richtet sich nach dem Vergessenen: es → olvidó."
+  },
+  {
+   "type": "gap",
+   "de": "Mir sind die Schlüssel runtergefallen.",
+   "es": "Se me ___ las llaves.",
+   "options": [
+    "cayeron",
+    "cayó",
+    "caí"
+   ],
+   "answer": 0,
+   "explanation": "Mehrere Schlüssel: cayeron."
+  },
+  {
+   "type": "gap",
+   "de": "Dir ist das Glas zerbrochen.",
+   "es": "Se ___ rompió el vaso.",
+   "options": [
+    "te",
+    "me",
+    "le"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Der Strom ist weg!",
+   "es": "¡Se ___ la luz!",
+   "options": [
+    "fue",
+    "fui",
+    "va"
+   ],
+   "answer": 0,
+   "explanation": "irse la luz: Der Strom fällt aus."
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa fragt nach dem Brot.",
+   "speaker": "Rosa",
+   "prompt": "¿Y el pan, mijo?",
+   "accepted": [
+    "se me olvido",
+    "lo siento",
+    "perdon",
+    "voy"
+   ],
+   "tip": "Zum Beispiel: ¡Ay, Rosa, se me olvidó! Perdón, voy ahorita.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés sieht dein kaputtes Handy.",
+   "speaker": "Andrés",
+   "prompt": "¡Naguará! ¿Qué le pasó a tu teléfono?",
+   "accepted": [
+    "se me cayo",
+    "se me rompio",
+    "se cayo"
+   ],
+   "tip": "Zum Beispiel: Se me cayó en la calle y se rompió la pantalla."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich bin gerade angekommen.",
+   "es": "Acabo de llegar."
+  },
+  {
+   "type": "build",
+   "de": "Es regnet immer noch.",
+   "es": "Sigue lloviendo",
+   "extra": [
+    "llueve",
+    "volvió"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe mit dem Rauchen aufgehört.",
+   "es": "Dejé de fumar."
+  },
+  {
+   "type": "listen",
+   "es": "Estoy a punto de salir.",
+   "options": [
+    "Ich bin gerade dabei zu gehen.",
+    "Ich bin gerade angekommen.",
+    "Ich gehe heute nicht mehr raus."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: ¡Qué día!",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Epa, Lukas! ¿Qué te pasó? Tienes una cara…",
+     "de": "Hey, Lukas! Was ist dir passiert? Du siehst ja aus …"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Ay, chamo, qué día! Primero se me olvidaron las llaves de la casa.",
+     "de": "Oh Mann, was für ein Tag! Zuerst habe ich den Hausschlüssel vergessen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡No me digas! ¿Y cómo entraste?",
+     "de": "Was du nicht sagst! Und wie bist du reingekommen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "La vecina tenía otra. Pero después se me cayó el teléfono en la calle.",
+     "de": "Die Nachbarin hatte einen zweiten. Aber dann ist mir das Handy auf der Straße runtergefallen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y se rompió?",
+     "de": "Und ist es kaputtgegangen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Solo la pantalla. Y cuando llegué a la panadería, ¡se fue la luz!",
+     "de": "Nur der Bildschirm. Und als ich zur Bäckerei kam, war der Strom weg!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Jajaja, ¡bienvenido a Venezuela, pana!",
+     "de": "Haha, willkommen in Venezuela, Kumpel!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Y lo peor: ¡se me acabó el dinero en efectivo!",
+     "de": "Und das Schlimmste: Mir ist das Bargeld ausgegangen!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Tranquilo, yo invito. ¡Vamos por unas empanadas!",
+     "de": "Ganz ruhig, ich lade dich ein. Holen wir uns ein paar Empanadas!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Es ist mir passiert",
+   "text": "Spanisch hat eine eigene Form für Missgeschicke."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Olvidé las llaves.",
+     "de": "Ich habe die Schlüssel vergessen."
+    },
+    {
+     "es": "Se me olvidaron las llaves.",
+     "de": "Die Schlüssel sind mir entfallen."
+    }
+   ],
+   "question": "Welcher Satz klingt eher nach einem Versehen?",
+   "options": [
+    "Se me olvidaron las llaves.",
+    "Olvidé las llaves.",
+    "Beide gleich"
+   ],
+   "answer": 0,
+   "explanation": "Mit se me … passiert es einem einfach. Man ist nicht so richtig schuld. Genau so reden Muttersprachler über Missgeschicke."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wörtlich heißt"
+    },
+    {
+     "es": "Se me olvidó."
+    },
+    {
+     "de": "„Es hat sich mir vergessen.“ Das Ding ist das Subjekt, nicht du. Darum richtet sich das Verb nach dem Ding"
+    },
+    {
+     "es": "Se me cayó el vaso."
+    },
+    {
+     "es": "Se me cayeron las llaves."
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Missgeschicke mit se",
+   "header": [
+    "Wem?",
+    "Ein Ding",
+    "Mehrere Dinge"
+   ],
+   "rows": [
+    [
+     "mir",
+     "se me cayó",
+     "se me cayeron"
+    ],
+    [
+     "dir",
+     "se te cayó",
+     "se te cayeron"
+    ],
+    [
+     "ihm, ihr, Ihnen",
+     "se le cayó",
+     "se le cayeron"
+    ],
+    [
+     "uns",
+     "se nos cayó",
+     "se nos cayeron"
+    ],
+    [
+     "ihnen, euch",
+     "se les cayó",
+     "se les cayeron"
+    ]
+   ],
+   "note": "Reihenfolge immer: se + me/te/le/nos/les + Verb. Die Mehrzahl hängt am Ding.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe es vergessen.",
+   "es": "Se me olvidó."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe die Schlüssel vergessen.",
+   "es": "Se me olvidaron las llaves."
+  },
+  {
+   "type": "practice",
+   "de": "Mir ist das Handy runtergefallen.",
+   "es": "Se me cayó el teléfono."
+  },
+  {
+   "type": "practice",
+   "de": "Mir ist das Glas zerbrochen.",
+   "es": "Se me rompió el vaso."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe die Brille verloren.",
+   "es": "Se me perdieron los lentes.",
+   "alt": [
+    "Se me perdieron los anteojos."
+   ],
+   "hint": "los lentes = die Brille, in Lateinamerika"
+  },
+  {
+   "type": "practice",
+   "de": "Uns ist das Geld ausgegangen.",
+   "es": "Se nos acabó el dinero."
+  },
+  {
+   "type": "practice",
+   "de": "Hast du es vergessen?",
+   "es": "¿Se te olvidó?"
+  },
+  {
+   "type": "practice",
+   "de": "Ihr ist der Kaffee runtergefallen.",
+   "es": "Se le cayó el café."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe den Regenschirm im Bus liegen lassen.",
+   "es": "Se me quedó el paraguas en el autobús.",
+   "hint": "quedarse = liegen bleiben"
+  },
+  {
+   "type": "pattern",
+   "title": "Missgeschicke",
+   "formula": "Se me …",
+   "es": "Se me {verbo} {cosa}.",
+   "de": "Mir {verbo} {cosa}.",
+   "slots": {
+    "verbo": [
+     {
+      "es": "cayó",
+      "de": "ist runtergefallen:"
+     },
+     {
+      "es": "rompió",
+      "de": "ist kaputtgegangen:"
+     },
+     {
+      "es": "perdió",
+      "de": "ist verloren gegangen:"
+     },
+     {
+      "es": "olvidó",
+      "de": "ist entfallen:"
+     }
+    ],
+    "cosa": [
+     {
+      "es": "el teléfono",
+      "de": "das Handy"
+     },
+     {
+      "es": "la cartera",
+      "de": "die Geldbörse"
+     },
+     {
+      "es": "el vaso",
+      "de": "das Glas"
+     },
+     {
+      "es": "la llave",
+      "de": "der Schlüssel"
+     },
+     {
+      "es": "el pasaporte",
+      "de": "der Pass"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "se me olvidó",
+     "de": "ich habe vergessen"
+    },
+    {
+     "es": "se me cayó",
+     "de": "mir ist runtergefallen"
+    },
+    {
+     "es": "se me rompió",
+     "de": "mir ist kaputtgegangen"
+    },
+    {
+     "es": "se me perdió",
+     "de": "ich habe verloren"
+    },
+    {
+     "es": "se nos acabó",
+     "de": "uns ist ausgegangen"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "de": "Mir sind die Schlüssel runtergefallen.",
+   "es": "Se me cayeron las llaves",
+   "extra": [
+    "cayó",
+    "me"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wenn alles schiefgeht",
+   "text": "Ein ganz normaler Tag in Venezuela."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ohne Person, einfach so passiert"
+    },
+    {
+     "es": "Se fue la luz."
+    },
+    {
+     "de": "Der Strom ist weg."
+    },
+    {
+     "es": "Se fue el agua."
+    },
+    {
+     "de": "Das Wasser ist weg."
+    },
+    {
+     "es": "Se dañó la nevera."
+    },
+    {
+     "de": "Der Kühlschrank ist kaputt."
+    },
+    {
+     "es": "Dañarse"
+    },
+    {
+     "de": "sagt man in Venezuela für alles, was kaputtgeht."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der Strom ist weg!",
+   "es": "¡Se fue la luz!"
+  },
+  {
+   "type": "practice",
+   "de": "Das Wasser ist wieder weg.",
+   "es": "Se fue el agua otra vez.",
+   "alt": [
+    "Se volvió a ir el agua."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Der Kühlschrank ist kaputt.",
+   "es": "Se dañó la nevera."
+  },
+  {
+   "type": "practice",
+   "de": "Das Auto ist kaputtgegangen.",
+   "es": "Se dañó el carro.",
+   "alt": [
+    "Se me dañó el carro."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das Essen ist angebrannt.",
+   "es": "Se quemó la comida.",
+   "alt": [
+    "Se me quemó la comida."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mein Handy-Akku ist leer.",
+   "es": "Se me descargó el teléfono."
+  },
+  {
+   "type": "practice",
+   "de": "Der Strom ist zurück!",
+   "es": "¡Llegó la luz!",
+   "alt": [
+    "¡Volvió la luz!"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Se fue la luz y se me descargó el teléfono.",
+   "options": [
+    "Der Strom ist weg, und mein Handy-Akku ist leer.",
+    "Das Licht ist an, aber mein Handy ist kaputt.",
+    "Ich habe das Licht ausgemacht und das Handy aufgeladen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Stromausfälle gehören in Venezuela zum Alltag, besonders im Westen. Im März 2019 war fast das ganze Land tagelang ohne Strom. Viele Familien haben deshalb Wassertanks auf dem Dach, Taschenlampen und Powerbanks griffbereit. Man sagt nicht „Stromausfall“, sondern einfach"
+    },
+    {
+     "es": "¡Se fue la luz!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "quiz",
+   "question": "Was sagt man in Venezuela, wenn der Strom ausfällt?",
+   "options": [
+    "¡Se fue la luz!",
+    "¡Se cayó la luz!",
+    "¡Se rompió la luz!"
+   ],
+   "answer": 0,
+   "explanation": "irse la luz, wörtlich: Das Licht ist gegangen."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "¡Ay, se me olvidaron los regalos en el carro!",
+   "options": [
+    "Oh, ich habe die Geschenke im Auto vergessen!",
+    "Oh, mir sind die Geschenke im Auto runtergefallen!",
+    "Oh, die Geschenke sind im Auto kaputtgegangen!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "A Rosa se le quemaron las arepas.",
+   "options": [
+    "Rosa sind die Arepas angebrannt.",
+    "Rosa hat die Arepas vergessen.",
+    "Rosa hat sich an den Arepas verbrannt."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Uns ist das Geld ausgegangen.",
+   "es": "Se ___ acabó el dinero.",
+   "options": [
+    "nos",
+    "me",
+    "les"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Frau fragt, warum du nicht angerufen hast.",
+   "speaker": "Ana",
+   "prompt": "¿Por qué no me llamaste?",
+   "accepted": [
+    "se me descargo",
+    "se me olvido",
+    "se fue la luz",
+    "se me perdio"
+   ],
+   "tip": "Zum Beispiel: ¡Perdón! Se me descargó el teléfono.",
+   "female": true
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Als ich ankam, ist der Strom ausgefallen.",
+   "es": "Cuando llegué, se fue la luz.",
+   "note": "🔁 Lektion 43 + 47"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe den Pass im Hotel vergessen.",
+   "es": "Se me olvidó el pasaporte en el hotel.",
+   "alt": [
+    "Se me quedó el pasaporte en el hotel."
+   ],
+   "note": "🔁 Lektion 16 + 47"
+  },
+  {
+   "type": "practice",
+   "de": "Mir ist gerade das Handy runtergefallen.",
+   "es": "Se me acaba de caer el teléfono.",
+   "alt": [
+    "Acaba de caérseme el teléfono."
+   ],
+   "note": "🔁 Lektion 46 + 47"
+  },
+  {
+   "type": "practice",
+   "de": "Könnten Sie mir helfen? Ich habe meine Geldbörse verloren.",
+   "es": "¿Podría ayudarme? Se me perdió la cartera.",
+   "note": "🔁 Lektion 44 + 47"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "Se me cayó el vaso.",
+   "task": "Mach daraus mehrere Gläser.",
+   "es": "Se me cayeron los vasos.",
+   "de": "Mir sind die Gläser runtergefallen."
+  },
+  {
+   "type": "transform",
+   "from": "Se me olvidó.",
+   "task": "Frag dein Gegenüber: Hast du es vergessen?",
+   "es": "¿Se te olvidó?",
+   "de": "Hast du es vergessen?"
+  },
+  {
+   "type": "transform",
+   "from": "Se me rompió el teléfono.",
+   "task": "Erzähl es von Andrés.",
+   "es": "Se le rompió el teléfono.",
+   "de": "Ihm ist das Handy kaputtgegangen."
+  },
+  {
+   "type": "transform",
+   "from": "Se me acabó el dinero.",
+   "task": "Mach daraus „uns“.",
+   "es": "Se nos acabó el dinero.",
+   "de": "Uns ist das Geld ausgegangen."
+  },
+  {
+   "type": "transform",
+   "from": "Olvidé las llaves.",
+   "task": "Sag es als Versehen mit se me.",
+   "es": "Se me olvidaron las llaves.",
+   "de": "Die Schlüssel sind mir entfallen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Du kommst zu spät zu Andrés.",
+   "speaker": "Andrés",
+   "prompt": "¡Chamo, llegas una hora tarde! ¿Qué pasó?",
+   "accepted": [
+    "se me",
+    "se fue",
+    "se daño",
+    "perdon"
+   ],
+   "tip": "Zum Beispiel: ¡Perdón, chamo! Se me dañó el carro y se me descargó el teléfono."
+  },
+  {
+   "type": "speak",
+   "situation": "Erzähl von deinem chaotischsten Tag: Was ist dir runtergefallen, was hast du vergessen, was ist kaputtgegangen? Und was ist ausgefallen?",
+   "checks": [
+    {
+     "label": "Runtergefallen",
+     "keywords": [
+      "se me cayo",
+      "se me cayeron"
+     ]
+    },
+    {
+     "label": "Vergessen",
+     "keywords": [
+      "se me olvido",
+      "se me olvidaron",
+      "se me quedo"
+     ]
+    },
+    {
+     "label": "Kaputt",
+     "keywords": [
+      "se me rompio",
+      "se dano",
+      "se me dano",
+      "se rompio"
+     ]
+    },
+    {
+     "label": "Ausgefallen",
+     "keywords": [
+      "se fue la luz",
+      "se fue el agua"
+     ]
+    }
+   ],
+   "example": "¡Qué día! Primero se me cayó el café en la camisa. Después se me olvidaron las llaves en la oficina. En el camino se me dañó el carro, y cuando por fin llegué a casa, se fue la luz."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "se me olvidó",
+     "de": "ich habe vergessen"
+    },
+    {
+     "es": "se me cayó",
+     "de": "mir ist runtergefallen"
+    },
+    {
+     "es": "se me rompió",
+     "de": "mir ist kaputtgegangen"
+    },
+    {
+     "es": "se me perdió",
+     "de": "ich habe verloren"
+    },
+    {
+     "es": "se me quedó",
+     "de": "ich habe liegen lassen"
+    },
+    {
+     "es": "se nos acabó",
+     "de": "uns ist ausgegangen"
+    },
+    {
+     "es": "irse la luz",
+     "de": "Stromausfall haben"
+    },
+    {
+     "es": "dañarse",
+     "de": "kaputtgehen",
+     "note": "Venezuela"
+    },
+    {
+     "es": "descargarse",
+     "de": "leer werden (Akku)"
+    },
+    {
+     "es": "quemarse",
+     "de": "anbrennen"
+    },
+    {
+     "es": "los lentes",
+     "de": "die Brille"
+    },
+    {
+     "es": "la cartera",
+     "de": "die Geldbörse"
+    },
+    {
+     "es": "la nevera",
+     "de": "der Kühlschrank"
+    },
+    {
+     "es": "el paraguas",
+     "de": "der Regenschirm"
+    },
+    {
+     "es": "el vaso",
+     "de": "das Glas"
+    },
+    {
+     "es": "la pantalla",
+     "de": "der Bildschirm"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "¡Qué día!",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas kommt völlig fertig bei Andrés an.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Epa, Lukas! ¿Qué te pasó? Tienes una cara…",
+     "de": "Hey, Lukas! Was ist dir passiert? Du siehst ja aus …"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Ay, chamo, qué día! Primero se me olvidaron las llaves de la casa.",
+     "de": "Oh Mann, was für ein Tag! Zuerst habe ich den Hausschlüssel vergessen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡No me digas! ¿Y cómo entraste?",
+     "de": "Was du nicht sagst! Und wie bist du reingekommen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "La vecina tenía otra. Pero después se me cayó el teléfono en la calle.",
+     "de": "Die Nachbarin hatte einen zweiten. Aber dann ist mir das Handy auf der Straße runtergefallen."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¿Y se rompió?",
+     "de": "Und ist es kaputtgegangen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Solo la pantalla. Y cuando llegué a la panadería, ¡se fue la luz!",
+     "de": "Nur der Bildschirm. Und als ich zur Bäckerei kam, war der Strom weg!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Jajaja, ¡bienvenido a Venezuela, pana!",
+     "de": "Haha, willkommen in Venezuela, Kumpel!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Y lo peor: ¡se me acabó el dinero en efectivo!",
+     "de": "Und das Schlimmste: Mir ist das Bargeld ausgegangen!"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Tranquilo, yo invito. ¡Vamos por unas empanadas!",
+     "de": "Ganz ruhig, ich lade dich ein. Holen wir uns ein paar Empanadas!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie ist Lukas ins Haus gekommen?",
+   "options": [
+    "Die Nachbarin hatte einen zweiten Schlüssel",
+    "Andrés hat die Tür geöffnet",
+    "Das Fenster war offen"
+   ],
+   "answer": 0,
+   "explanation": "„La vecina tenía otra.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was ist an der Bäckerei passiert?",
+   "options": [
+    "Der Strom ist ausgefallen",
+    "Es gab kein Brot mehr",
+    "Sein Geld wurde gestohlen"
+   ],
+   "answer": 0,
+   "explanation": "„¡Se fue la luz!“"
+  }
+ ]
+}
