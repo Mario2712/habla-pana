@@ -479,8 +479,8 @@
    "es": "En mi casa se celebra la Navidad con toda la familia.",
    "options": [
     "Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.",
-    "Ich feiere nie Weihnachten.",
-    "Meine Familie feiert Geburtstag."
+    "Bei mir zu Hause feiert man Weihnachten nie mit der Familie.",
+    "Bei mir zu Hause feiert man Geburtstag mit der ganzen Familie."
    ],
    "answer": 0
   },
@@ -582,8 +582,8 @@
    "question": "Wann feiert man in Mexiko den Día de Muertos?",
    "options": [
     "Am 1. und 2. November",
-    "Am 24. Dezember",
-    "Im Februar"
+    "Am 24. und 25. Dezember",
+    "Am 1. und 2. Februar"
    ],
    "answer": 0,
    "explanation": "Am 1. und 2. November."
@@ -598,8 +598,8 @@
    "es": "En Venezuela, en Navidad se come hallaca y se escuchan gaitas.",
    "options": [
     "In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.",
-    "In Venezuela feiert man Weihnachten am Strand.",
-    "Gaitas isst man zu Weihnachten."
+    "In Venezuela feiert man Weihnachten am Strand und hört Gaitas.",
+    "In Venezuela isst man zu Weihnachten Gaitas und hört Hallacas."
    ],
    "answer": 0
   },
@@ -608,8 +608,8 @@
    "es": "Mañana cumplo treinta años y hago una fiesta en casa.",
    "options": [
     "Morgen werde ich dreißig und mache eine Party zu Hause.",
-    "Gestern bin ich dreißig geworden.",
-    "Die Party ist bei Andrés."
+    "Gestern bin ich dreißig geworden und habe zu Hause gefeiert.",
+    "Morgen wird Andrés dreißig und macht eine Party bei sich."
    ],
    "answer": 0
   },
@@ -903,8 +903,8 @@
    "question": "Was schenkt Lukas?",
    "options": [
     "Pralinen aus Wien",
-    "Blumen",
-    "Kaffee"
+    "Blumen aus dem Garten",
+    "Kaffee aus Kolumbien"
    ],
    "answer": 0,
    "explanation": "„Son chocolates de Viena.“"
@@ -914,8 +914,8 @@
    "question": "Wie feiert man in Venezuela einen Geburtstag?",
    "options": [
     "Singen, tanzen, Torte essen",
-    "Nur zu Abend essen",
-    "Früh schlafen gehen"
+    "Nur zu Abend essen, ganz still",
+    "Früh schlafen gehen und beten"
    ],
    "answer": 0,
    "explanation": "„Se canta, se baila y se come torta.“"

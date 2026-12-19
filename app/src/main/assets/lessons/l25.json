@@ -711,8 +711,8 @@
    "es": "Gracias por todo. Me gustaría volver el año que viene.",
    "options": [
     "Danke für alles. Ich würde gern nächstes Jahr wiederkommen.",
-    "Danke für das Essen. Ich komme morgen wieder.",
-    "Ich war letztes Jahr hier."
+    "Danke für das Essen. Ich komme morgen Abend wieder.",
+    "Danke für alles. Ich war letztes Jahr schon einmal hier."
    ],
    "answer": 0
   },
@@ -804,11 +804,11 @@
    "type": "quiz",
    "question": "Was ist „la sobremesa“?",
    "options": [
-    "Die Tischdecke",
     "Das gemütliche Plaudern nach dem Essen",
-    "Der Nachtisch"
+    "Die Tischdecke für besondere Feste",
+    "Der Nachtisch, den man gemeinsam isst"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Nach dem Essen bleibt man sitzen und redet, oft stundenlang."
   },
   {
@@ -839,8 +839,8 @@
    "es": "Me gustaría conocer Mérida, pero no tengo tiempo.",
    "options": [
     "Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.",
-    "Ich kenne Mérida schon gut.",
-    "Ich war gestern in Mérida."
+    "Ich kenne Mérida schon gut, aber ich habe keine Zeit.",
+    "Ich war gestern in Mérida, aber nur für kurze Zeit."
    ],
    "answer": 0
   },
@@ -849,8 +849,8 @@
    "es": "Ayer estuve en la playa e hice muchas fotos.",
    "options": [
     "Gestern war ich am Strand und habe viele Fotos gemacht.",
-    "Morgen fahre ich an den Strand.",
-    "Am Strand darf man keine Fotos machen."
+    "Morgen fahre ich an den Strand und mache viele Fotos.",
+    "Gestern war ich am Strand, aber Fotos waren verboten."
    ],
    "answer": 0
   },
@@ -1181,8 +1181,8 @@
    "question": "Was hat Lukas heute gemacht?",
    "options": [
     "Fotos an der Plaza Bolívar",
-    "Er war am Strand",
-    "Er hat gearbeitet"
+    "Er war den ganzen Tag am Strand",
+    "Er hat bei Andrés gearbeitet"
    ],
    "answer": 0,
    "explanation": "„Hice muchas fotos de la Plaza Bolívar.“"
@@ -1192,8 +1192,8 @@
    "question": "Wann will Lukas wiederkommen?",
    "options": [
     "Nächstes Jahr mit seiner Frau",
-    "Nie",
-    "Nächste Woche"
+    "Nächste Woche, ganz allein",
+    "Nie, die Reise ist zu weit"
    ],
    "answer": 0,
    "explanation": "„Me gustaría volver el año que viene, con mi esposa.“"

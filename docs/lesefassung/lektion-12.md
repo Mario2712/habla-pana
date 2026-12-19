@@ -106,7 +106,7 @@ Frage: Was kommt nach quiero und puedo? → Ein Verb in der Grundform. Wie im De
 
 🧩 **Satzbau:** Tut mir leid, ich kann heute nicht. → **Lo siento, hoy no puedo.** (Ablenkwörter: puedes)
 
-👂 **Hören:** **No puedo, tengo que trabajar.** → Ich kann nicht, ich muss arbeiten.  (Auswahl: Ich kann nicht, ich muss arbeiten. / Ich will nicht arbeiten. / Ich kann arbeiten.)
+👂 **Hören:** **No puedo, tengo que trabajar.** → Ich kann nicht, ich muss arbeiten.  (Auswahl: Ich kann nicht, ich muss arbeiten. / Ich will nicht, ich muss nicht arbeiten. / Ich kann, aber ich muss erst arbeiten.)
 
 🔗 **Paare finden:** **puedo** = ich kann · **quiero** = ich will · **tengo que** = ich muss · **lo siento** = es tut mir leid · **¡claro!** = klar!
 

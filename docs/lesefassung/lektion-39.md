@@ -97,7 +97,7 @@ Bausteine: {x}: **antes fumaba, pero ya no fumo** = früher habe ich geraucht, a
 
 🧩 **Satzbau:** Ich lerne seit drei Monaten Spanisch. → **Estudio español desde hace tres meses.** (Ablenkwörter: hacía)
 
-👂 **Hören:** **Hace un año no entendía nada. Ahora entiendo casi todo.** → Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles.  (Auswahl: Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles. / Ich verstehe seit einem Jahr alles. / Ich verstehe nichts mehr.)
+👂 **Hören:** **Hace un año no entendía nada. Ahora entiendo casi todo.** → Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles.  (Auswahl: Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles. / Vor einem Jahr verstand ich alles. Jetzt verstehe ich fast nichts. / Seit einem Jahr verstehe ich alles, auch schnelles Spanisch.)
 
 🔗 **Paare finden:** **ya no** = nicht mehr · **todavía** = immer noch · **hace dos años** = vor zwei Jahren · **desde hace** = seit · **cada vez más** = immer mehr
 
@@ -110,13 +110,13 @@ Bausteine: {x}: **antes fumaba, pero ya no fumo** = früher habe ich geraucht, a
 > **🌎 Gut zu wissen** Lateinamerika hat sich stark verändert. Heute leben rund 80 Prozent der Menschen in Städten. Vor siebzig Jahren war es weniger als die Hälfte.
 
 **Frage:** Wie viele Menschen in Lateinamerika leben heute ungefähr in Städten?  
-Die Hälfte · ✔ Rund 80 Prozent · Ein Fünftel
+✔ Rund 80 Prozent · Ungefähr die Hälfte · Etwa ein Fünftel
 
 ## 🎯 Noch mehr Übung
 
 👂 **Hören:** **Vivo en Viena desde hace diez años, pero todavía extraño Acarigua.** → Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch.  (Auswahl: Ich wohne seit zehn Jahren in Wien, aber ich vermisse Acarigua immer noch. / Vor zehn Jahren bin ich aus Acarigua weg und vermisse es nicht. / Ich wohne noch in Acarigua.)
 
-👂 **Hören:** **Hace un año no hablaba español; ahora entiendo casi todo.** → Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.  (Auswahl: Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles. / Ich spreche seit einem Jahr kein Spanisch mehr. / Ich verstehe noch fast nichts.)
+👂 **Hören:** **Hace un año no hablaba español; ahora entiendo casi todo.** → Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.  (Auswahl: Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles. / Seit einem Jahr spreche ich kein Spanisch mehr, ich verstehe nichts. / Vor einem Jahr verstand ich fast alles, jetzt spreche ich gut.)
 
 ✏️ **Lücke:** Ich rauche nicht mehr. → **___ fumo.**  (Auswahl: Ya no / Todavía / Todavía no; richtig: Ya no)
 
@@ -190,7 +190,7 @@ Beispiel: **Hace un año no hablaba español. Estudio desde hace unos meses. Ant
 | Andrés | **¡Eso es lo más importante, pana!** | Das ist das Wichtigste, Kumpel! |
 
 **Frage:** Seit wann lernt Lukas Spanisch?  
-✔ Seit ein paar Monaten · Seit zehn Jahren · Seit gestern
+✔ Seit ein paar Monaten · Seit zehn Jahren · Seit letzter Woche
 
 **Frage:** Was hat sich für Lukas geändert?  
 ✔ Er hat keine Angst mehr zu sprechen · Er wohnt nicht mehr in Wien · Er benutzt die App nicht mehr

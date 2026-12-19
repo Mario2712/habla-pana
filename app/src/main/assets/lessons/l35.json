@@ -213,8 +213,8 @@
    "es": "Te recomiendo ir en diciembre. Se come hallaca y ojalá haga buen tiempo.",
    "options": [
     "Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut.",
-    "Im Dezember regnet es immer.",
-    "Fahr lieber nicht im Dezember."
+    "Ich empfehle dir, im Dezember nicht zu fahren. Es regnet immer, und Hallaca gibt es nicht.",
+    "Ich empfehle dir den Sommer. Im Dezember isst man Hallaca, aber das Wetter ist schlecht."
    ],
    "answer": 0
   },
@@ -487,8 +487,8 @@
    "question": "Wann möchte Lukas wiederkommen?",
    "options": [
     "Nächstes Jahr, am liebsten an Weihnachten",
-    "Nie",
-    "Nächsten Monat"
+    "Nie wieder, die Reise war zu anstrengend",
+    "Nächsten Monat, ganz allein und ohne Frau"
    ],
    "answer": 0,
    "explanation": "„Volveré el próximo año … ¡Ojalá en Navidad!“"
@@ -498,8 +498,8 @@
    "question": "Was rät Valentina Lukas?",
    "options": [
     "Bald mit seiner Frau wiederzukommen",
-    "Mehr zu schlafen",
-    "Spanisch zu lernen"
+    "Mehr zu schlafen und zu essen",
+    "Weniger zu arbeiten und zu reisen"
    ],
    "answer": 0,
    "explanation": "„Deberías volver pronto, con tu esposa.“"
@@ -514,8 +514,8 @@
    "es": "Deberías visitar Mérida, ¡te va a encantar!",
    "options": [
     "Du solltest Mérida besuchen, es wird dir gefallen!",
-    "Mérida war sehr schön.",
-    "Warum warst du nicht in Mérida?"
+    "Du hast Mérida besucht, es hat dir gefallen!",
+    "Warum hast du Mérida nicht besucht?"
    ],
    "answer": 0
   },
@@ -524,8 +524,8 @@
    "es": "En diez años tendré mi propia posada en la playa.",
    "options": [
     "In zehn Jahren werde ich meine eigene Posada am Strand haben.",
-    "Vor zehn Jahren hatte ich eine Posada.",
-    "Ich wohne seit zehn Jahren am Strand."
+    "Vor zehn Jahren hatte ich meine eigene Posada am Strand.",
+    "Seit zehn Jahren wohne ich in einer Posada am Strand."
    ],
    "answer": 0
   },

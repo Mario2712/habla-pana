@@ -516,8 +516,8 @@
    "es": "No puedo, tengo que trabajar.",
    "options": [
     "Ich kann nicht, ich muss arbeiten.",
-    "Ich will nicht arbeiten.",
-    "Ich kann arbeiten."
+    "Ich will nicht, ich muss nicht arbeiten.",
+    "Ich kann, aber ich muss erst arbeiten."
    ],
    "answer": 0
   },

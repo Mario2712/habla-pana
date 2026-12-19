@@ -530,8 +530,8 @@
    "es": "Tome una pastilla cada ocho horas y beba mucha agua.",
    "options": [
     "Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.",
-    "Nehmen Sie acht Tabletten.",
-    "Trinken Sie kein Wasser."
+    "Nehmen Sie acht Tabletten am Tag und trinken Sie kein Wasser.",
+    "Nehmen Sie eine Tablette um acht Uhr und trinken Sie viel Tee."
    ],
    "answer": 0
   },
@@ -618,8 +618,8 @@
    "question": "Was hilft in den Tropen gegen Mückenstiche?",
    "options": [
     "Mückenschutz und lange Kleidung",
-    "Kaltes Wasser",
-    "Nichts"
+    "Kaltes Wasser und viel Sonne",
+    "Nichts, man gewöhnt sich daran"
    ],
    "answer": 0,
    "explanation": "„Repelente“ und lange Kleidung, vor allem abends."

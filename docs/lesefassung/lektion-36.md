@@ -97,7 +97,7 @@ Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el f�
 
 🧩 **Satzbau:** Ich mache mir Sorgen. → **Estoy preocupado.** (Ablenkwörter: soy)
 
-👂 **Hören:** **Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.** → Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.  (Auswahl: Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne. / Ich bin froh, weil meine Frau kommt. / Die Familie meiner Frau ist nervös.)
+👂 **Hören:** **Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.** → Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.  (Auswahl: Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne. / Ich bin froh, weil morgen die Familie meiner Frau zu uns kommt. / Die Familie meiner Frau ist nervös, weil sie mich morgen kennenlernt.)
 
 🔗 **Paare finden:** **estoy feliz** = ich bin glücklich · **estoy triste** = ich bin traurig · **¿qué te pasa?** = was ist los? · **¡no te preocupes!** = keine Sorge! · **me pone nervioso** = macht mich nervös
 
@@ -112,13 +112,13 @@ Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el f�
 > **🌎 Gut zu wissen** In Umfragen zur Lebenszufriedenheit landen viele Länder Lateinamerikas erstaunlich weit oben. Trotz wirtschaftlicher Probleme. Familie und Gemeinschaft spielen eine große Rolle.
 
 **Frage:** Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?  
-✔ Familie und Gemeinschaft · Das Wetter · Der Fußball
+✔ Familie und Gemeinschaft · Das gute Wetter das ganze Jahr · Der Fußball und die Musik
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Estoy un poco nervioso porque mañana tengo un examen.** → Ich bin etwas nervös, weil ich morgen eine Prüfung habe.  (Auswahl: Ich bin etwas nervös, weil ich morgen eine Prüfung habe. / Die Prüfung war gestern, ich bin froh. / Ich bin nie nervös.)
+👂 **Hören:** **Estoy un poco nervioso porque mañana tengo un examen.** → Ich bin etwas nervös, weil ich morgen eine Prüfung habe.  (Auswahl: Ich bin etwas nervös, weil ich morgen eine Prüfung habe. / Die Prüfung war gestern, jetzt bin ich nicht mehr nervös. / Ich bin nie nervös, auch nicht vor einer Prüfung.)
 
-👂 **Hören:** **Me alegra mucho verte. ¡Te extrañaba!** → Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!  (Auswahl: Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst! / Ich bin traurig, dass du gehst. / Wir sehen uns morgen.)
+👂 **Hören:** **Me alegra mucho verte. ¡Te extrañaba!** → Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!  (Auswahl: Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst! / Ich bin traurig, dass du gehst. Ich werde dich vermissen! / Ich freue mich, dich morgen zu sehen. Bis dann!)
 
 ✏️ **Lücke:** Ich bin besorgt. → **___ preocupado.**  (Auswahl: Estoy / Soy / Tengo; richtig: Estoy)
 

@@ -98,7 +98,7 @@ Bausteine: {x}: **el dolor de cabeza** = Kopfschmerzen / **la tos** = Husten / *
 
 🧩 **Satzbau:** Ich habe seit gestern Fieber. → **Tengo fiebre desde ayer.** (Ablenkwörter: tos)
 
-👂 **Hören:** **Tome una pastilla cada ocho horas y beba mucha agua.** → Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.  (Auswahl: Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser. / Nehmen Sie acht Tabletten. / Trinken Sie kein Wasser.)
+👂 **Hören:** **Tome una pastilla cada ocho horas y beba mucha agua.** → Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.  (Auswahl: Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser. / Nehmen Sie acht Tabletten am Tag und trinken Sie kein Wasser. / Nehmen Sie eine Tablette um acht Uhr und trinken Sie viel Tee.)
 
 🔗 **Paare finden:** **la cabeza** = der Kopf · **el estómago** = der Bauch · **la garganta** = der Hals · **la fiebre** = das Fieber · **la pastilla** = die Tablette
 
@@ -113,7 +113,7 @@ Bausteine: {x}: **el dolor de cabeza** = Kopfschmerzen / **la tos** = Husten / *
 > **🌎 Gut zu wissen** In tropischen Gebieten gibt es Dengue, übertragen von Mücken. Abends lange Kleidung und Mückenschutz helfen. Mückenschutz heißt: **el repelente.**
 
 **Frage:** Was hilft in den Tropen gegen Mückenstiche?  
-✔ Mückenschutz und lange Kleidung · Kaltes Wasser · Nichts
+✔ Mückenschutz und lange Kleidung · Kaltes Wasser und viel Sonne · Nichts, man gewöhnt sich daran
 
 ## 🎯 Noch mehr Übung
 

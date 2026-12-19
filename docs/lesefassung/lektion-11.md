@@ -125,7 +125,7 @@ Bausteine: {a}: **me levanto** = stehe ich auf / **me ducho** = dusche ich / **d
 > **🌎 Gut zu wissen** Kaffee bestellen in Kolumbien? Ein kleiner schwarzer Kaffee heißt dort: **un tinto.** Aber Vorsicht: In Spanien ist tinto Rotwein!
 
 **Frage:** Was bekommst du in Kolumbien, wenn du „un tinto“ bestellst?  
-Rotwein · ✔ Einen kleinen schwarzen Kaffee · Tee
+✔ Einen kleinen schwarzen Kaffee · Ein Glas Rotwein zum Essen · Einen Tee mit etwas Zucker
 
 ## 🔁 Von früher
 
@@ -195,7 +195,7 @@ Beispiel: **Me levanto a las seis. Primero me ducho, después desayuno. Trabajo 
 | Andrés | **¡Una siesta, chamo!** | Ein Nickerchen, Junge! |
 
 **Frage:** Wann steht Andrés auf?  
-✔ Um halb sechs · Um acht · Um sieben
+✔ Um halb sechs · Um halb acht · Um sieben Uhr
 
 **Frage:** Was macht Andrés nach dem Mittagessen?  
 Er isst Garnelen · ✔ Er macht ein Nickerchen · Er geht zum Strand

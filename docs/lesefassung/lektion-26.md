@@ -93,7 +93,7 @@ Bausteine: {past}: **vivía en Linz** = wohnte ich in Linz / **trabajaba mucho**
 
 🧩 **Satzbau:** Als Kind hatte ich einen Hund. → **De niño tenía un perro.** (Ablenkwörter: tuve)
 
-👂 **Hören:** **Cuando era niña, vivía con mis abuelos en el campo.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Meine Großeltern wohnen auf dem Land. / Ich war gestern bei meinen Großeltern.)
+👂 **Hören:** **Cuando era niña, vivía con mis abuelos en el campo.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Meine Großeltern wohnen jetzt bei uns auf dem Land. / Als Kind besuchte ich meine Großeltern in der Stadt.)
 
 🔗 **Paare finden:** **antes** = früher · **de niño** = als Kind · **era** = ich war, er war · **tenía** = ich hatte · **íbamos** = wir gingen, fuhren
 
@@ -114,7 +114,7 @@ Land der Sonne · ✔ Klein-Venedig · Großer Fluss
 
 👂 **Hören:** **Cuando era niño, vivía en el campo con mis abuelos.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Als Kind besuchte ich oft meine Großeltern. / Meine Großeltern wohnen jetzt auf dem Land.)
 
-👂 **Hören:** **Antes trabajaba mucho, pero ahora tengo más tiempo.** → Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.  (Auswahl: Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit. / Jetzt arbeite ich mehr als früher. / Früher hatte ich viel Zeit.)
+👂 **Hören:** **Antes trabajaba mucho, pero ahora tengo más tiempo.** → Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.  (Auswahl: Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit. / Jetzt arbeite ich mehr als früher und habe wenig Zeit. / Früher hatte ich viel Zeit, aber jetzt arbeite ich viel.)
 
 ✏️ **Lücke:** Als Kind war ich sehr schüchtern. → **De niño ___ muy tímido.**  (Auswahl: era / fui / soy; richtig: era)
 
@@ -192,10 +192,10 @@ Beispiel: **De niño vivía en un pueblo pequeño. Jugaba fútbol todos los día
 | Andrés | **¡Qué tiempos! Ahora todo es diferente.** | Was für Zeiten! Jetzt ist alles anders. |
 
 **Frage:** Wie war Andrés als Kind?  
-✔ Frech und verspielt · Schüchtern · Sehr ernst
+✔ Frech und verspielt · Schüchtern und still · Sehr ernst und fleißig
 
 **Frage:** Wo wohnte die Familie früher?  
-✔ Auf dem Land bei Guanare · In Caracas · In Mérida
+✔ Auf dem Land bei Guanare · In Caracas, im Zentrum · In Mérida, in den Bergen
 
 > **¡Muy bien!** Lektion 26 ist geschafft. Du erzählst, wie es früher war, und vergleichst mit heute. In Lektion 27 beschreibst du Menschen und Orte.
 

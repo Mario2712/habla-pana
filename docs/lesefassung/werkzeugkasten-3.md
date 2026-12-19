@@ -101,7 +101,7 @@ Frage: Was fällt dir an le auf? → le gilt für ihm und ihr gleich, les für m
 Muster: **Le escribo a {persona} por {medio}.** = Ich schreibe {persona} per {medio}.  
 Bausteine: {persona}: **Andrés** = Andrés / **mi mamá** = meiner Mama / **Valentina** = Valentina / **mi hermano** = meinem Bruder; {medio}: **WhatsApp** = WhatsApp / **correo** = E-Mail / **mensaje** = SMS
 
-👂 **Hören:** **¿La llave? No la tengo, la tiene Andrés.** → Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.  (Auswahl: Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn. / Der Schlüssel? Ich habe ihn hier. / Andrés sucht den Schlüssel.)
+👂 **Hören:** **¿La llave? No la tengo, la tiene Andrés.** → Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.  (Auswahl: Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn. / Der Schlüssel? Ich habe ihn hier, nicht Andrés. / Andrés sucht den Schlüssel, ich habe ihn nicht.)
 
 👂 **Hören:** **Le escribo a mi mamá todos los días.** → Ich schreibe meiner Mama jeden Tag.  (Auswahl: Ich schreibe meiner Mama jeden Tag. / Meine Mama schreibt mir jeden Tag. / Ich rufe meine Mama jeden Tag an.)
 

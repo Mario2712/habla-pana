@@ -99,7 +99,7 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 🧩 **Satzbau:** Misch das Mehl mit Wasser. → **Mezcla la harina con agua.** (Ablenkwörter: mezclo)
 
-👂 **Hören:** **Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.** → Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.  (Auswahl: Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut. / Zuerst knetet man, dann gibt man Salz dazu. / Man braucht kein Wasser.)
+👂 **Hören:** **Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.** → Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.  (Auswahl: Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut. / Zuerst knetet man den Teig. Dann gibt man Mehl und Salz dazu. / Zuerst mischt man Mehl mit Öl. Dann gibt man kein Wasser dazu.)
 
 🔗 **Paare finden:** **la harina** = das Mehl · **mezcla** = misch · **agrega** = gib dazu · **la taza** = die Tasse · **más o menos** = ungefähr
 
@@ -118,7 +118,7 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Mezcla dos tazas de harina con agua y un poco de sal.** → Misch zwei Tassen Mehl mit Wasser und etwas Salz.  (Auswahl: Misch zwei Tassen Mehl mit Wasser und etwas Salz. / Misch zwei Löffel Salz mit Öl. / Back zwei Arepas mit Käse.)
+👂 **Hören:** **Mezcla dos tazas de harina con agua y un poco de sal.** → Misch zwei Tassen Mehl mit Wasser und etwas Salz.  (Auswahl: Misch zwei Tassen Mehl mit Wasser und etwas Salz. / Misch zwei Löffel Salz mit Öl und etwas Mehl. / Misch zwei Tassen Wasser mit Käse und Salz.)
 
 👂 **Hören:** **Cuando la arepa suena hueca, está lista.** → Wenn die Arepa hohl klingt, ist sie fertig.  (Auswahl: Wenn die Arepa hohl klingt, ist sie fertig. / Die Arepa muss noch zehn Minuten backen. / Die Arepa ist innen leer.)
 

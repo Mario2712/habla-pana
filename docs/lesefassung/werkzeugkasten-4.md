@@ -95,7 +95,7 @@ Frage: Was zeigt por? → Weg, Mittel, Grund oder Tageszeit. por schaut auf das 
 Muster: **Te llamo {dia} por {tiempo}.** = Ich ruf dich {dia} {tiempo} an.  
 Bausteine: {dia}: **mañana** = morgen / **el lunes** = am Montag / **el sábado** = am Samstag; {tiempo}: **la mañana** = am Vormittag / **la tarde** = am Nachmittag / **la noche** = am Abend
 
-👂 **Hören:** **Gracias por todo. Este regalo es para ti.** → Danke für alles. Dieses Geschenk ist für dich.  (Auswahl: Danke für alles. Dieses Geschenk ist für dich. / Danke, das Geschenk ist für mich. / Warum ist das Geschenk für dich?)
+👂 **Hören:** **Gracias por todo. Este regalo es para ti.** → Danke für alles. Dieses Geschenk ist für dich.  (Auswahl: Danke für alles. Dieses Geschenk ist für dich. / Danke für alles. Dieses Geschenk ist für mich. / Danke für das Geschenk. Warum ist es für dich?)
 
 👂 **Hören:** **El bus para Caracas pasa por Valencia.** → Der Bus nach Caracas fährt über Valencia.  (Auswahl: Der Bus nach Caracas fährt über Valencia. / Der Bus nach Valencia fährt über Caracas. / Der Bus fährt nicht nach Caracas.)
 

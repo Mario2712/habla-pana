@@ -935,11 +935,11 @@
    "type": "quiz",
    "question": "Was hat Lukas verloren?",
    "options": [
-    "Seinen Pass",
     "Seine Brieftasche",
-    "Sein Handy"
+    "Seinen Reisepass",
+    "Sein Handy im Bus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Perdí mi cartera.“"
   },
   {

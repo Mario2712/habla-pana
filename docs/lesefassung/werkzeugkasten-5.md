@@ -174,7 +174,7 @@ Beispiel: **Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina peque
 | **¿me regalas …?** | gibst du mir bitte …? | Venezuela |
 
 **Frage:** Was heißt „¿Me regalas un vaso de agua?“ in Venezuela?  
-✔ Gibst du mir bitte ein Glas Wasser? · Schenkst du mir ein Glas? · Kaufst du mir Wasser?
+✔ Gibst du mir bitte ein Glas Wasser? · Schenkst du mir ein Glas zum Mitnehmen? · Kaufst du mir bitte eine Flasche Wasser?
 
 **Frage:** Wie heißt der Kühlschrank in Venezuela?  
 ✔ la nevera · la lavadora · la cocina

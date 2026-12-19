@@ -579,8 +579,8 @@
    "es": "Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.",
    "options": [
     "Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.",
-    "Zuerst knetet man, dann gibt man Salz dazu.",
-    "Man braucht kein Wasser."
+    "Zuerst knetet man den Teig. Dann gibt man Mehl und Salz dazu.",
+    "Zuerst mischt man Mehl mit Öl. Dann gibt man kein Wasser dazu."
    ],
    "answer": 0
   },
@@ -680,8 +680,8 @@
    "es": "Mezcla dos tazas de harina con agua y un poco de sal.",
    "options": [
     "Misch zwei Tassen Mehl mit Wasser und etwas Salz.",
-    "Misch zwei Löffel Salz mit Öl.",
-    "Back zwei Arepas mit Käse."
+    "Misch zwei Löffel Salz mit Öl und etwas Mehl.",
+    "Misch zwei Tassen Wasser mit Käse und Salz."
    ],
    "answer": 0
   },

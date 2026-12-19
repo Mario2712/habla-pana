@@ -90,7 +90,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Los Roques
 
 🧩 **Satzbau:** Du solltest mehr schlafen. → **Deberías dormir más.** (Ablenkwörter: debería)
 
-👂 **Hören:** **No deberías ir solo de noche. Es mejor tomar un taxi.** → Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen.  (Auswahl: Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen. / Nachts fahren keine Taxis. / Du solltest ein Taxi rufen, es ist billig.)
+👂 **Hören:** **No deberías ir solo de noche. Es mejor tomar un taxi.** → Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen.  (Auswahl: Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen. / Du solltest nachts allein gehen. Taxis sind zu teuer. / Nachts fahren keine Taxis. Besser du bleibst zu Hause.)
 
 🔗 **Paare finden:** **deberías** = du solltest · **hay que** = man muss · **te recomiendo** = ich empfehle dir · **¿por qué no …?** = warum nicht …? · **es mejor** = es ist besser
 
@@ -103,15 +103,15 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Los Roques
 > **🌎 Gut zu wissen** Ratschläge der Älteren haben Gewicht. Ein bekanntes Sprichwort: **El que no oye consejo, no llega a viejo.** Wer keinen Rat annimmt, wird nicht alt.
 
 **Frage:** Was bedeutet „El que no oye consejo, no llega a viejo“?  
-✔ Wer keinen Rat annimmt, wird nicht alt · Alte Leute hören schlecht · Rat ist teuer
+✔ Wer keinen Rat annimmt, wird nicht alt · Alte Leute hören keinen Rat mehr an · Wer zu viel fragt, wird nie erwachsen
 
 > **🌎 Gut zu wissen** Unterwegs ist der beste Rat oft von Einheimischen. Frag ruhig: **¿Qué me recomiendas?** Die meisten freuen sich und erzählen gern.
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Es mejor tomar un taxi, ya es muy tarde.** → Nimm besser ein Taxi, es ist schon sehr spät.  (Auswahl: Nimm besser ein Taxi, es ist schon sehr spät. / Das Taxi ist zu teuer. / Es ist noch früh, geh zu Fuß.)
+👂 **Hören:** **Es mejor tomar un taxi, ya es muy tarde.** → Nimm besser ein Taxi, es ist schon sehr spät.  (Auswahl: Nimm besser ein Taxi, es ist schon sehr spät. / Das Taxi ist zu teuer, es ist schon sehr spät. / Es ist noch früh, geh lieber zu Fuß.)
 
-👂 **Hören:** **Te recomiendo visitar Mérida, hay montañas muy bonitas.** → Ich empfehle dir Mérida, dort gibt es sehr schöne Berge.  (Auswahl: Ich empfehle dir Mérida, dort gibt es sehr schöne Berge. / Mérida ist sehr teuer. / In Mérida gibt es keinen Strand.)
+👂 **Hören:** **Te recomiendo visitar Mérida, hay montañas muy bonitas.** → Ich empfehle dir Mérida, dort gibt es sehr schöne Berge.  (Auswahl: Ich empfehle dir Mérida, dort gibt es sehr schöne Berge. / Ich empfehle dir Mérida nicht, es ist sehr teuer. / Ich empfehle dir den Strand, in Mérida gibt es keinen.)
 
 ✏️ **Lücke:** Du solltest dich ausruhen. → **___ descansar.**  (Auswahl: Deberías / Debo / Hay; richtig: Deberías)
 
@@ -185,10 +185,10 @@ Beispiel: **Te recomiendo visitar el centro. Deberías probar la Sachertorte. Ha
 | Valentina | **No, en avioneta desde Caracas. ¡Es mucho más rápido!** | Nein, mit dem Kleinflugzeug ab Caracas. Das ist viel schneller! |
 
 **Frage:** Warum soll Lukas Bargeld mitnehmen?  
-✔ Es gibt wenige Geldautomaten · Es ist billiger · Karten gehen nie
+✔ Es gibt wenige Geldautomaten · Es ist billiger als mit Karte · Karten gehen dort fast nie
 
 **Frage:** Wie kommt man am besten nach Los Roques?  
-✔ Mit dem Kleinflugzeug · Mit dem Bus · Mit dem Auto
+✔ Mit dem Kleinflugzeug · Mit dem Bus und der Fähre · Mit dem Auto über die Brücke
 
 > **¡Muy bien!** Lektion 31 ist geschafft. Du gibst Ratschläge und holst dir welche. In Lektion 32 geht's um Wünsche und Hoffnungen. **¡Ojalá!**
 

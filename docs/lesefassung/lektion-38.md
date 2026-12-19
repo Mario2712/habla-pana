@@ -22,7 +22,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 |---|---|---|---|---|
 | 2 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
 
-👂 **Hören:** **Estaba en la playa cuando empezó a llover.** → Ich war am Strand, als es anfing zu regnen.  (Auswahl: Ich war am Strand, als es anfing zu regnen. / Der Strand war wunderschön. / Kann man hier schwimmen?)
+👂 **Hören:** **Estaba en la playa cuando empezó a llover.** → Ich war am Strand, als es anfing zu regnen.  (Auswahl: Ich war am Strand, als es anfing zu regnen. / Ich war am Strand, als es aufhörte zu regnen. / Es regnete am Strand, als ich ankam.)
 
 ## Erst mal zuhören
 
@@ -90,7 +90,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Los Roques** = Los Roques / **Cana
 
 🧩 **Satzbau:** Das ist der höchste Wasserfall der Welt. → **Es la cascada más alta del mundo.** (Ablenkwörter: muy)
 
-👂 **Hören:** **El paisaje era bonitísimo y había muchísimos pájaros.** → Die Landschaft war wunderschön und es gab sehr viele Vögel.  (Auswahl: Die Landschaft war wunderschön und es gab sehr viele Vögel. / Es gab keine Vögel. / Die Landschaft war hässlich.)
+👂 **Hören:** **El paisaje era bonitísimo y había muchísimos pájaros.** → Die Landschaft war wunderschön und es gab sehr viele Vögel.  (Auswahl: Die Landschaft war wunderschön und es gab sehr viele Vögel. / Die Landschaft war hässlich und es gab keine Vögel. / Die Landschaft war schön, aber es gab kaum Vögel.)
 
 🔗 **Paare finden:** **la montaña** = der Berg · **el río** = der Fluss · **la cascada** = der Wasserfall · **altísimo** = extrem hoch · **el más alto** = der höchste
 
@@ -113,7 +113,7 @@ Drei · ✔ Neun · Zwanzig
 
 👂 **Hören:** **El Salto Ángel es la cascada más alta del mundo.** → Der Salto Ángel ist der höchste Wasserfall der Welt.  (Auswahl: Der Salto Ángel ist der höchste Wasserfall der Welt. / Der Salto Ángel ist ein sehr langer Fluss. / Der Salto Ángel ist der größte See.)
 
-👂 **Hören:** **Ayer subimos la montaña y vimos muchos pájaros.** → Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.  (Auswahl: Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen. / Morgen gehen wir in die Berge. / Auf dem Berg gab es keine Vögel.)
+👂 **Hören:** **Ayer subimos la montaña y vimos muchos pájaros.** → Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.  (Auswahl: Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen. / Morgen steigen wir auf den Berg und sehen viele Vögel. / Gestern sind wir auf den Berg gestiegen, aber Vögel gab es keine.)
 
 ✏️ **Lücke:** Der Wasserfall ist superhoch. → **La cascada es ___.**  (Auswahl: altísima / altísimo / más alto; richtig: altísima)
 
@@ -191,10 +191,10 @@ Beispiel: **El año pasado fui a los Alpes. El paisaje era bonitísimo y había 
 | Andrés | **¡Te lo dije!** | Hab ich dir doch gesagt! |
 
 **Frage:** Was hat Lukas in Canaima gesehen?  
-✔ Den Salto Ángel · Den Roraima · Das Meer
+✔ Den Salto Ángel · Den Tepuy Roraima · Den Orinoco-Fluss
 
 **Frage:** Wie kam Lukas zum Wasserfall?  
-✔ Mit dem Einbaum auf dem Fluss · Mit dem Bus · Zu Fuß
+✔ Mit dem Einbaum auf dem Fluss · Mit dem Bus und dann zu Fuß · Mit dem Hubschrauber über den Fluss
 
 > **¡Muy bien!** Lektion 38 ist geschafft. Du beschreibst Landschaften und erzählst von Ausflügen. In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!
 

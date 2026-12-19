@@ -29,6 +29,7 @@ python3 tools/inhalte/verben.py       # Verbtabellen (assets/grammar/verbs.json)
 python3 tools/inhalte/grammatik.py    # Grammatikthemen (assets/grammar/topics.json)
 python3 tools/inhalte/training.py     # Training: Fragen, Personen, Fehlerjagd (assets/training)
 python3 tools/inhalte/szenen.py       # Szenen (assets/scenes)
+python3 tools/inhalte/ablenker.py     # Ablenker bei Hören und Fragen (gleich lang, plausibel)
 python3 tools/inhalte/wiederholung.py # Kurze Wiederholung abwandeln (Diktat, Hören)
 python3 tools/inhalte/dauer.py        # geschätzte Dauer in alle Lektionen eintragen
 python3 tools/lesefassung.py            # Lesefassung zum Gegenlesen

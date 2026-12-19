@@ -49,8 +49,8 @@
    "question": "Du hörst „¿cómo ehtá?“. Was ist gemeint?",
    "options": [
     "¿Cómo estás? mit gehauchtem s",
-    "Ein ganz anderes Wort",
-    "Ein Fehler"
+    "Ein ganz anderes Wort aus der Karibik",
+    "Ein Fehler, so sagt man es nicht"
    ],
    "answer": 0,
    "explanation": ""
@@ -60,8 +60,8 @@
    "question": "Du hörst „loh doh“. Was ist gemeint?",
    "options": [
     "los dos (die beiden)",
-    "lo do",
-    "los ojos"
+    "lo do (ein Ausruf beim Tanzen)",
+    "los ojos (die Augen)"
    ],
    "answer": 0,
    "explanation": ""

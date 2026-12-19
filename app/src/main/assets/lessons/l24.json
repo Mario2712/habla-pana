@@ -506,8 +506,8 @@
    "es": "No te escucho bien. Te llamo más tarde.",
    "options": [
     "Ich höre dich nicht gut. Ich rufe dich später an.",
-    "Ruf mich später an.",
-    "Ich höre dich gut."
+    "Ruf mich später an, ich höre dich nicht.",
+    "Ich höre dich gut. Ich rufe dich gleich an."
    ],
    "answer": 0
   },
@@ -608,8 +608,8 @@
    "es": "Se cortó. Te llamo más tarde, ¿okey?",
    "options": [
     "Die Verbindung ist weg. Ich ruf dich später an, okay?",
-    "Ich höre dich nicht, sprich lauter.",
-    "Ruf mich morgen früh an."
+    "Ich höre dich nicht, sprich bitte etwas lauter, okay?",
+    "Ruf mich morgen früh an, jetzt geht es nicht, okay?"
    ],
    "answer": 0
   },
@@ -618,8 +618,8 @@
    "es": "Mándame la dirección por WhatsApp y te espero a las ocho.",
    "options": [
     "Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.",
-    "Schick mir um acht eine Sprachnachricht.",
-    "Ich schicke dir die Adresse morgen."
+    "Schick mir um acht eine Sprachnachricht mit der Adresse.",
+    "Ich schicke dir die Adresse morgen und warte um acht."
    ],
    "answer": 0
   },
@@ -924,8 +924,8 @@
    "question": "Was soll Valentina schicken, wenn sie ankommt?",
    "options": [
     "Eine Sprachnachricht",
-    "Ein Foto",
-    "Die Adresse"
+    "Ein Foto vom Strand",
+    "Die Adresse der Posada"
    ],
    "answer": 0,
    "explanation": "„Mándame un audio cuando llegues.“"

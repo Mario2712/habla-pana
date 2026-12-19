@@ -665,11 +665,11 @@
    "type": "quiz",
    "question": "Was bekommst du in Kolumbien, wenn du „un tinto“ bestellst?",
    "options": [
-    "Rotwein",
     "Einen kleinen schwarzen Kaffee",
-    "Tee"
+    "Ein Glas Rotwein zum Essen",
+    "Einen Tee mit etwas Zucker"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "In Kolumbien ist „tinto“ schwarzer Kaffee."
   },
   {
@@ -946,8 +946,8 @@
    "question": "Wann steht Andrés auf?",
    "options": [
     "Um halb sechs",
-    "Um acht",
-    "Um sieben"
+    "Um halb acht",
+    "Um sieben Uhr"
    ],
    "answer": 0,
    "explanation": "„A las cinco y media.“"

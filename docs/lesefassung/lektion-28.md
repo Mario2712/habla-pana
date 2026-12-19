@@ -101,7 +101,7 @@ Bausteine: {react}: **estoy de acuerdo** = ich bin einverstanden / **no estoy de
 
 🧩 **Satzbau:** Ich glaube, das ist eine gute Idee. → **Creo que es una buena idea.** (Ablenkwörter: parece)
 
-👂 **Hören:** **Me parece que el español es fácil, pero mi esposa no está de acuerdo.** → Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden.  (Auswahl: Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden. / Meine Frau findet Spanisch leicht. / Ich finde Spanisch schwer.)
+👂 **Hören:** **Me parece que el español es fácil, pero mi esposa no está de acuerdo.** → Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden.  (Auswahl: Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden. / Meine Frau findet Spanisch leicht, aber ich bin nicht einverstanden. / Ich finde Spanisch schwer, und meine Frau ist einverstanden.)
 
 🔗 **Paare finden:** **creo que** = ich glaube, dass · **me parece** = ich finde · **estoy de acuerdo** = ich bin einverstanden · **tienes razón** = du hast recht · **porque** = weil
 
@@ -116,13 +116,13 @@ Bausteine: {react}: **estoy de acuerdo** = ich bin einverstanden / **no estoy de
 > **🌎 Gut zu wissen** Höflich widersprechen? Statt einem harten No sagt man oft: **Sí, pero …** Oder: **Bueno, depende …**
 
 **Frage:** Wie widerspricht man höflich?  
-✔ Sí, pero … · ¡No! · ¡Nada!
+✔ Sí, pero … · ¡No, nada! · ¡Qué va, no!
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Creo que Mérida es más bonita, pero Caracas es más interesante.** → Ich finde Mérida schöner, aber Caracas interessanter.  (Auswahl: Ich finde Mérida schöner, aber Caracas interessanter. / Ich finde Caracas schöner als Mérida. / Mérida und Caracas sind gleich schön.)
+👂 **Hören:** **Creo que Mérida es más bonita, pero Caracas es más interesante.** → Ich finde Mérida schöner, aber Caracas interessanter.  (Auswahl: Ich finde Mérida schöner, aber Caracas interessanter. / Ich finde Caracas schöner, aber Mérida interessanter. / Ich finde Mérida und Caracas gleich schön und interessant.)
 
-👂 **Hören:** **No estoy de acuerdo, porque el bus es más barato.** → Ich bin nicht einverstanden, weil der Bus billiger ist.  (Auswahl: Ich bin nicht einverstanden, weil der Bus billiger ist. / Ich stimme zu, der Bus ist billiger. / Der Bus ist teurer als das Taxi.)
+👂 **Hören:** **No estoy de acuerdo, porque el bus es más barato.** → Ich bin nicht einverstanden, weil der Bus billiger ist.  (Auswahl: Ich bin nicht einverstanden, weil der Bus billiger ist. / Ich bin einverstanden, weil der Bus billiger ist. / Ich bin nicht einverstanden, weil das Taxi billiger ist.)
 
 ✏️ **Lücke:** Ich glaube, das ist eine gute Idee. → **___ que es una buena idea.**  (Auswahl: Creo / Creer / Cree; richtig: Creo)
 
@@ -198,7 +198,7 @@ Beispiel: **Para mí, la montaña es mejor que la playa, porque no me gusta el c
 ✔ Die Berge · Den Strand
 
 **Frage:** Was sagt Lukas?  
-Der Strand ist besser · ✔ Kommt drauf an, beides ist toll · Die Berge sind besser
+✔ Kommt drauf an, beides ist toll · Der Strand ist besser, eindeutig · Die Berge sind besser, wegen der Kühle
 
 > **¡Muy bien!** Lektion 28 ist geschafft. Du sagst deine Meinung, begründest sie und reagierst auf andere. In Lektion 29 erzählst du richtige Geschichten!
 

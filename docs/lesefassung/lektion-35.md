@@ -53,7 +53,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 7 | Nächstes Jahr werde ich nach Venezuela reisen, so Gott will. | **El próximo año viajaré a Venezuela, si Dios quiere.** |  |  |
 | 8 | Ich glaube, das wird eine tolle Reise. | **Creo que será un viaje fantástico.** |  |  |
 
-👂 **Hören:** **Te recomiendo ir en diciembre. Se come hallaca y ojalá haga buen tiempo.** → Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut.  (Auswahl: Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut. / Im Dezember regnet es immer. / Fahr lieber nicht im Dezember.)
+👂 **Hören:** **Te recomiendo ir en diciembre. Se come hallaca y ojalá haga buen tiempo.** → Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut.  (Auswahl: Ich empfehle dir, im Dezember zu fahren. Man isst Hallaca, und hoffentlich ist das Wetter gut. / Ich empfehle dir, im Dezember nicht zu fahren. Es regnet immer, und Hallaca gibt es nicht. / Ich empfehle dir den Sommer. Im Dezember isst man Hallaca, aber das Wetter ist schlecht.)
 
 🧩 **Satzbau:** Hoffentlich sehen wir uns bald! → **¡Ojalá nos veamos pronto!** (Ablenkwörter: vemos)
 
@@ -92,16 +92,16 @@ Bausteine: {when}: **algún día** = eines Tages / **el próximo año** = nächs
 | Todos | **¡Salud!** | Prost! |
 
 **Frage:** Wann möchte Lukas wiederkommen?  
-✔ Nächstes Jahr, am liebsten an Weihnachten · Nie · Nächsten Monat
+✔ Nächstes Jahr, am liebsten an Weihnachten · Nie wieder, die Reise war zu anstrengend · Nächsten Monat, ganz allein und ohne Frau
 
 **Frage:** Was rät Valentina Lukas?  
-✔ Bald mit seiner Frau wiederzukommen · Mehr zu schlafen · Spanisch zu lernen
+✔ Bald mit seiner Frau wiederzukommen · Mehr zu schlafen und zu essen · Weniger zu arbeiten und zu reisen
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Deberías visitar Mérida, ¡te va a encantar!** → Du solltest Mérida besuchen, es wird dir gefallen!  (Auswahl: Du solltest Mérida besuchen, es wird dir gefallen! / Mérida war sehr schön. / Warum warst du nicht in Mérida?)
+👂 **Hören:** **Deberías visitar Mérida, ¡te va a encantar!** → Du solltest Mérida besuchen, es wird dir gefallen!  (Auswahl: Du solltest Mérida besuchen, es wird dir gefallen! / Du hast Mérida besucht, es hat dir gefallen! / Warum hast du Mérida nicht besucht?)
 
-👂 **Hören:** **En diez años tendré mi propia posada en la playa.** → In zehn Jahren werde ich meine eigene Posada am Strand haben.  (Auswahl: In zehn Jahren werde ich meine eigene Posada am Strand haben. / Vor zehn Jahren hatte ich eine Posada. / Ich wohne seit zehn Jahren am Strand.)
+👂 **Hören:** **En diez años tendré mi propia posada en la playa.** → In zehn Jahren werde ich meine eigene Posada am Strand haben.  (Auswahl: In zehn Jahren werde ich meine eigene Posada am Strand haben. / Vor zehn Jahren hatte ich meine eigene Posada am Strand. / Seit zehn Jahren wohne ich in einer Posada am Strand.)
 
 ✏️ **Lücke:** Du solltest mehr Wasser trinken. → **___ tomar más agua.**  (Auswahl: Deberías / Ojalá / Hay; richtig: Deberías)
 

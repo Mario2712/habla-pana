@@ -470,8 +470,8 @@
    "es": "No deberías ir solo de noche. Es mejor tomar un taxi.",
    "options": [
     "Du solltest nachts nicht allein gehen. Besser ein Taxi nehmen.",
-    "Nachts fahren keine Taxis.",
-    "Du solltest ein Taxi rufen, es ist billig."
+    "Du solltest nachts allein gehen. Taxis sind zu teuer.",
+    "Nachts fahren keine Taxis. Besser du bleibst zu Hause."
    ],
    "answer": 0
   },
@@ -543,8 +543,8 @@
    "question": "Was bedeutet „El que no oye consejo, no llega a viejo“?",
    "options": [
     "Wer keinen Rat annimmt, wird nicht alt",
-    "Alte Leute hören schlecht",
-    "Rat ist teuer"
+    "Alte Leute hören keinen Rat mehr an",
+    "Wer zu viel fragt, wird nie erwachsen"
    ],
    "answer": 0,
    "explanation": "„El consejo“ ist der Rat."
@@ -577,8 +577,8 @@
    "es": "Es mejor tomar un taxi, ya es muy tarde.",
    "options": [
     "Nimm besser ein Taxi, es ist schon sehr spät.",
-    "Das Taxi ist zu teuer.",
-    "Es ist noch früh, geh zu Fuß."
+    "Das Taxi ist zu teuer, es ist schon sehr spät.",
+    "Es ist noch früh, geh lieber zu Fuß."
    ],
    "answer": 0
   },
@@ -587,8 +587,8 @@
    "es": "Te recomiendo visitar Mérida, hay montañas muy bonitas.",
    "options": [
     "Ich empfehle dir Mérida, dort gibt es sehr schöne Berge.",
-    "Mérida ist sehr teuer.",
-    "In Mérida gibt es keinen Strand."
+    "Ich empfehle dir Mérida nicht, es ist sehr teuer.",
+    "Ich empfehle dir den Strand, in Mérida gibt es keinen."
    ],
    "answer": 0
   },
@@ -866,8 +866,8 @@
    "question": "Warum soll Lukas Bargeld mitnehmen?",
    "options": [
     "Es gibt wenige Geldautomaten",
-    "Es ist billiger",
-    "Karten gehen nie"
+    "Es ist billiger als mit Karte",
+    "Karten gehen dort fast nie"
    ],
    "answer": 0,
    "explanation": "„No hay muchos cajeros.“"
@@ -877,8 +877,8 @@
    "question": "Wie kommt man am besten nach Los Roques?",
    "options": [
     "Mit dem Kleinflugzeug",
-    "Mit dem Bus",
-    "Mit dem Auto"
+    "Mit dem Bus und der Fähre",
+    "Mit dem Auto über die Brücke"
    ],
    "answer": 0,
    "explanation": "„En avioneta desde Caracas.“"

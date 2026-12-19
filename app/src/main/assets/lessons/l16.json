@@ -491,8 +491,8 @@
    "es": "El desayuno es de siete a diez.",
    "options": [
     "Das Frühstück ist von sieben bis zehn.",
-    "Das Frühstück kostet zehn.",
-    "Das Abendessen ist um sieben."
+    "Das Frühstück kostet sieben bis zehn.",
+    "Das Abendessen ist von sieben bis zehn."
    ],
    "answer": 0
   },
@@ -625,8 +625,8 @@
    "es": "La habitación doble cuesta cuarenta dólares la noche, con desayuno.",
    "options": [
     "Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.",
-    "Das Einzelzimmer kostet 14 Dollar.",
-    "Das Frühstück kostet 40 Dollar."
+    "Das Einzelzimmer kostet 14 Dollar pro Nacht, ohne Frühstück.",
+    "Das Frühstück kostet 40 Dollar, das Zimmer ist inklusive."
    ],
    "answer": 0
   },

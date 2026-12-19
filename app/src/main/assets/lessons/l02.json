@@ -342,11 +342,11 @@
    "type": "quiz",
    "question": "Welche Sprache spricht man in Brasilien?",
    "options": [
-    "Spanisch",
     "Portugiesisch",
-    "Englisch"
+    "Spanisch, wie fast überall",
+    "Brasilianisch-Englisch"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "In Brasilien spricht man Portugiesisch. Viele Brasilianer verstehen aber recht gut Spanisch."
   },
   {
@@ -675,11 +675,11 @@
    "type": "listen",
    "es": "No, no soy de México.",
    "options": [
-    "Ja, ich bin aus Mexiko.",
     "Nein, ich bin nicht aus Mexiko.",
-    "Bist du aus Mexiko?"
+    "Ja, ich bin aus Mexiko, aus der Stadt.",
+    "Bist du nicht aus Mexiko, oder doch?"
    ],
-   "answer": 1
+   "answer": 0
   },
   {
    "type": "gap",

@@ -112,7 +112,7 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 | 20 | Ich zahle bar. | **Pago en efectivo.** |  |  |
 | 21 | Ich nehme es. | **Me lo llevo.** |  |  |
 
-👂 **Hören:** **Me queda pequeño. ¿Tiene una talla más grande?** → Es ist mir zu klein. Haben Sie eine größere Größe?  (Auswahl: Es ist mir zu klein. Haben Sie eine größere Größe? / Es ist mir zu groß. / Das ist zu teuer.)
+👂 **Hören:** **Me queda pequeño. ¿Tiene una talla más grande?** → Es ist mir zu klein. Haben Sie eine größere Größe?  (Auswahl: Es ist mir zu klein. Haben Sie eine größere Größe? / Es ist mir zu groß. Haben Sie eine kleinere Größe? / Das ist zu teuer. Haben Sie etwas Günstigeres?)
 
 🔗 **Paare finden:** **rojo** = rot · **azul** = blau · **la talla** = die Größe · **me queda bien** = es passt mir · **en efectivo** = bar
 
@@ -123,7 +123,7 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 > **🌎 Gut zu wissen** Ein typisches Mitbringsel aus Venezuela: **un chinchorro.** Eine geknüpfte Hängematte, oft von den Wayuu im Westen des Landes. In den Llanos schläft man gern darin.
 
 **Frage:** Was ist ein „chinchorro“?  
-Ein Hut · ✔ Eine geknüpfte Hängematte · Ein Getränk
+✔ Eine geknüpfte Hängematte · Ein geflochtener Strohhut · Ein süßes Maisgetränk
 
 ## 🎯 Noch mehr Übung
 

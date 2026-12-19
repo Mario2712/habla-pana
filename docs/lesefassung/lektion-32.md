@@ -97,7 +97,7 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 
 🧩 **Satzbau:** Hoffentlich regnet es nicht! → **¡Ojalá no llueva!** (Ablenkwörter: llueve)
 
-👂 **Hören:** **Espero que te guste Venezuela. ¡Que tengas un buen viaje!** → Ich hoffe, dir gefällt Venezuela. Gute Reise!  (Auswahl: Ich hoffe, dir gefällt Venezuela. Gute Reise! / Dir gefällt Venezuela nicht. / Ich mag Venezuela. Gute Nacht!)
+👂 **Hören:** **Espero que te guste Venezuela. ¡Que tengas un buen viaje!** → Ich hoffe, dir gefällt Venezuela. Gute Reise!  (Auswahl: Ich hoffe, dir gefällt Venezuela. Gute Reise! / Ich hoffe, Venezuela gefällt dir nicht. Gute Nacht! / Mir gefällt Venezuela sehr. Gute Reise nach Hause!)
 
 🔗 **Paare finden:** **¡ojalá!** = hoffentlich! · **espero que …** = ich hoffe, dass … · **¡que te vaya bien!** = alles Gute! · **¡que te mejores!** = gute Besserung! · **¡que descanses!** = schlaf gut!
 
@@ -114,7 +114,7 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **¡Que te vaya bien en el examen! Ojalá todo salga bien.** → Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.  (Auswahl: Viel Erfolg bei der Prüfung! Hoffentlich klappt alles. / Die Prüfung war gut, gratuliere! / Morgen ist keine Prüfung.)
+👂 **Hören:** **¡Que te vaya bien en el examen! Ojalá todo salga bien.** → Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.  (Auswahl: Viel Erfolg bei der Prüfung! Hoffentlich klappt alles. / Die Prüfung war gut, herzlichen Glückwunsch! / Morgen ist keine Prüfung, alles ist gut.)
 
 👂 **Hören:** **Espero que te guste Venezuela.** → Ich hoffe, Venezuela gefällt dir.  (Auswahl: Ich hoffe, Venezuela gefällt dir. / Ich weiß, dass du Venezuela magst. / Gefällt dir Venezuela?)
 
@@ -187,7 +187,7 @@ Beispiel: **¡Gracias por todo, Lukas! ¡Que tengas un buen viaje! Espero que vu
 | Andrés | **¡Que descanses! Y ¡mucha suerte!** | Schlaf gut! Und viel Glück! |
 
 **Frage:** Warum ist Valentina nervös?  
-✔ Sie hat eine Prüfung · Sie fliegt weg · Sie ist krank
+✔ Sie hat eine Prüfung · Sie fliegt morgen weg · Sie ist seit gestern krank
 
 **Frage:** Was bietet Andrés an?  
 ✔ Sie nach der Prüfung anzurufen · Mit zur Prüfung zu kommen · Mit ihr zu lernen

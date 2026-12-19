@@ -13,10 +13,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 > **🇻🇪 Typisch Venezuela** In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „ **¿Cómo estás?** “ klingt wie „ **¿cómo ehtá?** “, „los dos“ wie „loh doh“. Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin.
 
 **Frage:** Du hörst „¿cómo ehtá?“. Was ist gemeint?  
-✔ ¿Cómo estás? mit gehauchtem s · Ein ganz anderes Wort · Ein Fehler
+✔ ¿Cómo estás? mit gehauchtem s · Ein ganz anderes Wort aus der Karibik · Ein Fehler, so sagt man es nicht
 
 **Frage:** Du hörst „loh doh“. Was ist gemeint?  
-✔ los dos (die beiden) · lo do · los ojos
+✔ los dos (die beiden) · lo do (ein Ausruf beim Tanzen) · los ojos (die Augen)
 
 ## Verschluckte Silben
 

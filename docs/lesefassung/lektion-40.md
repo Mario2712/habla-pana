@@ -61,7 +61,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 💡 Neun Muster. Mit ihnen kannst du über fast alles sprechen. Der Rest kommt mit jedem Gespräch.
 
-👂 **Hören:** **Hace un año no hablaba español. Hoy hablo con la familia de mi esposa y el próximo año viajaremos a Venezuela.** → Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela.  (Auswahl: Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela. / Ich spreche seit einem Jahr mit meiner Familie. / Meine Frau reist nächstes Jahr allein nach Venezuela.)
+👂 **Hören:** **Hace un año no hablaba español. Hoy hablo con la familia de mi esposa y el próximo año viajaremos a Venezuela.** → Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela.  (Auswahl: Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela. / Seit einem Jahr spreche ich Spanisch mit der Familie meiner Frau, und letztes Jahr waren wir schon in Venezuela. / Vor einem Jahr sprach ich schon gut Spanisch. Heute spreche ich mit meiner Frau, und nächstes Jahr reist sie allein nach Venezuela.)
 
 🧩 **Satzbau:** Nächstes Jahr werden wir nach Venezuela reisen. → **El próximo año viajaremos a Venezuela.** (Ablenkwörter: viajamos)
 
@@ -109,9 +109,9 @@ Bausteine: {act}: **vivo en Viena** = ich wohne in Wien / **estudio español** =
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.** → Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.  (Auswahl: Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen. / Ich war noch nie in Venezuela. / Ich verstehe immer noch nichts.)
+👂 **Hören:** **Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.** → Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.  (Auswahl: Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen. / Als ich nach Venezuela kam, verstand ich alles. Jetzt rede ich mit niemandem. / Ich war noch nie in Venezuela, aber ich verstehe schon fast alles.)
 
-👂 **Hören:** **Gracias por todo, ojalá vuelvas pronto.** → Danke für alles, hoffentlich kommst du bald wieder.  (Auswahl: Danke für alles, hoffentlich kommst du bald wieder. / Danke, ich komme nie wieder. / Wann kommst du zurück?)
+👂 **Hören:** **Gracias por todo, ojalá vuelvas pronto.** → Danke für alles, hoffentlich kommst du bald wieder.  (Auswahl: Danke für alles, hoffentlich kommst du bald wieder. / Danke für alles, ich komme leider nie wieder. / Danke, wann kommst du uns in Wien besuchen?)
 
 ✏️ **Lücke:** Nächstes Jahr werden wir nach Venezuela reisen. → **El próximo año ___ a Venezuela.**  (Auswahl: viajaremos / viajamos / viajábamos; richtig: viajaremos)
 

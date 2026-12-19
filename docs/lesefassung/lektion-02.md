@@ -71,7 +71,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 > **🌎 Gut zu wissen** In 18 Ländern Lateinamerikas ist Spanisch Amtssprache. Aber Achtung: Im größten Land, in Brasilien, spricht man Portugiesisch!
 
 **Frage:** Welche Sprache spricht man in Brasilien?  
-Spanisch · ✔ Portugiesisch · Englisch
+✔ Portugiesisch · Spanisch, wie fast überall · Brasilianisch-Englisch
 
 🧩 **Satzbau:** Woher bist du? → **¿De dónde eres?** (Ablenkwörter: soy)
 
@@ -129,7 +129,7 @@ Bausteine: {subj}: **Soy** = Ich bin / **Eres** = Du bist / **Andrés es** = And
 Muster: **{subj} de {place}.** = {subj} aus {place}.  
 Bausteine: {subj}: **No soy** = Ich bin nicht / **No eres** = Du bist nicht / **Andrés no es** = Andrés ist nicht / **Valentina no es** = Valentina ist nicht; {place}: **México** = Mexiko / **Colombia** = Kolumbien / **Austria** = Österreich / **Venezuela** = Venezuela / **Alemania** = Deutschland / **Lima** = Lima
 
-👂 **Hören:** **No, no soy de México.** → Nein, ich bin nicht aus Mexiko.  (Auswahl: Ja, ich bin aus Mexiko. / Nein, ich bin nicht aus Mexiko. / Bist du aus Mexiko?)
+👂 **Hören:** **No, no soy de México.** → Nein, ich bin nicht aus Mexiko.  (Auswahl: Nein, ich bin nicht aus Mexiko. / Ja, ich bin aus Mexiko, aus der Stadt. / Bist du nicht aus Mexiko, oder doch?)
 
 ✏️ **Lücke:** Er ist nicht aus Lima. → **___ es de Lima.**  (Auswahl: Sí / No / De; richtig: No)
 

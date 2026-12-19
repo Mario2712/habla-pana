@@ -1245,22 +1245,22 @@
    "type": "quiz",
    "question": "Was bestellt Lukas?",
    "options": [
-    "Einen Kaffee mit Milch",
     "Eine Empanada mit Hähnchen und einen Saft",
-    "Eine Arepa mit Käse"
+    "Einen Kaffee mit Milch und eine Arepa",
+    "Eine Empanada mit Käse und einen Tee"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„¿Me da una empanada de pollo? Y un jugo.“"
   },
   {
    "type": "quiz",
    "question": "Warum muss Andrés nichts bezahlen?",
    "options": [
-    "Das Café ist geschlossen.",
-    "Lukas bezahlt.",
-    "Carmen ist seine Tante und lädt ihn ein."
+    "Carmen ist seine Tante und lädt ihn ein.",
+    "Lukas lädt ihn zum Kaffee ein.",
+    "Das Café ist heute geschlossen."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "„¡Nada, mijo!“: Für den Neffen ist es gratis. „Mijo“ ist eine liebevolle Kurzform von „mi hijo“, mein Sohn."
   },
   {

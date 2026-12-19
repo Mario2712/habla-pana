@@ -527,8 +527,8 @@
    "es": "Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.",
    "options": [
     "Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.",
-    "Ich bin froh, weil meine Frau kommt.",
-    "Die Familie meiner Frau ist nervös."
+    "Ich bin froh, weil morgen die Familie meiner Frau zu uns kommt.",
+    "Die Familie meiner Frau ist nervös, weil sie mich morgen kennenlernt."
    ],
    "answer": 0
   },
@@ -627,8 +627,8 @@
    "question": "Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?",
    "options": [
     "Familie und Gemeinschaft",
-    "Das Wetter",
-    "Der Fußball"
+    "Das gute Wetter das ganze Jahr",
+    "Der Fußball und die Musik"
    ],
    "answer": 0,
    "explanation": "Enge Beziehungen zu Familie und Freunden."
@@ -643,8 +643,8 @@
    "es": "Estoy un poco nervioso porque mañana tengo un examen.",
    "options": [
     "Ich bin etwas nervös, weil ich morgen eine Prüfung habe.",
-    "Die Prüfung war gestern, ich bin froh.",
-    "Ich bin nie nervös."
+    "Die Prüfung war gestern, jetzt bin ich nicht mehr nervös.",
+    "Ich bin nie nervös, auch nicht vor einer Prüfung."
    ],
    "answer": 0
   },
@@ -653,8 +653,8 @@
    "es": "Me alegra mucho verte. ¡Te extrañaba!",
    "options": [
     "Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!",
-    "Ich bin traurig, dass du gehst.",
-    "Wir sehen uns morgen."
+    "Ich bin traurig, dass du gehst. Ich werde dich vermissen!",
+    "Ich freue mich, dich morgen zu sehen. Bis dann!"
    ],
    "answer": 0
   },

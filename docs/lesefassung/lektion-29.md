@@ -93,7 +93,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 🧩 **Satzbau:** Plötzlich fing es an zu regnen. → **De repente, empezó a llover.** (Ablenkwörter: llovía)
 
-👂 **Hören:** **Hacía mucho calor cuando llegamos a la playa.** → Es war sehr heiß, als wir am Strand ankamen.  (Auswahl: Es war sehr heiß, als wir am Strand ankamen. / Am Strand regnete es. / Es wurde heiß, als wir gingen.)
+👂 **Hören:** **Hacía mucho calor cuando llegamos a la playa.** → Es war sehr heiß, als wir am Strand ankamen.  (Auswahl: Es war sehr heiß, als wir am Strand ankamen. / Es regnete sehr, als wir am Strand ankamen. / Es wurde sehr heiß, als wir vom Strand gingen.)
 
 🔗 **Paare finden:** **había** = es gab · **de repente** = plötzlich · **luego** = dann · **al final** = am Ende · **cuando** = als
 
@@ -114,7 +114,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 👂 **Hören:** **Hacía calor y había mucha gente en la playa.** → Es war heiß, und am Strand waren viele Leute.  (Auswahl: Es war heiß, und am Strand waren viele Leute. / Es war kalt, und der Strand war leer. / Morgen wird es am Strand heiß.)
 
-👂 **Hören:** **Caminaba por el centro cuando de repente vi a Andrés.** → Ich ging durchs Zentrum, als ich plötzlich Andrés sah.  (Auswahl: Ich ging durchs Zentrum, als ich plötzlich Andrés sah. / Andrés ging mit mir ins Zentrum. / Ich habe Andrés im Zentrum gesucht.)
+👂 **Hören:** **Caminaba por el centro cuando de repente vi a Andrés.** → Ich ging durchs Zentrum, als ich plötzlich Andrés sah.  (Auswahl: Ich ging durchs Zentrum, als ich plötzlich Andrés sah. / Andrés ging mit mir durchs Zentrum, als ich ihn sah. / Ich suchte Andrés im Zentrum, aber ich sah ihn nicht.)
 
 ✏️ **Lücke:** Ich war am Strand, als es zu regnen begann. → **___ en la playa cuando empezó a llover.**  (Auswahl: Estaba / Estuve / Estoy; richtig: Estaba)
 
@@ -195,7 +195,7 @@ Beispiel: **El año pasado estaba en Mérida. Hacía frío y había mucha gente.
 ✔ Sonnig · Regnerisch · Kalt
 
 **Frage:** Wie kamen sie nach Hause?  
-✔ Ein Mann nahm sie mit · Mit dem Bus · Mit ihrem Auto
+✔ Ein Mann nahm sie mit · Mit dem letzten Bus · Mit ihrem eigenen Auto
 
 > **¡Muy bien!** Lektion 29 ist geschafft. Du erzählst echte Geschichten: mit Bühne, Handlung und Ende. In Lektion 30 bringen wir alle Zeiten zusammen.
 

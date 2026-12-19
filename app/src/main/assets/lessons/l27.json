@@ -583,8 +583,8 @@
    "es": "Mi hermano es más alto que yo, pero yo soy más simpático.",
    "options": [
     "Mein Bruder ist größer als ich, aber ich bin sympathischer.",
-    "Ich bin größer als mein Bruder.",
-    "Mein Bruder ist sympathischer."
+    "Ich bin größer als mein Bruder, aber er ist sympathischer.",
+    "Mein Bruder ist kleiner als ich, aber sympathischer."
    ],
    "answer": 0
   },
@@ -662,8 +662,8 @@
    "question": "Woher kommt das Wort „chocolate“?",
    "options": [
     "Aus einer indigenen Sprache Mexikos",
-    "Aus dem Arabischen",
-    "Aus dem Englischen"
+    "Aus dem Arabischen, über Spanien",
+    "Aus dem Englischen, über die USA"
    ],
    "answer": 0,
    "explanation": "Aus dem Nahuatl, der Sprache der Azteken."
@@ -688,8 +688,8 @@
    "es": "Hoy Andrés está cansado, pero normalmente es muy alegre.",
    "options": [
     "Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.",
-    "Andrés ist immer müde.",
-    "Heute ist Andrés sehr fröhlich."
+    "Andrés ist immer müde, aber heute ist er sehr fröhlich.",
+    "Heute ist Andrés sehr fröhlich, normalerweise ist er müde."
    ],
    "answer": 0
   },

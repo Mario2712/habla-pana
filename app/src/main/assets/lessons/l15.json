@@ -696,8 +696,8 @@
    "es": "¿Hay un cajero automático cerca de la salida?",
    "options": [
     "Gibt es einen Geldautomaten beim Ausgang?",
-    "Wo ist der Ausgang?",
-    "Gibt es am Ausgang eine Bank?"
+    "Wo ist der Ausgang mit der Bank?",
+    "Gibt es am Ausgang eine Wechselstube?"
    ],
    "answer": 0
   },

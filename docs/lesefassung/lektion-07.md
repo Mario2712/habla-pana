@@ -235,7 +235,7 @@ Beispiel: **Soy ingeniero y trabajo en Viena. Vivo en Viena con mi esposa. Hablo
 | Andrés | **¿Yo? ¡Nada!** | Ich? Gar nicht! |
 
 **Frage:** Was ist Andrés von Beruf?  
-Lehrer · ✔ Mechaniker · Arzt
+✔ Mechaniker · Lehrer · Ingenieur
 
 **Frage:** Was studiert Valentina?  
 ✔ Medizin · Englisch · Musik

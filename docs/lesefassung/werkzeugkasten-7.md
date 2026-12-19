@@ -29,7 +29,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 8 | Am Samstag gehen wir. | **El sábado vamos.** |  |  |
 
 **Frage:** Wie hört man, ob ein Wort mit b oder v geschrieben wird?  
-✔ Gar nicht, man lernt die Schreibung mit · v klingt wie ein deutsches w · b wird stärker betont
+✔ Gar nicht, man lernt die Schreibung mit · v klingt wie ein deutsches w, b wie ein b · b wird stärker betont als v, man hört es
 
 ## LL und Y
 

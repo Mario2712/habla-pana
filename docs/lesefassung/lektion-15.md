@@ -126,7 +126,7 @@ Die Gepäckausgabe · ✔ Die Passkontrolle · Der Ausgang
 
 👂 **Hören:** **Me quedo tres semanas, estoy de vacaciones.** → Ich bleibe drei Wochen, ich bin im Urlaub.  (Auswahl: Ich bleibe drei Wochen, ich bin im Urlaub. / Ich bleibe drei Tage, ich arbeite hier. / Ich komme in drei Wochen zurück.)
 
-👂 **Hören:** **¿Hay un cajero automático cerca de la salida?** → Gibt es einen Geldautomaten beim Ausgang?  (Auswahl: Gibt es einen Geldautomaten beim Ausgang? / Wo ist der Ausgang? / Gibt es am Ausgang eine Bank?)
+👂 **Hören:** **¿Hay un cajero automático cerca de la salida?** → Gibt es einen Geldautomaten beim Ausgang?  (Auswahl: Gibt es einen Geldautomaten beim Ausgang? / Wo ist der Ausgang mit der Bank? / Gibt es am Ausgang eine Wechselstube?)
 
 ✏️ **Lücke:** Ich komme aus Wien. → **___ de Viena.**  (Auswahl: Vengo / Viene / Vienes; richtig: Vengo)
 

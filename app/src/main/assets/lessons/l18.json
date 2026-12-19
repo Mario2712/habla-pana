@@ -523,8 +523,8 @@
    "es": "Para mí, una sopa y para tomar, un jugo de mango.",
    "options": [
     "Für mich eine Suppe und zu trinken einen Mangosaft.",
-    "Ich möchte Mangosuppe.",
-    "Für mich Hähnchen und Saft."
+    "Für mich eine Mangosuppe und zu trinken einen Saft.",
+    "Für mich Hähnchen und zu trinken eine Limonade."
    ],
    "answer": 0
   },
@@ -655,8 +655,8 @@
    "question": "Wie heißt das günstige Mittagsmenü in Mexiko?",
    "options": [
     "Comida corrida",
-    "Pabellón",
-    "Tapas"
+    "Pabellón criollo",
+    "Tapas del día"
    ],
    "answer": 0,
    "explanation": "In Mexiko „comida corrida“, in Kolumbien „corrientazo“."
@@ -681,8 +681,8 @@
    "es": "Hoy le recomiendo el pabellón, está muy rico.",
    "options": [
     "Heute empfehle ich Ihnen den Pabellón, er ist sehr gut.",
-    "Heute gibt es keinen Pabellón.",
-    "Der Pabellón ist heute sehr scharf."
+    "Heute gibt es leider keinen Pabellón, er ist aus.",
+    "Heute ist der Pabellón sehr scharf, nehmen Sie Fisch."
    ],
    "answer": 0
   },

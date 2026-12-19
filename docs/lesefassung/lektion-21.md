@@ -111,7 +111,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Viena** = 
 
 🧩 **Satzbau:** Es regnet gerade. → **Está lloviendo.** (Ablenkwörter: llueve)
 
-👂 **Hören:** **Hoy hace mucho calor, pero en Mérida está lloviendo.** → Heute ist es sehr heiß, aber in Mérida regnet es gerade.  (Auswahl: Heute ist es sehr heiß, aber in Mérida regnet es gerade. / Heute regnet es überall. / In Mérida ist es heiß.)
+👂 **Hören:** **Hoy hace mucho calor, pero en Mérida está lloviendo.** → Heute ist es sehr heiß, aber in Mérida regnet es gerade.  (Auswahl: Heute ist es sehr heiß, aber in Mérida regnet es gerade. / Heute regnet es überall, aber in Mérida ist es sehr heiß. / Heute ist es kalt, aber in Mérida scheint gerade die Sonne.)
 
 🔗 **Paare finden:** **hace calor** = es ist heiß · **hace frío** = es ist kalt · **llueve** = es regnet · **la chaqueta** = die Jacke · **el paraguas** = der Regenschirm
 
@@ -130,7 +130,7 @@ Von der Jahreszeit · ✔ Von der Höhe · Vom Wochentag
 
 👂 **Hören:** **En Mérida hace frío por la noche, necesitas una chaqueta.** → In Mérida ist es nachts kalt, du brauchst eine Jacke.  (Auswahl: In Mérida ist es nachts kalt, du brauchst eine Jacke. / In Mérida ist es heiß, du brauchst Sonnencreme. / In Mérida regnet es immer.)
 
-👂 **Hören:** **No puedo hablar ahora, estoy comiendo.** → Ich kann jetzt nicht reden, ich esse gerade.  (Auswahl: Ich kann jetzt nicht reden, ich esse gerade. / Ich esse jetzt nicht, ich rede. / Ich habe keinen Hunger.)
+👂 **Hören:** **No puedo hablar ahora, estoy comiendo.** → Ich kann jetzt nicht reden, ich esse gerade.  (Auswahl: Ich kann jetzt nicht reden, ich esse gerade. / Ich esse jetzt nicht, ich rede gerade mit dir. / Ich kann jetzt nicht essen, ich arbeite gerade.)
 
 ✏️ **Lücke:** Ich arbeite gerade. → **Estoy ___.**  (Auswahl: trabajando / trabajo / trabajé; richtig: trabajando)
 

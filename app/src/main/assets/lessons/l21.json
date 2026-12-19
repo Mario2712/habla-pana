@@ -601,8 +601,8 @@
    "es": "Hoy hace mucho calor, pero en Mérida está lloviendo.",
    "options": [
     "Heute ist es sehr heiß, aber in Mérida regnet es gerade.",
-    "Heute regnet es überall.",
-    "In Mérida ist es heiß."
+    "Heute regnet es überall, aber in Mérida ist es sehr heiß.",
+    "Heute ist es kalt, aber in Mérida scheint gerade die Sonne."
    ],
    "answer": 0
   },
@@ -709,8 +709,8 @@
    "es": "No puedo hablar ahora, estoy comiendo.",
    "options": [
     "Ich kann jetzt nicht reden, ich esse gerade.",
-    "Ich esse jetzt nicht, ich rede.",
-    "Ich habe keinen Hunger."
+    "Ich esse jetzt nicht, ich rede gerade mit dir.",
+    "Ich kann jetzt nicht essen, ich arbeite gerade."
    ],
    "answer": 0
   },

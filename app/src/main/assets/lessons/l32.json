@@ -510,8 +510,8 @@
    "es": "Espero que te guste Venezuela. ¡Que tengas un buen viaje!",
    "options": [
     "Ich hoffe, dir gefällt Venezuela. Gute Reise!",
-    "Dir gefällt Venezuela nicht.",
-    "Ich mag Venezuela. Gute Nacht!"
+    "Ich hoffe, Venezuela gefällt dir nicht. Gute Nacht!",
+    "Mir gefällt Venezuela sehr. Gute Reise nach Hause!"
    ],
    "answer": 0
   },
@@ -617,8 +617,8 @@
    "es": "¡Que te vaya bien en el examen! Ojalá todo salga bien.",
    "options": [
     "Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.",
-    "Die Prüfung war gut, gratuliere!",
-    "Morgen ist keine Prüfung."
+    "Die Prüfung war gut, herzlichen Glückwunsch!",
+    "Morgen ist keine Prüfung, alles ist gut."
    ],
    "answer": 0
   },
@@ -897,8 +897,8 @@
    "question": "Warum ist Valentina nervös?",
    "options": [
     "Sie hat eine Prüfung",
-    "Sie fliegt weg",
-    "Sie ist krank"
+    "Sie fliegt morgen weg",
+    "Sie ist seit gestern krank"
    ],
    "answer": 0,
    "explanation": "„Mañana tengo mi examen de medicina.“"

@@ -511,8 +511,8 @@
    "es": "El bus para Mérida sale a las nueve y llega a las cinco.",
    "options": [
     "Der Bus nach Mérida fährt um neun ab und kommt um fünf an.",
-    "Der Bus nach Mérida kostet neun.",
-    "Der Bus kommt um neun an."
+    "Der Bus nach Mérida fährt um fünf ab und kommt um neun an.",
+    "Der Bus nach Mérida kostet neun Dollar und fährt um fünf."
    ],
    "answer": 0
   },
@@ -622,8 +622,8 @@
    "es": "Siga derecho y en la esquina gire a la derecha.",
    "options": [
     "Fahren Sie geradeaus und an der Ecke rechts ab.",
-    "Halten Sie an der Ecke rechts.",
-    "Fahren Sie links und warten Sie."
+    "Halten Sie an der Ecke und biegen Sie links ab.",
+    "Fahren Sie rechts und warten Sie an der Ecke."
    ],
    "answer": 0
   },

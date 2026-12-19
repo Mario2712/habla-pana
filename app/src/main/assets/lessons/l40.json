@@ -247,8 +247,8 @@
    "es": "Hace un año no hablaba español. Hoy hablo con la familia de mi esposa y el próximo año viajaremos a Venezuela.",
    "options": [
     "Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela.",
-    "Ich spreche seit einem Jahr mit meiner Familie.",
-    "Meine Frau reist nächstes Jahr allein nach Venezuela."
+    "Seit einem Jahr spreche ich Spanisch mit der Familie meiner Frau, und letztes Jahr waren wir schon in Venezuela.",
+    "Vor einem Jahr sprach ich schon gut Spanisch. Heute spreche ich mit meiner Frau, und nächstes Jahr reist sie allein nach Venezuela."
    ],
    "answer": 0
   },
@@ -575,8 +575,8 @@
    "es": "Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.",
    "options": [
     "Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.",
-    "Ich war noch nie in Venezuela.",
-    "Ich verstehe immer noch nichts."
+    "Als ich nach Venezuela kam, verstand ich alles. Jetzt rede ich mit niemandem.",
+    "Ich war noch nie in Venezuela, aber ich verstehe schon fast alles."
    ],
    "answer": 0
   },
@@ -585,8 +585,8 @@
    "es": "Gracias por todo, ojalá vuelvas pronto.",
    "options": [
     "Danke für alles, hoffentlich kommst du bald wieder.",
-    "Danke, ich komme nie wieder.",
-    "Wann kommst du zurück?"
+    "Danke für alles, ich komme leider nie wieder.",
+    "Danke, wann kommst du uns in Wien besuchen?"
    ],
    "answer": 0
   },

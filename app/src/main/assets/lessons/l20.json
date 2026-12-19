@@ -239,8 +239,8 @@
    "es": "Vengo de Viena, me quedo diez días y visito a mi familia.",
    "options": [
     "Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie.",
-    "Ich fahre nach Wien und bleibe zehn Tage.",
-    "Meine Familie kommt aus Wien."
+    "Ich fahre nach Wien, bleibe zehn Tage und besuche meine Familie.",
+    "Meine Familie kommt aus Wien und bleibt zehn Tage bei mir."
    ],
    "answer": 0
   },
@@ -512,11 +512,11 @@
    "type": "quiz",
    "question": "Warum hat Lukas eine Jacke gekauft?",
    "options": [
-    "Es regnet",
     "Es ist kalt in Mérida",
-    "Sie war billig"
+    "Es regnet seit Tagen",
+    "Sie war im Angebot"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„¡Aquí hace frío!“ Mérida liegt hoch in den Anden."
   },
   {
@@ -529,8 +529,8 @@
    "es": "Buenas noches, tengo una reserva a nombre de Lukas para dos noches.",
    "options": [
     "Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.",
-    "Guten Abend, ich möchte zwei Zimmer.",
-    "Ich habe keine Reservierung."
+    "Guten Abend, ich möchte zwei Zimmer für Lukas und seine Frau.",
+    "Guten Abend, ich habe leider keine Reservierung für heute."
    ],
    "answer": 0
   },

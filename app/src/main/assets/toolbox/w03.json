@@ -437,8 +437,8 @@
    "es": "¿La llave? No la tengo, la tiene Andrés.",
    "options": [
     "Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.",
-    "Der Schlüssel? Ich habe ihn hier.",
-    "Andrés sucht den Schlüssel."
+    "Der Schlüssel? Ich habe ihn hier, nicht Andrés.",
+    "Andrés sucht den Schlüssel, ich habe ihn nicht."
    ],
    "answer": 0
   },

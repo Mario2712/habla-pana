@@ -513,8 +513,8 @@
    "es": "Me parece que el español es fácil, pero mi esposa no está de acuerdo.",
    "options": [
     "Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden.",
-    "Meine Frau findet Spanisch leicht.",
-    "Ich finde Spanisch schwer."
+    "Meine Frau findet Spanisch leicht, aber ich bin nicht einverstanden.",
+    "Ich finde Spanisch schwer, und meine Frau ist einverstanden."
    ],
    "answer": 0
   },
@@ -601,8 +601,8 @@
    "question": "Wie widerspricht man höflich?",
    "options": [
     "Sí, pero …",
-    "¡No!",
-    "¡Nada!"
+    "¡No, nada!",
+    "¡Qué va, no!"
    ],
    "answer": 0,
    "explanation": "Erst zustimmen, dann einschränken: Sí, pero …"
@@ -617,8 +617,8 @@
    "es": "Creo que Mérida es más bonita, pero Caracas es más interesante.",
    "options": [
     "Ich finde Mérida schöner, aber Caracas interessanter.",
-    "Ich finde Caracas schöner als Mérida.",
-    "Mérida und Caracas sind gleich schön."
+    "Ich finde Caracas schöner, aber Mérida interessanter.",
+    "Ich finde Mérida und Caracas gleich schön und interessant."
    ],
    "answer": 0
   },
@@ -627,8 +627,8 @@
    "es": "No estoy de acuerdo, porque el bus es más barato.",
    "options": [
     "Ich bin nicht einverstanden, weil der Bus billiger ist.",
-    "Ich stimme zu, der Bus ist billiger.",
-    "Der Bus ist teurer als das Taxi."
+    "Ich bin einverstanden, weil der Bus billiger ist.",
+    "Ich bin nicht einverstanden, weil das Taxi billiger ist."
    ],
    "answer": 0
   },
@@ -920,11 +920,11 @@
    "type": "quiz",
    "question": "Was sagt Lukas?",
    "options": [
-    "Der Strand ist besser",
     "Kommt drauf an, beides ist toll",
-    "Die Berge sind besser"
+    "Der Strand ist besser, eindeutig",
+    "Die Berge sind besser, wegen der Kühle"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Depende. Creo que las dos son geniales.“"
   },
   {

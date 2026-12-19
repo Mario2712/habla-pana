@@ -126,8 +126,8 @@
    "es": "Estaba en la playa cuando empezó a llover.",
    "options": [
     "Ich war am Strand, als es anfing zu regnen.",
-    "Der Strand war wunderschön.",
-    "Kann man hier schwimmen?"
+    "Ich war am Strand, als es aufhörte zu regnen.",
+    "Es regnete am Strand, als ich ankam."
    ],
    "answer": 0
   },
@@ -487,8 +487,8 @@
    "es": "El paisaje era bonitísimo y había muchísimos pájaros.",
    "options": [
     "Die Landschaft war wunderschön und es gab sehr viele Vögel.",
-    "Es gab keine Vögel.",
-    "Die Landschaft war hässlich."
+    "Die Landschaft war hässlich und es gab keine Vögel.",
+    "Die Landschaft war schön, aber es gab kaum Vögel."
    ],
    "answer": 0
   },
@@ -610,8 +610,8 @@
    "es": "Ayer subimos la montaña y vimos muchos pájaros.",
    "options": [
     "Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.",
-    "Morgen gehen wir in die Berge.",
-    "Auf dem Berg gab es keine Vögel."
+    "Morgen steigen wir auf den Berg und sehen viele Vögel.",
+    "Gestern sind wir auf den Berg gestiegen, aber Vögel gab es keine."
    ],
    "answer": 0
   },
@@ -925,8 +925,8 @@
    "question": "Was hat Lukas in Canaima gesehen?",
    "options": [
     "Den Salto Ángel",
-    "Den Roraima",
-    "Das Meer"
+    "Den Tepuy Roraima",
+    "Den Orinoco-Fluss"
    ],
    "answer": 0,
    "explanation": "„Vi el Salto Ángel.“"
@@ -936,8 +936,8 @@
    "question": "Wie kam Lukas zum Wasserfall?",
    "options": [
     "Mit dem Einbaum auf dem Fluss",
-    "Mit dem Bus",
-    "Zu Fuß"
+    "Mit dem Bus und dann zu Fuß",
+    "Mit dem Hubschrauber über den Fluss"
    ],
    "answer": 0,
    "explanation": "„Tres horas por el río“ in einer curiara."

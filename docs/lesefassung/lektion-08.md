@@ -129,7 +129,7 @@ Bausteine: {who}: **Me** = Ich mag / **A Andrés le** = Andrés mag / **A mi her
 Muster: **Me gusta {act} con {fam}.** = Ich {act} gern mit {fam}.  
 Bausteine: {act}: **bailar** = tanze / **hablar español** = spreche Spanisch / **estudiar** = lerne / **jugar fútbol** = spiele Fußball; {fam}: **mi hermano** = meinem Bruder / **mi esposa** = meiner Frau / **mis amigos** = meinen Freunden / **mi hija** = meiner Tochter / **mis padres** = meinen Eltern
 
-👂 **Hören:** **No me gusta el té, pero me encanta el café.** → Ich mag keinen Tee, aber ich liebe Kaffee.  (Auswahl: Ich mag Tee, aber keinen Kaffee. / Ich mag keinen Tee, aber ich liebe Kaffee. / Ich mag weder Tee noch Kaffee.)
+👂 **Hören:** **No me gusta el té, pero me encanta el café.** → Ich mag keinen Tee, aber ich liebe Kaffee.  (Auswahl: Ich mag keinen Tee, aber ich liebe Kaffee. / Ich mag Tee, aber ich hasse Kaffee. / Ich mag weder Tee noch Kaffee sehr.)
 
 🔗 **Paare finden:** **me gusta** = ich mag · **no me gusta** = ich mag nicht · **me encanta** = ich liebe · **te gusta** = du magst · **le gusta** = er/sie mag
 
@@ -141,7 +141,7 @@ Eishockey · ✔ Baseball · Rugby
 > **🌎 Gut zu wissen** Lateinamerika tanzt! Der Merengue kommt aus der Dominikanischen Republik. Die Cumbia aus Kolumbien. Und der Reggaetón vor allem aus Puerto Rico.
 
 **Frage:** Woher kommt der Merengue?  
-Aus Mexiko · ✔ Aus der Dominikanischen Republik · Aus Chile
+✔ Aus der Dominikanischen Republik · Aus Mexiko, genauer aus Veracruz · Aus Kolumbien, von der Karibikküste
 
 > **🇻🇪 Typisch Venezuela** Und in den Llanos, der Heimat von Andrés? Da tanzt man **el joropo.** Mit Harfe, Maracas und **el cuatro.** Eine kleine Gitarre mit vier Saiten.
 
@@ -219,7 +219,7 @@ Beispiel: **¡Hola! Me llamo Lukas. Soy de Austria y vivo en Viena. Estoy casado
 | Lukas | **¡Claro que sí!** | Na klar! |
 
 **Frage:** Was macht Andrés gern am Wochenende?  
-Fußball spielen · ✔ Baseball mit Freunden spielen · Tanzen gehen
+✔ Baseball mit Freunden spielen · Fußball mit seinem Bruder spielen · Mit Carmen Salsa tanzen gehen
 
 **Frage:** Was liebt Lukas?  
 ✔ Salsa · Joropo · Baseball

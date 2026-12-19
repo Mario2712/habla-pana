@@ -134,7 +134,7 @@ Bausteine: {when}: **ayer** = gestern / **el lunes** = am Montag / **la semana p
 
 🧩 **Satzbau:** Ich würde gern wiederkommen. → **Me gustaría volver.** (Ablenkwörter: gusta)
 
-👂 **Hören:** **Gracias por todo. Me gustaría volver el año que viene.** → Danke für alles. Ich würde gern nächstes Jahr wiederkommen.  (Auswahl: Danke für alles. Ich würde gern nächstes Jahr wiederkommen. / Danke für das Essen. Ich komme morgen wieder. / Ich war letztes Jahr hier.)
+👂 **Hören:** **Gracias por todo. Me gustaría volver el año que viene.** → Danke für alles. Ich würde gern nächstes Jahr wiederkommen.  (Auswahl: Danke für alles. Ich würde gern nächstes Jahr wiederkommen. / Danke für das Essen. Ich komme morgen Abend wieder. / Danke für alles. Ich war letztes Jahr schon einmal hier.)
 
 🔗 **Paare finden:** **me gustaría** = ich würde gern · **estoy lleno** = ich bin satt · **¡salud!** = Prost! · **estuve** = ich war · **fue un placer** = es war mir ein Vergnügen
 
@@ -149,15 +149,15 @@ Bausteine: {when}: **ayer** = gestern / **el lunes** = am Montag / **la semana p
 > **🌎 Gut zu wissen** Zu Gast in Lateinamerika: Bring etwas mit, zum Beispiel einen Nachtisch. Begrüß jeden einzeln. Und nach dem Essen bleibt man sitzen und redet: **la sobremesa.**
 
 **Frage:** Was ist „la sobremesa“?  
-Die Tischdecke · ✔ Das gemütliche Plaudern nach dem Essen · Der Nachtisch
+✔ Das gemütliche Plaudern nach dem Essen · Die Tischdecke für besondere Feste · Der Nachtisch, den man gemeinsam isst
 
 > **🌎 Gut zu wissen** Ein Satz, den du oft hören wirst: **Mi casa es tu casa.** Mein Haus ist dein Haus. Das ist ernst gemeint. Fühl dich wie zu Hause!
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Me gustaría conocer Mérida, pero no tengo tiempo.** → Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.  (Auswahl: Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit. / Ich kenne Mérida schon gut. / Ich war gestern in Mérida.)
+👂 **Hören:** **Me gustaría conocer Mérida, pero no tengo tiempo.** → Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.  (Auswahl: Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit. / Ich kenne Mérida schon gut, aber ich habe keine Zeit. / Ich war gestern in Mérida, aber nur für kurze Zeit.)
 
-👂 **Hören:** **Ayer estuve en la playa e hice muchas fotos.** → Gestern war ich am Strand und habe viele Fotos gemacht.  (Auswahl: Gestern war ich am Strand und habe viele Fotos gemacht. / Morgen fahre ich an den Strand. / Am Strand darf man keine Fotos machen.)
+👂 **Hören:** **Ayer estuve en la playa e hice muchas fotos.** → Gestern war ich am Strand und habe viele Fotos gemacht.  (Auswahl: Gestern war ich am Strand und habe viele Fotos gemacht. / Morgen fahre ich an den Strand und mache viele Fotos. / Gestern war ich am Strand, aber Fotos waren verboten.)
 
 ✏️ **Lücke:** Ich würde gern tanzen. → **Me ___ bailar.**  (Auswahl: gustaría / gusta / gustan; richtig: gustaría)
 
@@ -236,10 +236,10 @@ Beispiel: **Muchas gracias por todo. Estuve en Mérida y en Los Roques. Hice muc
 | Rosa | **¡Aquí tienes tu casa, mijo!** | Hier hast du ein Zuhause, mein Junge! |
 
 **Frage:** Was hat Lukas heute gemacht?  
-✔ Fotos an der Plaza Bolívar · Er war am Strand · Er hat gearbeitet
+✔ Fotos an der Plaza Bolívar · Er war den ganzen Tag am Strand · Er hat bei Andrés gearbeitet
 
 **Frage:** Wann will Lukas wiederkommen?  
-✔ Nächstes Jahr mit seiner Frau · Nie · Nächste Woche
+✔ Nächstes Jahr mit seiner Frau · Nächste Woche, ganz allein · Nie, die Reise ist zu weit
 
 > **¡Felicidades!** Teil 2 ist geschafft! Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast. Damit bist du bereit für deine Reise. **¡Buen viaje!**
 

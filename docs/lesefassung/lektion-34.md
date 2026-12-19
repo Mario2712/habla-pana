@@ -91,7 +91,7 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 🧩 **Satzbau:** Eines Tages werde ich nach Venezuela reisen. → **Algún día viajaré a Venezuela.** (Ablenkwörter: viajé)
 
-👂 **Hören:** **El próximo año tendré más tiempo y aprenderé a bailar.** → Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.  (Auswahl: Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen. / Letztes Jahr hatte ich Zeit zum Tanzen. / Ich tanze jedes Jahr.)
+👂 **Hören:** **El próximo año tendré más tiempo y aprenderé a bailar.** → Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.  (Auswahl: Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen. / Letztes Jahr hatte ich mehr Zeit und habe tanzen gelernt. / Nächstes Jahr habe ich keine Zeit, ich lerne nicht tanzen.)
 
 🔗 **Paare finden:** **algún día** = eines Tages · **viajaré** = ich werde reisen · **será** = es wird sein · **tendré** = ich werde haben · **ya veremos** = wir werden sehen
 
@@ -110,9 +110,9 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **El próximo año viajaré a Venezuela y conoceré a toda la familia.** → Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.  (Auswahl: Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen. / Letztes Jahr war ich in Venezuela. / Die Familie kommt nächstes Jahr nach Wien.)
+👂 **Hören:** **El próximo año viajaré a Venezuela y conoceré a toda la familia.** → Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.  (Auswahl: Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen. / Letztes Jahr reiste ich nach Venezuela und lernte die Familie kennen. / Nächstes Jahr kommt die ganze Familie aus Venezuela zu uns.)
 
-👂 **Hören:** **Mañana lloverá en Caracas, pero en Mérida hará sol.** → Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.  (Auswahl: Morgen regnet es in Caracas, aber in Mérida scheint die Sonne. / Heute regnet es in Mérida. / Morgen ist es überall sonnig.)
+👂 **Hören:** **Mañana lloverá en Caracas, pero en Mérida hará sol.** → Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.  (Auswahl: Morgen regnet es in Caracas, aber in Mérida scheint die Sonne. / Morgen scheint in Caracas die Sonne, aber in Mérida regnet es. / Heute regnet es in Caracas, und morgen auch in Mérida.)
 
 ✏️ **Lücke:** Nächstes Jahr werde ich besser Spanisch sprechen. → **El próximo año ___ mejor español.**  (Auswahl: hablaré / hablé / hablo; richtig: hablaré)
 
@@ -187,7 +187,7 @@ Beispiel: **El próximo año voy a viajar a Venezuela con mi esposa. En diez añ
 | Valentina | **¡Ya veremos!** | Wir werden sehen! |
 
 **Frage:** Was ist Andrés' Traum?  
-✔ Eine eigene Werkstatt · In Europa leben · Arzt werden
+✔ Eine eigene Werkstatt · In Europa leben · Arzt in Caracas werden
 
 **Frage:** Wo möchte Valentina eines Tages leben?  
 ✔ In Europa · In Acarigua · In Mérida

@@ -471,8 +471,8 @@
    "es": "El próximo año tendré más tiempo y aprenderé a bailar.",
    "options": [
     "Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.",
-    "Letztes Jahr hatte ich Zeit zum Tanzen.",
-    "Ich tanze jedes Jahr."
+    "Letztes Jahr hatte ich mehr Zeit und habe tanzen gelernt.",
+    "Nächstes Jahr habe ich keine Zeit, ich lerne nicht tanzen."
    ],
    "answer": 0
   },
@@ -572,8 +572,8 @@
    "es": "El próximo año viajaré a Venezuela y conoceré a toda la familia.",
    "options": [
     "Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.",
-    "Letztes Jahr war ich in Venezuela.",
-    "Die Familie kommt nächstes Jahr nach Wien."
+    "Letztes Jahr reiste ich nach Venezuela und lernte die Familie kennen.",
+    "Nächstes Jahr kommt die ganze Familie aus Venezuela zu uns."
    ],
    "answer": 0
   },
@@ -582,8 +582,8 @@
    "es": "Mañana lloverá en Caracas, pero en Mérida hará sol.",
    "options": [
     "Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.",
-    "Heute regnet es in Mérida.",
-    "Morgen ist es überall sonnig."
+    "Morgen scheint in Caracas die Sonne, aber in Mérida regnet es.",
+    "Heute regnet es in Caracas, und morgen auch in Mérida."
    ],
    "answer": 0
   },
@@ -882,7 +882,7 @@
    "options": [
     "Eine eigene Werkstatt",
     "In Europa leben",
-    "Arzt werden"
+    "Arzt in Caracas werden"
    ],
    "answer": 0,
    "explanation": "„Voy a abrir mi propio taller.“"

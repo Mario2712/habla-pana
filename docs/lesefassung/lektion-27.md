@@ -110,7 +110,7 @@ Bausteine: {a}: **Caracas** = Caracas / **Bogotá** = Bogotá / **Mérida** = M�
 
 🧩 **Satzbau:** Caracas ist größer als Acarigua. → **Caracas es más grande que Acarigua.** (Ablenkwörter: menos)
 
-👂 **Hören:** **Mi hermano es más alto que yo, pero yo soy más simpático.** → Mein Bruder ist größer als ich, aber ich bin sympathischer.  (Auswahl: Mein Bruder ist größer als ich, aber ich bin sympathischer. / Ich bin größer als mein Bruder. / Mein Bruder ist sympathischer.)
+👂 **Hören:** **Mi hermano es más alto que yo, pero yo soy más simpático.** → Mein Bruder ist größer als ich, aber ich bin sympathischer.  (Auswahl: Mein Bruder ist größer als ich, aber ich bin sympathischer. / Ich bin größer als mein Bruder, aber er ist sympathischer. / Mein Bruder ist kleiner als ich, aber sympathischer.)
 
 🔗 **Paare finden:** **alto** = groß · **simpático** = sympathisch · **más … que** = …er als · **mejor** = besser · **tan … como** = so … wie
 
@@ -123,13 +123,13 @@ Bausteine: {a}: **Caracas** = Caracas / **Bogotá** = Bogotá / **Mérida** = M�
 > **🌎 Gut zu wissen** Lateinamerika ist kulturell sehr vielfältig. Indigene, europäische, afrikanische und asiatische Wurzeln prägen Musik, Essen und Sprache. Viele Wörter kommen aus indigenen Sprachen: **chocolate, tomate, aguacate.**
 
 **Frage:** Woher kommt das Wort „chocolate“?  
-✔ Aus einer indigenen Sprache Mexikos · Aus dem Arabischen · Aus dem Englischen
+✔ Aus einer indigenen Sprache Mexikos · Aus dem Arabischen, über Spanien · Aus dem Englischen, über die USA
 
 ## 🎯 Noch mehr Übung
 
 👂 **Hören:** **Mi hermana es más alta que yo y muy divertida.** → Meine Schwester ist größer als ich und sehr lustig.  (Auswahl: Meine Schwester ist größer als ich und sehr lustig. / Meine Schwester ist kleiner als ich und ruhig. / Ich bin größer als meine Schwester.)
 
-👂 **Hören:** **Hoy Andrés está cansado, pero normalmente es muy alegre.** → Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.  (Auswahl: Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich. / Andrés ist immer müde. / Heute ist Andrés sehr fröhlich.)
+👂 **Hören:** **Hoy Andrés está cansado, pero normalmente es muy alegre.** → Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.  (Auswahl: Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich. / Andrés ist immer müde, aber heute ist er sehr fröhlich. / Heute ist Andrés sehr fröhlich, normalerweise ist er müde.)
 
 ✏️ **Lücke:** Er ist sehr nett. → **___ muy simpático.**  (Auswahl: Es / Está / Tiene; richtig: Es)
 

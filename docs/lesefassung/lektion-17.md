@@ -105,7 +105,7 @@ Bausteine: {a}: **siga derecho** = fahren Sie geradeaus / **gire a la derecha** 
 
 🧩 **Satzbau:** Um wie viel Uhr fährt der Bus ab? → **¿A qué hora sale el bus?** (Ablenkwörter: salgo)
 
-👂 **Hören:** **El bus para Mérida sale a las nueve y llega a las cinco.** → Der Bus nach Mérida fährt um neun ab und kommt um fünf an.  (Auswahl: Der Bus nach Mérida fährt um neun ab und kommt um fünf an. / Der Bus nach Mérida kostet neun. / Der Bus kommt um neun an.)
+👂 **Hören:** **El bus para Mérida sale a las nueve y llega a las cinco.** → Der Bus nach Mérida fährt um neun ab und kommt um fünf an.  (Auswahl: Der Bus nach Mérida fährt um neun ab und kommt um fünf an. / Der Bus nach Mérida fährt um fünf ab und kommt um neun an. / Der Bus nach Mérida kostet neun Dollar und fährt um fünf.)
 
 🔗 **Paare finden:** **el boleto** = das Ticket · **la parada** = die Haltestelle · **sale** = fährt ab · **llega** = kommt an · **pare** = halten Sie
 
@@ -120,7 +120,7 @@ Ein Baby · ✔ Der Bus · Ein Getränk
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Siga derecho y en la esquina gire a la derecha.** → Fahren Sie geradeaus und an der Ecke rechts ab.  (Auswahl: Fahren Sie geradeaus und an der Ecke rechts ab. / Halten Sie an der Ecke rechts. / Fahren Sie links und warten Sie.)
+👂 **Hören:** **Siga derecho y en la esquina gire a la derecha.** → Fahren Sie geradeaus und an der Ecke rechts ab.  (Auswahl: Fahren Sie geradeaus und an der Ecke rechts ab. / Halten Sie an der Ecke und biegen Sie links ab. / Fahren Sie rechts und warten Sie an der Ecke.)
 
 👂 **Hören:** **El último bus sale a las diez de la noche.** → Der letzte Bus fährt um zehn Uhr abends.  (Auswahl: Der letzte Bus fährt um zehn Uhr abends. / Der Bus kommt um zehn Uhr früh an. / Der Bus fährt alle zehn Minuten.)
 

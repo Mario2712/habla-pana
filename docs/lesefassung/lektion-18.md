@@ -103,7 +103,7 @@ Bausteine: {who}: **mí** = mich / **mi esposa** = meine Frau / **mi amigo** = m
 
 🧩 **Satzbau:** Für mich das Hähnchen, bitte. → **Para mí, el pollo, por favor.** (Ablenkwörter: por)
 
-👂 **Hören:** **Para mí, una sopa y para tomar, un jugo de mango.** → Für mich eine Suppe und zu trinken einen Mangosaft.  (Auswahl: Für mich eine Suppe und zu trinken einen Mangosaft. / Ich möchte Mangosuppe. / Für mich Hähnchen und Saft.)
+👂 **Hören:** **Para mí, una sopa y para tomar, un jugo de mango.** → Für mich eine Suppe und zu trinken einen Mangosaft.  (Auswahl: Für mich eine Suppe und zu trinken einen Mangosaft. / Für mich eine Mangosuppe und zu trinken einen Saft. / Für mich Hähnchen und zu trinken eine Limonade.)
 
 🔗 **Paare finden:** **la carta** = die Speisekarte · **el pollo** = das Hähnchen · **el pescado** = der Fisch · **sin picante** = nicht scharf · **¡está rico!** = es schmeckt!
 
@@ -121,13 +121,13 @@ El mozo · ✔ El mesonero · El camarero
 > **🌎 Gut zu wissen** Mittags gibt's in vielen Ländern ein günstiges Tagesmenü. In Mexiko heißt es **comida corrida,** in Kolumbien **el corrientazo.** Suppe, Hauptgericht, Saft: satt für wenig Geld.
 
 **Frage:** Wie heißt das günstige Mittagsmenü in Mexiko?  
-✔ Comida corrida · Pabellón · Tapas
+✔ Comida corrida · Pabellón criollo · Tapas del día
 
 ## 🎯 Noch mehr Übung
 
 👂 **Hören:** **Para mí, la sopa, y para mi esposa, el pescado con ensalada.** → Für mich die Suppe, für meine Frau den Fisch mit Salat.  (Auswahl: Für mich die Suppe, für meine Frau den Fisch mit Salat. / Für mich den Fisch, für meine Frau die Suppe. / Suppe und Salat für alle.)
 
-👂 **Hören:** **Hoy le recomiendo el pabellón, está muy rico.** → Heute empfehle ich Ihnen den Pabellón, er ist sehr gut.  (Auswahl: Heute empfehle ich Ihnen den Pabellón, er ist sehr gut. / Heute gibt es keinen Pabellón. / Der Pabellón ist heute sehr scharf.)
+👂 **Hören:** **Hoy le recomiendo el pabellón, está muy rico.** → Heute empfehle ich Ihnen den Pabellón, er ist sehr gut.  (Auswahl: Heute empfehle ich Ihnen den Pabellón, er ist sehr gut. / Heute gibt es leider keinen Pabellón, er ist aus. / Heute ist der Pabellón sehr scharf, nehmen Sie Fisch.)
 
 ✏️ **Lücke:** Für mich das Huhn. → **___ mí, el pollo.**  (Auswahl: Para / Por / Con; richtig: Para)
 

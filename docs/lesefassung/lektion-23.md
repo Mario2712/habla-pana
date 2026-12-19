@@ -205,7 +205,7 @@ Beispiel: **Perdí mi bolsa en el bus esta mañana. Tenía mi celular y mi carte
 | Policía | **Gracias. ¡Y pilas en el bus!** | Danke. Und passen Sie im Bus auf! |
 
 **Frage:** Was hat Lukas verloren?  
-Seinen Pass · ✔ Seine Brieftasche · Sein Handy
+✔ Seine Brieftasche · Seinen Reisepass · Sein Handy im Bus
 
 **Frage:** Wo ist sein Pass?  
 ✔ In der Posada · In der Brieftasche · Bei der Polizei

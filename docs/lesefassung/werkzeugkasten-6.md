@@ -55,7 +55,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 17 | Ich bin dreißig. | **Tengo treinta años.** |  |  |
 
 **Frage:** Warum ist das ñ in „Tengo treinta años“ so wichtig?  
-✔ Ohne ñ wird daraus ein ganz anderes, peinliches Wort · Es ist egal, man versteht es · Damit es venezolanisch klingt
+✔ Ohne ñ wird daraus ein ganz anderes, peinliches Wort · Ohne ñ ist es egal, man versteht es trotzdem · Mit ñ klingt es einfach venezolanischer
 
 ## QU und GU
 

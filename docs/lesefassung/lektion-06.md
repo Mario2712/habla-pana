@@ -144,7 +144,7 @@ Bausteine: {place}: **una farmacia** = eine Apotheke / **un banco** = eine Bank 
 > **🌎 Gut zu wissen** Wie findet man eine Adresse? In Teilen Mittelamerikas, zum Beispiel in Costa Rica, gibt's oft keine Hausnummern. Da heißt es dann: Von der Kirche zwei Blocks nach Norden. Orientierung ist alles!
 
 **Frage:** Wie beschreibt man in Costa Rica oft eine Adresse?  
-Mit Postleitzahl · ✔ Mit Orientierungspunkten wie einer Kirche · Mit Koordinaten
+✔ Mit Orientierungspunkten wie einer Kirche · Mit Straßennamen und Hausnummern · Mit Postleitzahl und Bezirksnummer
 
 > **🌎 Gut zu wissen** Fast jede Stadt in Venezuela hat eine **Plaza Bolívar.** Den Hauptplatz mit einer Statue des Befreiers. Perfekt zum Treffen. Und zum Orientieren!
 
@@ -222,7 +222,7 @@ Beispiel: **La farmacia está cerca. Derecho dos cuadras y después a la izquier
 | Señora | **De nada. ¡Que le vaya bien!** | Gern geschehen. Alles Gute! |
 
 **Frage:** Wo ist die Apotheke?  
-✔ An der Plaza Bolívar · Neben der Bank · Am Busbahnhof
+✔ An der Plaza Bolívar · Neben der Bank, gleich links · Am Busbahnhof, gegenüber
 
 **Frage:** Wie kommt Lukas hin?  
 Rechts und dann geradeaus · ✔ Geradeaus und dann links · Zehn Blocks nach rechts

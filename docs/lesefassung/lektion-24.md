@@ -103,7 +103,7 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 
 🧩 **Satzbau:** Ruf mich morgen an. → **Llámame mañana.** (Ablenkwörter: llama)
 
-👂 **Hören:** **No te escucho bien. Te llamo más tarde.** → Ich höre dich nicht gut. Ich rufe dich später an.  (Auswahl: Ich höre dich nicht gut. Ich rufe dich später an. / Ruf mich später an. / Ich höre dich gut.)
+👂 **Hören:** **No te escucho bien. Te llamo más tarde.** → Ich höre dich nicht gut. Ich rufe dich später an.  (Auswahl: Ich höre dich nicht gut. Ich rufe dich später an. / Ruf mich später an, ich höre dich nicht. / Ich höre dich gut. Ich rufe dich gleich an.)
 
 🔗 **Paare finden:** **¿aló?** = Hallo? (Telefon) · **se cortó** = die Verbindung ist weg · **llámame** = ruf mich an · **escríbeme** = schreib mir · **un audio** = eine Sprachnachricht
 
@@ -118,9 +118,9 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Se cortó. Te llamo más tarde, ¿okey?** → Die Verbindung ist weg. Ich ruf dich später an, okay?  (Auswahl: Die Verbindung ist weg. Ich ruf dich später an, okay? / Ich höre dich nicht, sprich lauter. / Ruf mich morgen früh an.)
+👂 **Hören:** **Se cortó. Te llamo más tarde, ¿okey?** → Die Verbindung ist weg. Ich ruf dich später an, okay?  (Auswahl: Die Verbindung ist weg. Ich ruf dich später an, okay? / Ich höre dich nicht, sprich bitte etwas lauter, okay? / Ruf mich morgen früh an, jetzt geht es nicht, okay?)
 
-👂 **Hören:** **Mándame la dirección por WhatsApp y te espero a las ocho.** → Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.  (Auswahl: Schick mir die Adresse per WhatsApp, ich warte um acht auf dich. / Schick mir um acht eine Sprachnachricht. / Ich schicke dir die Adresse morgen.)
+👂 **Hören:** **Mándame la dirección por WhatsApp y te espero a las ocho.** → Schick mir die Adresse per WhatsApp, ich warte um acht auf dich.  (Auswahl: Schick mir die Adresse per WhatsApp, ich warte um acht auf dich. / Schick mir um acht eine Sprachnachricht mit der Adresse. / Ich schicke dir die Adresse morgen und warte um acht.)
 
 ✏️ **Lücke:** Ruf mich an! → **¡___!**  (Auswahl: Llámame / Me llama / Llamo; richtig: Llámame)
 
@@ -199,7 +199,7 @@ Beispiel: **¿Aló? ¡Hola, Valentina! Habla Lukas. ¿Quieres ir al cine el sáb
 ✔ Im Bus · Zu Hause · An der Uni
 
 **Frage:** Was soll Valentina schicken, wenn sie ankommt?  
-✔ Eine Sprachnachricht · Ein Foto · Die Adresse
+✔ Eine Sprachnachricht · Ein Foto vom Strand · Die Adresse der Posada
 
 > **¡Muy bien!** Lektion 24 ist geschafft. Du telefonierst, schreibst und verabredest dich. In Lektion 25 bist du zu Gast bei Andrés' Familie!
 

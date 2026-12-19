@@ -98,7 +98,7 @@ Bausteine: {when}: **en Navidad** = an Weihnachten / **en año nuevo** = an Neuj
 
 🧩 **Satzbau:** Wie sagt man das auf Spanisch? → **¿Cómo se dice esto en español?** (Ablenkwörter: es)
 
-👂 **Hören:** **En mi casa se celebra la Navidad con toda la familia.** → Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.  (Auswahl: Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie. / Ich feiere nie Weihnachten. / Meine Familie feiert Geburtstag.)
+👂 **Hören:** **En mi casa se celebra la Navidad con toda la familia.** → Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.  (Auswahl: Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie. / Bei mir zu Hause feiert man Weihnachten nie mit der Familie. / Bei mir zu Hause feiert man Geburtstag mit der ganzen Familie.)
 
 🔗 **Paare finden:** **¡felicidades!** = Glückwunsch! · **cumplir años** = Geburtstag haben · **el regalo** = das Geschenk · **se celebra** = man feiert · **¿cómo se dice …?** = wie sagt man …?
 
@@ -112,13 +112,13 @@ Bausteine: {when}: **en Navidad** = an Weihnachten / **en año nuevo** = an Neuj
 > **🌎 Gut zu wissen** In Mexiko feiert man am 1. und 2. November den **Día de Muertos.** Mit bunten Altären, Fotos, Blumen und Lieblingsessen der Verstorbenen. Kein trauriges Fest, sondern ein fröhliches Erinnern. Es ist sogar UNESCO-Kulturerbe.
 
 **Frage:** Wann feiert man in Mexiko den Día de Muertos?  
-✔ Am 1. und 2. November · Am 24. Dezember · Im Februar
+✔ Am 1. und 2. November · Am 24. und 25. Dezember · Am 1. und 2. Februar
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **En Venezuela, en Navidad se come hallaca y se escuchan gaitas.** → In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.  (Auswahl: In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas. / In Venezuela feiert man Weihnachten am Strand. / Gaitas isst man zu Weihnachten.)
+👂 **Hören:** **En Venezuela, en Navidad se come hallaca y se escuchan gaitas.** → In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.  (Auswahl: In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas. / In Venezuela feiert man Weihnachten am Strand und hört Gaitas. / In Venezuela isst man zu Weihnachten Gaitas und hört Hallacas.)
 
-👂 **Hören:** **Mañana cumplo treinta años y hago una fiesta en casa.** → Morgen werde ich dreißig und mache eine Party zu Hause.  (Auswahl: Morgen werde ich dreißig und mache eine Party zu Hause. / Gestern bin ich dreißig geworden. / Die Party ist bei Andrés.)
+👂 **Hören:** **Mañana cumplo treinta años y hago una fiesta en casa.** → Morgen werde ich dreißig und mache eine Party zu Hause.  (Auswahl: Morgen werde ich dreißig und mache eine Party zu Hause. / Gestern bin ich dreißig geworden und habe zu Hause gefeiert. / Morgen wird Andrés dreißig und macht eine Party bei sich.)
 
 ✏️ **Lücke:** Wie sagt man das auf Spanisch? → **¿Cómo ___ dice esto en español?**  (Auswahl: se / es / me; richtig: se)
 
@@ -195,10 +195,10 @@ Beispiel: **¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria.
 | Rosa | **¡Vamos a picar la torta!** | Lasst uns die Torte anschneiden! |
 
 **Frage:** Was schenkt Lukas?  
-✔ Pralinen aus Wien · Blumen · Kaffee
+✔ Pralinen aus Wien · Blumen aus dem Garten · Kaffee aus Kolumbien
 
 **Frage:** Wie feiert man in Venezuela einen Geburtstag?  
-✔ Singen, tanzen, Torte essen · Nur zu Abend essen · Früh schlafen gehen
+✔ Singen, tanzen, Torte essen · Nur zu Abend essen, ganz still · Früh schlafen gehen und beten
 
 > **¡Felicidades!** Lektion 33 ist geschafft. Du gratulierst, feierst mit und fragst nach Bräuchen. In Lektion 34 blicken wir in die Zukunft.
 

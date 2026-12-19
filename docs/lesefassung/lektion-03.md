@@ -254,10 +254,10 @@ Beispiel: **¡Buenos días! Quiero un café con leche y una empanada de queso, p
 | Carmen | **¡Nada, mijo! ¡A la orden!** | Nichts, mein Junge! Gern geschehen! |
 
 **Frage:** Was bestellt Lukas?  
-Einen Kaffee mit Milch · ✔ Eine Empanada mit Hähnchen und einen Saft · Eine Arepa mit Käse
+✔ Eine Empanada mit Hähnchen und einen Saft · Einen Kaffee mit Milch und eine Arepa · Eine Empanada mit Käse und einen Tee
 
 **Frage:** Warum muss Andrés nichts bezahlen?  
-Das Café ist geschlossen. · Lukas bezahlt. · ✔ Carmen ist seine Tante und lädt ihn ein.
+✔ Carmen ist seine Tante und lädt ihn ein. · Lukas lädt ihn zum Kaffee ein. · Das Café ist heute geschlossen.
 
 > **¡Muy bien!** Du hast es geschafft! Du bestellst. Du fragst nach. Und du zahlst. Das waren die ersten drei Lektionen. **¡Qué bueno!** Probier jetzt den Übungsmix aus. **¡Buen provecho!**
 

@@ -107,7 +107,7 @@ Bausteine: {act}: **ayudar** = mir helfen / **llamar un taxi** = mir ein Taxi ru
 
 🧩 **Satzbau:** Können Sie mir helfen, bitte? → **¿Me puede ayudar, por favor?** (Ablenkwörter: puedes)
 
-👂 **Hören:** **El desayuno es de siete a diez.** → Das Frühstück ist von sieben bis zehn.  (Auswahl: Das Frühstück ist von sieben bis zehn. / Das Frühstück kostet zehn. / Das Abendessen ist um sieben.)
+👂 **Hören:** **El desayuno es de siete a diez.** → Das Frühstück ist von sieben bis zehn.  (Auswahl: Das Frühstück ist von sieben bis zehn. / Das Frühstück kostet sieben bis zehn. / Das Abendessen ist von sieben bis zehn.)
 
 🔗 **Paare finden:** **la habitación** = das Zimmer · **la reserva** = die Reservierung · **la llave** = der Schlüssel · **la clave** = das Passwort · **no funciona** = funktioniert nicht
 
@@ -126,7 +126,7 @@ Nichts · ✔ Einen Adapter · Ein Verlängerungskabel
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **La habitación doble cuesta cuarenta dólares la noche, con desayuno.** → Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.  (Auswahl: Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück. / Das Einzelzimmer kostet 14 Dollar. / Das Frühstück kostet 40 Dollar.)
+👂 **Hören:** **La habitación doble cuesta cuarenta dólares la noche, con desayuno.** → Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.  (Auswahl: Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück. / Das Einzelzimmer kostet 14 Dollar pro Nacht, ohne Frühstück. / Das Frühstück kostet 40 Dollar, das Zimmer ist inklusive.)
 
 👂 **Hören:** **El desayuno es de siete a diez.** → Frühstück gibt es von sieben bis zehn.  (Auswahl: Frühstück gibt es von sieben bis zehn. / Frühstück gibt es um zehn nach sieben. / Das Frühstück kostet sieben.)
 

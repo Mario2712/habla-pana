@@ -566,8 +566,8 @@
    "es": "Me queda pequeño. ¿Tiene una talla más grande?",
    "options": [
     "Es ist mir zu klein. Haben Sie eine größere Größe?",
-    "Es ist mir zu groß.",
-    "Das ist zu teuer."
+    "Es ist mir zu groß. Haben Sie eine kleinere Größe?",
+    "Das ist zu teuer. Haben Sie etwas Günstigeres?"
    ],
    "answer": 0
   },
@@ -648,11 +648,11 @@
    "type": "quiz",
    "question": "Was ist ein „chinchorro“?",
    "options": [
-    "Ein Hut",
     "Eine geknüpfte Hängematte",
-    "Ein Getränk"
+    "Ein geflochtener Strohhut",
+    "Ein süßes Maisgetränk"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Eine geknüpfte Hängematte, oft von den Wayuu."
   },
   {

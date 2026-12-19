@@ -1109,11 +1109,11 @@
    "type": "quiz",
    "question": "Was ist Andrés von Beruf?",
    "options": [
-    "Lehrer",
     "Mechaniker",
-    "Arzt"
+    "Lehrer",
+    "Ingenieur"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Soy mecánico. Trabajo en un taller.“"
   },
   {
