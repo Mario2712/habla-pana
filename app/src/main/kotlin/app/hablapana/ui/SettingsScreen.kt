@@ -1,5 +1,20 @@
 package app.hablapana.ui
 
+import android.Manifest
+import android.app.TimePickerDialog
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.rememberCoroutineScope
+import app.hablapana.core.Backup
+import app.hablapana.core.BackupFile
+import app.hablapana.data.ProgressRepository
+import app.hablapana.reminder.Reminder
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import android.content.Intent
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -124,6 +139,10 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                 app.progress.update { it.copy(settings = it.settings.copy(unlockAll = v)) }
             }
             HorizontalDivider()
+            ReminderSection(app)
+            HorizontalDivider()
+            BackupSection(app)
+            HorizontalDivider()
             Text("Habla Pana ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodySmall)
         }
     }
@@ -202,5 +221,100 @@ private fun SwitchRow(title: String, subtitle: String, checked: Boolean, onChang
             Text(subtitle, style = MaterialTheme.typography.bodySmall)
         }
         Switch(checked = checked, onCheckedChange = onChange)
+    }
+}
+
+/** Tägliche Erinnerung: an/aus und Uhrzeit. */
+@Composable
+private fun ReminderSection(app: HablaApp) {
+    val context = LocalContext.current
+    val progress by app.progress.state.collectAsState()
+    val settings = progress.settings
+    fun set(on: Boolean, minute: Int = settings.reminderMinute) {
+        app.progress.update { it.copy(settings = it.settings.copy(reminder = on, reminderMinute = minute)) }
+        Reminder.schedule(context, app.progress.state.value.settings)
+    }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted -> set(granted) }
+
+    Text("⏰ Tägliche Erinnerung", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+    SwitchRow(
+        "Erinnern um ${Reminder.label(settings.reminderMinute)}",
+        "Nur an Tagen, an denen du noch nicht gelernt hast.",
+        settings.reminder,
+    ) { on ->
+        if (on && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) permission.launch(Manifest.permission.POST_NOTIFICATIONS) else set(on)
+    }
+    SmallButton("Uhrzeit ändern", {
+        TimePickerDialog(context, { _, h, m -> set(settings.reminder, h * 60 + m) },
+            settings.reminderMinute / 60, settings.reminderMinute % 60, true).show()
+    }, Modifier.fillMaxWidth())
+}
+
+/** Sicherung: Lernstand als Datei speichern (z. B. auf Google Drive) und wiederherstellen. */
+@Composable
+private fun BackupSection(app: HablaApp) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val progress by app.progress.state.collectAsState()
+    var message by remember { mutableStateOf<String?>(null) }
+    var pending by remember { mutableStateOf<BackupFile?>(null) }
+    val today = ProgressRepository.today()
+
+    val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            val p = app.progress.state.value
+            val ok = withContext(Dispatchers.IO) {
+                runCatching {
+                    context.contentResolver.openOutputStream(uri, "wt")!!.use { it.write(Backup.write(p, today).toByteArray()) }
+                }.isSuccess
+            }
+            if (ok) app.progress.update { it.copy(lastBackup = today) }
+            message = if (ok) "✅ Gesichert. Bewahre die Datei gut auf, z. B. auf Google Drive." else "Speichern hat nicht geklappt."
+        }
+    }
+    val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            val result = withContext(Dispatchers.IO) {
+                runCatching { Backup.read(context.contentResolver.openInputStream(uri)!!.use { it.readBytes().decodeToString() }) }
+            }
+            result.onSuccess { pending = it }.onFailure { message = it.message ?: "Die Datei konnte nicht gelesen werden." }
+        }
+    }
+
+    Text("💾 Sicherung", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+    Text(
+        if (progress.lastBackup < 0) "Noch nie gesichert. Dein Lernstand liegt nur auf diesem Handy."
+        else "Zuletzt gesichert: ${LocalDate.ofEpochDay(progress.lastBackup).format(DateTimeFormatter.ofPattern("d.M.yyyy"))}",
+        style = MaterialTheme.typography.bodySmall,
+    )
+    SmallButton("Lernstand sichern …", {
+        exporter.launch("habla-pana-lernstand-${LocalDate.ofEpochDay(today)}.json")
+    }, Modifier.fillMaxWidth())
+    SmallButton("Sicherung wiederherstellen …", { importer.launch(arrayOf("application/json", "application/octet-stream", "text/plain")) }, Modifier.fillMaxWidth())
+    message?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+
+    pending?.let { file ->
+        AlertDialog(
+            onDismissRequest = { pending = null },
+            title = { Text("Sicherung wiederherstellen?") },
+            text = {
+                Text(
+                    "Gesichert am ${LocalDate.ofEpochDay(file.exported).format(DateTimeFormatter.ofPattern("d.M.yyyy"))}: " +
+                        "${Backup.summary(file.progress)}.\n\nDein jetziger Lernstand (${Backup.summary(progress)}) wird ersetzt.",
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    app.progress.replace(file.progress)
+                    app.speaker.apply(file.progress.settings)
+                    Reminder.schedule(context, file.progress.settings)
+                    pending = null
+                    message = "✅ Lernstand wiederhergestellt."
+                }) { Text("Wiederherstellen") }
+            },
+            dismissButton = { TextButton(onClick = { pending = null }) { Text("Abbrechen") } },
+        )
     }
 }

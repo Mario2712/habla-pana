@@ -18,6 +18,8 @@ import androidx.compose.ui.Modifier
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import app.hablapana.HablaApp
+import app.hablapana.reminder.Reminder
+import androidx.compose.ui.platform.LocalContext
 import app.hablapana.data.ProgressRepository
 
 sealed interface Screen {
@@ -51,6 +53,10 @@ private fun AppContent(app: HablaApp) {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     val progress by app.progress.state.collectAsState()
     LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
+    val context = LocalContext.current
+    LaunchedEffect(progress.settings.reminder, progress.settings.reminderMinute) {
+        Reminder.schedule(context, progress.settings)
+    }
     LaunchedEffect(Unit) {
         val today = ProgressRepository.today()
         withContext(Dispatchers.Default) {

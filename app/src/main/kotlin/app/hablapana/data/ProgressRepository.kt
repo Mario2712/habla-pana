@@ -26,6 +26,12 @@ class ProgressRepository(context: Context) {
         if (pending.getAndSet(next) == null) writer.execute { pending.getAndSet(null)?.let(::save) }
     }
 
+    /** Ersetzt den ganzen Lernstand (Wiederherstellen einer Sicherung) und speichert sofort. */
+    fun replace(p: Progress) {
+        _state.value = p
+        writer.execute { save(p) }
+    }
+
     private val pending = AtomicReference<Progress?>(null)
     private val writer = Executors.newSingleThreadExecutor { Thread(it, "habla-save") }
 

@@ -99,6 +99,29 @@ fun HomeScreen(
             item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
             item { WeekStrip(progress, today) }
             item { DailyCard(progress, today, openDaily) }
+            if (progress.backupDue(today)) {
+                item {
+                    Card(
+                        onClick = openSettings,
+                        modifier = Modifier.fillMaxWidth(),
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+                    ) {
+                        Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text("💾", fontSize = 24.sp)
+                            Column(Modifier.padding(start = 12.dp).weight(1f)) {
+                                Text("Lernstand sichern", fontWeight = FontWeight.Bold)
+                                Text(
+                                    if (progress.lastBackup < 0) "Noch nie gesichert. Ein Tipp, und nichts geht verloren."
+                                    else "Letzte Sicherung vor ${today - progress.lastBackup} Tagen.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                )
+                            }
+                            Text("›", fontSize = 24.sp)
+                        }
+                    }
+                }
+            }
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

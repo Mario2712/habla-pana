@@ -1,19 +1,25 @@
 # Akutliste
 
-Was als Nächstes ansteht. Erledigtes wird abgehakt und wandert bei Gelegenheit ins Anforderungsdokument (`docs/ANFORDERUNGEN.md`).
+Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und wandert bei Gelegenheit ins Anforderungsdokument (`docs/ANFORDERUNGEN.md`).
 
 ## Offen
 
-- [x] **Szenen für die späteren Kapitel ergänzen** (AP18): 9 neue Szenen ab Lektion 26–40, zusammen jetzt 19
-  Bisher gibt es 10 Szenen bis Lektion 25. Neue Szenen, je nach Kapitel freigeschaltet:
-  - Kapitel 6, ab Lektion 26–30: von früher erzählen, z. B. Andrés' Mama fragt nach deiner Kindheit; eine Geschichte erzählen („Was ist passiert?“)
-  - Kapitel 6, ab Lektion 28: Meinung vertreten, z. B. mit Andrés einen Ausflug planen (Bus oder Auto, Mérida oder Strand)
-  - Kapitel 7, ab Lektion 31–35: Rat geben, einem Freund gratulieren, Pläne fürs nächste Jahr
-  - Kapitel 8, ab Lektion 36–40: jemanden trösten, mit Rosa Arepas kochen, Abschied am Flughafen
+1. [x] **Sicherung des Lernstands:** Export und Import als Datei (z. B. auf Google Drive), damit bei Verlust oder neuem Handy nichts verloren geht
+2. [x] **Tägliche Erinnerung:** Benachrichtigung zur gewählten Uhrzeit, nur wenn an dem Tag noch nicht gelernt wurde
+3. [ ] **Geschichten in normalem Tempo:** kurze Hörgeschichten pro Kapitel mit Verständnisfragen
+4. [ ] **Nachsprechen (Shadowing):** Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert
+5. [ ] **„Stimmt nicht“-Knopf:** Fehler in Sätzen markieren; die App sammelt sie in einer Liste für Korrekturen
+6. [ ] **Diktat:** Satz hören und aus Wortkärtchen zusammensetzen
+7. [ ] **Sprechprobe pro Kapitel:** eine Minute frei sprechen und aufnehmen, später alte Aufnahmen anhören
+8. [ ] **Statistik:** Lernminuten pro Woche, sichere Wörter, gespielte Szenen, Fehlerquote im Mix
+9. [ ] **Übernahme in `main`:** Pull Request vom Branch `claude/app-v0.1`
 
-## Bereits bekannt
+## Laufend
 
-- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`) und Szenen (`docs/lesefassung/szenen.md`)
+- [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`) und Szenen (`szenen.md`)
 - [ ] Rückmeldung aus dem Test am Pixel: Hörlektion (Tempo, Pausen, Stimmen), täglicher Mix, Szenen (werden Antworten erkannt?)
-- [x] Werkzeugkasten-Lektionen: Monate und Datum, Zahlen über 100, lo/la/le, por/para, Wohnen (AP19); Gegenlesen: `docs/lesefassung/werkzeugkasten-*.md`
-- [ ] Aufnahmen wichtiger Dialoge durch eine Muttersprachlerin (AP20)
+
+## Erledigt
+
+- [x] Szenen für die späteren Kapitel (AP18): 19 Szenen, Café bis Abschied am Flughafen
+- [x] Werkzeugkasten-Lektionen (AP19): Monate und Datum, große Zahlen, lo/la/le, por/para, Wohnen

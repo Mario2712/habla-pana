@@ -23,6 +23,9 @@ data class Settings(
     val runAnnounce: Boolean = true,
     /** Lauf-Modus: ganze Lektion als Hörlektion (true) oder gemischtes Satztraining */
     val runEpisode: Boolean = true,
+    /** Tägliche Erinnerung und ihre Uhrzeit in Minuten nach Mitternacht */
+    val reminder: Boolean = false,
+    val reminderMinute: Int = 18 * 60,
 )
 
 /** Der gesamte Lernstand; wird als JSON-Datei auf dem Gerät gespeichert. */
@@ -41,7 +44,12 @@ data class Progress(
     val dailyDone: Long = -1,
     /** Szene → Tag, an dem sie zuletzt zu Ende gespielt wurde */
     val scenes: Map<String, Long> = emptyMap(),
+    /** Tag der letzten Sicherung (-1 = noch nie) */
+    val lastBackup: Long = -1,
 ) {
+    /** Sicherung empfohlen: schon etwas gelernt und seit 30 Tagen (oder nie) gesichert */
+    fun backupDue(today: Long): Boolean = completed.size >= 2 && (lastBackup < 0 || today - lastBackup >= 30)
+
     /** Werkzeugkasten-Lektionen sind nach der angegebenen Lektion freigeschaltet. */
     fun isToolboxUnlocked(lesson: Lesson, lessons: List<Lesson>): Boolean =
         settings.unlockAll || lessons.getOrNull(lesson.after - 1)?.let { isCompleted(it.id) } == true
