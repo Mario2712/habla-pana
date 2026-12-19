@@ -4,7 +4,7 @@ Was als Nächstes ansteht. Erledigtes wird abgehakt und wandert bei Gelegenheit 
 
 ## Offen
 
-- [ ] **Szenen für die späteren Kapitel ergänzen** (AP18)
+- [x] **Szenen für die späteren Kapitel ergänzen** (AP18): 9 neue Szenen ab Lektion 26–40, zusammen jetzt 19
   Bisher gibt es 10 Szenen bis Lektion 25. Neue Szenen, je nach Kapitel freigeschaltet:
   - Kapitel 6, ab Lektion 26–30: von früher erzählen, z. B. Andrés' Mama fragt nach deiner Kindheit; eine Geschichte erzählen („Was ist passiert?“)
   - Kapitel 6, ab Lektion 28: Meinung vertreten, z. B. mit Andrés einen Ausflug planen (Bus oder Auto, Mérida oder Strand)

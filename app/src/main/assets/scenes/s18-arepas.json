@@ -1,0 +1,173 @@
+{
+ "id": "s18-arepas",
+ "title": "Arepas mit Rosa",
+ "subtitle": "Zutaten, Schritte, probieren",
+ "cover": "🫓",
+ "after": 37,
+ "setting": "Rosa bringt dir in ihrer Küche bei, wie man Arepas macht.",
+ "voices": {
+  "Rosa": "f"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Rosa",
+   "es": "¡Hoy aprendes a hacer arepas! ¿Qué necesitamos?",
+   "de": "Heute lernst du, Arepas zu machen! Was brauchen wir?",
+   "task": "Zähl die Zutaten auf.",
+   "options": [
+    {
+     "label": "Zutaten",
+     "keywords": [
+      "harina",
+      "agua",
+      "sal",
+      "aceite"
+     ],
+     "example": "Harina de maíz, agua y sal.",
+     "exampleDe": "Maismehl, Wasser und Salz.",
+     "next": "cantidad"
+    }
+   ]
+  },
+  "cantidad": {
+   "speaker": "Rosa",
+   "es": "¡Muy bien! ¿Cuánta harina?",
+   "de": "Sehr gut! Wie viel Mehl?",
+   "task": "Sag die Menge.",
+   "options": [
+    {
+     "label": "Menge",
+     "keywords": [
+      "taza*",
+      "dos",
+      "una",
+      "tres"
+     ],
+     "example": "Dos tazas de harina.",
+     "exampleDe": "Zwei Tassen Mehl.",
+     "next": "mezclar"
+    }
+   ]
+  },
+  "mezclar": {
+   "speaker": "Rosa",
+   "es": "Perfecto. ¿Y qué hacemos con el agua y la sal?",
+   "de": "Perfekt. Und was machen wir mit dem Wasser und dem Salz?",
+   "task": "Sag den nächsten Schritt.",
+   "options": [
+    {
+     "label": "Schritt",
+     "keywords": [
+      "mezcl*",
+      "agreg*",
+      "pon*",
+      "ech*"
+     ],
+     "example": "Mezclamos todo con la harina.",
+     "exampleDe": "Wir mischen alles mit dem Mehl.",
+     "next": "masa"
+    }
+   ]
+  },
+  "masa": {
+   "speaker": "Rosa",
+   "es": "¡Eso! Amasa, amasa… ¿Así está bien la masa?",
+   "de": "Genau! Kneten, kneten … Passt der Teig so?",
+   "task": "Sag, ob er gut ist oder zu trocken.",
+   "options": [
+    {
+     "label": "Passt",
+     "keywords": [
+      "bien",
+      "perfect*",
+      "lista"
+     ],
+     "example": "Sí, está perfecta.",
+     "exampleDe": "Ja, er ist perfekt.",
+     "next": "formar"
+    },
+    {
+     "label": "Zu trocken",
+     "keywords": [
+      "seca",
+      "dura",
+      "mas agua",
+      "un poco de agua"
+     ],
+     "example": "Está un poco seca. ¿Agrego más agua?",
+     "exampleDe": "Er ist etwas trocken. Soll ich mehr Wasser dazugeben?",
+     "next": "agua"
+    }
+   ]
+  },
+  "agua": {
+   "speaker": "Rosa",
+   "es": "Sí, un poquito más. ¡Ahora sí!",
+   "de": "Ja, noch ein bisschen. Jetzt passt's!",
+   "task": "Frag, was als Nächstes kommt.",
+   "options": [
+    {
+     "label": "Nächster Schritt",
+     "keywords": [
+      "y ahora",
+      "que hago",
+      "despues",
+      "luego"
+     ],
+     "example": "¿Y ahora qué hago?",
+     "exampleDe": "Und was mache ich jetzt?",
+     "next": "formar"
+    }
+   ]
+  },
+  "formar": {
+   "speaker": "Rosa",
+   "es": "Ahora haces bolitas y las aplastas así. Luego, al budare.",
+   "de": "Jetzt formst du Kugeln und drückst sie so flach. Dann auf die Platte.",
+   "task": "Frag, wie lange sie backen.",
+   "options": [
+    {
+     "label": "Wie lange?",
+     "keywords": [
+      "cuanto tiempo",
+      "minutos",
+      "cuando",
+      "esta lista"
+     ],
+     "example": "¿Cuánto tiempo en el budare?",
+     "exampleDe": "Wie lange auf der Platte?",
+     "next": "tiempo"
+    }
+   ]
+  },
+  "tiempo": {
+   "speaker": "Rosa",
+   "es": "Unos diez minutos de cada lado. Está lista cuando suena hueca.",
+   "de": "Etwa zehn Minuten pro Seite. Sie ist fertig, wenn sie hohl klingt.",
+   "task": "Probier und sag, wie sie schmeckt.",
+   "options": [
+    {
+     "label": "Loben",
+     "keywords": [
+      "rico",
+      "rica",
+      "riquisim*",
+      "delicios*",
+      "full bueno",
+      "buenisim*",
+      "me encanta"
+     ],
+     "example": "¡Mmm, está riquísima!",
+     "exampleDe": "Mmm, die ist superlecker!",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Rosa",
+   "es": "¡Ya eres medio venezolano, mijo!",
+   "de": "Jetzt bist du schon ein halber Venezolaner, mein Lieber!"
+  }
+ }
+}

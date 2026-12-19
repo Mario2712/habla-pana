@@ -767,3 +767,612 @@ Wie schön! Und wann kommst du wieder nach Acarigua?
 
 **[fin] Rosa:** **¡Esta es tu casa, mijo! ¡Que Dios te bendiga!**  
 Hier bist du immer zu Hause, mein Lieber! Gott segne dich!
+
+## 🧒 Wie war es früher? (ab Lektion 26)
+
+*Nach dem Essen sitzt du mit Rosa im Patio. Sie will alles über deine Kindheit wissen.*
+
+**[start] Rosa:** **Cuéntame, mijo, ¿dónde vivías cuando eras niño?**  
+Erzähl mal, mein Lieber, wo hast du als Kind gewohnt?
+
+👉 Sag, wo du als Kind gewohnt hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Ort nennen | **De niño vivía en un pueblo cerca de Linz.** (Als Kind wohnte ich in einem Dorf bei Linz.) | vivia, viviamos, de nino, cuando era | lugar |
+
+**[lugar] Rosa:** **¿Y era en el campo o en la ciudad?**  
+Und war das auf dem Land oder in der Stadt?
+
+👉 Sag: auf dem Land oder in der Stadt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Auf dem Land | **Era en el campo, con muchos animales.** (Auf dem Land, mit vielen Tieren.) | campo, pueblo | campo |
+| In der Stadt | **Era en la ciudad, en un apartamento.** (In der Stadt, in einer Wohnung.) | ciudad | ciudad |
+
+**[campo] Rosa:** **¡Qué bonito! ¿Y qué hacías todo el día?**  
+Wie schön! Und was hast du den ganzen Tag gemacht?
+
+👉 Erzähl, was du gespielt oder gemacht hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Erzählen | **Jugaba fútbol con mis amigos todos los días.** (Ich spielte jeden Tag Fußball mit meinen Freunden.) | jugaba, iba, nadaba, me gustaba, ayudaba | caracter |
+
+**[ciudad] Rosa:** **¿Y qué hacías después de la escuela?**  
+Und was hast du nach der Schule gemacht?
+
+👉 Erzähl, was du gespielt oder gemacht hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Erzählen | **Iba al parque y jugaba fútbol.** (Ich ging in den Park und spielte Fußball.) | jugaba, iba, nadaba, me gustaba, veia | caracter |
+
+**[caracter] Rosa:** **¿Y cómo eras? ¿Tímido o travieso?**  
+Und wie warst du? Schüchtern oder frech?
+
+👉 Sag, wie du als Kind warst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Schüchtern | **Era muy tímido.** (Ich war sehr schüchtern.) | timido | timido |
+| Frech | **¡Era muy travieso!** (Ich war sehr frech!) | travieso | travieso |
+
+**[timido] Rosa:** **¡No te creo! Ahora hablas con todo el mundo.**  
+Das glaub ich dir nicht! Jetzt redest du mit allen.
+
+👉 Sag, dass du früher schüchtern warst, aber jetzt nicht mehr.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Früher und heute | **Antes era tímido, pero ahora no.** (Früher war ich schüchtern, aber jetzt nicht mehr.) | antes, ahora, ya no, pero | ahora |
+
+**[travieso] Rosa:** **¡Igualito que Andrés! Él rompía todo.**  
+Genau wie Andrés! Der hat alles kaputt gemacht.
+
+👉 Frag, wie Andrés als Kind war.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nach Andrés fragen | **¿Y cómo era Andrés de niño?** (Und wie war Andrés als Kind?) | como era, andres | andres |
+
+**[andres] Rosa:** **Muy travieso, pero muy cariñoso. Siempre me ayudaba en la cocina.**  
+Sehr frech, aber sehr lieb. Er half mir immer in der Küche.
+
+👉 Frag, was er gern gegessen hat – oder sag etwas Nettes.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Was aß er gern? | **¿Y qué le gustaba comer?** (Und was hat er gern gegessen?) | que le gustaba, comer, comia | comida |
+| Etwas Nettes | **¡Qué lindo!** (Wie süß!) | que lindo, que bonito, que bueno, carinoso | ahora |
+
+**[comida] Rosa:** **¡Arepas, claro! Todos los días.**  
+Arepas, natürlich! Jeden Tag.
+
+👉 Sag, was du als Kind gern gegessen hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Lieblingsessen | **A mí me gustaba mucho el chocolate.** (Ich mochte Schokolade sehr.) | me gustaba, comia, de nino | ahora |
+
+**[ahora] Rosa:** **Y ahora, ¿qué es diferente en tu vida?**  
+Und was ist heute anders in deinem Leben?
+
+👉 Sag, was heute anders ist als früher.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Früher und heute | **Antes vivía en Linz, ahora vivo en Viena con mi esposa.** (Früher wohnte ich in Linz, jetzt in Wien mit meiner Frau.) | ahora, antes, ya no, diferente | fin |
+
+**[fin] Rosa:** **¡Qué bonito, mijo! La vida cambia, pero la familia queda.**  
+Wie schön, mein Lieber! Das Leben ändert sich, aber die Familie bleibt.
+
+## 🗺️ Einen Ausflug planen (ab Lektion 28)
+
+*Andrés will am Wochenende einen Ausflug machen. Er hat Ideen, du hast eine Meinung.*
+
+**[start] Andrés:** **Oye, este fin de semana vamos de paseo. ¿Qué te parece Mérida?**  
+Sag mal, am Wochenende machen wir einen Ausflug. Was hältst du von Mérida?
+
+👉 Sag deine Meinung zu Mérida.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Gute Idee | **¡Me parece una buena idea!** (Finde ich eine gute Idee!) | buena idea, me parece bien, me encanta, chevere, perfecto | transporte |
+| Lieber Strand | **Mmm, creo que es mejor ir a la playa.** (Hm, ich glaube, Strand ist besser.) | playa, prefiero, mejor | playa |
+
+**[playa] Andrés:** **¿La playa? ¡Pero hace mucho calor! En Mérida hace fresco.**  
+Strand? Aber da ist es so heiß! In Mérida ist es frisch.
+
+👉 Widersprich – oder gib nach.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Widersprechen | **No estoy de acuerdo. Me gusta el calor y el mar.** (Da bin ich anderer Meinung. Ich mag die Hitze und das Meer.) | no estoy de acuerdo, pero, me gusta el calor, el mar | compromiso |
+| Nachgeben | **Tienes razón, vamos a Mérida.** (Du hast recht, fahren wir nach Mérida.) | tienes razon, esta bien, de acuerdo, dale | transporte |
+
+**[compromiso] Andrés:** **Bueno… ¿y si vamos a la playa el sábado y a Mérida el domingo?**  
+Na gut … und wenn wir am Samstag an den Strand fahren und am Sonntag nach Mérida?
+
+👉 Stimm dem Kompromiss zu.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Zustimmen | **¡Perfecto, me parece muy bien!** (Perfekt, finde ich sehr gut!) | buena idea, perfecto, de acuerdo, me parece bien, dale | transporte |
+
+**[transporte] Andrés:** **¿Y cómo vamos? ¿En bus o en carro?**  
+Und wie fahren wir? Mit dem Bus oder mit dem Auto?
+
+👉 Sag, was du besser findest, und warum.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Bus | **Creo que el bus es mejor, porque es más barato.** (Ich finde den Bus besser, weil er billiger ist.) | bus, autobus | bus |
+| Auto | **Mejor en carro, porque es más rápido.** (Lieber mit dem Auto, weil es schneller ist.) | carro, auto, coche | carro |
+
+**[bus] Andrés:** **Mmm, pero el bus tarda mucho. Son ocho horas.**  
+Hm, aber der Bus braucht lang. Das sind acht Stunden.
+
+👉 Sag, dass es dir nichts ausmacht – oder nimm doch das Auto.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Macht nichts | **No importa, me gusta viajar en bus.** (Macht nichts, ich fahre gern Bus.) | no importa, no hay problema, esta bien, de acuerdo | hora |
+| Doch Auto | **Entonces mejor en carro.** (Dann lieber mit dem Auto.) | carro, auto | carro |
+
+**[carro] Andrés:** **¡Dale! Yo manejo. ¿A qué hora salimos?**  
+Abgemacht! Ich fahre. Um wie viel Uhr fahren wir los?
+
+👉 Schlag eine Uhrzeit vor.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Uhrzeit | **A las seis de la mañana, temprano.** (Um sechs Uhr früh, zeitig.) | a las, temprano, manana | plan |
+
+**[hora] Andrés:** **Bueno, el bus sale a las siete. ¿Te parece bien?**  
+Gut, der Bus fährt um sieben. Passt dir das?
+
+👉 Stimm zu.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Passt | **Sí, me parece bien.** (Ja, passt mir.) | si, me parece bien, perfecto, dale, de acuerdo | plan |
+
+**[plan] Andrés:** **¿Y qué quieres hacer en Mérida? ¿Subir en el teleférico o ir al mercado?**  
+Und was willst du in Mérida machen? Mit der Seilbahn hoch oder auf den Markt?
+
+👉 Sag, was du lieber machen willst, und warum.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Seilbahn | **Me parece mejor el teleférico, porque la vista es increíble.** (Ich finde die Seilbahn besser, weil die Aussicht unglaublich ist.) | teleferico, subir, montana | fin |
+| Markt | **Prefiero el mercado, porque me encanta la comida.** (Lieber den Markt, weil ich das Essen liebe.) | mercado, comprar, comida | fin |
+
+**[fin] Andrés:** **¡Chévere! Va a ser un fin de semana buenísimo.**  
+Super! Das wird ein tolles Wochenende.
+
+## ⏰ Was ist passiert? (ab Lektion 29)
+
+*Du kommst eine Stunde zu spät ins Café. Valentina wartet schon.*
+
+**[start] Valentina:** **¡Por fin! ¿Qué te pasó? ¡Te estoy esperando desde las cuatro!**  
+Endlich! Was ist passiert? Ich warte seit vier Uhr auf dich!
+
+👉 Entschuldige dich.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Entschuldigen | **¡Perdón, perdón! Fue un día muy loco.** (Entschuldige! Das war ein verrückter Tag.) | perdon, disculpa, lo siento | que_paso |
+
+**[que_paso] Valentina:** **Cuéntame, ¿qué pasó?**  
+Erzähl, was ist passiert?
+
+👉 Erzähl, wo du warst: die Bühne der Geschichte.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Bühne | **Estaba en el centro, iba al banco…** (Ich war im Zentrum, auf dem Weg zur Bank …) | estaba, iba, caminaba, esperaba | entonces |
+
+**[entonces] Valentina:** **¿Y entonces?**  
+Und dann?
+
+👉 Erzähl, was plötzlich passiert ist.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Regen | **De repente empezó a llover muchísimo.** (Plötzlich fing es heftig an zu regnen.) | llover, lluvia, llovio | lluvia |
+| Handy gestohlen | **Y de repente me robaron el celular.** (Und plötzlich wurde mir das Handy gestohlen.) | celular, robaron, perdi | celular |
+| Bus kam nicht | **El bus no llegó y tuve que caminar.** (Der Bus kam nicht, und ich musste laufen.) | bus, no paso, no llego | bus |
+
+**[lluvia] Valentina:** **¡Ay, sí! ¡Qué vaina con la lluvia! ¿Y qué hiciste?**  
+Oh ja! So ein Mist mit dem Regen! Und was hast du gemacht?
+
+👉 Erzähl, was du dann gemacht hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Dann … | **Me quedé en una tienda y esperé.** (Ich bin in einem Laden geblieben und habe gewartet.) | me quede, espere, tome, entre, fui | fin_bien |
+
+**[celular] Valentina:** **¡No puede ser! ¿Estás bien? ¿Fuiste a la policía?**  
+Das gibt's nicht! Geht's dir gut? Warst du bei der Polizei?
+
+👉 Sag, ob du bei der Polizei warst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Ja | **Sí, fui a la policía, por eso llegué tarde.** (Ja, ich war bei der Polizei, deshalb komme ich zu spät.) | si, fui | fin_policia |
+| Noch nicht | **No, todavía no. Primero vine aquí.** (Nein, noch nicht. Ich bin zuerst hergekommen.) | no, todavia | fin_despues |
+
+**[bus] Valentina:** **¡Siempre lo mismo con el bus! ¿Caminaste mucho?**  
+Immer dasselbe mit dem Bus! Bist du weit gelaufen?
+
+👉 Sag, wie lange du gelaufen bist.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Dauer | **Sí, caminé cuarenta minutos.** (Ja, ich bin vierzig Minuten gelaufen.) | minutos, hora, mucho, camine | fin_bien |
+
+**[fin_bien] Valentina:** **¡Pobrecito! Bueno, lo importante es que estás aquí. ¿Un cafecito?**  
+Du Armer! Na ja, Hauptsache, du bist da. Einen Kaffee?
+
+**[fin_policia] Valentina:** **¡Qué susto! Ven, siéntate. Te invito un café.**  
+Was für ein Schreck! Komm, setz dich. Ich lad dich auf einen Kaffee ein.
+
+**[fin_despues] Valentina:** **Tranquilo, después vamos juntos a la policía.**  
+Keine Sorge, nachher gehen wir zusammen zur Polizei.
+
+## 🧘 Ein Rat für Andrés (ab Lektion 31)
+
+*Andrés ruft dich an. Er klingt müde.*
+
+**[start] Andrés:** **Pana, estoy agotado. Trabajo todo el día y no duermo bien.**  
+Mann, ich bin völlig erschöpft. Ich arbeite den ganzen Tag und schlafe schlecht.
+
+👉 Frag, was los ist – oder gib gleich einen Rat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nachfragen | **¿Qué te pasa? ¿Por qué trabajas tanto?** (Was ist los? Warum arbeitest du so viel?) | que te pasa, por que, que pasa | trabajo |
+| Rat geben | **Deberías descansar un poco.** (Du solltest dich ein bisschen ausruhen.) | deberias, te recomiendo, por que no, es mejor, descans* | descansar |
+
+**[trabajo] Andrés:** **Mi jefe quiere todo para ayer. Y además mi mamá está enferma.**  
+Mein Chef will alles bis gestern. Und dazu ist meine Mama krank.
+
+👉 Gib ihm einen Rat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Rat | **Deberías hablar con tu jefe.** (Du solltest mit deinem Chef reden.) | deberias, te recomiendo, por que no, es mejor, hay que | dormir |
+
+**[descansar] Andrés:** **Sí, pero no puedo. Tengo mucho trabajo.**  
+Ja, aber ich kann nicht. Ich habe so viel Arbeit.
+
+👉 Gib einen konkreten Rat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Konkreter Rat | **¿Por qué no tomas unos días libres?** (Warum nimmst du dir nicht ein paar Tage frei?) | deberias, te recomiendo, por que no, es mejor, hay que | dormir |
+
+**[dormir] Andrés:** **Mmm, tienes razón. ¿Y qué hago para dormir mejor?**  
+Hm, du hast recht. Und was mache ich, um besser zu schlafen?
+
+👉 Gib einen Rat zum Schlafen.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Schlaf-Tipp | **No deberías tomar café en la noche.** (Du solltest abends keinen Kaffee trinken.) | deberias, no deberias, te recomiendo, es mejor, hay que, por que no | relajarse |
+
+**[relajarse] Andrés:** **¡Es verdad! Tomo como cinco cafés al día. ¿Y tú qué haces para relajarte?**  
+Stimmt! Ich trinke so fünf Kaffee am Tag. Und was machst du, um dich zu entspannen?
+
+👉 Erzähl, was du zur Entspannung machst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Entspannung | **Yo corro y escucho música. Me ayuda mucho.** (Ich laufe und höre Musik. Das hilft mir sehr.) | corro, camino, leo, escucho, bailo, voy, juego, me gusta | fin |
+
+**[fin] Andrés:** **¡Échale pichón! Mañana salgo a correr contigo. ¡Gracias, pana!**  
+Na dann, los! Morgen gehe ich mit dir laufen. Danke, Kumpel!
+
+## 🎂 Carmens Geburtstag (ab Lektion 33)
+
+*Carmen feiert Geburtstag und hat dich eingeladen. Du hast ein Geschenk dabei.*
+
+**[start] Carmen:** **¡Hola! ¡Qué bueno que viniste!**  
+Hallo! Wie schön, dass du gekommen bist!
+
+👉 Gratulier ihr zum Geburtstag.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Gratulieren | **¡Feliz cumpleaños, Carmen!** (Alles Gute zum Geburtstag, Carmen!) | feliz cumpleanos, felicidades | regalo |
+
+**[regalo] Carmen:** **¡Gracias! ¡Ay, qué bonito paquete!**  
+Danke! Oh, was für ein hübsches Päckchen!
+
+👉 Gib ihr das Geschenk und sag, dass es für sie ist.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Schenken | **Esto es para ti. Espero que te guste.** (Das ist für dich. Ich hoffe, es gefällt dir.) | para ti, regalo, es para | abrir |
+
+**[abrir] Carmen:** **¡Un libro de cocina austriaca! ¡Me encanta! ¿Cuántos años crees que cumplo?**  
+Ein österreichisches Kochbuch! Ich liebe es! Was glaubst du, wie alt ich werde?
+
+👉 Rate ihr Alter – charmant!
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Raten | **¿Veinticinco?** (Fünfundzwanzig?) | veint*, treint*, cumples, anos, no se | edad |
+
+**[edad] Carmen:** **¡Jaja, qué amable! Cumplo treinta y dos.**  
+Haha, wie lieb! Ich werde zweiunddreißig.
+
+👉 Wünsch ihr etwas: ¡Que …!
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Wünschen | **¡Que cumplas muchos más!** (Auf viele weitere Jahre!) | que, ojala, espero que | torta |
+
+**[torta] Carmen:** **¡Gracias! Ahora vamos a picar la torta. ¿En Austria cómo se celebra el cumpleaños?**  
+Danke! Jetzt schneiden wir die Torte an. Wie feiert man in Österreich Geburtstag?
+
+👉 Erzähl, wie man in Österreich Geburtstag feiert.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Erzählen | **En Austria se celebra con torta, café y la familia.** (In Österreich feiert man mit Torte, Kaffee und der Familie.) | se celebra, se come, se canta, fiesta, torta, tarta, con la familia | cantar |
+
+**[cantar] Carmen:** **¡Igualito que aquí! Bueno… ¡a cantar! ¿Cantas con nosotros?**  
+Genau wie hier! Also … jetzt wird gesungen! Singst du mit?
+
+👉 Sag zu – oder sag, dass du das Lied nicht kennst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Mitsingen | **¡Claro que sí!** (Na klar!) | si, claro, dale, vamos | fin |
+| Lied unbekannt | **No conozco la canción, pero aplaudo.** (Ich kenne das Lied nicht, aber ich klatsche.) | no conozco, no me se, cancion | fin_aplauso |
+
+**[fin] Carmen:** **¡Ay, qué noche tan linda! ¡Gracias por venir!**  
+Ach, was für ein schöner Abend! Danke, dass du gekommen bist!
+
+**[fin_aplauso] Carmen:** **¡Jaja, perfecto! Aplaudir también cuenta.**  
+Haha, perfekt! Klatschen zählt auch.
+
+## 🔭 Pläne fürs nächste Jahr (ab Lektion 34)
+
+*Du sitzt mit Valentina am Abend auf der Terrasse. Ihr redet über die Zukunft.*
+
+**[start] Valentina:** **Oye, ¿qué vas a hacer el próximo año?**  
+Sag mal, was machst du nächstes Jahr?
+
+👉 Erzähl einen Plan, im Futur.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Plan | **El próximo año volveré a Venezuela.** (Nächstes Jahr komme ich wieder nach Venezuela.) | viajare, volvere, estudiare, hablare, ire, hare, voy a, quiero | donde |
+
+**[donde] Valentina:** **¡Qué bien! ¿Y adónde irás?**  
+Wie schön! Und wohin wirst du fahren?
+
+👉 Sag, wohin du reisen wirst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Ziel | **Iré a Mérida y a Los Roques.** (Ich fahre nach Mérida und auf die Los Roques.) | ire, viajare, merida, playa, los roques, caracas, acarigua | cuando |
+
+**[cuando] Valentina:** **¿Y cuándo será?**  
+Und wann wird das sein?
+
+👉 Sag den Monat.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Monat | **Será en diciembre, para la Navidad.** (Im Dezember, zu Weihnachten.) | enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre | sueno |
+
+**[sueno] Valentina:** **¡Qué chévere! ¿Y cuál es tu gran sueño?**  
+Super! Und was ist dein großer Traum?
+
+👉 Erzähl deinen Traum.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Traum | **Mi sueño es hablar español perfectamente.** (Mein Traum ist es, perfekt Spanisch zu sprechen.) | mi sueno, quiero, algun dia, sere, tendre, vivire, me gustaria | europa_q |
+
+**[europa_q] Valentina:** **¡Lo vas a lograr! Yo algún día viviré en Europa.**  
+Das schaffst du! Ich werde eines Tages in Europa leben.
+
+👉 Frag, wo in Europa – oder lade sie ein.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nachfragen | **¿Dónde vivirás?** (Wo wirst du wohnen?) | donde, que pais, en que | europa |
+| Einladen | **¡Ojalá! Puedes visitarnos en Viena.** (Hoffentlich! Du kannst uns in Wien besuchen.) | ojala, visitarnos, viena, ven | fin |
+
+**[europa] Valentina:** **Quizás en España… o en Viena, ¡ya veremos!**  
+Vielleicht in Spanien … oder in Wien, mal sehen!
+
+👉 Lade sie nach Wien ein.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Einladen | **¡Ven a Viena! Te esperamos en casa.** (Komm nach Wien! Wir warten auf dich.) | viena, visitar, ven, bienvenida, casa, esperamos | fin |
+
+**[fin] Valentina:** **¡Dale! Si Dios quiere, nos vemos allá.**  
+Abgemacht! So Gott will, sehen wir uns dort.
+
+## 🫂 Valentina ist traurig (ab Lektion 36)
+
+*Du triffst Valentina im Park. Sie sitzt allein auf einer Bank und schaut traurig.*
+
+**[start] Valentina:** **Hola…**  
+Hallo … (leise)
+
+👉 Frag, was los ist.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nachfragen | **¿Qué te pasa? ¿Estás bien?** (Was ist los? Geht's dir gut?) | que te pasa, que pasa, estas bien, como te sientes | problema |
+
+**[problema] Valentina:** **No mucho… Es que mi hermano se va a vivir a Chile.**  
+Nicht so … Mein Bruder zieht nach Chile.
+
+👉 Zeig Mitgefühl.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Mitgefühl | **¡Ay, lo siento mucho!** (Oh, das tut mir sehr leid!) | lo siento, que triste, ay, entiendo | extranar |
+
+**[extranar] Valentina:** **Lo voy a extrañar muchísimo.**  
+Ich werde ihn so sehr vermissen.
+
+👉 Tröste sie.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Trösten | **¡Ánimo! Pueden hablar todos los días por videollamada.** (Kopf hoch! Ihr könnt jeden Tag per Videoanruf reden.) | no te preocupes, animo, tranquila, pueden hablar, videollamada, pronto, visitar | mejor |
+
+**[mejor] Valentina:** **Sí, es verdad… Gracias, me siento un poco mejor.**  
+Ja, stimmt … Danke, mir geht's schon etwas besser.
+
+👉 Schlag etwas vor, das sie aufmuntert.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Vorschlag | **¿Quieres ir a tomar un café? Te invito.** (Willst du einen Kaffee trinken gehen? Ich lad dich ein.) | vamos, por que no, quieres, te invito | fin |
+
+**[fin] Valentina:** **¡Dale! Me alegra mucho tenerte como amigo.**  
+Gern! Ich bin so froh, dass du mein Freund bist.
+
+## 🫓 Arepas mit Rosa (ab Lektion 37)
+
+*Rosa bringt dir in ihrer Küche bei, wie man Arepas macht.*
+
+**[start] Rosa:** **¡Hoy aprendes a hacer arepas! ¿Qué necesitamos?**  
+Heute lernst du, Arepas zu machen! Was brauchen wir?
+
+👉 Zähl die Zutaten auf.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Zutaten | **Harina de maíz, agua y sal.** (Maismehl, Wasser und Salz.) | harina, agua, sal, aceite | cantidad |
+
+**[cantidad] Rosa:** **¡Muy bien! ¿Cuánta harina?**  
+Sehr gut! Wie viel Mehl?
+
+👉 Sag die Menge.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Menge | **Dos tazas de harina.** (Zwei Tassen Mehl.) | taza*, dos, una, tres | mezclar |
+
+**[mezclar] Rosa:** **Perfecto. ¿Y qué hacemos con el agua y la sal?**  
+Perfekt. Und was machen wir mit dem Wasser und dem Salz?
+
+👉 Sag den nächsten Schritt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Schritt | **Mezclamos todo con la harina.** (Wir mischen alles mit dem Mehl.) | mezcl*, agreg*, pon*, ech* | masa |
+
+**[masa] Rosa:** **¡Eso! Amasa, amasa… ¿Así está bien la masa?**  
+Genau! Kneten, kneten … Passt der Teig so?
+
+👉 Sag, ob er gut ist oder zu trocken.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Passt | **Sí, está perfecta.** (Ja, er ist perfekt.) | bien, perfect*, lista | formar |
+| Zu trocken | **Está un poco seca. ¿Agrego más agua?** (Er ist etwas trocken. Soll ich mehr Wasser dazugeben?) | seca, dura, mas agua, un poco de agua | agua |
+
+**[agua] Rosa:** **Sí, un poquito más. ¡Ahora sí!**  
+Ja, noch ein bisschen. Jetzt passt's!
+
+👉 Frag, was als Nächstes kommt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Nächster Schritt | **¿Y ahora qué hago?** (Und was mache ich jetzt?) | y ahora, que hago, despues, luego | formar |
+
+**[formar] Rosa:** **Ahora haces bolitas y las aplastas así. Luego, al budare.**  
+Jetzt formst du Kugeln und drückst sie so flach. Dann auf die Platte.
+
+👉 Frag, wie lange sie backen.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Wie lange? | **¿Cuánto tiempo en el budare?** (Wie lange auf der Platte?) | cuanto tiempo, minutos, cuando, esta lista | tiempo |
+
+**[tiempo] Rosa:** **Unos diez minutos de cada lado. Está lista cuando suena hueca.**  
+Etwa zehn Minuten pro Seite. Sie ist fertig, wenn sie hohl klingt.
+
+👉 Probier und sag, wie sie schmeckt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Loben | **¡Mmm, está riquísima!** (Mmm, die ist superlecker!) | rico, rica, riquisim*, delicios*, full bueno, buenisim*, me encanta | fin |
+
+**[fin] Rosa:** **¡Ya eres medio venezolano, mijo!**  
+Jetzt bist du schon ein halber Venezolaner, mein Lieber!
+
+## ✈️ Abschied am Flughafen (ab Lektion 40)
+
+*Der Urlaub ist vorbei. Andrés und Rosa bringen dich zum Flughafen.*
+
+**[start] Andrés:** **Bueno, pana… llegó el día.**  
+Tja, Kumpel … jetzt ist es so weit.
+
+👉 Sag, wie du dich fühlst.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Gefühl | **Estoy un poco triste, pero muy feliz.** (Ich bin ein bisschen traurig, aber sehr glücklich.) | triste, feliz, me siento, estoy, contento | gracias |
+
+**[gracias] Rosa:** **¡Ay, mijo, te vamos a extrañar!**  
+Ach, mein Lieber, wir werden dich vermissen!
+
+👉 Bedank dich für alles.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Danken | **¡Gracias por todo! Me sentí como en casa.** (Danke für alles! Ich habe mich wie zu Hause gefühlt.) | gracias | mejor |
+
+**[mejor] Andrés:** **¿Y qué fue lo mejor del viaje?**  
+Und was war das Schönste an der Reise?
+
+👉 Erzähl, was am schönsten war.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Das Schönste | **Lo mejor fue la familia, y las arepas de tu mamá.** (Das Schönste war die Familie und die Arepas deiner Mama.) | lo mejor, me gusto, me encanto, fue, la playa, merida, las arepas, la familia | espanol |
+
+**[espanol] Rosa:** **¡Y hablas español muy bien! ¿Cómo aprendiste?**  
+Und du sprichst so gut Spanisch! Wie hast du das gelernt?
+
+👉 Erzähl, wie du gelernt hast.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Erzählen | **Estudié todos los días, ¡también cuando corría!** (Ich habe jeden Tag gelernt, auch beim Laufen!) | estudie, aprendi, todos los dias, escuchaba, practicaba, corria, desde hace | volver |
+
+**[volver] Andrés:** **¿Y cuándo vuelves?**  
+Und wann kommst du wieder?
+
+👉 Sag, wann du wiederkommst – im Futur oder mit ojalá.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Wiederkommen | **Volveré en Navidad, si Dios quiere.** (Ich komme zu Weihnachten wieder, so Gott will.) | volvere, vuelvo, el proximo, ojala, si dios quiere, navidad, pronto | invitar |
+
+**[invitar] Andrés:** **¡Eso! Y la próxima vez yo voy a Viena.**  
+Genau! Und nächstes Mal komme ich nach Wien.
+
+👉 Freu dich und lade ihn ein.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Einladen | **¡Claro! Te esperamos en casa.** (Klar! Wir warten bei uns auf dich.) | ven, bienvenido, te espero, te esperamos, casa, claro | fin |
+
+**[fin] Rosa:** **¡Dios te bendiga, mijo! ¡Buen viaje!**  
+Gott segne dich, mein Lieber! Gute Reise!

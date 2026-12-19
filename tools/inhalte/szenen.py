@@ -372,6 +372,275 @@ scene("s10-familia", "Abendessen bei der Familie", "Ankommen, essen, erzählen, 
     "fin": n(RO, "¡Esta es tu casa, mijo! ¡Que Dios te bendiga!", "Hier bist du immer zu Hause, mein Lieber! Gott segne dich!"),
 })
 
+
+MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+scene("s11-ninez", "Wie war es früher?", "Von der Kindheit erzählen", "🧒", 26,
+      "Nach dem Essen sitzt du mit Rosa im Patio. Sie will alles über deine Kindheit wissen.",
+      {RO: "f"}, {
+    "start": n(RO, "Cuéntame, mijo, ¿dónde vivías cuando eras niño?", "Erzähl mal, mein Lieber, wo hast du als Kind gewohnt?",
+               "Sag, wo du als Kind gewohnt hast.", [
+        o("Ort nennen", ["vivia", "viviamos", "de nino", "cuando era"], "De niño vivía en un pueblo cerca de Linz.", "Als Kind wohnte ich in einem Dorf bei Linz.", "lugar"),
+    ]),
+    "lugar": n(RO, "¿Y era en el campo o en la ciudad?", "Und war das auf dem Land oder in der Stadt?", "Sag: auf dem Land oder in der Stadt.", [
+        o("Auf dem Land", ["campo", "pueblo"], "Era en el campo, con muchos animales.", "Auf dem Land, mit vielen Tieren.", "campo"),
+        o("In der Stadt", ["ciudad"], "Era en la ciudad, en un apartamento.", "In der Stadt, in einer Wohnung.", "ciudad"),
+    ]),
+    "campo": n(RO, "¡Qué bonito! ¿Y qué hacías todo el día?", "Wie schön! Und was hast du den ganzen Tag gemacht?", "Erzähl, was du gespielt oder gemacht hast.", [
+        o("Erzählen", ["jugaba", "iba", "nadaba", "me gustaba", "ayudaba"], "Jugaba fútbol con mis amigos todos los días.", "Ich spielte jeden Tag Fußball mit meinen Freunden.", "caracter"),
+    ]),
+    "ciudad": n(RO, "¿Y qué hacías después de la escuela?", "Und was hast du nach der Schule gemacht?", "Erzähl, was du gespielt oder gemacht hast.", [
+        o("Erzählen", ["jugaba", "iba", "nadaba", "me gustaba", "veia"], "Iba al parque y jugaba fútbol.", "Ich ging in den Park und spielte Fußball.", "caracter"),
+    ]),
+    "caracter": n(RO, "¿Y cómo eras? ¿Tímido o travieso?", "Und wie warst du? Schüchtern oder frech?", "Sag, wie du als Kind warst.", [
+        o("Schüchtern", ["timido"], "Era muy tímido.", "Ich war sehr schüchtern.", "timido"),
+        o("Frech", ["travieso"], "¡Era muy travieso!", "Ich war sehr frech!", "travieso"),
+    ]),
+    "timido": n(RO, "¡No te creo! Ahora hablas con todo el mundo.", "Das glaub ich dir nicht! Jetzt redest du mit allen.",
+                "Sag, dass du früher schüchtern warst, aber jetzt nicht mehr.", [
+        o("Früher und heute", ["antes", "ahora", "ya no", "pero"], "Antes era tímido, pero ahora no.", "Früher war ich schüchtern, aber jetzt nicht mehr.", "ahora"),
+    ]),
+    "travieso": n(RO, "¡Igualito que Andrés! Él rompía todo.", "Genau wie Andrés! Der hat alles kaputt gemacht.", "Frag, wie Andrés als Kind war.", [
+        o("Nach Andrés fragen", ["como era", "andres"], "¿Y cómo era Andrés de niño?", "Und wie war Andrés als Kind?", "andres"),
+    ]),
+    "andres": n(RO, "Muy travieso, pero muy cariñoso. Siempre me ayudaba en la cocina.", "Sehr frech, aber sehr lieb. Er half mir immer in der Küche.",
+                "Frag, was er gern gegessen hat – oder sag etwas Nettes.", [
+        o("Was aß er gern?", ["que le gustaba", "comer", "comia"], "¿Y qué le gustaba comer?", "Und was hat er gern gegessen?", "comida"),
+        o("Etwas Nettes", ["que lindo", "que bonito", "que bueno", "carinoso"], "¡Qué lindo!", "Wie süß!", "ahora"),
+    ]),
+    "comida": n(RO, "¡Arepas, claro! Todos los días.", "Arepas, natürlich! Jeden Tag.", "Sag, was du als Kind gern gegessen hast.", [
+        o("Lieblingsessen", ["me gustaba", "comia", "de nino"], "A mí me gustaba mucho el chocolate.", "Ich mochte Schokolade sehr.", "ahora"),
+    ]),
+    "ahora": n(RO, "Y ahora, ¿qué es diferente en tu vida?", "Und was ist heute anders in deinem Leben?", "Sag, was heute anders ist als früher.", [
+        o("Früher und heute", ["ahora", "antes", "ya no", "diferente"], "Antes vivía en Linz, ahora vivo en Viena con mi esposa.", "Früher wohnte ich in Linz, jetzt in Wien mit meiner Frau.", "fin"),
+    ]),
+    "fin": n(RO, "¡Qué bonito, mijo! La vida cambia, pero la familia queda.", "Wie schön, mein Lieber! Das Leben ändert sich, aber die Familie bleibt."),
+})
+
+scene("s12-paseo", "Einen Ausflug planen", "Meinung sagen, zustimmen, widersprechen", "🗺️", 28,
+      "Andrés will am Wochenende einen Ausflug machen. Er hat Ideen, du hast eine Meinung.",
+      {AN: "m"}, {
+    "start": n(AN, "Oye, este fin de semana vamos de paseo. ¿Qué te parece Mérida?", "Sag mal, am Wochenende machen wir einen Ausflug. Was hältst du von Mérida?",
+               "Sag deine Meinung zu Mérida.", [
+        o("Gute Idee", ["buena idea", "me parece bien", "me encanta", "chevere", "perfecto"], "¡Me parece una buena idea!", "Finde ich eine gute Idee!", "transporte"),
+        o("Lieber Strand", ["playa", "prefiero", "mejor"], "Mmm, creo que es mejor ir a la playa.", "Hm, ich glaube, Strand ist besser.", "playa"),
+    ]),
+    "playa": n(AN, "¿La playa? ¡Pero hace mucho calor! En Mérida hace fresco.", "Strand? Aber da ist es so heiß! In Mérida ist es frisch.",
+               "Widersprich – oder gib nach.", [
+        o("Widersprechen", ["no estoy de acuerdo", "pero", "me gusta el calor", "el mar"], "No estoy de acuerdo. Me gusta el calor y el mar.", "Da bin ich anderer Meinung. Ich mag die Hitze und das Meer.", "compromiso"),
+        o("Nachgeben", ["tienes razon", "esta bien", "de acuerdo", "dale"], "Tienes razón, vamos a Mérida.", "Du hast recht, fahren wir nach Mérida.", "transporte"),
+    ]),
+    "compromiso": n(AN, "Bueno… ¿y si vamos a la playa el sábado y a Mérida el domingo?", "Na gut … und wenn wir am Samstag an den Strand fahren und am Sonntag nach Mérida?",
+                    "Stimm dem Kompromiss zu.", [
+        o("Zustimmen", ["buena idea", "perfecto", "de acuerdo", "me parece bien", "dale"], "¡Perfecto, me parece muy bien!", "Perfekt, finde ich sehr gut!", "transporte"),
+    ]),
+    "transporte": n(AN, "¿Y cómo vamos? ¿En bus o en carro?", "Und wie fahren wir? Mit dem Bus oder mit dem Auto?", "Sag, was du besser findest, und warum.", [
+        o("Bus", ["bus", "autobus"], "Creo que el bus es mejor, porque es más barato.", "Ich finde den Bus besser, weil er billiger ist.", "bus"),
+        o("Auto", ["carro", "auto", "coche"], "Mejor en carro, porque es más rápido.", "Lieber mit dem Auto, weil es schneller ist.", "carro"),
+    ]),
+    "bus": n(AN, "Mmm, pero el bus tarda mucho. Son ocho horas.", "Hm, aber der Bus braucht lang. Das sind acht Stunden.",
+             "Sag, dass es dir nichts ausmacht – oder nimm doch das Auto.", [
+        o("Macht nichts", ["no importa", "no hay problema", "esta bien", "de acuerdo"], "No importa, me gusta viajar en bus.", "Macht nichts, ich fahre gern Bus.", "hora"),
+        o("Doch Auto", ["carro", "auto"], "Entonces mejor en carro.", "Dann lieber mit dem Auto.", "carro"),
+    ]),
+    "carro": n(AN, "¡Dale! Yo manejo. ¿A qué hora salimos?", "Abgemacht! Ich fahre. Um wie viel Uhr fahren wir los?", "Schlag eine Uhrzeit vor.", [
+        o("Uhrzeit", ["a las", "temprano", "manana"], "A las seis de la mañana, temprano.", "Um sechs Uhr früh, zeitig.", "plan"),
+    ]),
+    "hora": n(AN, "Bueno, el bus sale a las siete. ¿Te parece bien?", "Gut, der Bus fährt um sieben. Passt dir das?", "Stimm zu.", [
+        o("Passt", ["si", "me parece bien", "perfecto", "dale", "de acuerdo"], "Sí, me parece bien.", "Ja, passt mir.", "plan"),
+    ]),
+    "plan": n(AN, "¿Y qué quieres hacer en Mérida? ¿Subir en el teleférico o ir al mercado?", "Und was willst du in Mérida machen? Mit der Seilbahn hoch oder auf den Markt?",
+              "Sag, was du lieber machen willst, und warum.", [
+        o("Seilbahn", ["teleferico", "subir", "montana"], "Me parece mejor el teleférico, porque la vista es increíble.", "Ich finde die Seilbahn besser, weil die Aussicht unglaublich ist.", "fin"),
+        o("Markt", ["mercado", "comprar", "comida"], "Prefiero el mercado, porque me encanta la comida.", "Lieber den Markt, weil ich das Essen liebe.", "fin"),
+    ]),
+    "fin": n(AN, "¡Chévere! Va a ser un fin de semana buenísimo.", "Super! Das wird ein tolles Wochenende."),
+})
+
+scene("s13-que-paso", "Was ist passiert?", "Eine Geschichte erzählen", "⏰", 29,
+      "Du kommst eine Stunde zu spät ins Café. Valentina wartet schon.",
+      {VA: "f"}, {
+    "start": n(VA, "¡Por fin! ¿Qué te pasó? ¡Te estoy esperando desde las cuatro!", "Endlich! Was ist passiert? Ich warte seit vier Uhr auf dich!",
+               "Entschuldige dich.", [
+        o("Entschuldigen", ["perdon", "disculpa", "lo siento"], "¡Perdón, perdón! Fue un día muy loco.", "Entschuldige! Das war ein verrückter Tag.", "que_paso"),
+    ]),
+    "que_paso": n(VA, "Cuéntame, ¿qué pasó?", "Erzähl, was ist passiert?", "Erzähl, wo du warst: die Bühne der Geschichte.", [
+        o("Bühne", ["estaba", "iba", "caminaba", "esperaba"], "Estaba en el centro, iba al banco…", "Ich war im Zentrum, auf dem Weg zur Bank …", "entonces"),
+    ]),
+    "entonces": n(VA, "¿Y entonces?", "Und dann?", "Erzähl, was plötzlich passiert ist.", [
+        o("Regen", ["llover", "lluvia", "llovio"], "De repente empezó a llover muchísimo.", "Plötzlich fing es heftig an zu regnen.", "lluvia"),
+        o("Handy gestohlen", ["celular", "robaron", "perdi"], "Y de repente me robaron el celular.", "Und plötzlich wurde mir das Handy gestohlen.", "celular"),
+        o("Bus kam nicht", ["bus", "no paso", "no llego"], "El bus no llegó y tuve que caminar.", "Der Bus kam nicht, und ich musste laufen.", "bus"),
+    ]),
+    "lluvia": n(VA, "¡Ay, sí! ¡Qué vaina con la lluvia! ¿Y qué hiciste?", "Oh ja! So ein Mist mit dem Regen! Und was hast du gemacht?",
+                "Erzähl, was du dann gemacht hast.", [
+        o("Dann …", ["me quede", "espere", "tome", "entre", "fui"], "Me quedé en una tienda y esperé.", "Ich bin in einem Laden geblieben und habe gewartet.", "fin_bien"),
+    ]),
+    "celular": n(VA, "¡No puede ser! ¿Estás bien? ¿Fuiste a la policía?", "Das gibt's nicht! Geht's dir gut? Warst du bei der Polizei?",
+                 "Sag, ob du bei der Polizei warst.", [
+        o("Ja", ["si", "fui"], "Sí, fui a la policía, por eso llegué tarde.", "Ja, ich war bei der Polizei, deshalb komme ich zu spät.", "fin_policia"),
+        o("Noch nicht", ["no", "todavia"], "No, todavía no. Primero vine aquí.", "Nein, noch nicht. Ich bin zuerst hergekommen.", "fin_despues"),
+    ]),
+    "bus": n(VA, "¡Siempre lo mismo con el bus! ¿Caminaste mucho?", "Immer dasselbe mit dem Bus! Bist du weit gelaufen?", "Sag, wie lange du gelaufen bist.", [
+        o("Dauer", ["minutos", "hora", "mucho", "camine"], "Sí, caminé cuarenta minutos.", "Ja, ich bin vierzig Minuten gelaufen.", "fin_bien"),
+    ]),
+    "fin_bien": n(VA, "¡Pobrecito! Bueno, lo importante es que estás aquí. ¿Un cafecito?", "Du Armer! Na ja, Hauptsache, du bist da. Einen Kaffee?"),
+    "fin_policia": n(VA, "¡Qué susto! Ven, siéntate. Te invito un café.", "Was für ein Schreck! Komm, setz dich. Ich lad dich auf einen Kaffee ein."),
+    "fin_despues": n(VA, "Tranquilo, después vamos juntos a la policía.", "Keine Sorge, nachher gehen wir zusammen zur Polizei."),
+})
+
+scene("s14-consejo", "Ein Rat für Andrés", "Zuhören und Ratschläge geben", "🧘", 31,
+      "Andrés ruft dich an. Er klingt müde.",
+      {AN: "m"}, {
+    "start": n(AN, "Pana, estoy agotado. Trabajo todo el día y no duermo bien.", "Mann, ich bin völlig erschöpft. Ich arbeite den ganzen Tag und schlafe schlecht.",
+               "Frag, was los ist – oder gib gleich einen Rat.", [
+        o("Nachfragen", ["que te pasa", "por que", "que pasa"], "¿Qué te pasa? ¿Por qué trabajas tanto?", "Was ist los? Warum arbeitest du so viel?", "trabajo"),
+        o("Rat geben", ["deberias", "te recomiendo", "por que no", "es mejor", "descans*"], "Deberías descansar un poco.", "Du solltest dich ein bisschen ausruhen.", "descansar"),
+    ]),
+    "trabajo": n(AN, "Mi jefe quiere todo para ayer. Y además mi mamá está enferma.", "Mein Chef will alles bis gestern. Und dazu ist meine Mama krank.",
+                 "Gib ihm einen Rat.", [
+        o("Rat", ["deberias", "te recomiendo", "por que no", "es mejor", "hay que"], "Deberías hablar con tu jefe.", "Du solltest mit deinem Chef reden.", "dormir"),
+    ]),
+    "descansar": n(AN, "Sí, pero no puedo. Tengo mucho trabajo.", "Ja, aber ich kann nicht. Ich habe so viel Arbeit.", "Gib einen konkreten Rat.", [
+        o("Konkreter Rat", ["deberias", "te recomiendo", "por que no", "es mejor", "hay que"], "¿Por qué no tomas unos días libres?", "Warum nimmst du dir nicht ein paar Tage frei?", "dormir"),
+    ]),
+    "dormir": n(AN, "Mmm, tienes razón. ¿Y qué hago para dormir mejor?", "Hm, du hast recht. Und was mache ich, um besser zu schlafen?", "Gib einen Rat zum Schlafen.", [
+        o("Schlaf-Tipp", ["deberias", "no deberias", "te recomiendo", "es mejor", "hay que", "por que no"], "No deberías tomar café en la noche.", "Du solltest abends keinen Kaffee trinken.", "relajarse"),
+    ]),
+    "relajarse": n(AN, "¡Es verdad! Tomo como cinco cafés al día. ¿Y tú qué haces para relajarte?", "Stimmt! Ich trinke so fünf Kaffee am Tag. Und was machst du, um dich zu entspannen?",
+                   "Erzähl, was du zur Entspannung machst.", [
+        o("Entspannung", ["corro", "camino", "leo", "escucho", "bailo", "voy", "juego", "me gusta"], "Yo corro y escucho música. Me ayuda mucho.", "Ich laufe und höre Musik. Das hilft mir sehr.", "fin"),
+    ]),
+    "fin": n(AN, "¡Échale pichón! Mañana salgo a correr contigo. ¡Gracias, pana!", "Na dann, los! Morgen gehe ich mit dir laufen. Danke, Kumpel!"),
+})
+
+scene("s15-cumpleanos", "Carmens Geburtstag", "Gratulieren, schenken, wünschen", "🎂", 33,
+      "Carmen feiert Geburtstag und hat dich eingeladen. Du hast ein Geschenk dabei.",
+      {C: "f"}, {
+    "start": n(C, "¡Hola! ¡Qué bueno que viniste!", "Hallo! Wie schön, dass du gekommen bist!", "Gratulier ihr zum Geburtstag.", [
+        o("Gratulieren", ["feliz cumpleanos", "felicidades"], "¡Feliz cumpleaños, Carmen!", "Alles Gute zum Geburtstag, Carmen!", "regalo"),
+    ]),
+    "regalo": n(C, "¡Gracias! ¡Ay, qué bonito paquete!", "Danke! Oh, was für ein hübsches Päckchen!", "Gib ihr das Geschenk und sag, dass es für sie ist.", [
+        o("Schenken", ["para ti", "regalo", "es para"], "Esto es para ti. Espero que te guste.", "Das ist für dich. Ich hoffe, es gefällt dir.", "abrir"),
+    ]),
+    "abrir": n(C, "¡Un libro de cocina austriaca! ¡Me encanta! ¿Cuántos años crees que cumplo?", "Ein österreichisches Kochbuch! Ich liebe es! Was glaubst du, wie alt ich werde?",
+               "Rate ihr Alter – charmant!", [
+        o("Raten", ["veint*", "treint*", "cumples", "anos", "no se"], "¿Veinticinco?", "Fünfundzwanzig?", "edad"),
+    ]),
+    "edad": n(C, "¡Jaja, qué amable! Cumplo treinta y dos.", "Haha, wie lieb! Ich werde zweiunddreißig.", "Wünsch ihr etwas: ¡Que …!", [
+        o("Wünschen", ["que", "ojala", "espero que"], "¡Que cumplas muchos más!", "Auf viele weitere Jahre!", "torta"),
+    ]),
+    "torta": n(C, "¡Gracias! Ahora vamos a picar la torta. ¿En Austria cómo se celebra el cumpleaños?", "Danke! Jetzt schneiden wir die Torte an. Wie feiert man in Österreich Geburtstag?",
+               "Erzähl, wie man in Österreich Geburtstag feiert.", [
+        o("Erzählen", ["se celebra", "se come", "se canta", "fiesta", "torta", "tarta", "con la familia"], "En Austria se celebra con torta, café y la familia.", "In Österreich feiert man mit Torte, Kaffee und der Familie.", "cantar"),
+    ]),
+    "cantar": n(C, "¡Igualito que aquí! Bueno… ¡a cantar! ¿Cantas con nosotros?", "Genau wie hier! Also … jetzt wird gesungen! Singst du mit?",
+                "Sag zu – oder sag, dass du das Lied nicht kennst.", [
+        o("Mitsingen", ["si", "claro", "dale", "vamos"], "¡Claro que sí!", "Na klar!", "fin"),
+        o("Lied unbekannt", ["no conozco", "no me se", "cancion"], "No conozco la canción, pero aplaudo.", "Ich kenne das Lied nicht, aber ich klatsche.", "fin_aplauso"),
+    ]),
+    "fin": n(C, "¡Ay, qué noche tan linda! ¡Gracias por venir!", "Ach, was für ein schöner Abend! Danke, dass du gekommen bist!"),
+    "fin_aplauso": n(C, "¡Jaja, perfecto! Aplaudir también cuenta.", "Haha, perfekt! Klatschen zählt auch."),
+})
+
+scene("s16-futuro", "Pläne fürs nächste Jahr", "Über Zukunft und Träume reden", "🔭", 34,
+      "Du sitzt mit Valentina am Abend auf der Terrasse. Ihr redet über die Zukunft.",
+      {VA: "f"}, {
+    "start": n(VA, "Oye, ¿qué vas a hacer el próximo año?", "Sag mal, was machst du nächstes Jahr?", "Erzähl einen Plan, im Futur.", [
+        o("Plan", ["viajare", "volvere", "estudiare", "hablare", "ire", "hare", "voy a", "quiero"], "El próximo año volveré a Venezuela.", "Nächstes Jahr komme ich wieder nach Venezuela.", "donde"),
+    ]),
+    "donde": n(VA, "¡Qué bien! ¿Y adónde irás?", "Wie schön! Und wohin wirst du fahren?", "Sag, wohin du reisen wirst.", [
+        o("Ziel", ["ire", "viajare", "merida", "playa", "los roques", "caracas", "acarigua"], "Iré a Mérida y a Los Roques.", "Ich fahre nach Mérida und auf die Los Roques.", "cuando"),
+    ]),
+    "cuando": n(VA, "¿Y cuándo será?", "Und wann wird das sein?", "Sag den Monat.", [
+        o("Monat", MONTHS, "Será en diciembre, para la Navidad.", "Im Dezember, zu Weihnachten.", "sueno"),
+    ]),
+    "sueno": n(VA, "¡Qué chévere! ¿Y cuál es tu gran sueño?", "Super! Und was ist dein großer Traum?", "Erzähl deinen Traum.", [
+        o("Traum", ["mi sueno", "quiero", "algun dia", "sere", "tendre", "vivire", "me gustaria"], "Mi sueño es hablar español perfectamente.", "Mein Traum ist es, perfekt Spanisch zu sprechen.", "europa_q"),
+    ]),
+    "europa_q": n(VA, "¡Lo vas a lograr! Yo algún día viviré en Europa.", "Das schaffst du! Ich werde eines Tages in Europa leben.",
+                  "Frag, wo in Europa – oder lade sie ein.", [
+        o("Nachfragen", ["donde", "que pais", "en que"], "¿Dónde vivirás?", "Wo wirst du wohnen?", "europa"),
+        o("Einladen", ["ojala", "visitarnos", "viena", "ven"], "¡Ojalá! Puedes visitarnos en Viena.", "Hoffentlich! Du kannst uns in Wien besuchen.", "fin"),
+    ]),
+    "europa": n(VA, "Quizás en España… o en Viena, ¡ya veremos!", "Vielleicht in Spanien … oder in Wien, mal sehen!", "Lade sie nach Wien ein.", [
+        o("Einladen", ["viena", "visitar", "ven", "bienvenida", "casa", "esperamos"], "¡Ven a Viena! Te esperamos en casa.", "Komm nach Wien! Wir warten auf dich.", "fin"),
+    ]),
+    "fin": n(VA, "¡Dale! Si Dios quiere, nos vemos allá.", "Abgemacht! So Gott will, sehen wir uns dort."),
+})
+
+scene("s17-consolar", "Valentina ist traurig", "Mitgefühl zeigen und trösten", "🫂", 36,
+      "Du triffst Valentina im Park. Sie sitzt allein auf einer Bank und schaut traurig.",
+      {VA: "f"}, {
+    "start": n(VA, "Hola…", "Hallo … (leise)", "Frag, was los ist.", [
+        o("Nachfragen", ["que te pasa", "que pasa", "estas bien", "como te sientes"], "¿Qué te pasa? ¿Estás bien?", "Was ist los? Geht's dir gut?", "problema"),
+    ]),
+    "problema": n(VA, "No mucho… Es que mi hermano se va a vivir a Chile.", "Nicht so … Mein Bruder zieht nach Chile.", "Zeig Mitgefühl.", [
+        o("Mitgefühl", ["lo siento", "que triste", "ay", "entiendo"], "¡Ay, lo siento mucho!", "Oh, das tut mir sehr leid!", "extranar"),
+    ]),
+    "extranar": n(VA, "Lo voy a extrañar muchísimo.", "Ich werde ihn so sehr vermissen.", "Tröste sie.", [
+        o("Trösten", ["no te preocupes", "animo", "tranquila", "pueden hablar", "videollamada", "pronto", "visitar"], "¡Ánimo! Pueden hablar todos los días por videollamada.", "Kopf hoch! Ihr könnt jeden Tag per Videoanruf reden.", "mejor"),
+    ]),
+    "mejor": n(VA, "Sí, es verdad… Gracias, me siento un poco mejor.", "Ja, stimmt … Danke, mir geht's schon etwas besser.", "Schlag etwas vor, das sie aufmuntert.", [
+        o("Vorschlag", ["vamos", "por que no", "quieres", "te invito"], "¿Quieres ir a tomar un café? Te invito.", "Willst du einen Kaffee trinken gehen? Ich lad dich ein.", "fin"),
+    ]),
+    "fin": n(VA, "¡Dale! Me alegra mucho tenerte como amigo.", "Gern! Ich bin so froh, dass du mein Freund bist."),
+})
+
+scene("s18-arepas", "Arepas mit Rosa", "Zutaten, Schritte, probieren", "🫓", 37,
+      "Rosa bringt dir in ihrer Küche bei, wie man Arepas macht.",
+      {RO: "f"}, {
+    "start": n(RO, "¡Hoy aprendes a hacer arepas! ¿Qué necesitamos?", "Heute lernst du, Arepas zu machen! Was brauchen wir?", "Zähl die Zutaten auf.", [
+        o("Zutaten", ["harina", "agua", "sal", "aceite"], "Harina de maíz, agua y sal.", "Maismehl, Wasser und Salz.", "cantidad"),
+    ]),
+    "cantidad": n(RO, "¡Muy bien! ¿Cuánta harina?", "Sehr gut! Wie viel Mehl?", "Sag die Menge.", [
+        o("Menge", ["taza*", "dos", "una", "tres"], "Dos tazas de harina.", "Zwei Tassen Mehl.", "mezclar"),
+    ]),
+    "mezclar": n(RO, "Perfecto. ¿Y qué hacemos con el agua y la sal?", "Perfekt. Und was machen wir mit dem Wasser und dem Salz?", "Sag den nächsten Schritt.", [
+        o("Schritt", ["mezcl*", "agreg*", "pon*", "ech*"], "Mezclamos todo con la harina.", "Wir mischen alles mit dem Mehl.", "masa"),
+    ]),
+    "masa": n(RO, "¡Eso! Amasa, amasa… ¿Así está bien la masa?", "Genau! Kneten, kneten … Passt der Teig so?", "Sag, ob er gut ist oder zu trocken.", [
+        o("Passt", ["bien", "perfect*", "lista"], "Sí, está perfecta.", "Ja, er ist perfekt.", "formar"),
+        o("Zu trocken", ["seca", "dura", "mas agua", "un poco de agua"], "Está un poco seca. ¿Agrego más agua?", "Er ist etwas trocken. Soll ich mehr Wasser dazugeben?", "agua"),
+    ]),
+    "agua": n(RO, "Sí, un poquito más. ¡Ahora sí!", "Ja, noch ein bisschen. Jetzt passt's!", "Frag, was als Nächstes kommt.", [
+        o("Nächster Schritt", ["y ahora", "que hago", "despues", "luego"], "¿Y ahora qué hago?", "Und was mache ich jetzt?", "formar"),
+    ]),
+    "formar": n(RO, "Ahora haces bolitas y las aplastas así. Luego, al budare.", "Jetzt formst du Kugeln und drückst sie so flach. Dann auf die Platte.",
+                "Frag, wie lange sie backen.", [
+        o("Wie lange?", ["cuanto tiempo", "minutos", "cuando", "esta lista"], "¿Cuánto tiempo en el budare?", "Wie lange auf der Platte?", "tiempo"),
+    ]),
+    "tiempo": n(RO, "Unos diez minutos de cada lado. Está lista cuando suena hueca.", "Etwa zehn Minuten pro Seite. Sie ist fertig, wenn sie hohl klingt.",
+                "Probier und sag, wie sie schmeckt.", [
+        o("Loben", ["rico", "rica", "riquisim*", "delicios*", "full bueno", "buenisim*", "me encanta"], "¡Mmm, está riquísima!", "Mmm, die ist superlecker!", "fin"),
+    ]),
+    "fin": n(RO, "¡Ya eres medio venezolano, mijo!", "Jetzt bist du schon ein halber Venezolaner, mein Lieber!"),
+})
+
+scene("s19-despedida", "Abschied am Flughafen", "Danken, zurückblicken, wiederkommen", "✈️", 40,
+      "Der Urlaub ist vorbei. Andrés und Rosa bringen dich zum Flughafen.",
+      {AN: "m", RO: "f"}, {
+    "start": n(AN, "Bueno, pana… llegó el día.", "Tja, Kumpel … jetzt ist es so weit.", "Sag, wie du dich fühlst.", [
+        o("Gefühl", ["triste", "feliz", "me siento", "estoy", "contento"], "Estoy un poco triste, pero muy feliz.", "Ich bin ein bisschen traurig, aber sehr glücklich.", "gracias"),
+    ]),
+    "gracias": n(RO, "¡Ay, mijo, te vamos a extrañar!", "Ach, mein Lieber, wir werden dich vermissen!", "Bedank dich für alles.", [
+        o("Danken", ["gracias"], "¡Gracias por todo! Me sentí como en casa.", "Danke für alles! Ich habe mich wie zu Hause gefühlt.", "mejor"),
+    ]),
+    "mejor": n(AN, "¿Y qué fue lo mejor del viaje?", "Und was war das Schönste an der Reise?", "Erzähl, was am schönsten war.", [
+        o("Das Schönste", ["lo mejor", "me gusto", "me encanto", "fue", "la playa", "merida", "las arepas", "la familia"], "Lo mejor fue la familia, y las arepas de tu mamá.", "Das Schönste war die Familie und die Arepas deiner Mama.", "espanol"),
+    ]),
+    "espanol": n(RO, "¡Y hablas español muy bien! ¿Cómo aprendiste?", "Und du sprichst so gut Spanisch! Wie hast du das gelernt?", "Erzähl, wie du gelernt hast.", [
+        o("Erzählen", ["estudie", "aprendi", "todos los dias", "escuchaba", "practicaba", "corria", "desde hace"], "Estudié todos los días, ¡también cuando corría!", "Ich habe jeden Tag gelernt, auch beim Laufen!", "volver"),
+    ]),
+    "volver": n(AN, "¿Y cuándo vuelves?", "Und wann kommst du wieder?", "Sag, wann du wiederkommst – im Futur oder mit ojalá.", [
+        o("Wiederkommen", ["volvere", "vuelvo", "el proximo", "ojala", "si dios quiere", "navidad", "pronto"], "Volveré en Navidad, si Dios quiere.", "Ich komme zu Weihnachten wieder, so Gott will.", "invitar"),
+    ]),
+    "invitar": n(AN, "¡Eso! Y la próxima vez yo voy a Viena.", "Genau! Und nächstes Mal komme ich nach Wien.", "Freu dich und lade ihn ein.", [
+        o("Einladen", ["ven", "bienvenido", "te espero", "te esperamos", "casa", "claro"], "¡Claro! Te esperamos en casa.", "Klar! Wir warten bei uns auf dich.", "fin"),
+    ]),
+    "fin": n(RO, "¡Dios te bendiga, mijo! ¡Buen viaje!", "Gott segne dich, mein Lieber! Gute Reise!"),
+})
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for s in SCENES:
