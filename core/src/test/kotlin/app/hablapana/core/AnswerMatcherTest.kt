@@ -1,6 +1,7 @@
 package app.hablapana.core
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class AnswerMatcherTest {
@@ -45,5 +46,23 @@ class AnswerMatcherTest {
         assertEquals("dieciseis", AnswerMatcher.normalize("16"))
         assertEquals(AnswerMatcher.Verdict.CORRECT, AnswerMatcher.check(listOf("tengo 35 años"), listOf("Tengo treinta y cinco años.")).verdict)
         assertEquals("cien", AnswerMatcher.numberWords(100))
+    }
+
+    @Test fun `Pronomen am Anfang, por favor und Füllwörter zählen nicht als Fehler`() {
+        val ok = AnswerMatcher.Verdict.CORRECT
+        assertEquals(ok, AnswerMatcher.check(listOf("yo trabajo en Viena"), listOf("Trabajo en Viena.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("un café"), listOf("Un café, por favor.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("bueno quiero una arepa por favor"), listOf("Quiero una arepa.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("sí me gusta"), listOf("Me gusta.")).verdict)
+        assertTrue(AnswerMatcher.check(listOf("trabajo en Viena"), listOf("No trabajo en Viena.")).verdict != ok)
+    }
+
+    @Test fun `Stichwörter nur als ganze Wörter`() {
+        assertTrue(AnswerMatcher.hasKeyword("No, no trabajé.", "no"))
+        assertTrue(!AnswerMatcher.hasKeyword("Bueno, buenas noches", "no"))
+        assertTrue(!AnswerMatcher.hasKeyword("casi nada", "sí"))
+        assertTrue(AnswerMatcher.hasKeyword("Tengo una reservación", "reserv*"))
+        assertTrue(AnswerMatcher.acceptsResponse(listOf("sí, trabajé mucho"), listOf("si", "no", "trabaje")))
+        assertTrue(!AnswerMatcher.acceptsResponse(listOf("bueno, buenas noches"), listOf("si", "no", "trabaje")))
     }
 }

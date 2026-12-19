@@ -555,7 +555,9 @@
    "prompt": "¿Por qué llegaste tarde?",
    "accepted": [
     "porque",
-    "por "
+    "por el",
+    "por la",
+    "por eso"
    ],
    "tip": "Zum Beispiel: Porque había mucho tráfico."
   },

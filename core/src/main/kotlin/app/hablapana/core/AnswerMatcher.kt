@@ -63,11 +63,43 @@ object AnswerMatcher {
     fun check(heard: List<String>, expected: List<String>): Result {
         var best = Result(Verdict.WRONG, 0.0, heard.firstOrNull() ?: "", expected.firstOrNull() ?: "")
         for (h in heard) for (e in expected) {
-            val s = similarity(h, e)
+            val s = maxOf(similarity(h, e), similarity(relax(h), relax(e)))
             if (s > best.score) best = Result(verdictFor(s), s, h, e)
         }
         return best
     }
+
+    private val subjectPronouns = setOf("yo", "tu", "el", "ella", "usted", "nosotros", "nosotras", "ellos", "ellas", "ustedes")
+    private val fillers = setOf("si", "bueno", "pues", "oye", "mira", "ah", "eh", "ay", "este", "entonces")
+
+    /**
+     * Was beim Sprechen nicht als Fehler zählt: Subjektpronomen am Satzanfang (yo trabajo = trabajo),
+     * Füllwörter am Anfang (bueno, pues, sí, oye …) und „por favor“ an beliebiger Stelle.
+     * „no“ bleibt immer erhalten, weil es die Bedeutung ändert.
+     */
+    fun relax(s: String): String {
+        val words = normalize(s).replace("por favor", " ").split(" ").filter { it.isNotBlank() }.toMutableList()
+        while (words.size > 1 && words.first() in fillers) words.removeAt(0)
+        if (words.size > 1 && words.first() in subjectPronouns) words.removeAt(0)
+        return words.joinToString(" ")
+    }
+
+    /**
+     * Kommt das Stichwort im Text als ganzes Wort (oder Wortfolge) vor? Mit * am Ende zählt
+     * auch ein Wortanfang: reserv* passt auf reserva und reservación. Kein Treffer mitten im Wort
+     * („no“ passt nicht auf „bueno“).
+     */
+    fun hasKeyword(text: String, keyword: String): Boolean {
+        val prefix = keyword.trim().endsWith("*")
+        val k = normalize(keyword.trim().removeSuffix("*"))
+        if (k.isEmpty()) return false
+        val t = " " + normalize(text) + " "
+        return if (prefix) t.contains(" $k") else t.contains(" $k ")
+    }
+
+    /** Antwort in eigenen Worten: passt, wenn ein Stichwort vorkommt oder sie einer Lösung sehr nahekommt. */
+    fun acceptsResponse(heard: List<String>, accepted: List<String>): Boolean =
+        heard.any { h -> accepted.any { hasKeyword(h, it) } } || check(heard, accepted).verdict == Verdict.CORRECT
 
     private fun verdictFor(score: Double) = when {
         score >= CORRECT -> Verdict.CORRECT

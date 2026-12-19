@@ -45,9 +45,9 @@ object Patterns {
 
     /** Welche Punkte der Checkliste kamen im Gesagten vor? */
     fun checked(step: Step.Speak, said: List<String>): Set<Int> {
-        val text = " " + said.joinToString(" ") { AnswerMatcher.normalize(it) } + " "
+        val text = said.joinToString(" ")
         return step.checks.indices.filter { i ->
-            step.checks[i].keywords.any { k -> text.contains(" " + AnswerMatcher.normalize(k) + " ") }
+            step.checks[i].keywords.any { k -> AnswerMatcher.hasKeyword(text, k) }
         }.toSet()
     }
 }

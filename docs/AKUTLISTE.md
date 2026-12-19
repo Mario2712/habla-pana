@@ -20,6 +20,15 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 13. [x] **Zahlen hören:** Preise, Uhrzeiten, Telefonnummern, Daten in normalem Tempo heraushören
 14. [x] **Fehlerjagd:** typische Fehler Deutschsprachiger finden (ser/estar, gustar, Artikel, falsche Freunde)
 
+15. [x] **„Antworten“ fair bewerten:** Stichwörter als ganze Wörter (bisher zählte „bueno“ als „no“)
+16. [x] **Sprechübungen toleranter:** Pronomen am Satzanfang, „por favor“, Füllwörter wie „bueno“ oder „pues“ nicht als Fehler werten
+17. [ ] **Richtige Zeitangaben:** Dauer aus dem Inhalt berechnen und mit deinem eigenen Tempo abgleichen (Lektionen werden nicht gekürzt)
+18. [ ] **Unerklärte Wörter:** in die Vokabellisten aufnehmen
+19. [ ] **Fehler sofort wiederholen:** am Lektionsende „Deine schwierigen Sätze“
+20. [ ] **Genaueres Feedback beim Sprechen:** Wort für Wort zeigen, was fehlte
+21. [ ] **Aussprache-Reihe:** r/rr, ll/y, weiches d, b/v, venezolanisches s
+22. [ ] **Weniger Doppelungen:** Sätze in „Kurze Wiederholung“ abwandeln
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

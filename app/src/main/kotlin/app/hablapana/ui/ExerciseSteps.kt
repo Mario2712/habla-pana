@@ -346,10 +346,7 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
     val ask = { player.play { speaker.speak(step.prompt, Lang.ES, pitch = pitch) } }
 
     val mic = rememberMic(listener) { alternatives ->
-        val good = alternatives.any { h ->
-            val n = AnswerMatcher.normalize(h)
-            step.accepted.any { a -> n.contains(AnswerMatcher.normalize(a)) }
-        } || AnswerMatcher.check(alternatives, step.accepted).verdict == AnswerMatcher.Verdict.CORRECT
+        val good = AnswerMatcher.acceptsResponse(alternatives, step.accepted)
         heard = alternatives.first()
         ok = good
         if (!good) showTip = true
