@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "Deberías descansar."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Was empfiehlst du mir?",
-   "es": "¿Qué me recomiendas?"
+   "es": "¿Qué me recomiendas?",
+   "extra": [
+    "un",
+    "la"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "Hay que tener cuidado."
   },
   {
-   "type": "practice",
-   "de": "Ich würde gern wiederkommen.",
-   "es": "Me gustaría volver."
+   "type": "listen",
+   "es": "Me gustaría volver.",
+   "options": [
+    "Du solltest dich ausruhen.",
+    "Ich würde gern wiederkommen.",
+    "Gute Besserung!"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

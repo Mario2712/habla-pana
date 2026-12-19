@@ -113,7 +113,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -121,9 +122,14 @@
    "es": "¿De dónde eres?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Am Samstag werde ich an den Strand gehen.",
-   "es": "El sábado voy a ir a la playa."
+   "es": "El sábado voy a ir a la playa.",
+   "extra": [
+    "vacaciones",
+    "andrés"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -131,9 +137,14 @@
    "es": "¿Hay un baño por aquí?"
   },
   {
-   "type": "practice",
-   "de": "Gestern war ich am Markt.",
-   "es": "Ayer fui al mercado."
+   "type": "listen",
+   "es": "Ayer fui al mercado.",
+   "options": [
+    "Ich bleibe zwei Wochen.",
+    "Gestern war ich am Markt.",
+    "Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

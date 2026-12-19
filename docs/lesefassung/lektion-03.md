@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Woher bist du? | **¿De dónde eres?** |  |  |
-| 2 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
-| 3 | Nein, ich bin nicht aus Mexiko. | **No, no soy de México.** |  |  |
-| 4 | Guten Morgen! Wie geht's dir? | **¡Buenos días! ¿Cómo estás?** |  |  |
+
+🧩 **Satzbau:** Ich bin aus Österreich. → **Soy de Austria.** (Ablenkwörter: una, sí)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Nein, ich bin nicht aus Mexiko. | **No, no soy de México.** |  |  |
+
+👂 **Hören:** **¡Buenos días! ¿Cómo estás?** → Guten Morgen! Wie geht's dir?  (Auswahl: Guten Morgen! Wie geht's dir? / Woher bist du? / Ich möchte eine Empanada.)
 
 ## Erst mal zuhören
 
@@ -48,18 +53,18 @@ Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich möchte einen Kaffee. | **Quiero un café.** |  |  |
-| 6 | Ich möchte eine Empanada. | **Quiero una empanada.** |  |  |
-| 7 | Ich möchte einen Kaffee, bitte. | **Quiero un café, por favor.** |  |  |
-| 8 | Ich möchte eine Empanada, bitte. | **Quiero una empanada, por favor.** |  |  |
+| 3 | Ich möchte einen Kaffee. | **Quiero un café.** |  |  |
+| 4 | Ich möchte eine Empanada. | **Quiero una empanada.** |  |  |
+| 5 | Ich möchte einen Kaffee, bitte. | **Quiero un café, por favor.** |  |  |
+| 6 | Ich möchte eine Empanada, bitte. | **Quiero una empanada, por favor.** |  |  |
 
 > Noch was zu trinken? Ein Saft heißt in Lateinamerika: **un jugo.** Und ein Tee: **un té.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Ich möchte einen Saft. | **Quiero un jugo.** |  |  |
-| 10 | Ich möchte einen Tee, bitte. | **Quiero un té, por favor.** |  |  |
-| 11 | Guten Morgen! Ich möchte einen Kaffee, bitte. | **¡Buenos días! Quiero un café, por favor.** | ¡Buenas! Quiero un café, por favor. |  |
+| 7 | Ich möchte einen Saft. | **Quiero un jugo.** |  |  |
+| 8 | Ich möchte einen Tee, bitte. | **Quiero un té, por favor.** |  |  |
+| 9 | Guten Morgen! Ich möchte einen Kaffee, bitte. | **¡Buenos días! Quiero un café, por favor.** | ¡Buenas! Quiero un café, por favor. |  |
 
 > **🌎 Gut zu wissen** Apropos Kaffee: Kolumbien gehört zu den größten Kaffeeproduzenten der Welt. Und getrunken wird er in vielen Ländern klein, stark und süß.
 
@@ -69,18 +74,18 @@ Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Ein Kaffee mit Milch. | **Un café con leche.** |  |  |
-| 13 | Ich möchte einen Kaffee mit Milch. | **Quiero un café con leche.** |  |  |
-| 14 | Ein Tee ohne Zucker. | **Un té sin azúcar.** |  |  |
-| 15 | Ich möchte einen Kaffee ohne Zucker, bitte. | **Quiero un café sin azúcar, por favor.** |  |  |
+| 10 | Ein Kaffee mit Milch. | **Un café con leche.** |  |  |
+| 11 | Ich möchte einen Kaffee mit Milch. | **Quiero un café con leche.** |  |  |
+| 12 | Ein Tee ohne Zucker. | **Un té sin azúcar.** |  |  |
+| 13 | Ich möchte einen Kaffee ohne Zucker, bitte. | **Quiero un café sin azúcar, por favor.** |  |  |
 
 > Bei Essen kommt die Füllung mit **de.** Eine Empanada mit Käse: **una empanada de queso.** Mit Hähnchen: **de pollo.** Mit Fleisch: **de carne.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Eine Empanada mit Käse. | **Una empanada de queso.** |  |  |
-| 17 | Ich möchte eine Empanada mit Hähnchen. | **Quiero una empanada de pollo.** |  |  |
-| 18 | Ich möchte eine Empanada mit Fleisch, bitte. | **Quiero una empanada de carne, por favor.** |  |  |
+| 14 | Eine Empanada mit Käse. | **Una empanada de queso.** |  |  |
+| 15 | Ich möchte eine Empanada mit Hähnchen. | **Quiero una empanada de pollo.** |  |  |
+| 16 | Ich möchte eine Empanada mit Fleisch, bitte. | **Quiero una empanada de carne, por favor.** |  |  |
 
 > **🌎 Gut zu wissen** Empanadas gibt's fast überall in Lateinamerika. Aber jede Region macht sie anders! In Argentinien aus Weizenteig, oft im Ofen gebacken. In Venezuela und Kolumbien aus Maisteig, und frittiert.
 
@@ -88,8 +93,8 @@ Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Einen Kaffee und eine Empanada. | **Un café y una empanada.** |  |  |
-| 20 | Ich möchte einen Saft und eine Empanada mit Käse. | **Quiero un jugo y una empanada de queso.** |  |  |
+| 17 | Einen Kaffee und eine Empanada. | **Un café y una empanada.** |  |  |
+| 18 | Ich möchte einen Saft und eine Empanada mit Käse. | **Quiero un jugo y una empanada de queso.** |  |  |
 
 📐 **Grammatik kompakt: Ein und der**
 
@@ -116,8 +121,8 @@ Bausteine: {drink}: **un café** = einen Kaffee / **un té** = einen Tee; {mod}:
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Bekomme ich einen Kaffee, bitte? | **¿Me da un café, por favor?** |  |  |
-| 22 | Bekomme ich eine Empanada mit Käse, bitte? | **¿Me da una empanada de queso, por favor?** |  |  |
+| 19 | Bekomme ich einen Kaffee, bitte? | **¿Me da un café, por favor?** |  |  |
+| 20 | Bekomme ich eine Empanada mit Käse, bitte? | **¿Me da una empanada de queso, por favor?** |  |  |
 
 🧱 **Satzbaukasten „Höflich bestellen“:** ¿Me da + Ding, por favor?  
 Muster: **¿Me da {item}, por favor?** = Bekomme ich {item}, bitte?  
@@ -129,16 +134,16 @@ Bausteine: {item}: **un café con leche** = einen Kaffee mit Milch / **un té si
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Was möchtest du? | **¿Qué quieres?** |  |  |
-| 24 | Möchtest du einen Kaffee? | **¿Quieres un café?** |  |  |
-| 25 | Ja, ich möchte einen Tee. | **Sí, quiero un té.** |  |  |
+| 21 | Was möchtest du? | **¿Qué quieres?** |  |  |
+| 22 | Möchtest du einen Kaffee? | **¿Quieres un café?** |  |  |
+| 23 | Ja, ich möchte einen Tee. | **Sí, quiero un té.** |  |  |
 
 > Kein Kaffee? Kein Problem! **No quiero café.** Siehst du? Das **un** fällt einfach weg.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Ich möchte keinen Kaffee. | **No quiero café.** |  |  |
-| 27 | Nein, danke. Ich möchte keinen Saft. | **No, gracias. No quiero jugo.** |  |  |
+| 24 | Ich möchte keinen Kaffee. | **No quiero café.** |  |  |
+| 25 | Nein, danke. Ich möchte keinen Saft. | **No, gracias. No quiero jugo.** |  |  |
 
 👂 **Hören:** **Quiero un café con leche, por favor.** → Ich möchte einen Kaffee mit Milch, bitte.  (Auswahl: Ich möchte einen Kaffee ohne Zucker, bitte. / Ich möchte einen Kaffee mit Milch, bitte. / Ich möchte einen Saft, bitte.)
 
@@ -148,10 +153,10 @@ Bausteine: {item}: **un café con leche** = einen Kaffee mit Milch / **un té si
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 28 | Was macht das? | **¿Cuánto es?** |  |  |
-| 29 | Die Rechnung, bitte. | **La cuenta, por favor.** |  |  |
-| 30 | Gern geschehen. | **De nada.** |  |  |
-| 31 | Danke! Was macht das? | **¡Gracias! ¿Cuánto es?** |  |  |
+| 26 | Was macht das? | **¿Cuánto es?** |  |  |
+| 27 | Die Rechnung, bitte. | **La cuenta, por favor.** |  |  |
+| 28 | Gern geschehen. | **De nada.** |  |  |
+| 29 | Danke! Was macht das? | **¡Gracias! ¿Cuánto es?** |  |  |
 
 > **🌎 Gut zu wissen** Und das Trinkgeld? **La propina.** In vielen Ländern sind etwa zehn Prozent üblich. Manchmal steht es schon auf der Rechnung. Ein kurzer Blick lohnt sich!
 
@@ -162,23 +167,23 @@ la cuenta · ✔ la propina · el azúcar
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 32 | Ich möchte einen Kaffee mit Milch. (Venezuela) | **Quiero un marrón.** |  |  |
-| 33 | Gern geschehen! (Venezuela) | **¡A la orden!** |  |  |
+| 30 | Ich möchte einen Kaffee mit Milch. (Venezuela) | **Quiero un marrón.** |  |  |
+| 31 | Gern geschehen! (Venezuela) | **¡A la orden!** |  |  |
 
 > **🇻🇪 Typisch Venezuela** Und das Frühstück schlechthin in Venezuela? **Una arepa!** Ein Fladen aus Maismehl. Gefüllt mit allem, was schmeckt. Zum Beispiel: **una arepa de queso.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 34 | Ich möchte eine Arepa mit Käse. (Venezuela) | **Quiero una arepa de queso.** |  |  |
+| 32 | Ich möchte eine Arepa mit Käse. (Venezuela) | **Quiero una arepa de queso.** |  |  |
 
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 35 | Hallo, ich bin Lukas. Ich möchte einen Saft, bitte. | **Hola, soy Lukas. Quiero un jugo, por favor.** | Hola, me llamo Lukas. Quiero un jugo, por favor. | 🔁 Lektion 1 + 3 |
-| 36 | Bist du aus Mexiko? Möchtest du einen Tee? | **¿Eres de México? ¿Quieres un té?** |  | 🔁 Lektion 2 + 3 |
-| 37 | Ich bin aus Österreich und ich möchte eine Arepa. | **Soy de Austria y quiero una arepa.** |  | 🔁 Lektion 2 + 3 |
-| 38 | Nein danke, ich möchte keinen Saft. Wie viel macht das? | **No, gracias, no quiero jugo. ¿Cuánto es?** |  | 🔁 Lektion 2 + 3: no vor das Verb |
+| 33 | Hallo, ich bin Lukas. Ich möchte einen Saft, bitte. | **Hola, soy Lukas. Quiero un jugo, por favor.** | Hola, me llamo Lukas. Quiero un jugo, por favor. | 🔁 Lektion 1 + 3 |
+| 34 | Bist du aus Mexiko? Möchtest du einen Tee? | **¿Eres de México? ¿Quieres un té?** |  | 🔁 Lektion 2 + 3 |
+| 35 | Ich bin aus Österreich und ich möchte eine Arepa. | **Soy de Austria y quiero una arepa.** |  | 🔁 Lektion 2 + 3 |
+| 36 | Nein danke, ich möchte keinen Saft. Wie viel macht das? | **No, gracias, no quiero jugo. ¿Cuánto es?** |  | 🔁 Lektion 2 + 3: no vor das Verb |
 
 ## 🔄 Umbauen
 

@@ -95,7 +95,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -103,9 +104,14 @@
    "es": "Me gustaría volver."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Gestern war ich in Mérida.",
-   "es": "Ayer estuve en Mérida."
+   "es": "Ayer estuve en Mérida.",
+   "extra": [
+    "domingos",
+    "jugaba"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -113,9 +119,14 @@
    "es": "¿Qué hiciste hoy?"
   },
   {
-   "type": "practice",
-   "de": "Es regnet gerade.",
-   "es": "Está lloviendo."
+   "type": "listen",
+   "es": "Está lloviendo.",
+   "options": [
+    "Jeden Sommer fuhren wir ans Meer.",
+    "Ich war sehr schüchtern.",
+    "Es regnet gerade."
+   ],
+   "answer": 2
   },
   {
    "type": "section",

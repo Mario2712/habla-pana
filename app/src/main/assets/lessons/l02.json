@@ -106,7 +106,7 @@
   {
    "type": "section",
    "title": "Kurze Wiederholung",
-   "text": "Erst ein paar Sätze aus Lektion 1."
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -114,9 +114,14 @@
    "es": "¡Hola! ¿Qué tal?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Sehr gut, danke. Und du?",
-   "es": "Muy bien, gracias, ¿y tú?"
+   "es": "Muy bien, gracias, ¿y tú?",
+   "extra": [
+    "de",
+    "venezuela"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -124,9 +129,14 @@
    "es": "Me llamo Ana, mucho gusto."
   },
   {
-   "type": "practice",
-   "de": "Wie heißt du?",
-   "es": "¿Cómo te llamas?"
+   "type": "listen",
+   "es": "¿Cómo te llamas?",
+   "options": [
+    "Wie heißt du?",
+    "Du bist aus Kolumbien.",
+    "Hallo, ich heiße Lukas, ich bin aus Österreich."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,9 +121,14 @@
    "es": "Mi mamá se llama Rosa."
   },
   {
-   "type": "practice",
-   "de": "Wie heißt deine Schwester?",
-   "es": "¿Cómo se llama tu hermana?"
+   "type": "listen",
+   "es": "¿Cómo se llama tu hermana?",
+   "options": [
+    "Was kosten die Empanadas?",
+    "Ich habe drei Kinder.",
+    "Wie heißt deine Schwester?"
+   ],
+   "answer": 2
   },
   {
    "type": "section",

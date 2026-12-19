@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Hoffentlich sehen wir uns bald! | **¡Ojalá nos veamos pronto!** |  |  |
 | 2 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
 | 3 | Eines Tages werde ich nach Venezuela reisen. | **Algún día viajaré a Venezuela.** |  |  |
-| 4 | Ich bin heute müde. | **Hoy estoy cansado.** | Hoy estoy cansada. |  |
+
+👂 **Hören:** **Hoy estoy cansado.** → Ich bin heute müde.  (Auswahl: Ich bin heute müde. / Hoffentlich sehen wir uns bald! / Ich bin froh, weil ich nächstes Jahr nach Venezuela reise.)
 
 ## Erst mal zuhören
 
@@ -40,15 +41,15 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Wie fühlst du dich? | **¿Cómo te sientes?** |  |  |
-| 6 | Ich fühle mich gut. | **Me siento bien.** |  |  |
-| 7 | Ich fühle mich nicht gut. | **No me siento bien.** |  |  |
-| 8 | Ich bin glücklich. | **Estoy feliz.** |  |  |
-| 9 | Ich freue mich sehr. | **Estoy muy contento.** | Estoy muy contenta. |  |
-| 10 | Ich bin traurig. | **Estoy triste.** |  |  |
-| 11 | Ich bin nervös. | **Estoy nervioso.** | Estoy nerviosa. |  |
-| 12 | Ich mache mir Sorgen. | **Estoy preocupado.** | Estoy preocupada. |  |
-| 13 | Ich bin wütend. | **Estoy enojado.** | Estoy enojada. |  |
+| 4 | Wie fühlst du dich? | **¿Cómo te sientes?** |  |  |
+| 5 | Ich fühle mich gut. | **Me siento bien.** |  |  |
+| 6 | Ich fühle mich nicht gut. | **No me siento bien.** |  |  |
+| 7 | Ich bin glücklich. | **Estoy feliz.** |  |  |
+| 8 | Ich freue mich sehr. | **Estoy muy contento.** | Estoy muy contenta. |  |
+| 9 | Ich bin traurig. | **Estoy triste.** |  |  |
+| 10 | Ich bin nervös. | **Estoy nervioso.** | Estoy nerviosa. |  |
+| 11 | Ich mache mir Sorgen. | **Estoy preocupado.** | Estoy preocupada. |  |
+| 12 | Ich bin wütend. | **Estoy enojado.** | Estoy enojada. |  |
 
 📐 **Grammatik kompakt: Gefühle mit estar**
 
@@ -69,11 +70,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Was ist los mit dir? | **¿Qué te pasa?** |  |  |
-| 15 | Mach dir keine Sorgen! | **¡No te preocupes!** |  |  |
-| 16 | Ganz ruhig! | **¡Tranquilo!** | ¡Tranquila! |  |
-| 17 | Kopf hoch! | **¡Ánimo!** |  |  |
-| 18 | Ich freue mich, dich zu sehen. | **Me alegra verte.** |  |  |
+| 13 | Was ist los mit dir? | **¿Qué te pasa?** |  |  |
+| 14 | Mach dir keine Sorgen! | **¡No te preocupes!** |  |  |
+| 15 | Ganz ruhig! | **¡Tranquilo!** | ¡Tranquila! |  |
+| 16 | Kopf hoch! | **¡Ánimo!** |  |  |
+| 17 | Ich freue mich, dich zu sehen. | **Me alegra verte.** |  |  |
 
 🧱 **Satzbaukasten „Gefühle mit Grund“:** Estoy + Gefühl + porque …  
 Muster: **Estoy {f} porque {r}.** = Ich bin {f}, weil {r}.  
@@ -86,9 +87,9 @@ Frage: Wie sagt man: Das macht mich …? → me pone + Gefühl. Wie bei me gusta
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Musik macht mich glücklich. | **La música me pone feliz.** |  |  |
-| 20 | Die Prüfung macht mich nervös. | **El examen me pone nervioso.** |  |  |
-| 21 | Der Regen macht mich traurig. | **La lluvia me pone triste.** |  |  |
+| 18 | Musik macht mich glücklich. | **La música me pone feliz.** |  |  |
+| 19 | Die Prüfung macht mich nervös. | **El examen me pone nervioso.** |  |  |
+| 20 | Der Regen macht mich traurig. | **La lluvia me pone triste.** |  |  |
 
 🧱 **Satzbaukasten „Was macht dich …?“:** Sache + me pone + Gefühl  
 Muster: **{x} me pone {f}.** = {x} macht mich {f}.  
@@ -104,7 +105,7 @@ Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el f�
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Er ist wütend. (Venezuela) | **Está bravo.** |  |  |
+| 21 | Er ist wütend. (Venezuela) | **Está bravo.** |  |  |
 
 > **🌎 Gut zu wissen** In Lateinamerika zeigt man Gefühle offener. Umarmungen, lautes Lachen, Tränen beim Abschied. Auch Männer umarmen sich ganz selbstverständlich.
 
@@ -130,10 +131,10 @@ Gilt als richtig, wenn die Antwort enthält: que te pasa / no te preocupes / ani
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Ich bin froh, weil ich nächstes Jahr nach Venezuela reise. | **Estoy contento porque el próximo año viajaré a Venezuela.** |  | 🔁 Lektion 34 + 36 |
-| 24 | Mach dir keine Sorgen, du solltest dich ausruhen. | **No te preocupes, deberías descansar.** |  | 🔁 Lektion 31 + 36 |
-| 25 | Als Kind machten mich Prüfungen nervös. | **De niño, los exámenes me ponían nervioso.** |  | 🔁 Lektion 26 + 36 |
-| 26 | Ich vermisse meine Familie, hoffentlich sehen wir uns bald. | **Extraño a mi familia, ojalá nos veamos pronto.** |  | 🔁 Lektion 32 + 36 |
+| 22 | Ich bin froh, weil ich nächstes Jahr nach Venezuela reise. | **Estoy contento porque el próximo año viajaré a Venezuela.** |  | 🔁 Lektion 34 + 36 |
+| 23 | Mach dir keine Sorgen, du solltest dich ausruhen. | **No te preocupes, deberías descansar.** |  | 🔁 Lektion 31 + 36 |
+| 24 | Als Kind machten mich Prüfungen nervös. | **De niño, los exámenes me ponían nervioso.** |  | 🔁 Lektion 26 + 36 |
+| 25 | Ich vermisse meine Familie, hoffentlich sehen wir uns bald. | **Extraño a mi familia, ojalá nos veamos pronto.** |  | 🔁 Lektion 32 + 36 |
 
 ## 🔄 Umbauen
 

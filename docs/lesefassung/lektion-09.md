@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich mag Kaffee. | **Me gusta el café.** |  |  |
-| 2 | Tanzt du gern? | **¿Te gusta bailar?** |  |  |
-| 3 | Mein Bruder mag Fußball. | **A mi hermano le gusta el fútbol.** |  |  |
-| 4 | Ich wohne in Wien. | **Vivo en Viena.** |  |  |
+
+🧩 **Satzbau:** Tanzt du gern? → **¿Te gusta bailar?** (Ablenkwörter: mañana, viena)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Mein Bruder mag Fußball. | **A mi hermano le gusta el fútbol.** |  |  |
+
+👂 **Hören:** **Vivo en Viena.** → Ich wohne in Wien.  (Auswahl: Um zehn Uhr abends. / Ich wohne in Wien. / Die verrückte Stunde! (Venezuela))
 
 ## Erst mal zuhören
 
@@ -44,25 +49,25 @@ Frage: Warum heißt es einmal es und sonst son? → Bei eins ist es eine Stunde,
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Wie spät ist es? | **¿Qué hora es?** |  |  |
-| 6 | Es ist eins. | **Es la una.** |  |  |
-| 7 | Es ist zwei. | **Son las dos.** |  |  |
-| 8 | Es ist acht. | **Son las ocho.** |  |  |
+| 3 | Wie spät ist es? | **¿Qué hora es?** |  |  |
+| 4 | Es ist eins. | **Es la una.** |  |  |
+| 5 | Es ist zwei. | **Son las dos.** |  |  |
+| 6 | Es ist acht. | **Son las ocho.** |  |  |
 
 > Jetzt aufgepasst! Halb heißt: **y media.** Aber Spanisch zählt von der vollen Stunde weiter. **Son las tres y media.** Drei und halb. Also: halb vier!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Es ist halb vier. | **Son las tres y media.** |  |  |
-| 10 | Es ist halb neun. | **Son las ocho y media.** |  |  |
+| 7 | Es ist halb vier. | **Son las tres y media.** |  |  |
+| 8 | Es ist halb neun. | **Son las ocho y media.** |  |  |
 
 > Viertel nach: **y cuarto.** Viertel vor: **menos cuarto.** **Son las cinco menos cuarto.** In Lateinamerika hörst du auch: **Un cuarto para las cinco.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Es ist Viertel nach zwei. | **Son las dos y cuarto.** |  |  |
-| 12 | Es ist Viertel vor fünf. | **Son las cinco menos cuarto.** | Es un cuarto para las cinco. / Son un cuarto para las cinco. |  |
-| 13 | Es ist zehn nach sieben. | **Son las siete y diez.** |  |  |
+| 9 | Es ist Viertel nach zwei. | **Son las dos y cuarto.** |  |  |
+| 10 | Es ist Viertel vor fünf. | **Son las cinco menos cuarto.** | Es un cuarto para las cinco. / Son un cuarto para las cinco. |  |
+| 11 | Es ist zehn nach sieben. | **Son las siete y diez.** |  |  |
 
 📐 **Grammatik kompakt: Die Uhrzeit**
 
@@ -84,18 +89,18 @@ Frage: Warum heißt es einmal es und sonst son? → Bei eins ist es eine Stunde,
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Um wie viel Uhr? | **¿A qué hora?** |  |  |
-| 15 | Um acht. | **A las ocho.** |  |  |
-| 16 | Um wie viel Uhr arbeitest du? | **¿A qué hora trabajas?** |  |  |
-| 17 | Ich arbeite um neun. | **Trabajo a las nueve.** |  |  |
+| 12 | Um wie viel Uhr? | **¿A qué hora?** |  |  |
+| 13 | Um acht. | **A las ocho.** |  |  |
+| 14 | Um wie viel Uhr arbeitest du? | **¿A qué hora trabajas?** |  |  |
+| 15 | Ich arbeite um neun. | **Trabajo a las nueve.** |  |  |
 
 > Morgens, nachmittags, abends: **de la mañana, de la tarde, de la noche.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Um acht Uhr morgens. | **A las ocho de la mañana.** |  |  |
-| 19 | Um drei Uhr nachmittags. | **A las tres de la tarde.** |  |  |
-| 20 | Um zehn Uhr abends. | **A las diez de la noche.** |  |  |
+| 16 | Um acht Uhr morgens. | **A las ocho de la mañana.** |  |  |
+| 17 | Um drei Uhr nachmittags. | **A las tres de la tarde.** |  |  |
+| 18 | Um zehn Uhr abends. | **A las diez de la noche.** |  |  |
 
 👂 **Hören:** **Trabajo a las nueve de la mañana.** → Ich arbeite um neun Uhr morgens.  (Auswahl: Ich arbeite um neun Uhr morgens. / Ich arbeite um neun Uhr abends. / Ich arbeite um halb neun.)
 
@@ -109,17 +114,17 @@ Bausteine: {act}: **trabajo** = arbeite ich / **estudio español** = lerne ich S
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Montag, Dienstag, Mittwoch | **lunes, martes, miércoles** |  |  |
-| 22 | Donnerstag, Freitag | **jueves, viernes** |  |  |
-| 23 | Samstag, Sonntag | **sábado, domingo** |  |  |
+| 19 | Montag, Dienstag, Mittwoch | **lunes, martes, miércoles** |  |  |
+| 20 | Donnerstag, Freitag | **jueves, viernes** |  |  |
+| 21 | Samstag, Sonntag | **sábado, domingo** |  |  |
 
 > Am Montag: **el lunes.** Und immer montags: **los lunes.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Am Samstag. | **El sábado.** |  |  |
-| 25 | Montags arbeite ich. | **Los lunes trabajo.** |  |  |
-| 26 | Am Sonntag tanze ich gern. | **El domingo me gusta bailar.** |  |  |
+| 22 | Am Samstag. | **El sábado.** |  |  |
+| 23 | Montags arbeite ich. | **Los lunes trabajo.** |  |  |
+| 24 | Am Sonntag tanze ich gern. | **El domingo me gusta bailar.** |  |  |
 
 🧱 **Satzbaukasten „Wochenplan“:** el + Tag + Tätigkeit  
 Muster: **{day} {act}.** = {day} {act}.  
@@ -136,16 +141,16 @@ Bausteine: {day}: **el lunes** = am Montag / **el martes** = am Dienstag / **el 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Die verrückte Stunde! (Venezuela) | **¡La hora loca!** |  |  |
+| 25 | Die verrückte Stunde! (Venezuela) | **¡La hora loca!** |  |  |
 
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 28 | Am Samstag tanze ich gern Salsa. | **El sábado me gusta bailar salsa.** |  | 🔁 Lektion 8 + 9 |
-| 29 | Montags arbeite ich um acht Uhr früh. | **Los lunes trabajo a las ocho de la mañana.** |  | 🔁 Lektion 7 + 9 |
-| 30 | Um drei Uhr nachmittags möchte ich einen Kaffee. | **A las tres de la tarde quiero un café.** |  | 🔁 Lektion 3 + 9 |
-| 31 | Am Sonntag spreche ich mit meiner Mama. | **El domingo hablo con mi mamá.** |  | 🔁 Lektion 4 + 7 + 9 |
+| 26 | Am Samstag tanze ich gern Salsa. | **El sábado me gusta bailar salsa.** |  | 🔁 Lektion 8 + 9 |
+| 27 | Montags arbeite ich um acht Uhr früh. | **Los lunes trabajo a las ocho de la mañana.** |  | 🔁 Lektion 7 + 9 |
+| 28 | Um drei Uhr nachmittags möchte ich einen Kaffee. | **A las tres de la tarde quiero un café.** |  | 🔁 Lektion 3 + 9 |
+| 29 | Am Sonntag spreche ich mit meiner Mama. | **El domingo hablo con mi mamá.** |  | 🔁 Lektion 4 + 7 + 9 |
 
 ## 🔄 Umbauen
 

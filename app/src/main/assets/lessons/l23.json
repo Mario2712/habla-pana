@@ -112,7 +112,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,9 +121,14 @@
    "es": "Me duele la cabeza."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich habe seit gestern Fieber.",
-   "es": "Tengo fiebre desde ayer."
+   "es": "Tengo fiebre desde ayer.",
+   "extra": [
+    "la",
+    "puede"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -130,9 +136,14 @@
    "es": "Necesito un médico."
   },
   {
-   "type": "practice",
-   "de": "Halten Sie hier!",
-   "es": "¡Pare aquí!"
+   "type": "listen",
+   "es": "¡Pare aquí!",
+   "options": [
+    "Halten Sie hier!",
+    "Können Sie das bitte wiederholen?",
+    "Hast du dein Handy verloren?"
+   ],
+   "answer": 0
   },
   {
    "type": "section",

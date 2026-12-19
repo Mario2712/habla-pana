@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
-| 2 | Ich bin dreißig Jahre alt. | **Tengo treinta años.** |  |  |
-| 3 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
-| 4 | Hast du Geschwister? | **¿Tienes hermanos?** |  |  |
+
+🧩 **Satzbau:** Ich bin dreißig Jahre alt. → **Tengo treinta años.** (Ablenkwörter: quiero, hay)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
+
+👂 **Hören:** **¿Tienes hermanos?** → Hast du Geschwister?  (Auswahl: Die Bank ist drei Blocks entfernt. / Hast du Geschwister? / Was kostet das?)
 
 ## Erst mal zuhören
 
@@ -45,22 +50,22 @@ Frage: Wann sagt man está statt es? → Wenn es darum geht, wo etwas gerade ist
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Wo ist die Toilette? | **¿Dónde está el baño?** |  |  |
-| 6 | Wo ist Andrés? | **¿Dónde está Andrés?** |  |  |
+| 3 | Wo ist die Toilette? | **¿Dónde está el baño?** |  |  |
+| 4 | Wo ist Andrés? | **¿Dónde está Andrés?** |  |  |
 
 > Höflich fragen? Starte mit: **Disculpe.** Entschuldigen Sie. Oder kurz: **Perdón.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 7 | Entschuldigen Sie, wo ist die Toilette? | **Disculpe, ¿dónde está el baño?** | Perdón, ¿dónde está el baño? |  |
+| 5 | Entschuldigen Sie, wo ist die Toilette? | **Disculpe, ¿dónde está el baño?** | Perdón, ¿dónde está el baño? |  |
 
 > Der heißt: **el.** Die heißt: **la.** **El banco. La farmacia. El supermercado.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Wo ist die Apotheke? | **¿Dónde está la farmacia?** |  |  |
-| 9 | Entschuldigen Sie, wo ist die Bank? | **Disculpe, ¿dónde está el banco?** |  |  |
-| 10 | Wo ist der Supermarkt? | **¿Dónde está el supermercado?** |  |  |
+| 6 | Wo ist die Apotheke? | **¿Dónde está la farmacia?** |  |  |
+| 7 | Entschuldigen Sie, wo ist die Bank? | **Disculpe, ¿dónde está el banco?** |  |  |
+| 8 | Wo ist der Supermarkt? | **¿Dónde está el supermercado?** |  |  |
 
 ✏️ **Lücke:** Wo ist die Apotheke? → **¿Dónde ___ la farmacia?**  (Auswahl: es / está / son; richtig: está)
 
@@ -70,20 +75,20 @@ Frage: Wann sagt man está statt es? → Wenn es darum geht, wo etwas gerade ist
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Rechts. | **A la derecha.** |  |  |
-| 12 | Links. | **A la izquierda.** |  |  |
-| 13 | Geradeaus. | **Derecho.** | Todo derecho. / Recto. |  |
-| 14 | Die Apotheke ist rechts. | **La farmacia está a la derecha.** |  |  |
-| 15 | Die Toilette ist links. | **El baño está a la izquierda.** |  |  |
+| 9 | Rechts. | **A la derecha.** |  |  |
+| 10 | Links. | **A la izquierda.** |  |  |
+| 11 | Geradeaus. | **Derecho.** | Todo derecho. / Recto. |  |
+| 12 | Die Apotheke ist rechts. | **La farmacia está a la derecha.** |  |  |
+| 13 | Die Toilette ist links. | **El baño está a la izquierda.** |  |  |
 
 > Hier: **aquí.** Dort: **allá.** Nah: **cerca.** Weit: **lejos.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Die Bank ist hier. | **El banco está aquí.** |  |  |
-| 17 | Es ist dort. | **Está allá.** |  |  |
-| 18 | Ist es weit? | **¿Está lejos?** |  |  |
-| 19 | Nein, es ist nah. | **No, está cerca.** |  |  |
+| 14 | Die Bank ist hier. | **El banco está aquí.** |  |  |
+| 15 | Es ist dort. | **Está allá.** |  |  |
+| 16 | Ist es weit? | **¿Está lejos?** |  |  |
+| 17 | Nein, es ist nah. | **No, está cerca.** |  |  |
 
 📐 **Grammatik kompakt: ser oder estar?**
 
@@ -110,10 +115,10 @@ Bausteine: {place}: **el baño** = die Toilette / **la farmacia** = die Apotheke
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
-| 21 | Gibt es eine Toilette? | **¿Hay un baño?** |  |  |
-| 22 | Ja, es gibt einen Supermarkt. | **Sí, hay un supermercado.** |  |  |
-| 23 | Nein, hier gibt es keine Bank. | **No, aquí no hay banco.** | No, no hay banco aquí. |  |
+| 18 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
+| 19 | Gibt es eine Toilette? | **¿Hay un baño?** |  |  |
+| 20 | Ja, es gibt einen Supermarkt. | **Sí, hay un supermercado.** |  |  |
+| 21 | Nein, hier gibt es keine Bank. | **No, aquí no hay banco.** | No, no hay banco aquí. |  |
 
 🧱 **Satzbaukasten „Gibt es …?“:** Disculpe, ¿hay + un/una … + por aquí?  
 Muster: **Disculpe, ¿hay {place} por aquí?** = Entschuldigen Sie, gibt es hier in der Nähe {place}?  
@@ -125,14 +130,14 @@ Bausteine: {place}: **una farmacia** = eine Apotheke / **un banco** = eine Bank 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Es ist zwei Blocks entfernt. | **Está a dos cuadras.** |  |  |
-| 25 | Die Bank ist drei Blocks entfernt. | **El banco está a tres cuadras.** |  |  |
+| 22 | Es ist zwei Blocks entfernt. | **Está a dos cuadras.** |  |  |
+| 23 | Die Bank ist drei Blocks entfernt. | **El banco está a tres cuadras.** |  |  |
 
 > Und wenn jemand sagt: **ahorita?** Dann heißt das: gleich. Oder: irgendwann später. Gelassen bleiben!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Gleich! | **¡Ahorita!** |  |  |
+| 24 | Gleich! | **¡Ahorita!** |  |  |
 
 🔗 **Paare finden:** **a la derecha** = rechts · **a la izquierda** = links · **cerca** = nah · **lejos** = weit · **aquí** = hier · **la cuadra** = der Häuserblock
 
@@ -147,16 +152,16 @@ Mit Postleitzahl · ✔ Mit Orientierungspunkten wie einer Kirche · Mit Koordin
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Nimmst du mich mit? (Venezuela) | **¿Me das la cola?** |  |  |
+| 25 | Nimmst du mich mit? (Venezuela) | **¿Me das la cola?** |  |  |
 
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 28 | Entschuldigung, gibt es hier einen Supermarkt? Ich möchte Saft. | **Disculpe, ¿hay un supermercado por aquí? Quiero jugo.** |  | 🔁 Lektion 3 + 6 |
-| 29 | Die Bank ist zwei Blocks weiter, links. | **El banco está a dos cuadras, a la izquierda.** |  | 🔁 Lektion 5 + 6 |
-| 30 | Gibt es hier eine Bank? Ich habe kein Geld. | **¿Hay un banco por aquí? No tengo real.** |  | 🔁 Lektion 5 + 6 |
-| 31 | Andrés ist Venezolaner und er ist hier. | **Andrés es venezolano y está aquí.** |  | 🔁 Lektion 2 + 6: es = wer/woher, está = wo |
+| 26 | Entschuldigung, gibt es hier einen Supermarkt? Ich möchte Saft. | **Disculpe, ¿hay un supermercado por aquí? Quiero jugo.** |  | 🔁 Lektion 3 + 6 |
+| 27 | Die Bank ist zwei Blocks weiter, links. | **El banco está a dos cuadras, a la izquierda.** |  | 🔁 Lektion 5 + 6 |
+| 28 | Gibt es hier eine Bank? Ich habe kein Geld. | **¿Hay un banco por aquí? No tengo real.** |  | 🔁 Lektion 5 + 6 |
+| 29 | Andrés ist Venezolaner und er ist hier. | **Andrés es venezolano y está aquí.** |  | 🔁 Lektion 2 + 6: es = wer/woher, está = wo |
 
 ## 🔄 Umbauen
 

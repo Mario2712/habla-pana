@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -118,9 +119,14 @@
    "es": "En Navidad se come hallaca."
   },
   {
-   "type": "practice",
-   "de": "Schick mir eine Sprachnachricht.",
-   "es": "Mándame un audio."
+   "type": "listen",
+   "es": "Mándame un audio.",
+   "options": [
+    "Schick mir eine Sprachnachricht.",
+    "Fertig!",
+    "Die Arepas deiner Mama sind die besten."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

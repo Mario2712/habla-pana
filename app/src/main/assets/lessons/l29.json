@@ -97,7 +97,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -105,9 +106,14 @@
    "es": "Creo que es una buena idea."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich finde es zu teuer.",
-   "es": "Me parece muy caro."
+   "es": "Me parece muy caro.",
+   "extra": [
+    "había",
+    "sonó"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -115,9 +121,14 @@
    "es": "Antes vivía en el campo."
   },
   {
-   "type": "practice",
-   "de": "Gestern war ich am Strand.",
-   "es": "Ayer fui a la playa."
+   "type": "listen",
+   "es": "Ayer fui a la playa.",
+   "options": [
+    "Gestern war ich am Strand.",
+    "Wir aßen gerade, als das Telefon klingelte.",
+    "Ich ging durchs Zentrum und sah Carmen."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

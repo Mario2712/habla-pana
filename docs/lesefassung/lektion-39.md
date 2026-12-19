@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Das ist der höchste Wasserfall der Welt. | **Es la cascada más alta del mundo.** |  |  |
-| 2 | Früher wohnte ich in Linz. | **Antes vivía en Linz.** |  |  |
-| 3 | Ich bin glücklich. | **Estoy feliz.** |  |  |
-| 4 | Eines Tages werde ich nach Venezuela reisen. | **Algún día viajaré a Venezuela.** |  |  |
+
+🧩 **Satzbau:** Früher wohnte ich in Linz. → **Antes vivía en Linz.** (Ablenkwörter: más, todo)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich bin glücklich. | **Estoy feliz.** |  |  |
+
+👂 **Hören:** **Algún día viajaré a Venezuela.** → Eines Tages werde ich nach Venezuela reisen.  (Auswahl: Ich rauche nicht mehr. / Eines Tages werde ich nach Venezuela reisen. / Das ist der höchste Wasserfall der Welt.)
 
 ## Erst mal zuhören
 
@@ -44,11 +49,11 @@ Frage: Was bedeutet ya no? → nicht mehr. Ya no: nicht mehr. Todavía: noch, im
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich rauche nicht mehr. | **Ya no fumo.** |  |  |
-| 6 | Die Stadt ist nicht mehr so ruhig. | **La ciudad ya no es tan tranquila.** |  |  |
-| 7 | Ich wohne immer noch in Wien. | **Todavía vivo en Viena.** |  |  |
-| 8 | Wohnst du noch in Acarigua? | **¿Todavía vives en Acarigua?** |  |  |
-| 9 | Noch nicht. | **Todavía no.** |  |  |
+| 3 | Ich rauche nicht mehr. | **Ya no fumo.** |  |  |
+| 4 | Die Stadt ist nicht mehr so ruhig. | **La ciudad ya no es tan tranquila.** |  |  |
+| 5 | Ich wohne immer noch in Wien. | **Todavía vivo en Viena.** |  |  |
+| 6 | Wohnst du noch in Acarigua? | **¿Todavía vives en Acarigua?** |  |  |
+| 7 | Noch nicht. | **Todavía no.** |  |  |
 
 ## Seit wann? Vor wie lange?
 
@@ -56,18 +61,18 @@ Frage: Was bedeutet ya no? → nicht mehr. Ya no: nicht mehr. Todavía: noch, im
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Vor zehn Jahren hatte ich kein Handy. | **Hace diez años no tenía celular.** |  |  |
-| 11 | Ich lerne seit drei Monaten Spanisch. | **Estudio español desde hace tres meses.** |  |  |
-| 12 | Seit wann wohnst du in Wien? | **¿Desde cuándo vives en Viena?** |  |  |
-| 13 | Vor drei Monaten sprach ich kein Spanisch. | **Hace tres meses no hablaba español.** |  |  |
-| 14 | Jetzt verstehe ich fast alles. | **Ahora entiendo casi todo.** |  |  |
+| 8 | Vor zehn Jahren hatte ich kein Handy. | **Hace diez años no tenía celular.** |  |  |
+| 9 | Ich lerne seit drei Monaten Spanisch. | **Estudio español desde hace tres meses.** |  |  |
+| 10 | Seit wann wohnst du in Wien? | **¿Desde cuándo vives en Viena?** |  |  |
+| 11 | Vor drei Monaten sprach ich kein Spanisch. | **Hace tres meses no hablaba español.** |  |  |
+| 12 | Jetzt verstehe ich fast alles. | **Ahora entiendo casi todo.** |  |  |
 
 > Und für Entwicklungen: **cada vez más,** immer mehr. **Cada vez más gente habla español.** Immer mehr Leute sprechen Spanisch.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Immer mehr Leute sprechen Spanisch. | **Cada vez más gente habla español.** |  |  |
-| 16 | Ich verstehe immer mehr. | **Cada vez entiendo más.** |  |  |
+| 13 | Immer mehr Leute sprechen Spanisch. | **Cada vez más gente habla español.** |  |  |
+| 14 | Ich verstehe immer mehr. | **Cada vez entiendo más.** |  |  |
 
 📐 **Grammatik kompakt: Zeit und Veränderung**
 
@@ -100,7 +105,7 @@ Bausteine: {x}: **antes fumaba, pero ya no fumo** = früher habe ich geraucht, a
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Alle sagen immer noch Ávila. | **Todos todavía dicen el Ávila.** |  |  |
+| 15 | Alle sagen immer noch Ávila. | **Todos todavía dicen el Ávila.** |  |  |
 
 > **🌎 Gut zu wissen** Lateinamerika hat sich stark verändert. Heute leben rund 80 Prozent der Menschen in Städten. Vor siebzig Jahren war es weniger als die Hälfte.
 
@@ -124,10 +129,10 @@ Gilt als richtig, wenn die Antwort enthält: desde hace / hace / meses / ano. Zu
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Früher war ich schüchtern, jetzt nicht mehr. | **Antes era tímido, pero ya no.** | Antes era tímido, ya no. | 🔁 Lektion 26 + 39 |
-| 19 | Wohnst du noch in Acarigua? Hoffentlich besuchen wir dich bald. | **¿Todavía vives en Acarigua? Ojalá te visitemos pronto.** |  | 🔁 Lektion 32 + 39 |
-| 20 | Seit einem Jahr lerne ich Spanisch und bin sehr glücklich. | **Estudio español desde hace un año y estoy muy feliz.** |  | 🔁 Lektion 36 + 39 |
-| 21 | Vor zwei Jahren war ich in Mérida, es war wunderschön. | **Hace dos años estuve en Mérida, era bonitísimo.** | Hace dos años estuve en Mérida, fue bonitísimo. | 🔁 Lektion 25 + 38 + 39 |
+| 16 | Früher war ich schüchtern, jetzt nicht mehr. | **Antes era tímido, pero ya no.** | Antes era tímido, ya no. | 🔁 Lektion 26 + 39 |
+| 17 | Wohnst du noch in Acarigua? Hoffentlich besuchen wir dich bald. | **¿Todavía vives en Acarigua? Ojalá te visitemos pronto.** |  | 🔁 Lektion 32 + 39 |
+| 18 | Seit einem Jahr lerne ich Spanisch und bin sehr glücklich. | **Estudio español desde hace un año y estoy muy feliz.** |  | 🔁 Lektion 36 + 39 |
+| 19 | Vor zwei Jahren war ich in Mérida, es war wunderschön. | **Hace dos años estuve en Mérida, era bonitísimo.** | Hace dos años estuve en Mérida, fue bonitísimo. | 🔁 Lektion 25 + 38 + 39 |
 
 ## 🔄 Umbauen
 

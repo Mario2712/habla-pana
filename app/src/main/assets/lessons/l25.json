@@ -114,7 +114,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -132,9 +133,14 @@
    "es": "Mándame un audio."
   },
   {
-   "type": "practice",
-   "de": "Gestern habe ich Arepas gegessen.",
-   "es": "Ayer comí arepas."
+   "type": "listen",
+   "es": "Ayer comí arepas.",
+   "options": [
+    "Hallo? (am Telefon)",
+    "Schick mir eine Sprachnachricht.",
+    "Gestern habe ich Arepas gegessen."
+   ],
+   "answer": 2
   },
   {
    "type": "section",

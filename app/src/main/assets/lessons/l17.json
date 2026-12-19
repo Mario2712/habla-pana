@@ -110,7 +110,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -118,9 +119,14 @@
    "es": "¿Me puede ayudar?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Rechts. Links. Geradeaus.",
-   "es": "A la derecha. A la izquierda. Derecho."
+   "es": "A la derecha. A la izquierda. Derecho.",
+   "extra": [
+    "tengo",
+    "es"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -128,9 +134,14 @@
    "es": "¿A qué hora?"
   },
   {
-   "type": "practice",
-   "de": "Was kostet das?",
-   "es": "¿Cuánto cuesta?"
+   "type": "listen",
+   "es": "¿Cuánto cuesta?",
+   "options": [
+    "Was kostet das?",
+    "Halten Sie hier, bitte. Wie viel macht das?",
+    "Gestern bin ich mit dem Bus nach Mérida gefahren."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

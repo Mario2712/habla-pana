@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich komme aus Wien. | **Vengo de Viena.** |  |  |
-| 2 | Ich bleibe zwei Wochen. | **Me quedo dos semanas.** |  |  |
-| 3 | Wo ist der Ausgang? | **¿Dónde está la salida?** |  |  |
-| 4 | Kannst du langsamer sprechen? | **¿Puedes hablar más despacio?** |  |  |
+
+🧩 **Satzbau:** Ich bleibe zwei Wochen. → **Me quedo dos semanas.** (Ablenkwörter: salida, wifi)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Wo ist der Ausgang? | **¿Dónde está la salida?** |  |  |
+
+👂 **Hören:** **¿Puedes hablar más despacio?** → Kannst du langsamer sprechen?  (Auswahl: Haben Sie WLAN? / Kannst du langsamer sprechen? / Es gibt kein warmes Wasser.)
 
 ## Erst mal zuhören
 
@@ -41,16 +46,16 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich habe eine Reservierung. | **Tengo una reserva.** |  |  |
-| 6 | Ich habe eine Reservierung für drei Nächte. | **Tengo una reserva para tres noches.** |  |  |
-| 7 | Eine Reservierung auf den Namen Lukas. | **Una reserva a nombre de Lukas.** |  |  |
+| 3 | Ich habe eine Reservierung. | **Tengo una reserva.** |  |  |
+| 4 | Ich habe eine Reservierung für drei Nächte. | **Tengo una reserva para tres noches.** |  |  |
+| 5 | Eine Reservierung auf den Namen Lukas. | **Una reserva a nombre de Lukas.** |  |  |
 
 > Einzelzimmer: **una habitación sencilla.** Doppelzimmer: **una habitación doble.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Ein Doppelzimmer, bitte. | **Una habitación doble, por favor.** |  |  |
-| 9 | Ich möchte ein Einzelzimmer. | **Quiero una habitación sencilla.** |  |  |
+| 6 | Ein Doppelzimmer, bitte. | **Una habitación doble, por favor.** |  |  |
+| 7 | Ich möchte ein Einzelzimmer. | **Quiero una habitación sencilla.** |  |  |
 
 ## Höflich fragen
 
@@ -61,10 +66,10 @@ Frage: Wie fragt man höflich mit Sie? → Mit der Verbform von er/sie: puede, t
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Haben Sie ein Zimmer? | **¿Tiene una habitación?** |  |  |
-| 11 | Können Sie mir helfen? | **¿Me puede ayudar?** | ¿Puede ayudarme? |  |
-| 12 | Haben Sie WLAN? | **¿Tiene wifi?** |  |  |
-| 13 | Woher kommen Sie? | **¿De dónde viene?** | ¿De dónde es? |  |
+| 8 | Haben Sie ein Zimmer? | **¿Tiene una habitación?** |  |  |
+| 9 | Können Sie mir helfen? | **¿Me puede ayudar?** | ¿Puede ayudarme? |  |
+| 10 | Haben Sie WLAN? | **¿Tiene wifi?** |  |  |
+| 11 | Woher kommen Sie? | **¿De dónde viene?** | ¿De dónde es? |  |
 
 📐 **Grammatik kompakt: Du oder Sie?**
 
@@ -88,17 +93,17 @@ Bausteine: {act}: **ayudar** = mir helfen / **llamar un taxi** = mir ein Taxi ru
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Um wie viel Uhr ist das Frühstück? | **¿A qué hora es el desayuno?** |  |  |
-| 15 | Wie ist das WLAN-Passwort? | **¿Cuál es la clave del wifi?** |  |  |
-| 16 | Der Schlüssel, bitte. | **La llave, por favor.** |  |  |
+| 12 | Um wie viel Uhr ist das Frühstück? | **¿A qué hora es el desayuno?** |  |  |
+| 13 | Wie ist das WLAN-Passwort? | **¿Cuál es la clave del wifi?** |  |  |
+| 14 | Der Schlüssel, bitte. | **La llave, por favor.** |  |  |
 
 > Und wenn etwas nicht geht? **No funciona.** **El aire acondicionado no funciona.** Die Klimaanlage funktioniert nicht. In der Hitze ein echter Notfall!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Die Klimaanlage funktioniert nicht. | **El aire acondicionado no funciona.** |  |  |
-| 18 | Die Dusche funktioniert nicht. | **La ducha no funciona.** |  |  |
-| 19 | Es gibt kein warmes Wasser. | **No hay agua caliente.** |  |  |
+| 15 | Die Klimaanlage funktioniert nicht. | **El aire acondicionado no funciona.** |  |  |
+| 16 | Die Dusche funktioniert nicht. | **La ducha no funciona.** |  |  |
+| 17 | Es gibt kein warmes Wasser. | **No hay agua caliente.** |  |  |
 
 🧩 **Satzbau:** Können Sie mir helfen, bitte? → **¿Me puede ayudar, por favor?** (Ablenkwörter: puedes)
 
@@ -136,10 +141,10 @@ Gilt als richtig, wenn die Antwort enthält: tengo una reserva / a nombre de / s
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Um wie viel Uhr gibt es Frühstück? Ich stehe um sieben auf. | **¿A qué hora es el desayuno? Me levanto a las siete.** |  | 🔁 Lektion 11 + 16 |
-| 21 | Die Dusche funktioniert nicht, und es gibt kein warmes Wasser. | **La ducha no funciona y no hay agua caliente.** |  | 🔁 Lektion 6 + 16 |
-| 22 | Ich bleibe drei Nächte, ich bin im Urlaub. | **Me quedo tres noches, estoy de vacaciones.** |  | 🔁 Lektion 15 + 16 |
-| 23 | Ein Doppelzimmer, bitte. Ich bin mit meiner Frau da. | **Una habitación doble, por favor. Estoy con mi esposa.** |  | 🔁 Lektion 4 + 6 + 16: wo/mit wem → estar |
+| 18 | Um wie viel Uhr gibt es Frühstück? Ich stehe um sieben auf. | **¿A qué hora es el desayuno? Me levanto a las siete.** |  | 🔁 Lektion 11 + 16 |
+| 19 | Die Dusche funktioniert nicht, und es gibt kein warmes Wasser. | **La ducha no funciona y no hay agua caliente.** |  | 🔁 Lektion 6 + 16 |
+| 20 | Ich bleibe drei Nächte, ich bin im Urlaub. | **Me quedo tres noches, estoy de vacaciones.** |  | 🔁 Lektion 15 + 16 |
+| 21 | Ein Doppelzimmer, bitte. Ich bin mit meiner Frau da. | **Una habitación doble, por favor. Estoy con mi esposa.** |  | 🔁 Lektion 4 + 6 + 16: wo/mit wem → estar |
 
 ## 🔄 Umbauen
 

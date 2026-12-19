@@ -3,7 +3,7 @@
  "number": 27,
  "title": "¿Cómo es?",
  "subtitle": "Beschreiben und vergleichen",
- "minutes": 31,
+ "minutes": 32,
  "cover": "🔍",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -108,9 +109,14 @@
    "es": "Antes vivía en Linz."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Als Kind spielte ich Fußball.",
-   "es": "De niño jugaba fútbol."
+   "es": "De niño jugaba fútbol.",
+   "extra": [
+    "mi",
+    "marrones"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -121,9 +127,14 @@
    ]
   },
   {
-   "type": "practice",
-   "de": "Ich würde gern wiederkommen.",
-   "es": "Me gustaría volver."
+   "type": "listen",
+   "es": "Me gustaría volver.",
+   "options": [
+    "Ich würde gern wiederkommen.",
+    "Er ist groß und sympathisch.",
+    "Sie ist müde."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

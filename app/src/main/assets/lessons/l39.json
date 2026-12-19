@@ -95,7 +95,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -103,9 +104,14 @@
    "es": "Es la cascada más alta del mundo."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Früher wohnte ich in Linz.",
-   "es": "Antes vivía en Linz."
+   "es": "Antes vivía en Linz.",
+   "extra": [
+    "más",
+    "todo"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -113,9 +119,14 @@
    "es": "Estoy feliz."
   },
   {
-   "type": "practice",
-   "de": "Eines Tages werde ich nach Venezuela reisen.",
-   "es": "Algún día viajaré a Venezuela."
+   "type": "listen",
+   "es": "Algún día viajaré a Venezuela.",
+   "options": [
+    "Ich rauche nicht mehr.",
+    "Eines Tages werde ich nach Venezuela reisen.",
+    "Das ist der höchste Wasserfall der Welt."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

@@ -98,7 +98,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -106,9 +107,14 @@
    "es": "Mezcla la harina con agua."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ungefähr zehn Minuten.",
-   "es": "Más o menos diez minutos."
+   "es": "Más o menos diez minutos.",
+   "extra": [
+    "el",
+    "muchos"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -116,9 +122,14 @@
    "es": "Caracas es más grande que Acarigua."
   },
   {
-   "type": "practice",
-   "de": "Ich war am Strand, als es anfing zu regnen.",
-   "es": "Estaba en la playa cuando empezó a llover."
+   "type": "listen",
+   "es": "Estaba en la playa cuando empezó a llover.",
+   "options": [
+    "Ich war am Strand, als es anfing zu regnen.",
+    "Der Strand war wunderschön.",
+    "Kann man hier schwimmen?"
+   ],
+   "answer": 0
   },
   {
    "type": "section",

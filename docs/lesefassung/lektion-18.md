@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich möchte einen Kaffee mit Milch. | **Quiero un café con leche.** |  |  |
-| 2 | Bekomme ich die Rechnung, bitte? | **¿Me da la cuenta, por favor?** |  |  |
-| 3 | Können Sie mir helfen? | **¿Me puede ayudar?** |  |  |
-| 4 | Ich mag kein scharfes Essen. | **No me gusta el picante.** |  |  |
+
+🧩 **Satzbau:** Bekomme ich die Rechnung, bitte? → **¿Me da la cuenta, por favor?** (Ablenkwörter: cenas, café)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Können Sie mir helfen? | **¿Me puede ayudar?** |  |  |
+
+👂 **Hören:** **No me gusta el picante.** → Ich mag kein scharfes Essen.  (Auswahl: Morgen werde ich Pabellón essen. / Ich mag kein scharfes Essen. / Es schmeckt sehr gut!)
 
 ## Erst mal zuhören
 
@@ -45,18 +50,18 @@ Frage: Was bedeutet das me in allen Sätzen? → mir. Me steht für mir und komm
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Bringen Sie mir die Speisekarte, bitte? | **¿Me trae la carta, por favor?** |  |  |
-| 6 | Was empfehlen Sie mir? | **¿Qué me recomienda?** |  |  |
-| 7 | Was ist das? | **¿Qué es esto?** |  |  |
+| 3 | Bringen Sie mir die Speisekarte, bitte? | **¿Me trae la carta, por favor?** |  |  |
+| 4 | Was empfehlen Sie mir? | **¿Qué me recomienda?** |  |  |
+| 5 | Was ist das? | **¿Qué es esto?** |  |  |
 
 > Bestellen geht ganz entspannt mit: **Para mí …** Für mich … **Para mí, el pollo.** Und zu trinken? **Para tomar, una limonada.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Für mich das Hähnchen. | **Para mí, el pollo.** |  |  |
-| 9 | Für mich den Fisch, bitte. | **Para mí, el pescado, por favor.** |  |  |
-| 10 | Zu trinken eine Limonade. | **Para tomar, una limonada.** |  |  |
-| 11 | Für meine Frau das Fleisch. | **Para mi esposa, la carne.** |  |  |
+| 6 | Für mich das Hähnchen. | **Para mí, el pollo.** |  |  |
+| 7 | Für mich den Fisch, bitte. | **Para mí, el pescado, por favor.** |  |  |
+| 8 | Zu trinken eine Limonade. | **Para tomar, una limonada.** |  |  |
+| 9 | Für meine Frau das Fleisch. | **Para mi esposa, la carne.** |  |  |
 
 📐 **Grammatik kompakt: Mir, dir, ihm**
 
@@ -80,11 +85,11 @@ Bausteine: {who}: **mí** = mich / **mi esposa** = meine Frau / **mi amigo** = m
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Ich bin Vegetarier. | **Soy vegetariano.** | Soy vegetariana. |  |
-| 13 | Nicht scharf, bitte. | **Sin picante, por favor.** |  |  |
-| 14 | Ich esse kein Fleisch. | **No como carne.** |  |  |
-| 15 | Ich bin allergisch gegen Erdnüsse. | **Soy alérgico al maní.** | Soy alérgica al maní. |  |
-| 16 | Hat das Fleisch? | **¿Tiene carne?** |  |  |
+| 10 | Ich bin Vegetarier. | **Soy vegetariano.** | Soy vegetariana. |  |
+| 11 | Nicht scharf, bitte. | **Sin picante, por favor.** |  |  |
+| 12 | Ich esse kein Fleisch. | **No como carne.** |  |  |
+| 13 | Ich bin allergisch gegen Erdnüsse. | **Soy alérgico al maní.** | Soy alérgica al maní. |  |
+| 14 | Hat das Fleisch? | **¿Tiene carne?** |  |  |
 
 ## Wie schmeckt's?
 
@@ -92,9 +97,9 @@ Bausteine: {who}: **mí** = mich / **mi esposa** = meine Frau / **mi amigo** = m
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Es schmeckt sehr gut! | **¡Está muy rico!** |  |  |
-| 18 | Köstlich! | **¡Delicioso!** |  |  |
-| 19 | Bringen Sie mir die Rechnung, bitte? | **¿Me trae la cuenta, por favor?** |  |  |
+| 15 | Es schmeckt sehr gut! | **¡Está muy rico!** |  |  |
+| 16 | Köstlich! | **¡Delicioso!** |  |  |
+| 17 | Bringen Sie mir die Rechnung, bitte? | **¿Me trae la cuenta, por favor?** |  |  |
 
 🧩 **Satzbau:** Für mich das Hähnchen, bitte. → **Para mí, el pollo, por favor.** (Ablenkwörter: por)
 
@@ -106,7 +111,7 @@ Bausteine: {who}: **mí** = mich / **mi esposa** = meine Frau / **mi amigo** = m
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Für mich einen Pabellón, bitte. (Venezuela) | **Para mí, un pabellón, por favor.** |  |  |
+| 18 | Für mich einen Pabellón, bitte. (Venezuela) | **Para mí, un pabellón, por favor.** |  |  |
 
 > **🌎 Gut zu wissen** Kellner heißt in Venezuela **el mesonero.** In Mexiko **el mesero,** in Argentinien **el mozo.** Und anderswo oft **el camarero.**
 
@@ -135,10 +140,10 @@ Gilt als richtig, wenn die Antwort enthält: jugo / limonada / cafe / agua / cer
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Ich mag Fisch sehr gern, aber ohne Scharfes. | **Me gusta mucho el pescado, pero sin picante.** |  | 🔁 Lektion 8 + 18 |
-| 22 | Morgen werde ich Pabellón essen. | **Mañana voy a comer pabellón.** |  | 🔁 Lektion 10 + 18 |
-| 23 | Um wie viel Uhr isst du zu Abend? Ich lade dich ein. | **¿A qué hora cenas? Te invito.** |  | 🔁 Lektion 11 + 12 |
-| 24 | Was empfehlen Sie? Ich bin Vegetarier. | **¿Qué me recomienda? Soy vegetariano.** |  | 🔁 Lektion 18 |
+| 19 | Ich mag Fisch sehr gern, aber ohne Scharfes. | **Me gusta mucho el pescado, pero sin picante.** |  | 🔁 Lektion 8 + 18 |
+| 20 | Morgen werde ich Pabellón essen. | **Mañana voy a comer pabellón.** |  | 🔁 Lektion 10 + 18 |
+| 21 | Um wie viel Uhr isst du zu Abend? Ich lade dich ein. | **¿A qué hora cenas? Te invito.** |  | 🔁 Lektion 11 + 12 |
+| 22 | Was empfehlen Sie? Ich bin Vegetarier. | **¿Qué me recomienda? Soy vegetariano.** |  | 🔁 Lektion 18 |
 
 ## 🔄 Umbauen
 

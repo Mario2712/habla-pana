@@ -107,7 +107,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -115,9 +116,14 @@
    "es": "Caracas es más grande que Acarigua."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Sie ist sehr sympathisch.",
-   "es": "Es muy simpática."
+   "es": "Es muy simpática.",
+   "extra": [
+    "la",
+    "un"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -125,9 +131,14 @@
    "es": "¡Es la mejor arepa del mundo!"
   },
   {
-   "type": "practice",
-   "de": "Früher wohnte ich auf dem Land.",
-   "es": "Antes vivía en el campo."
+   "type": "listen",
+   "es": "Antes vivía en el campo.",
+   "options": [
+    "Kommt drauf an.",
+    "Früher wohnte ich auf dem Land.",
+    "Was hältst du von Mérida?"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

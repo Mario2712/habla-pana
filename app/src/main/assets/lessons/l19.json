@@ -108,7 +108,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -126,9 +127,14 @@
    "es": "¿Tiene wifi?"
   },
   {
-   "type": "practice",
-   "de": "Können Sie mir helfen?",
-   "es": "¿Me puede ayudar?"
+   "type": "listen",
+   "es": "¿Me puede ayudar?",
+   "options": [
+    "Haben Sie WLAN?",
+    "Können Sie mir helfen?",
+    "Dieses Hemd, bitte."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Willst du ins Kino gehen? | **¿Quieres ir al cine?** |  |  |
-| 2 | Tut mir leid, ich kann nicht. | **Lo siento, no puedo.** |  |  |
-| 3 | Ich muss arbeiten. | **Tengo que trabajar.** |  |  |
-| 4 | Morgen werde ich tanzen. | **Mañana voy a bailar.** |  |  |
+
+🧩 **Satzbau:** Tut mir leid, ich kann nicht. → **Lo siento, no puedo.** (Ablenkwörter: mi, playa)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich muss arbeiten. | **Tengo que trabajar.** |  |  |
+
+👂 **Hören:** **Mañana voy a bailar.** → Morgen werde ich tanzen.  (Auswahl: Letzte Woche war ich in Caracas. / Mit wem hast du gesprochen? / Morgen werde ich tanzen.)
 
 ## Erst mal zuhören
 
@@ -44,27 +49,27 @@ Frage: Woran erkennst du die Vergangenheit? → An der Endung -é mit Akzent. Be
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Gestern habe ich gearbeitet. | **Ayer trabajé.** |  |  |
-| 6 | Gestern habe ich viel gearbeitet. | **Ayer trabajé mucho.** |  |  |
-| 7 | Gestern habe ich Salsa getanzt. | **Ayer bailé salsa.** |  |  |
-| 8 | Ich habe mit meiner Mama gesprochen. | **Hablé con mi mamá.** |  |  |
+| 3 | Gestern habe ich gearbeitet. | **Ayer trabajé.** |  |  |
+| 4 | Gestern habe ich viel gearbeitet. | **Ayer trabajé mucho.** |  |  |
+| 5 | Gestern habe ich Salsa getanzt. | **Ayer bailé salsa.** |  |  |
+| 6 | Ich habe mit meiner Mama gesprochen. | **Hablé con mi mamá.** |  |  |
 
 > Gestern Abend: **anoche.** Letzte Woche: **la semana pasada.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Gestern Abend habe ich Spanisch gelernt. | **Anoche estudié español.** |  |  |
-| 10 | Letzte Woche habe ich viel gearbeitet. | **La semana pasada trabajé mucho.** |  |  |
+| 7 | Gestern Abend habe ich Spanisch gelernt. | **Anoche estudié español.** |  |  |
+| 8 | Letzte Woche habe ich viel gearbeitet. | **La semana pasada trabajé mucho.** |  |  |
 
 > Und du? **trabajaste.** Er oder sie: **trabajó.** **¿Bailaste?** Hast du getanzt? **Andrés bailó.** Andrés hat getanzt.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Hast du gestern gearbeitet? | **¿Trabajaste ayer?** |  |  |
-| 12 | Hast du getanzt? | **¿Bailaste?** |  |  |
-| 13 | Andrés hat viel getanzt. | **Andrés bailó mucho.** |  |  |
-| 14 | Valentina hat Medizin studiert. | **Valentina estudió medicina.** |  |  |
-| 15 | Mit wem hast du gesprochen? | **¿Con quién hablaste?** |  |  |
+| 9 | Hast du gestern gearbeitet? | **¿Trabajaste ayer?** |  |  |
+| 10 | Hast du getanzt? | **¿Bailaste?** |  |  |
+| 11 | Andrés hat viel getanzt. | **Andrés bailó mucho.** |  |  |
+| 12 | Valentina hat Medizin studiert. | **Valentina estudió medicina.** |  |  |
+| 13 | Mit wem hast du gesprochen? | **¿Con quién hablaste?** |  |  |
 
 📐 **Grammatik kompakt: Die Vergangenheit auf -ar**
 
@@ -86,11 +91,11 @@ Frage: Woran erkennst du die Vergangenheit? → An der Endung -é mit Akzent. Be
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Gestern war ich am Markt. | **Ayer fui al mercado.** |  |  |
-| 17 | Ich war am Strand. | **Fui a la playa.** |  |  |
-| 18 | Wohin bist du gegangen? | **¿Adónde fuiste?** |  |  |
-| 19 | Andrés ist zur Bank gegangen. | **Andrés fue al banco.** |  |  |
-| 20 | Letzte Woche war ich in Caracas. | **La semana pasada fui a Caracas.** |  |  |
+| 14 | Gestern war ich am Markt. | **Ayer fui al mercado.** |  |  |
+| 15 | Ich war am Strand. | **Fui a la playa.** |  |  |
+| 16 | Wohin bist du gegangen? | **¿Adónde fuiste?** |  |  |
+| 17 | Andrés ist zur Bank gegangen. | **Andrés fue al banco.** |  |  |
+| 18 | Letzte Woche war ich in Caracas. | **La semana pasada fui a Caracas.** |  |  |
 
 📐 **Grammatik kompakt: Gehen und sein in der Vergangenheit**
 
@@ -122,7 +127,7 @@ Bausteine: {who}: **Andrés** = Andrés / **mi hermana** = meine Schwester / **V
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Wie toll! (Venezuela) | **¡Qué fino!** |  |  |
+| 19 | Wie toll! (Venezuela) | **¡Qué fino!** |  |  |
 
 > **🌎 Gut zu wissen** Ein Blick in die Geschichte: Am 5. Juli 1811 erklärte Venezuela seine Unabhängigkeit von Spanien. Darum ist der 5. Juli Nationalfeiertag.
 
@@ -135,11 +140,11 @@ Bausteine: {who}: **Andrés** = Andrés / **mi hermana** = meine Schwester / **V
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Gestern bin ich um sechs aufgestanden. | **Ayer me levanté a las seis.** |  | 🔁 Lektion 11 + 13: me bleibt, das Verb geht in die Vergangenheit |
-| 23 | Letzte Woche war ich am Strand. Wie toll! | **La semana pasada fui a la playa. ¡Qué fino!** |  | 🔁 Lektion 10 + 13 |
-| 24 | Gestern habe ich mit meiner Mama gesprochen, heute arbeite ich. | **Ayer hablé con mi mamá, hoy trabajo.** |  | 🔁 Lektion 7 + 13: gestern und heute |
-| 25 | Gestern Abend habe ich Salsa getanzt, ich liebe Salsa. | **Anoche bailé salsa, me encanta la salsa.** |  | 🔁 Lektion 8 + 13 |
-| 26 | Gestern war ich auf dem Markt, morgen gehe ich zur Bank. | **Ayer fui al mercado, mañana voy al banco.** | Ayer fui al mercado, mañana voy a ir al banco. | 🔁 Lektion 10 + 13: drei Zeiten |
+| 20 | Gestern bin ich um sechs aufgestanden. | **Ayer me levanté a las seis.** |  | 🔁 Lektion 11 + 13: me bleibt, das Verb geht in die Vergangenheit |
+| 21 | Letzte Woche war ich am Strand. Wie toll! | **La semana pasada fui a la playa. ¡Qué fino!** |  | 🔁 Lektion 10 + 13 |
+| 22 | Gestern habe ich mit meiner Mama gesprochen, heute arbeite ich. | **Ayer hablé con mi mamá, hoy trabajo.** |  | 🔁 Lektion 7 + 13: gestern und heute |
+| 23 | Gestern Abend habe ich Salsa getanzt, ich liebe Salsa. | **Anoche bailé salsa, me encanta la salsa.** |  | 🔁 Lektion 8 + 13 |
+| 24 | Gestern war ich auf dem Markt, morgen gehe ich zur Bank. | **Ayer fui al mercado, mañana voy al banco.** | Ayer fui al mercado, mañana voy a ir al banco. | 🔁 Lektion 10 + 13: drei Zeiten |
 
 ## 🔄 Umbauen
 

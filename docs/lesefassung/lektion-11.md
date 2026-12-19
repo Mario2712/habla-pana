@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Wohin gehst du? | **¿Adónde vas?** |  |  |
-| 2 | Ich gehe zum Markt. | **Voy al mercado.** |  |  |
-| 3 | Morgen werde ich arbeiten. | **Mañana voy a trabajar.** |  |  |
-| 4 | Es ist halb neun. | **Son las ocho y media.** |  |  |
+
+🧩 **Satzbau:** Ich gehe zum Markt. → **Voy al mercado.** (Ablenkwörter: ducho, siete)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Morgen werde ich arbeiten. | **Mañana voy a trabajar.** |  |  |
+
+👂 **Hören:** **Son las ocho y media.** → Es ist halb neun.  (Auswahl: Es ist halb neun. / Ich esse um eins zu Mittag. / Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit.)
 
 ## Erst mal zuhören
 
@@ -47,11 +52,11 @@ Frage: Was haben me llamo und me levanto gemeinsam? → Beide haben me davor. Da
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich stehe auf. | **Me levanto.** |  |  |
-| 6 | Ich stehe um sechs auf. | **Me levanto a las seis.** |  |  |
-| 7 | Um wie viel Uhr stehst du auf? | **¿A qué hora te levantas?** |  |  |
-| 8 | Andrés steht früh auf. | **Andrés se levanta temprano.** |  |  |
-| 9 | Am Sonntag stehe ich spät auf. | **El domingo me levanto tarde.** |  |  |
+| 3 | Ich stehe auf. | **Me levanto.** |  |  |
+| 4 | Ich stehe um sechs auf. | **Me levanto a las seis.** |  |  |
+| 5 | Um wie viel Uhr stehst du auf? | **¿A qué hora te levantas?** |  |  |
+| 6 | Andrés steht früh auf. | **Andrés se levanta temprano.** |  |  |
+| 7 | Am Sonntag stehe ich spät auf. | **El domingo me levanto tarde.** |  |  |
 
 📐 **Grammatik kompakt: Rückbezügliche Verben**
 
@@ -69,10 +74,10 @@ Frage: Was haben me llamo und me levanto gemeinsam? → Beide haben me davor. Da
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich dusche. | **Me ducho.** |  |  |
-| 11 | Ich dusche am Morgen. | **Me ducho por la mañana.** |  |  |
-| 12 | Ich gehe um elf ins Bett. | **Me acuesto a las once.** |  |  |
-| 13 | Wann gehst du ins Bett? | **¿A qué hora te acuestas?** |  |  |
+| 8 | Ich dusche. | **Me ducho.** |  |  |
+| 9 | Ich dusche am Morgen. | **Me ducho por la mañana.** |  |  |
+| 10 | Ich gehe um elf ins Bett. | **Me acuesto a las once.** |  |  |
+| 11 | Wann gehst du ins Bett? | **¿A qué hora te acuestas?** |  |  |
 
 ✏️ **Lücke:** Um wie viel Uhr stehst du auf? → **¿A qué hora ___ levantas?**  (Auswahl: te / me / se; richtig: te)
 
@@ -86,18 +91,18 @@ Bausteine: {who}: **me levanto** = stehe ich auf / **te levantas** = stehst du a
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Ich frühstücke um sieben. | **Desayuno a las siete.** |  |  |
-| 15 | Ich esse um eins zu Mittag. | **Almuerzo a la una.** |  |  |
-| 16 | Ich esse um acht zu Abend. | **Ceno a las ocho.** |  |  |
-| 17 | Was frühstückst du? | **¿Qué desayunas?** |  |  |
-| 18 | Ich frühstücke eine Arepa. | **Desayuno una arepa.** |  |  |
+| 12 | Ich frühstücke um sieben. | **Desayuno a las siete.** |  |  |
+| 13 | Ich esse um eins zu Mittag. | **Almuerzo a la una.** |  |  |
+| 14 | Ich esse um acht zu Abend. | **Ceno a las ocho.** |  |  |
+| 15 | Was frühstückst du? | **¿Qué desayunas?** |  |  |
+| 16 | Ich frühstücke eine Arepa. | **Desayuno una arepa.** |  |  |
 
 > Und die Reihenfolge? Zuerst: **primero.** Danach: **después.** **Primero me levanto, después me ducho.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Zuerst stehe ich auf, dann dusche ich. | **Primero me levanto, después me ducho.** |  |  |
-| 20 | Danach frühstücke ich. | **Después desayuno.** |  |  |
+| 17 | Zuerst stehe ich auf, dann dusche ich. | **Primero me levanto, después me ducho.** |  |  |
+| 18 | Danach frühstücke ich. | **Después desayuno.** |  |  |
 
 🧩 **Satzbau:** Ich stehe um sechs auf. → **Me levanto a las seis.** (Ablenkwörter: te)
 
@@ -115,7 +120,7 @@ Bausteine: {a}: **me levanto** = stehe ich auf / **me ducho** = dusche ich / **d
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Ich mache ein Nickerchen. (Venezuela) | **Voy a echar un camarón.** |  |  |
+| 19 | Ich mache ein Nickerchen. (Venezuela) | **Voy a echar un camarón.** |  |  |
 
 > **🌎 Gut zu wissen** Kaffee bestellen in Kolumbien? Ein kleiner schwarzer Kaffee heißt dort: **un tinto.** Aber Vorsicht: In Spanien ist tinto Rotwein!
 
@@ -126,11 +131,11 @@ Rotwein · ✔ Einen kleinen schwarzen Kaffee · Tee
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Montags stehe ich um sechs auf. | **Los lunes me levanto a las seis.** |  | 🔁 Lektion 9 + 11 |
-| 23 | Ich frühstücke eine Käse-Arepa und einen Kaffee. | **Desayuno una arepa de queso y un café.** |  | 🔁 Lektion 3 + 11 |
-| 24 | Am Samstag stehe ich spät auf und fahre an den Strand. | **El sábado me levanto tarde y voy a la playa.** |  | 🔁 Lektion 10 + 11 |
-| 25 | Morgen werde ich früh aufstehen. | **Mañana me voy a levantar temprano.** | Mañana voy a levantarme temprano. | 🔁 Lektion 10 + 11: me wandert nach vorn oder hängt hinten dran |
-| 26 | Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit. | **Almuerzo a la una, pero hoy tengo mucha chamba.** |  | 🔁 Lektion 7 + 9 + 11 |
+| 20 | Montags stehe ich um sechs auf. | **Los lunes me levanto a las seis.** |  | 🔁 Lektion 9 + 11 |
+| 21 | Ich frühstücke eine Käse-Arepa und einen Kaffee. | **Desayuno una arepa de queso y un café.** |  | 🔁 Lektion 3 + 11 |
+| 22 | Am Samstag stehe ich spät auf und fahre an den Strand. | **El sábado me levanto tarde y voy a la playa.** |  | 🔁 Lektion 10 + 11 |
+| 23 | Morgen werde ich früh aufstehen. | **Mañana me voy a levantar temprano.** | Mañana voy a levantarme temprano. | 🔁 Lektion 10 + 11: me wandert nach vorn oder hängt hinten dran |
+| 24 | Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit. | **Almuerzo a la una, pero hoy tengo mucha chamba.** |  | 🔁 Lektion 7 + 9 + 11 |
 
 ## 🔄 Umbauen
 

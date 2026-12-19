@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,12 +121,14 @@
    "es": "Algún día viajaré a Venezuela."
   },
   {
-   "type": "practice",
-   "de": "Ich bin heute müde.",
+   "type": "listen",
    "es": "Hoy estoy cansado.",
-   "alt": [
-    "Hoy estoy cansada."
-   ]
+   "options": [
+    "Ich bin heute müde.",
+    "Hoffentlich sehen wir uns bald!",
+    "Ich bin froh, weil ich nächstes Jahr nach Venezuela reise."
+   ],
+   "answer": 0
   },
   {
    "type": "section",

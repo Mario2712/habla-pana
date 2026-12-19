@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
-| 2 | Was empfiehlst du mir? | **¿Qué me recomiendas?** |  |  |
-| 3 | Man muss vorsichtig sein. | **Hay que tener cuidado.** |  |  |
-| 4 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
+
+🧩 **Satzbau:** Was empfiehlst du mir? → **¿Qué me recomiendas?** (Ablenkwörter: un, la)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Man muss vorsichtig sein. | **Hay que tener cuidado.** |  |  |
+
+👂 **Hören:** **Me gustaría volver.** → Ich würde gern wiederkommen.  (Auswahl: Du solltest dich ausruhen. / Ich würde gern wiederkommen. / Gute Besserung!)
 
 ## Erst mal zuhören
 
@@ -45,13 +50,13 @@ Frage: Was passiert nach ojalá und espero que? → Das Verb ändert seine Form:
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Hoffentlich ist es sonnig! | **¡Ojalá haga sol!** |  |  |
-| 6 | Hoffentlich regnet es nicht! | **¡Ojalá no llueva!** |  |  |
-| 7 | Ich hoffe, es geht dir gut. | **Espero que estés bien.** |  |  |
-| 8 | Ich hoffe, es gefällt dir. | **Espero que te guste.** |  |  |
-| 9 | Hoffentlich können wir uns sehen. | **Ojalá podamos vernos.** |  |  |
-| 10 | Hoffentlich bis bald! | **¡Ojalá nos veamos pronto!** |  |  |
-| 11 | Ich möchte, dass du mitkommst. | **Quiero que vengas.** |  |  |
+| 3 | Hoffentlich ist es sonnig! | **¡Ojalá haga sol!** |  |  |
+| 4 | Hoffentlich regnet es nicht! | **¡Ojalá no llueva!** |  |  |
+| 5 | Ich hoffe, es geht dir gut. | **Espero que estés bien.** |  |  |
+| 6 | Ich hoffe, es gefällt dir. | **Espero que te guste.** |  |  |
+| 7 | Hoffentlich können wir uns sehen. | **Ojalá podamos vernos.** |  |  |
+| 8 | Hoffentlich bis bald! | **¡Ojalá nos veamos pronto!** |  |  |
+| 9 | Ich möchte, dass du mitkommst. | **Quiero que vengas.** |  |  |
 
 📐 **Grammatik kompakt: Nach ojalá und espero que**
 
@@ -78,13 +83,13 @@ Bausteine: {x}: **haga sol** = ist es sonnig / **no llueva** = regnet es nicht /
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Alles Gute! | **¡Que te vaya bien!** |  |  |
-| 13 | Einen schönen Tag! | **¡Que tengas un buen día!** |  |  |
-| 14 | Gute Besserung! | **¡Que te mejores!** |  |  |
-| 15 | Schlaf gut! | **¡Que descanses!** |  |  |
-| 16 | Viel Spaß! | **¡Que disfrutes!** |  |  |
-| 17 | Gute Reise! | **¡Buen viaje!** |  |  |
-| 18 | Viel Glück! | **¡Buena suerte!** | ¡Mucha suerte! |  |
+| 10 | Alles Gute! | **¡Que te vaya bien!** |  |  |
+| 11 | Einen schönen Tag! | **¡Que tengas un buen día!** |  |  |
+| 12 | Gute Besserung! | **¡Que te mejores!** |  |  |
+| 13 | Schlaf gut! | **¡Que descanses!** |  |  |
+| 14 | Viel Spaß! | **¡Que disfrutes!** |  |  |
+| 15 | Gute Reise! | **¡Buen viaje!** |  |  |
+| 16 | Viel Glück! | **¡Buena suerte!** | ¡Mucha suerte! |  |
 
 🧱 **Satzbaukasten „Gute Wünsche“:** ¡Que + Subjuntivo!  
 Muster: **¡Que {x}!** = {x}!  
@@ -100,7 +105,7 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Segen, bitte! (Begrüßung der Eltern, Venezuela) | **¡La bendición!** |  |  |
+| 17 | Segen, bitte! (Begrüßung der Eltern, Venezuela) | **¡La bendición!** |  |  |
 
 > **🌎 Gut zu wissen** Ojalá kommt aus dem Arabischen. Es bedeutet ursprünglich: So Gott will. Ein Erbe von fast 800 Jahren arabischer Kultur in Spanien. Auch **azúcar** und **aceite** kommen daher.
 
@@ -124,10 +129,10 @@ Gilt als richtig, wenn die Antwort enthält: buen viaje / que te vaya bien / que
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Du bist krank? Gute Besserung! | **¿Estás enfermo? ¡Que te mejores!** |  | 🔁 Lektion 22 + 32 |
-| 21 | Hoffentlich ist es morgen sonnig, wir fahren an den Strand. | **Ojalá mañana haga sol, vamos a la playa.** |  | 🔁 Lektion 10 + 21 + 32 |
-| 22 | Ich hoffe, dir schmeckt die Arepa. | **Espero que te guste la arepa.** |  | 🔁 Lektion 8 + 32 |
-| 23 | Du solltest dich ausruhen. Schlaf gut! | **Deberías descansar. ¡Que descanses!** |  | 🔁 Lektion 31 + 32 |
+| 18 | Du bist krank? Gute Besserung! | **¿Estás enfermo? ¡Que te mejores!** |  | 🔁 Lektion 22 + 32 |
+| 19 | Hoffentlich ist es morgen sonnig, wir fahren an den Strand. | **Ojalá mañana haga sol, vamos a la playa.** |  | 🔁 Lektion 10 + 21 + 32 |
+| 20 | Ich hoffe, dir schmeckt die Arepa. | **Espero que te guste la arepa.** |  | 🔁 Lektion 8 + 32 |
+| 21 | Du solltest dich ausruhen. Schlaf gut! | **Deberías descansar. ¡Que descanses!** |  | 🔁 Lektion 31 + 32 |
 
 ## 🔄 Umbauen
 

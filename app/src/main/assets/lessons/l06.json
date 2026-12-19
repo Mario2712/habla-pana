@@ -109,7 +109,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -117,9 +118,14 @@
    "es": "¿Cuánto cuesta?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bin dreißig Jahre alt.",
-   "es": "Tengo treinta años."
+   "es": "Tengo treinta años.",
+   "extra": [
+    "quiero",
+    "hay"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -127,9 +133,14 @@
    "es": "Dos cafés, por favor."
   },
   {
-   "type": "practice",
-   "de": "Hast du Geschwister?",
-   "es": "¿Tienes hermanos?"
+   "type": "listen",
+   "es": "¿Tienes hermanos?",
+   "options": [
+    "Die Bank ist drei Blocks entfernt.",
+    "Hast du Geschwister?",
+    "Was kostet das?"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

@@ -27,7 +27,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 19. [x] **Fehler sofort wiederholen:** am Lektionsende „Deine schwierigen Sätze“
 20. [x] **Genaueres Feedback beim Sprechen:** Wort für Wort zeigen, was fehlte
 21. [x] **Aussprache-Reihe:** r/rr, ll/y, weiches d, b/v, venezolanisches s
-22. [ ] **Weniger Doppelungen:** Sätze in „Kurze Wiederholung“ abwandeln
+22. [x] **Weniger Doppelungen:** Sätze in „Kurze Wiederholung“ abwandeln
 
 ## Laufend
 

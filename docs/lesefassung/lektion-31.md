@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich glaube, das ist eine gute Idee. | **Creo que es una buena idea.** |  |  |
-| 2 | Ich bin einverstanden. | **Estoy de acuerdo.** |  |  |
-| 3 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
-| 4 | Ich muss arbeiten. | **Tengo que trabajar.** |  |  |
+
+🧩 **Satzbau:** Ich bin einverstanden. → **Estoy de acuerdo.** (Ablenkwörter: no, fiebre)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
+
+👂 **Hören:** **Tengo que trabajar.** → Ich muss arbeiten.  (Auswahl: Ich empfehle dir, Mérida zu besuchen. / Warum rufst du Andrés nicht an? / Ich muss arbeiten.)
 
 ## Erst mal zuhören
 
@@ -45,12 +50,12 @@ Frage: Welche Form ist ein freundlicher Rat? → deberías. Deberías heißt du 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
-| 6 | Du solltest mehr Wasser trinken. | **Deberías tomar más agua.** |  |  |
-| 7 | Du solltest nicht so viel arbeiten. | **No deberías trabajar tanto.** |  |  |
-| 8 | Was soll ich machen? | **¿Qué debería hacer?** |  |  |
-| 9 | Man muss früh aufstehen. | **Hay que levantarse temprano.** |  |  |
-| 10 | Man muss vorsichtig sein. | **Hay que tener cuidado.** |  |  |
+| 3 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
+| 4 | Du solltest mehr Wasser trinken. | **Deberías tomar más agua.** |  |  |
+| 5 | Du solltest nicht so viel arbeiten. | **No deberías trabajar tanto.** |  |  |
+| 6 | Was soll ich machen? | **¿Qué debería hacer?** |  |  |
+| 7 | Man muss früh aufstehen. | **Hay que levantarse temprano.** |  |  |
+| 8 | Man muss vorsichtig sein. | **Hay que tener cuidado.** |  |  |
 
 📐 **Grammatik kompakt: Ein Rat: deber**
 
@@ -73,11 +78,11 @@ Bausteine: {adv}: **deberías** = du solltest / **no deberías** = du solltest n
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Ich empfehle dir die Arepa. | **Te recomiendo la arepa.** |  |  |
-| 12 | Ich empfehle dir, Mérida zu besuchen. | **Te recomiendo visitar Mérida.** |  |  |
-| 13 | Was empfiehlst du mir? | **¿Qué me recomiendas?** |  |  |
-| 14 | Warum gehst du nicht zum Arzt? | **¿Por qué no vas al médico?** |  |  |
-| 15 | Es ist besser, ein Taxi zu nehmen. | **Es mejor tomar un taxi.** |  |  |
+| 9 | Ich empfehle dir die Arepa. | **Te recomiendo la arepa.** |  |  |
+| 10 | Ich empfehle dir, Mérida zu besuchen. | **Te recomiendo visitar Mérida.** |  |  |
+| 11 | Was empfiehlst du mir? | **¿Qué me recomiendas?** |  |  |
+| 12 | Warum gehst du nicht zum Arzt? | **¿Por qué no vas al médico?** |  |  |
+| 13 | Es ist besser, ein Taxi zu nehmen. | **Es mejor tomar un taxi.** |  |  |
 
 🧱 **Satzbaukasten „Reisetipps“:** En + Ort + hay que + Verb  
 Muster: **En {place} hay que {act}.** = In {place} muss man {act}.  
@@ -93,7 +98,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Los Roques
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Gib alles! (Venezuela) | **¡Échale pichón!** |  |  |
+| 14 | Gib alles! (Venezuela) | **¡Échale pichón!** |  |  |
 
 > **🌎 Gut zu wissen** Ratschläge der Älteren haben Gewicht. Ein bekanntes Sprichwort: **El que no oye consejo, no llega a viejo.** Wer keinen Rat annimmt, wird nicht alt.
 
@@ -119,10 +124,10 @@ Gilt als richtig, wenn die Antwort enthält: deberias / te recomiendo / por que 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Du hast Fieber, du solltest zum Arzt gehen. | **Tienes fiebre, deberías ir al médico.** |  | 🔁 Lektion 22 + 31 |
-| 18 | Ich empfehle dir den Pabellón, er ist sehr lecker. | **Te recomiendo el pabellón, está muy rico.** |  | 🔁 Lektion 18 + 31 |
-| 19 | Warum rufst du Andrés nicht an? | **¿Por qué no llamas a Andrés?** |  | 🔁 Lektion 24 + 31 |
-| 20 | Früher habe ich so viel gearbeitet, jetzt ruhe ich mich mehr aus. | **Antes trabajaba tanto, ahora descanso más.** |  | 🔁 Lektion 26 + 31 |
+| 15 | Du hast Fieber, du solltest zum Arzt gehen. | **Tienes fiebre, deberías ir al médico.** |  | 🔁 Lektion 22 + 31 |
+| 16 | Ich empfehle dir den Pabellón, er ist sehr lecker. | **Te recomiendo el pabellón, está muy rico.** |  | 🔁 Lektion 18 + 31 |
+| 17 | Warum rufst du Andrés nicht an? | **¿Por qué no llamas a Andrés?** |  | 🔁 Lektion 24 + 31 |
+| 18 | Früher habe ich so viel gearbeitet, jetzt ruhe ich mich mehr aus. | **Antes trabajaba tanto, ahora descanso más.** |  | 🔁 Lektion 26 + 31 |
 
 ## 🔄 Umbauen
 

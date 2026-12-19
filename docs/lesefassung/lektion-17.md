@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Können Sie mir helfen? | **¿Me puede ayudar?** |  |  |
-| 2 | Rechts. Links. Geradeaus. | **A la derecha. A la izquierda. Derecho.** |  |  |
-| 3 | Um wie viel Uhr? | **¿A qué hora?** |  |  |
-| 4 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
+
+🧩 **Satzbau:** Rechts. Links. Geradeaus. → **A la derecha. A la izquierda. Derecho.** (Ablenkwörter: tengo, es)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Um wie viel Uhr? | **¿A qué hora?** |  |  |
+
+👂 **Hören:** **¿Cuánto cuesta?** → Was kostet das?  (Auswahl: Was kostet das? / Halten Sie hier, bitte. Wie viel macht das? / Gestern bin ich mit dem Bus nach Mérida gefahren.)
 
 ## Erst mal zuhören
 
@@ -41,16 +46,16 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Bringen Sie mich ins Zentrum? | **¿Me lleva al centro?** |  |  |
-| 6 | Bringen Sie mich zum Flughafen, bitte? | **¿Me lleva al aeropuerto, por favor?** |  |  |
-| 7 | Bringen Sie mich zur Posada? | **¿Me lleva a la posada?** |  |  |
+| 3 | Bringen Sie mich ins Zentrum? | **¿Me lleva al centro?** |  |  |
+| 4 | Bringen Sie mich zum Flughafen, bitte? | **¿Me lleva al aeropuerto, por favor?** |  |  |
+| 5 | Bringen Sie mich zur Posada? | **¿Me lleva a la posada?** |  |  |
 
 > Und ganz wichtig: Den Preis vorher klären! **¿Cuánto cuesta ir al centro?** Was kostet die Fahrt ins Zentrum?
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Was kostet die Fahrt ins Zentrum? | **¿Cuánto cuesta ir al centro?** |  |  |
-| 9 | Was kostet die Fahrt zum Flughafen? | **¿Cuánto cuesta ir al aeropuerto?** |  |  |
+| 6 | Was kostet die Fahrt ins Zentrum? | **¿Cuánto cuesta ir al centro?** |  |  |
+| 7 | Was kostet die Fahrt zum Flughafen? | **¿Cuánto cuesta ir al aeropuerto?** |  |  |
 
 🧱 **Satzbaukasten „Taxi“:** ¿Me lleva a/al … ? ¿Cuánto cuesta?  
 Muster: **¿Me lleva {place}? ¿Cuánto cuesta?** = Bringen Sie mich {place}? Was kostet das?  
@@ -65,10 +70,10 @@ Frage: Was haben diese höflichen Aufforderungen gemeinsam? → Bei -ar-Verben e
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Halten Sie hier, bitte. | **Pare aquí, por favor.** |  |  |
-| 11 | Fahren Sie geradeaus. | **Siga derecho.** |  |  |
-| 12 | Biegen Sie links ab. | **Gire a la izquierda.** |  |  |
-| 13 | Warten Sie einen Moment, bitte. | **Espere un momento, por favor.** |  |  |
+| 8 | Halten Sie hier, bitte. | **Pare aquí, por favor.** |  |  |
+| 9 | Fahren Sie geradeaus. | **Siga derecho.** |  |  |
+| 10 | Biegen Sie links ab. | **Gire a la izquierda.** |  |  |
+| 11 | Warten Sie einen Moment, bitte. | **Espere un momento, por favor.** |  |  |
 
 📐 **Grammatik kompakt: Höfliche Aufforderungen (usted)**
 
@@ -92,11 +97,11 @@ Bausteine: {a}: **siga derecho** = fahren Sie geradeaus / **gire a la derecha** 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Um wie viel Uhr fährt der Bus ab? | **¿A qué hora sale el bus?** |  |  |
-| 15 | Ein Ticket nach Mérida, bitte. | **Un boleto para Mérida, por favor.** |  |  |
-| 16 | Der Bus fährt um acht ab. | **El bus sale a las ocho.** |  |  |
-| 17 | Um wie viel Uhr kommt er an? | **¿A qué hora llega?** |  |  |
-| 18 | Wo ist die Haltestelle? | **¿Dónde está la parada?** |  |  |
+| 12 | Um wie viel Uhr fährt der Bus ab? | **¿A qué hora sale el bus?** |  |  |
+| 13 | Ein Ticket nach Mérida, bitte. | **Un boleto para Mérida, por favor.** |  |  |
+| 14 | Der Bus fährt um acht ab. | **El bus sale a las ocho.** |  |  |
+| 15 | Um wie viel Uhr kommt er an? | **¿A qué hora llega?** |  |  |
+| 16 | Wo ist die Haltestelle? | **¿Dónde está la parada?** |  |  |
 
 🧩 **Satzbau:** Um wie viel Uhr fährt der Bus ab? → **¿A qué hora sale el bus?** (Ablenkwörter: salgo)
 
@@ -130,10 +135,10 @@ Gilt als richtig, wenn die Antwort enthält: al / a la / me lleva. Zum Beispiel:
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Bringen Sie mich zur Posada? Ich habe eine Reservierung. | **¿Me lleva a la posada? Tengo una reserva.** |  | 🔁 Lektion 16 + 17 |
-| 20 | Halten Sie hier, bitte. Wie viel macht das? | **Pare aquí, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 17 |
-| 21 | Der Bus fährt um acht. Ich muss früh aufstehen. | **El bus sale a las ocho. Me tengo que levantar temprano.** | El bus sale a las ocho. Tengo que levantarme temprano. | 🔁 Lektion 11 + 12 + 17 |
-| 22 | Gestern bin ich mit dem Bus nach Mérida gefahren. | **Ayer fui a Mérida en bus.** |  | 🔁 Lektion 13 + 17 |
+| 17 | Bringen Sie mich zur Posada? Ich habe eine Reservierung. | **¿Me lleva a la posada? Tengo una reserva.** |  | 🔁 Lektion 16 + 17 |
+| 18 | Halten Sie hier, bitte. Wie viel macht das? | **Pare aquí, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 17 |
+| 19 | Der Bus fährt um acht. Ich muss früh aufstehen. | **El bus sale a las ocho. Me tengo que levantar temprano.** | El bus sale a las ocho. Tengo que levantarme temprano. | 🔁 Lektion 11 + 12 + 17 |
+| 20 | Gestern bin ich mit dem Bus nach Mérida gefahren. | **Ayer fui a Mérida en bus.** |  | 🔁 Lektion 13 + 17 |
 
 ## 🔄 Umbauen
 

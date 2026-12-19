@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Hallo! Wie läuft's? | **¡Hola! ¿Qué tal?** |  |  |
-| 2 | Sehr gut, danke. Und du? | **Muy bien, gracias, ¿y tú?** |  |  |
-| 3 | Ich heiße Ana. Freut mich. | **Me llamo Ana, mucho gusto.** |  |  |
-| 4 | Wie heißt du? | **¿Cómo te llamas?** |  |  |
+
+🧩 **Satzbau:** Sehr gut, danke. Und du? → **Muy bien, gracias, ¿y tú?** (Ablenkwörter: de, venezuela)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich heiße Ana. Freut mich. | **Me llamo Ana, mucho gusto.** |  |  |
+
+👂 **Hören:** **¿Cómo te llamas?** → Wie heißt du?  (Auswahl: Wie heißt du? / Du bist aus Kolumbien. / Hallo, ich heiße Lukas, ich bin aus Österreich.)
 
 ## Erst mal zuhören
 
@@ -40,28 +45,28 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich bin aus Venezuela. | **Soy de Venezuela.** |  |  |
-| 6 | Ich bin aus Mexiko. | **Soy de México.** |  |  |
-| 7 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
-| 8 | Ich bin aus Deutschland. | **Soy de Alemania.** |  |  |
-| 9 | Ich bin Andrés, ich bin aus Venezuela. | **Soy Andrés, soy de Venezuela.** |  |  |
+| 3 | Ich bin aus Venezuela. | **Soy de Venezuela.** |  |  |
+| 4 | Ich bin aus Mexiko. | **Soy de México.** |  |  |
+| 5 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
+| 6 | Ich bin aus Deutschland. | **Soy de Alemania.** |  |  |
+| 7 | Ich bin Andrés, ich bin aus Venezuela. | **Soy Andrés, soy de Venezuela.** |  |  |
 
 > Und du bist? **Eres.** Du bist aus Kolumbien: **Eres de Colombia.** Jetzt der Trick: Für die Frage änderst du nichts! Nur die Stimme geht hoch: **¿Eres de Colombia?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Du bist aus Kolumbien. | **Eres de Colombia.** |  |  |
-| 11 | Bist du aus Kolumbien? | **¿Eres de Colombia?** |  |  |
-| 12 | Bist du aus Argentinien? | **¿Eres de Argentina?** |  |  |
-| 13 | Bist du aus Österreich? | **¿Eres de Austria?** |  |  |
+| 8 | Du bist aus Kolumbien. | **Eres de Colombia.** |  |  |
+| 9 | Bist du aus Kolumbien? | **¿Eres de Colombia?** |  |  |
+| 10 | Bist du aus Argentinien? | **¿Eres de Argentina?** |  |  |
+| 11 | Bist du aus Österreich? | **¿Eres de Austria?** |  |  |
 
 > Woher bist du? **¿De dónde eres?** Wörtlich: Von wo bist du? **Dónde** heißt: wo.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Woher bist du? | **¿De dónde eres?** |  |  |
-| 15 | Hallo, woher bist du? | **Hola, ¿de dónde eres?** |  |  |
-| 16 | Ich bin aus Österreich. Und du? | **Soy de Austria, ¿y tú?** |  |  |
+| 12 | Woher bist du? | **¿De dónde eres?** |  |  |
+| 13 | Hallo, woher bist du? | **Hola, ¿de dónde eres?** |  |  |
+| 14 | Ich bin aus Österreich. Und du? | **Soy de Austria, ¿y tú?** |  |  |
 
 > **🌎 Gut zu wissen** In 18 Ländern Lateinamerikas ist Spanisch Amtssprache. Aber Achtung: Im größten Land, in Brasilien, spricht man Portugiesisch!
 
@@ -79,11 +84,11 @@ Frage: Was ändert sich von Satz zu Satz? → Nur das Verb: soy, eres, es. Das M
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Andrés ist aus Venezuela. | **Andrés es de Venezuela.** |  |  |
-| 18 | Er ist aus Acarigua. | **Es de Acarigua.** | Él es de Acarigua. | Acarigua ist die Heimatstadt von Andrés, in den Llanos von Venezuela. |
-| 19 | Sie ist aus Lima. | **Es de Lima.** | Ella es de Lima. |  |
-| 20 | Carmen ist aus Bogotá. | **Carmen es de Bogotá.** |  |  |
-| 21 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
+| 15 | Andrés ist aus Venezuela. | **Andrés es de Venezuela.** |  |  |
+| 16 | Er ist aus Acarigua. | **Es de Acarigua.** | Él es de Acarigua. | Acarigua ist die Heimatstadt von Andrés, in den Llanos von Venezuela. |
+| 17 | Sie ist aus Lima. | **Es de Lima.** | Ella es de Lima. |  |
+| 18 | Carmen ist aus Bogotá. | **Carmen es de Bogotá.** |  |  |
+| 19 | Woher ist er? | **¿De dónde es?** | ¿De dónde es él? |  |
 
 📐 **Grammatik kompakt: Das Verb ser (sein)**
 
@@ -107,18 +112,18 @@ Bausteine: {subj}: **Soy** = Ich bin / **Eres** = Du bist / **Andrés es** = And
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Ich bin nicht aus Kolumbien. | **No soy de Colombia.** |  |  |
-| 23 | Nein, ich bin nicht aus Kolumbien. | **No, no soy de Colombia.** |  |  |
-| 24 | Er ist nicht aus Mexiko. | **No es de México.** |  |  |
-| 25 | Du bist nicht aus Argentinien. | **No eres de Argentina.** |  |  |
+| 20 | Ich bin nicht aus Kolumbien. | **No soy de Colombia.** |  |  |
+| 21 | Nein, ich bin nicht aus Kolumbien. | **No, no soy de Colombia.** |  |  |
+| 22 | Er ist nicht aus Mexiko. | **No es de México.** |  |  |
+| 23 | Du bist nicht aus Argentinien. | **No eres de Argentina.** |  |  |
 
 > Und ja? **¡Sí!** Mit Akzent auf dem i. **Sí, soy de Austria.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Ja. | **Sí.** |  |  |
-| 27 | Ja, ich bin aus Österreich. | **Sí, soy de Austria.** |  |  |
-| 28 | Bist du aus Mexiko? Nein, ich bin aus Venezuela. | **¿Eres de México? No, soy de Venezuela.** |  |  |
+| 24 | Ja. | **Sí.** |  |  |
+| 25 | Ja, ich bin aus Österreich. | **Sí, soy de Austria.** |  |  |
+| 26 | Bist du aus Mexiko? Nein, ich bin aus Venezuela. | **¿Eres de México? No, soy de Venezuela.** |  |  |
 
 🧱 **Satzbaukasten „Nein sagen“:** no + Verb + de + Ort  
 Muster: **{subj} de {place}.** = {subj} aus {place}.  
@@ -142,18 +147,18 @@ Frage: Was fällt dir auf? → Männer enden auf -o, Frauen auf -a.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 29 | Ich bin Venezolaner. | **Soy venezolano.** |  |  |
-| 30 | Ich bin Mexikanerin. | **Soy mexicana.** |  |  |
-| 31 | Bist du Kolumbianer? | **¿Eres colombiano?** |  |  |
-| 32 | Sie ist Argentinierin. | **Es argentina.** | Ella es argentina. |  |
+| 27 | Ich bin Venezolaner. | **Soy venezolano.** |  |  |
+| 28 | Ich bin Mexikanerin. | **Soy mexicana.** |  |  |
+| 29 | Bist du Kolumbianer? | **¿Eres colombiano?** |  |  |
+| 30 | Sie ist Argentinierin. | **Es argentina.** | Ella es argentina. |  |
 
 > Und bei uns? Österreicher und Österreicherin: **austriaco, austriaca.** Deutscher und Deutsche: **alemán, alemana.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 33 | Ich bin Österreicher. | **Soy austriaco.** | Soy austríaco. |  |
-| 34 | Ich bin Deutsche. | **Soy alemana.** |  |  |
-| 35 | Er ist nicht Deutscher, er ist Österreicher. | **No es alemán, es austriaco.** | No es alemán, es austríaco. |  |
+| 31 | Ich bin Österreicher. | **Soy austriaco.** | Soy austríaco. |  |
+| 32 | Ich bin Deutsche. | **Soy alemana.** |  |  |
+| 33 | Er ist nicht Deutscher, er ist Österreicher. | **No es alemán, es austriaco.** | No es alemán, es austríaco. |  |
 
 ✏️ **Lücke:** Daniela ist Venezolanerin. → **Daniela es ___.**  (Auswahl: venezolano / venezolana; richtig: venezolana)
 
@@ -165,10 +170,10 @@ Frage: Was fällt dir auf? → Männer enden auf -o, Frauen auf -a.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 36 | Hallo, ich heiße Lukas, ich bin aus Österreich. | **Hola, me llamo Lukas, soy de Austria.** | Hola, soy Lukas, soy de Austria. | 🔁 Lektion 1 + 2 |
-| 37 | Guten Tag! Woher bist du? | **¡Buenas tardes! ¿De dónde eres?** | ¡Buenos días! ¿De dónde eres? | 🔁 Lektion 1 + 2 |
-| 38 | Sehr erfreut. Ich bin Österreicher. | **Mucho gusto. Soy austriaco.** |  | 🔁 Lektion 1 + 2 |
-| 39 | Gut, danke. Und du, woher bist du? | **Bien, gracias. ¿Y tú, de dónde eres?** | Bien, gracias. ¿Y tú? ¿De dónde eres? | 🔁 Lektion 1 + 2 |
+| 34 | Hallo, ich heiße Lukas, ich bin aus Österreich. | **Hola, me llamo Lukas, soy de Austria.** | Hola, soy Lukas, soy de Austria. | 🔁 Lektion 1 + 2 |
+| 35 | Guten Tag! Woher bist du? | **¡Buenas tardes! ¿De dónde eres?** | ¡Buenos días! ¿De dónde eres? | 🔁 Lektion 1 + 2 |
+| 36 | Sehr erfreut. Ich bin Österreicher. | **Mucho gusto. Soy austriaco.** |  | 🔁 Lektion 1 + 2 |
+| 37 | Gut, danke. Und du, woher bist du? | **Bien, gracias. ¿Y tú, de dónde eres?** | Bien, gracias. ¿Y tú? ¿De dónde eres? | 🔁 Lektion 1 + 2 |
 
 ## 🔄 Umbauen
 

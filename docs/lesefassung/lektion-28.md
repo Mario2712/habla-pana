@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
-| 2 | Sie ist sehr sympathisch. | **Es muy simpática.** |  |  |
-| 3 | Das ist die beste Arepa der Welt! | **¡Es la mejor arepa del mundo!** |  |  |
-| 4 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
+
+🧩 **Satzbau:** Sie ist sehr sympathisch. → **Es muy simpática.** (Ablenkwörter: la, un)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Das ist die beste Arepa der Welt! | **¡Es la mejor arepa del mundo!** |  |  |
+
+👂 **Hören:** **Antes vivía en el campo.** → Früher wohnte ich auf dem Land.  (Auswahl: Kommt drauf an. / Früher wohnte ich auf dem Land. / Was hältst du von Mérida?)
 
 ## Erst mal zuhören
 
@@ -40,12 +45,12 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich glaube, das ist eine gute Idee. | **Creo que es una buena idea.** |  |  |
-| 6 | Ich finde, Acarigua ist sehr ruhig. | **Me parece que Acarigua es muy tranquila.** |  |  |
-| 7 | Für mich ist der Kaffee besser. | **Para mí, el café es mejor.** |  |  |
-| 8 | Ich glaube schon. | **Creo que sí.** |  |  |
-| 9 | Ich glaube nicht. | **Creo que no.** |  |  |
-| 10 | Weil es billig ist. | **Porque es barato.** |  |  |
+| 3 | Ich glaube, das ist eine gute Idee. | **Creo que es una buena idea.** |  |  |
+| 4 | Ich finde, Acarigua ist sehr ruhig. | **Me parece que Acarigua es muy tranquila.** |  |  |
+| 5 | Für mich ist der Kaffee besser. | **Para mí, el café es mejor.** |  |  |
+| 6 | Ich glaube schon. | **Creo que sí.** |  |  |
+| 7 | Ich glaube nicht. | **Creo que no.** |  |  |
+| 8 | Weil es billig ist. | **Porque es barato.** |  |  |
 
 🔍 **Entdecke das Muster:** **Me gusta el café.** (Ich mag Kaffee.) · **Me parece bien.** (Ich finde das gut.) · **Me parece caro.** (Ich finde es teuer.) · **¿Qué te parece?** (Was hältst du davon?)  
 Frage: Wie funktioniert me parece? → Wie gustar: me, te, le + parece. Wörtlich: Es scheint mir gut. Genau das Muster von me gusta.
@@ -54,10 +59,10 @@ Frage: Wie funktioniert me parece? → Wie gustar: me, te, le + parece. Wörtlic
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Was hältst du davon? | **¿Qué te parece?** |  |  |
-| 12 | Ich finde das gut. | **Me parece bien.** |  |  |
-| 13 | Ich finde es zu teuer. | **Me parece muy caro.** |  |  |
-| 14 | Was hältst du von Mérida? | **¿Qué te parece Mérida?** |  |  |
+| 9 | Was hältst du davon? | **¿Qué te parece?** |  |  |
+| 10 | Ich finde das gut. | **Me parece bien.** |  |  |
+| 11 | Ich finde es zu teuer. | **Me parece muy caro.** |  |  |
+| 12 | Was hältst du von Mérida? | **¿Qué te parece Mérida?** |  |  |
 
 🧱 **Satzbaukasten „Meinung sagen“:** creo que / me parece que + Aussage  
 Muster: **{op} {claim}.** = {op} {claim}.  
@@ -69,12 +74,12 @@ Bausteine: {op}: **creo que** = ich glaube, / **me parece que** = ich finde,; {c
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Ich bin einverstanden. | **Estoy de acuerdo.** |  |  |
-| 16 | Ich bin nicht einverstanden. | **No estoy de acuerdo.** |  |  |
-| 17 | Du hast recht. | **Tienes razón.** |  |  |
-| 18 | Kommt drauf an. | **Depende.** |  |  |
-| 19 | Stimmt! | **¡Es verdad!** |  |  |
-| 20 | Ich bin nicht einverstanden, weil es zu teuer ist. | **No estoy de acuerdo, porque es muy caro.** |  |  |
+| 13 | Ich bin einverstanden. | **Estoy de acuerdo.** |  |  |
+| 14 | Ich bin nicht einverstanden. | **No estoy de acuerdo.** |  |  |
+| 15 | Du hast recht. | **Tienes razón.** |  |  |
+| 16 | Kommt drauf an. | **Depende.** |  |  |
+| 17 | Stimmt! | **¡Es verdad!** |  |  |
+| 18 | Ich bin nicht einverstanden, weil es zu teuer ist. | **No estoy de acuerdo, porque es muy caro.** |  |  |
 
 📐 **Grammatik kompakt: Meinungen**
 
@@ -104,7 +109,7 @@ Bausteine: {react}: **estoy de acuerdo** = ich bin einverstanden / **no estoy de
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Krass! (Venezuela) | **¡Na' guará!** | ¡Naguará! |  |
+| 19 | Krass! (Venezuela) | **¡Na' guará!** | ¡Naguará! |  |
 
 > **🌎 Gut zu wissen** Über Politik und Fußball wird in Lateinamerika gern und laut diskutiert. Als Gast: lieber erst zuhören und Fragen stellen.
 
@@ -130,10 +135,10 @@ Gilt als richtig, wenn die Antwort enthält: me parece / creo que / para mi. Zum
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Ich finde, Spanisch ist nicht so schwer wie Russisch. | **Creo que el español no es tan difícil como el ruso.** |  | 🔁 Lektion 27 + 28 |
-| 23 | Einverstanden, morgen fahren wir an den Strand. | **Estoy de acuerdo, mañana vamos a la playa.** |  | 🔁 Lektion 10 + 28 |
-| 24 | Ich nehme ein Taxi, weil es regnet. | **Tomo un taxi porque está lloviendo.** |  | 🔁 Lektion 17 + 21 + 28 |
-| 25 | Früher mochte ich keinen Kaffee, jetzt liebe ich ihn. | **Antes no me gustaba el café, ahora me encanta.** |  | 🔁 Lektion 8 + 26 |
+| 20 | Ich finde, Spanisch ist nicht so schwer wie Russisch. | **Creo que el español no es tan difícil como el ruso.** |  | 🔁 Lektion 27 + 28 |
+| 21 | Einverstanden, morgen fahren wir an den Strand. | **Estoy de acuerdo, mañana vamos a la playa.** |  | 🔁 Lektion 10 + 28 |
+| 22 | Ich nehme ein Taxi, weil es regnet. | **Tomo un taxi porque está lloviendo.** |  | 🔁 Lektion 17 + 21 + 28 |
+| 23 | Früher mochte ich keinen Kaffee, jetzt liebe ich ihn. | **Antes no me gustaba el café, ahora me encanta.** |  | 🔁 Lektion 8 + 26 |
 
 ## 🔄 Umbauen
 

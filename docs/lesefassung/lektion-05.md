@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Ich habe einen Bruder. | **Tengo un hermano.** |  |  |
 | 2 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
 | 3 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** |  |  |
-| 4 | Wie heißt deine Schwester? | **¿Cómo se llama tu hermana?** |  |  |
+
+👂 **Hören:** **¿Cómo se llama tu hermana?** → Wie heißt deine Schwester?  (Auswahl: Was kosten die Empanadas? / Ich habe drei Kinder. / Wie heißt deine Schwester?)
 
 ## Erst mal zuhören
 
@@ -42,15 +43,15 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | eins, zwei, drei | **uno, dos, tres** |  |  |
-| 6 | vier, fünf | **cuatro, cinco** |  |  |
+| 4 | eins, zwei, drei | **uno, dos, tres** |  |  |
+| 5 | vier, fünf | **cuatro, cinco** |  |  |
 
 > Weiter geht's: **seis, siete, ocho, nueve, diez.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 7 | sechs, sieben, acht | **seis, siete, ocho** |  |  |
-| 8 | neun, zehn | **nueve, diez** |  |  |
+| 6 | sechs, sieben, acht | **seis, siete, ocho** |  |  |
+| 7 | neun, zehn | **nueve, diez** |  |  |
 
 🔍 **Entdecke das Muster:** **un café** (ein Kaffee) · **dos cafés** (zwei Kaffee) · **una empanada** (eine Empanada) · **tres empanadas** (drei Empanadas)  
 Frage: Wie bildet man die Mehrzahl? → Mit einem -s am Ende. 
@@ -59,10 +60,10 @@ Frage: Wie bildet man die Mehrzahl? → Mit einem -s am Ende.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
-| 10 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
-| 11 | Ich habe drei Kinder. | **Tengo tres hijos.** |  |  |
-| 12 | Vier Empanadas, bitte. | **Cuatro empanadas, por favor.** |  |  |
+| 8 | Zwei Kaffee, bitte. | **Dos cafés, por favor.** |  |  |
+| 9 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
+| 10 | Ich habe drei Kinder. | **Tengo tres hijos.** |  |  |
+| 11 | Vier Empanadas, bitte. | **Cuatro empanadas, por favor.** |  |  |
 
 🧱 **Satzbaukasten „Mehrere bestellen“:** Zahl + Ding mit -s  
 Muster: **{num} {item}, por favor.** = {num} {item}, bitte.  
@@ -74,15 +75,15 @@ Bausteine: {num}: **dos** = zwei / **tres** = drei / **cuatro** = vier / **cinco
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | elf, zwölf, dreizehn | **once, doce, trece** |  |  |
-| 14 | vierzehn, fünfzehn | **catorce, quince** |  |  |
+| 12 | elf, zwölf, dreizehn | **once, doce, trece** |  |  |
+| 13 | vierzehn, fünfzehn | **catorce, quince** |  |  |
 
 > Ab sechzehn wird's leicht. Zehn und sechs: **dieciséis.** Dann: **diecisiete, dieciocho, diecinueve.** Und zwanzig: **veinte.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | sechzehn, siebzehn | **dieciséis, diecisiete** |  |  |
-| 16 | achtzehn, neunzehn, zwanzig | **dieciocho, diecinueve, veinte** |  |  |
+| 14 | sechzehn, siebzehn | **dieciséis, diecisiete** |  |  |
+| 15 | achtzehn, neunzehn, zwanzig | **dieciocho, diecinueve, veinte** |  |  |
 
 🔗 **Paare finden:** **dos** = zwei · **cinco** = fünf · **diez** = zehn · **quince** = fünfzehn · **veinte** = zwanzig
 
@@ -94,18 +95,18 @@ Bausteine: {num}: **dos** = zwei / **tres** = drei / **cuatro** = vier / **cinco
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Wie alt bist du? | **¿Cuántos años tienes?** |  |  |
-| 18 | Ich bin zwanzig Jahre alt. | **Tengo veinte años.** |  |  |
-| 19 | Ich bin dreißig. | **Tengo treinta años.** |  |  |
-| 20 | Ich bin zweiunddreißig. | **Tengo treinta y dos años.** |  |  |
-| 21 | Ich bin vierzig Jahre alt. | **Tengo cuarenta años.** |  |  |
+| 16 | Wie alt bist du? | **¿Cuántos años tienes?** |  |  |
+| 17 | Ich bin zwanzig Jahre alt. | **Tengo veinte años.** |  |  |
+| 18 | Ich bin dreißig. | **Tengo treinta años.** |  |  |
+| 19 | Ich bin zweiunddreißig. | **Tengo treinta y dos años.** |  |  |
+| 20 | Ich bin vierzig Jahre alt. | **Tengo cuarenta años.** |  |  |
 
 > Er oder sie hat? **tiene.** **Mi mamá tiene sesenta años.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Meine Mutter ist sechzig. | **Mi mamá tiene sesenta años.** |  |  |
-| 23 | Mein Bruder ist achtundzwanzig. | **Mi hermano tiene veintiocho años.** |  | Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve. |
+| 21 | Meine Mutter ist sechzig. | **Mi mamá tiene sesenta años.** |  |  |
+| 22 | Mein Bruder ist achtundzwanzig. | **Mi hermano tiene veintiocho años.** |  | Zwischen 21 und 29 schreibt man zusammen: veintiuno, veintidós … veintinueve. |
 
 🧱 **Satzbaukasten „Wie alt?“:** Person + tiene + Zahl + años (Familie aus Lektion 4)  
 Muster: **{person} tiene {age} años.** = {person} ist {age} Jahre alt.  
@@ -123,11 +124,11 @@ Bausteine: {person}: **mi mamá** = meine Mutter / **mi papá** = mein Vater / *
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
-| 25 | Was kostet der Kaffee? | **¿Cuánto cuesta el café?** |  |  |
-| 26 | Das kostet zehn Pesos. | **Cuesta diez pesos.** |  |  |
-| 27 | Was kosten die Empanadas? | **¿Cuánto cuestan las empanadas?** |  |  |
-| 28 | Sie kosten fünfzehn Pesos. | **Cuestan quince pesos.** |  |  |
+| 23 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
+| 24 | Was kostet der Kaffee? | **¿Cuánto cuesta el café?** |  |  |
+| 25 | Das kostet zehn Pesos. | **Cuesta diez pesos.** |  |  |
+| 26 | Was kosten die Empanadas? | **¿Cuánto cuestan las empanadas?** |  |  |
+| 27 | Sie kosten fünfzehn Pesos. | **Cuestan quince pesos.** |  |  |
 
 🧱 **Satzbaukasten „Preise“:** Ding + cuesta + Zahl + pesos  
 Muster: **{item} cuesta {price} pesos.** = {item} kostet {price} Pesos.  
@@ -137,8 +138,8 @@ Bausteine: {item}: **el café** = der Kaffee / **la empanada** = die Empanada / 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 29 | Wie teuer! | **¡Qué caro!** |  |  |
-| 30 | Wie billig! | **¡Qué barato!** |  |  |
+| 28 | Wie teuer! | **¡Qué caro!** |  |  |
+| 29 | Wie billig! | **¡Qué barato!** |  |  |
 
 👂 **Hören:** **Cuesta veinte pesos.** → Das kostet zwanzig Pesos.  (Auswahl: Das kostet zwölf Pesos. / Das kostet zwanzig Pesos. / Das kostet zwei Pesos.)
 
@@ -151,7 +152,7 @@ Peso · ✔ US-Dollar · Bolívar
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 31 | Ich hab kein Geld. (Venezuela) | **No tengo real.** |  |  |
+| 30 | Ich hab kein Geld. (Venezuela) | **No tengo real.** |  |  |
 
 > **🌎 Gut zu wissen** Auf dem Markt wird oft gehandelt. Frag ruhig freundlich: **¿Me hace un descuento?** Machen Sie mir einen Rabatt? Im Supermarkt? Lieber nicht!
 
@@ -162,10 +163,10 @@ Im Supermarkt · ✔ Auf dem Markt · In der Apotheke
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 32 | Ich habe zwei Schwestern und einen Bruder. | **Tengo dos hermanas y un hermano.** |  | 🔁 Lektion 4 + 5 |
-| 33 | Meine Mama heißt Rosa und ist fünfzig. | **Mi mamá se llama Rosa y tiene cincuenta años.** |  | 🔁 Lektion 4 + 5: Alter mit tener |
-| 34 | Zwei Kaffee mit Milch, bitte. Wie viel macht das? | **Dos cafés con leche, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 5 |
-| 35 | Wie viel kostet die Käse-Empanada? | **¿Cuánto cuesta la empanada de queso?** |  | 🔁 Lektion 3 + 5 |
+| 31 | Ich habe zwei Schwestern und einen Bruder. | **Tengo dos hermanas y un hermano.** |  | 🔁 Lektion 4 + 5 |
+| 32 | Meine Mama heißt Rosa und ist fünfzig. | **Mi mamá se llama Rosa y tiene cincuenta años.** |  | 🔁 Lektion 4 + 5: Alter mit tener |
+| 33 | Zwei Kaffee mit Milch, bitte. Wie viel macht das? | **Dos cafés con leche, por favor. ¿Cuánto es?** |  | 🔁 Lektion 3 + 5 |
+| 34 | Wie viel kostet die Käse-Empanada? | **¿Cuánto cuesta la empanada de queso?** |  | 🔁 Lektion 3 + 5 |
 
 ## 🔄 Umbauen
 

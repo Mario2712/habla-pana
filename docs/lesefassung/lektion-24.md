@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Ich habe mein Handy verloren. | **Perdí mi celular.** |  |  |
 | 2 | Ich verstehe nicht. | **No entiendo.** |  |  |
 | 3 | Können Sie das wiederholen? | **¿Me puede repetir?** |  |  |
-| 4 | Was machst du gerade? | **¿Qué estás haciendo?** |  |  |
+
+👂 **Hören:** **¿Qué estás haciendo?** → Was machst du gerade?  (Auswahl: Einen Moment, bitte. / Schick mir eine Sprachnachricht. / Was machst du gerade?)
 
 ## Erst mal zuhören
 
@@ -42,20 +43,20 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Hallo? (am Telefon) | **¿Aló?** |  |  |
-| 6 | Hier spricht Lukas. | **Habla Lukas.** |  |  |
-| 7 | Wer ist dran? | **¿Quién habla?** |  |  |
-| 8 | Ist Valentina da? | **¿Está Valentina?** |  |  |
-| 9 | Einen Moment, bitte. | **Un momento, por favor.** |  |  |
+| 4 | Hallo? (am Telefon) | **¿Aló?** |  |  |
+| 5 | Hier spricht Lukas. | **Habla Lukas.** |  |  |
+| 6 | Wer ist dran? | **¿Quién habla?** |  |  |
+| 7 | Ist Valentina da? | **¿Está Valentina?** |  |  |
+| 8 | Einen Moment, bitte. | **Un momento, por favor.** |  |  |
 
 > Schlechte Verbindung? **No te escucho bien.** Ich höre dich nicht gut. **Se cortó.** Die Verbindung ist weg. **Te llamo más tarde.** Ich rufe dich später an.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich höre dich nicht gut. | **No te escucho bien.** |  |  |
-| 11 | Die Verbindung ist abgebrochen. | **Se cortó.** |  |  |
-| 12 | Ich rufe dich später an. | **Te llamo más tarde.** |  |  |
-| 13 | Rufst du mich morgen an? | **¿Me llamas mañana?** |  |  |
+| 9 | Ich höre dich nicht gut. | **No te escucho bien.** |  |  |
+| 10 | Die Verbindung ist abgebrochen. | **Se cortó.** |  |  |
+| 11 | Ich rufe dich später an. | **Te llamo más tarde.** |  |  |
+| 12 | Rufst du mich morgen an? | **¿Me llamas mañana?** |  |  |
 
 ## Ruf mich an!
 
@@ -66,12 +67,12 @@ Frage: Wo steht das me bei einer Aufforderung? → Hinten am Verb angehängt. Be
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Ruf mich an! | **¡Llámame!** |  |  |
-| 15 | Schreib mir! | **¡Escríbeme!** |  |  |
-| 16 | Ruf mich morgen an. | **Llámame mañana.** |  |  |
-| 17 | Schreib mir auf WhatsApp. | **Escríbeme por WhatsApp.** |  |  |
-| 18 | Schick mir eine Sprachnachricht. | **Mándame un audio.** |  |  |
-| 19 | Warte auf mich! | **¡Espérame!** |  |  |
+| 13 | Ruf mich an! | **¡Llámame!** |  |  |
+| 14 | Schreib mir! | **¡Escríbeme!** |  |  |
+| 15 | Ruf mich morgen an. | **Llámame mañana.** |  |  |
+| 16 | Schreib mir auf WhatsApp. | **Escríbeme por WhatsApp.** |  |  |
+| 17 | Schick mir eine Sprachnachricht. | **Mándame un audio.** |  |  |
+| 18 | Warte auf mich! | **¡Espérame!** |  |  |
 
 📐 **Grammatik kompakt: Aufforderungen unter Freunden**
 
@@ -95,10 +96,10 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Was ist deine Nummer? | **¿Cuál es tu número?** |  |  |
-| 21 | Gibst du mir deine Nummer? | **¿Me pasas tu número?** |  |  |
-| 22 | Ich schreibe dir auf WhatsApp. | **Te escribo por WhatsApp.** |  |  |
-| 23 | Schick mir bitte die Adresse. | **Mándame la dirección, por favor.** |  |  |
+| 19 | Was ist deine Nummer? | **¿Cuál es tu número?** |  |  |
+| 20 | Gibst du mir deine Nummer? | **¿Me pasas tu número?** |  |  |
+| 21 | Ich schreibe dir auf WhatsApp. | **Te escribo por WhatsApp.** |  |  |
+| 22 | Schick mir bitte die Adresse. | **Mándame la dirección, por favor.** |  |  |
 
 🧩 **Satzbau:** Ruf mich morgen an. → **Llámame mañana.** (Ablenkwörter: llama)
 
@@ -132,10 +133,10 @@ Gilt als richtig, wenn die Antwort enthält: habla / soy. Zum Beispiel: Hola, Va
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Ruf mich morgen um neun an, heute arbeite ich. | **Llámame mañana a las nueve, hoy trabajo.** |  | 🔁 Lektion 9 + 24 |
-| 25 | Jetzt kann ich nicht, ich esse gerade. Ich ruf dich später an. | **Ahora no puedo, estoy comiendo. Te llamo más tarde.** |  | 🔁 Lektion 21 + 24 |
-| 26 | Schick mir die Adresse der Posada. | **Mándame la dirección de la posada.** |  | 🔁 Lektion 16 + 24 |
-| 27 | Gestern habe ich mit Valentina telefoniert. | **Ayer hablé con Valentina por teléfono.** |  | 🔁 Lektion 13 + 24 |
+| 23 | Ruf mich morgen um neun an, heute arbeite ich. | **Llámame mañana a las nueve, hoy trabajo.** |  | 🔁 Lektion 9 + 24 |
+| 24 | Jetzt kann ich nicht, ich esse gerade. Ich ruf dich später an. | **Ahora no puedo, estoy comiendo. Te llamo más tarde.** |  | 🔁 Lektion 21 + 24 |
+| 25 | Schick mir die Adresse der Posada. | **Mándame la dirección de la posada.** |  | 🔁 Lektion 16 + 24 |
+| 26 | Gestern habe ich mit Valentina telefoniert. | **Ayer hablé con Valentina por teléfono.** |  | 🔁 Lektion 13 + 24 |
 
 ## 🔄 Umbauen
 

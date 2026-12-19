@@ -3,7 +3,7 @@
  "number": 8,
  "title": "Me gusta",
  "subtitle": "Vorlieben und Freizeit",
- "minutes": 31,
+ "minutes": 32,
  "cover": "💃",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
  "goals": [
@@ -113,7 +113,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -121,9 +122,14 @@
    "es": "¿Dónde vives?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich wohne in Wien.",
-   "es": "Vivo en Viena."
+   "es": "Vivo en Viena.",
+   "extra": [
+    "mucho",
+    "salsa"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -131,9 +137,14 @@
    "es": "Hablo un poco de español."
   },
   {
-   "type": "practice",
-   "de": "Ich arbeite viel.",
-   "es": "Trabajo mucho."
+   "type": "listen",
+   "es": "Trabajo mucho.",
+   "options": [
+    "Ich arbeite viel.",
+    "Magst du Kaffee mit Milch?",
+    "Ich liebe Arepas!"
+   ],
+   "answer": 0
   },
   {
    "type": "section",

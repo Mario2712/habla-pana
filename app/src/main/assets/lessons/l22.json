@@ -104,7 +104,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -122,9 +123,14 @@
    "es": "¿Qué estás haciendo?"
   },
   {
-   "type": "practice",
-   "de": "Ich brauche einen Regenschirm.",
-   "es": "Necesito un paraguas."
+   "type": "listen",
+   "es": "Necesito un paraguas.",
+   "options": [
+    "Es regnet gerade.",
+    "Ich brauche einen Regenschirm.",
+    "Ich habe einen Kater. (Venezuela)"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

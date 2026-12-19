@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Hoffentlich ist es sonnig! | **¡Ojalá haga sol!** |  |  |
-| 2 | Alles Gute! | **¡Que te vaya bien!** |  |  |
-| 3 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
-| 4 | Prost! | **¡Salud!** |  |  |
+
+🧩 **Satzbau:** Alles Gute! → **¡Que te vaya bien!** (Ablenkwörter: austria, ojalá)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
+
+👂 **Hören:** **¡Salud!** → Prost!  (Auswahl: Prost! / Hier spricht man Spanisch. / Das ist für Sie.)
 
 ## Erst mal zuhören
 
@@ -42,19 +47,19 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Herzlichen Glückwunsch! | **¡Felicidades!** |  |  |
-| 6 | Alles Gute zum Geburtstag! | **¡Feliz cumpleaños!** |  |  |
-| 7 | Frohe Weihnachten! | **¡Feliz Navidad!** |  |  |
-| 8 | Frohes neues Jahr! | **¡Feliz año nuevo!** |  |  |
+| 3 | Herzlichen Glückwunsch! | **¡Felicidades!** |  |  |
+| 4 | Alles Gute zum Geburtstag! | **¡Feliz cumpleaños!** |  |  |
+| 5 | Frohe Weihnachten! | **¡Feliz Navidad!** |  |  |
+| 6 | Frohes neues Jahr! | **¡Feliz año nuevo!** |  |  |
 
 > Und das Alter? Man wird nicht älter, man erfüllt Jahre: **cumplir años.** **¿Cuántos años cumples?** Wie alt wirst du?
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Wie alt wirst du? | **¿Cuántos años cumples?** |  |  |
-| 10 | Ich werde vierzig. | **Cumplo cuarenta años.** |  |  |
-| 11 | Das ist für dich, ein Geschenk. | **Es para ti, un regalo.** |  |  |
-| 12 | Das ist für Sie. | **Es para usted.** |  |  |
+| 7 | Wie alt wirst du? | **¿Cuántos años cumples?** |  |  |
+| 8 | Ich werde vierzig. | **Cumplo cuarenta años.** |  |  |
+| 9 | Das ist für dich, ein Geschenk. | **Es para ti, un regalo.** |  |  |
+| 10 | Das ist für Sie. | **Es para usted.** |  |  |
 
 🧱 **Satzbaukasten „Glückwünsche“:** ¡Feliz + Anlass!  
 Muster: **¡Feliz {x}!** = {x}!  
@@ -69,11 +74,11 @@ Frage: Was bedeutet se + Verb in diesen Sätzen? → man …. Se + er-Form heiß
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Was feiert man in Venezuela? | **¿Qué se celebra en Venezuela?** |  |  |
-| 14 | In Mexiko feiert man den Tag der Toten. | **En México se celebra el Día de Muertos.** |  |  |
-| 15 | An Weihnachten isst man Hallaca. | **En Navidad se come hallaca.** |  |  |
-| 16 | Hier spricht man Spanisch. | **Aquí se habla español.** |  |  |
-| 17 | Wie sagt man das auf Spanisch? | **¿Cómo se dice esto en español?** |  |  |
+| 11 | Was feiert man in Venezuela? | **¿Qué se celebra en Venezuela?** |  |  |
+| 12 | In Mexiko feiert man den Tag der Toten. | **En México se celebra el Día de Muertos.** |  |  |
+| 13 | An Weihnachten isst man Hallaca. | **En Navidad se come hallaca.** |  |  |
+| 14 | Hier spricht man Spanisch. | **Aquí se habla español.** |  |  |
+| 15 | Wie sagt man das auf Spanisch? | **¿Cómo se dice esto en español?** |  |  |
 
 📐 **Grammatik kompakt: Man: se + Verb**
 
@@ -126,10 +131,10 @@ Gilt als richtig, wenn die Antwort enthält: feliz cumpleanos / felicidades. Zum
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir. | **¡Feliz cumpleaños! Espero que te guste el regalo.** |  | 🔁 Lektion 32 + 33 |
-| 19 | Letztes Jahr habe ich Weihnachten in Acarigua gefeiert. | **El año pasado celebré la Navidad en Acarigua.** |  | 🔁 Lektion 13 + 33 |
-| 20 | Als Kind habe ich an meinem Geburtstag immer Torte gegessen. | **De niño, en mi cumpleaños siempre comía torta.** |  | 🔁 Lektion 26 + 33 |
-| 21 | In Österreich spricht man Deutsch. | **En Austria se habla alemán.** |  | 🔁 Lektion 2 + 33 |
+| 16 | Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir. | **¡Feliz cumpleaños! Espero que te guste el regalo.** |  | 🔁 Lektion 32 + 33 |
+| 17 | Letztes Jahr habe ich Weihnachten in Acarigua gefeiert. | **El año pasado celebré la Navidad en Acarigua.** |  | 🔁 Lektion 13 + 33 |
+| 18 | Als Kind habe ich an meinem Geburtstag immer Torte gegessen. | **De niño, en mi cumpleaños siempre comía torta.** |  | 🔁 Lektion 26 + 33 |
+| 19 | In Österreich spricht man Deutsch. | **En Austria se habla alemán.** |  | 🔁 Lektion 2 + 33 |
 
 ## 🔄 Umbauen
 

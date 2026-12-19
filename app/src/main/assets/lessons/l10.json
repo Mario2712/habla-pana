@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "¿Qué hora es?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Es ist halb vier.",
-   "es": "Son las tres y media."
+   "es": "Son las tres y media.",
+   "extra": [
+    "la",
+    "café"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "El sábado me gusta bailar."
   },
   {
-   "type": "practice",
-   "de": "Um wie viel Uhr arbeitest du?",
-   "es": "¿A qué hora trabajas?"
+   "type": "listen",
+   "es": "¿A qué hora trabajas?",
+   "options": [
+    "Ich gehe an den Strand.",
+    "Um wie viel Uhr arbeitest du?",
+    "Es ist halb vier."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

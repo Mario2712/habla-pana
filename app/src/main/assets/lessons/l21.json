@@ -105,7 +105,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -113,9 +114,14 @@
    "es": "¿Tiene esto en azul?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Es ist mir zu groß.",
-   "es": "Me queda grande."
+   "es": "Me queda grande.",
+   "extra": [
+    "acarigua",
+    "estoy"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -123,9 +129,14 @@
    "es": "¿Me trae la cuenta?"
   },
   {
-   "type": "practice",
-   "de": "Halten Sie hier, bitte.",
-   "es": "Pare aquí, por favor."
+   "type": "listen",
+   "es": "Pare aquí, por favor.",
+   "options": [
+    "Es ist heiß, ich fahre an den Strand.",
+    "Halten Sie hier, bitte.",
+    "Ich arbeite gerade."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

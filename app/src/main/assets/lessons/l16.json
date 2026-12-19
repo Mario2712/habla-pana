@@ -109,7 +109,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -117,9 +118,14 @@
    "es": "Vengo de Viena."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bleibe zwei Wochen.",
-   "es": "Me quedo dos semanas."
+   "es": "Me quedo dos semanas.",
+   "extra": [
+    "salida",
+    "wifi"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -127,9 +133,14 @@
    "es": "¿Dónde está la salida?"
   },
   {
-   "type": "practice",
-   "de": "Kannst du langsamer sprechen?",
-   "es": "¿Puedes hablar más despacio?"
+   "type": "listen",
+   "es": "¿Puedes hablar más despacio?",
+   "options": [
+    "Haben Sie WLAN?",
+    "Kannst du langsamer sprechen?",
+    "Es gibt kein warmes Wasser."
+   ],
+   "answer": 1
   },
   {
    "type": "section",

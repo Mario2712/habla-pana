@@ -107,7 +107,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -125,9 +126,14 @@
    "es": "¿Me puede repetir?"
   },
   {
-   "type": "practice",
-   "de": "Was machst du gerade?",
-   "es": "¿Qué estás haciendo?"
+   "type": "listen",
+   "es": "¿Qué estás haciendo?",
+   "options": [
+    "Einen Moment, bitte.",
+    "Schick mir eine Sprachnachricht.",
+    "Was machst du gerade?"
+   ],
+   "answer": 2
   },
   {
    "type": "section",

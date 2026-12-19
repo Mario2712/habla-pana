@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "Me gusta el café."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Tanzt du gern?",
-   "es": "¿Te gusta bailar?"
+   "es": "¿Te gusta bailar?",
+   "extra": [
+    "mañana",
+    "viena"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "A mi hermano le gusta el fútbol."
   },
   {
-   "type": "practice",
-   "de": "Ich wohne in Wien.",
-   "es": "Vivo en Viena."
+   "type": "listen",
+   "es": "Vivo en Viena.",
+   "options": [
+    "Um zehn Uhr abends.",
+    "Ich wohne in Wien.",
+    "Die verrückte Stunde! (Venezuela)"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

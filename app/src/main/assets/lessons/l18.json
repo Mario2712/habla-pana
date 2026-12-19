@@ -3,7 +3,7 @@
  "number": 18,
  "title": "¡Buen provecho!",
  "subtitle": "Im Restaurant",
- "minutes": 28,
+ "minutes": 29,
  "cover": "🍽️",
  "chapter": "Kapitel 4 · Unterwegs",
  "goals": [
@@ -116,7 +116,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -124,9 +125,14 @@
    "es": "Quiero un café con leche."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Bekomme ich die Rechnung, bitte?",
-   "es": "¿Me da la cuenta, por favor?"
+   "es": "¿Me da la cuenta, por favor?",
+   "extra": [
+    "cenas",
+    "café"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -134,9 +140,14 @@
    "es": "¿Me puede ayudar?"
   },
   {
-   "type": "practice",
-   "de": "Ich mag kein scharfes Essen.",
-   "es": "No me gusta el picante."
+   "type": "listen",
+   "es": "No me gusta el picante.",
+   "options": [
+    "Morgen werde ich Pabellón essen.",
+    "Ich mag kein scharfes Essen.",
+    "Es schmeckt sehr gut!"
+   ],
+   "answer": 1
   },
   {
    "type": "section",

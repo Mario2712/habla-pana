@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Woher bist du? | **¿De dónde eres?** |  |  |
-| 2 | Am Samstag werde ich an den Strand gehen. | **El sábado voy a ir a la playa.** |  |  |
-| 3 | Gibt es hier eine Toilette? | **¿Hay un baño por aquí?** |  |  |
-| 4 | Gestern war ich am Markt. | **Ayer fui al mercado.** |  |  |
+
+🧩 **Satzbau:** Am Samstag werde ich an den Strand gehen. → **El sábado voy a ir a la playa.** (Ablenkwörter: vacaciones, andrés)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Gibt es hier eine Toilette? | **¿Hay un baño por aquí?** |  |  |
+
+👂 **Hören:** **Ayer fui al mercado.** → Gestern war ich am Markt.  (Auswahl: Ich bleibe zwei Wochen. / Gestern war ich am Markt. / Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand.)
 
 ## Erst mal zuhören
 
@@ -45,11 +50,11 @@ Frage: Wann sagt man vengo de statt soy de? → Wenn es um die Reise geht, woher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Willkommen! (zu einem Mann) | **¡Bienvenido!** |  |  |
-| 6 | Ich komme aus Wien. | **Vengo de Viena.** |  |  |
-| 7 | Ich komme aus Österreich. | **Vengo de Austria.** |  |  |
-| 8 | Woher kommst du? | **¿De dónde vienes?** |  |  |
-| 9 | Andrés kommt aus Caracas. | **Andrés viene de Caracas.** |  |  |
+| 3 | Willkommen! (zu einem Mann) | **¡Bienvenido!** |  |  |
+| 4 | Ich komme aus Wien. | **Vengo de Viena.** |  |  |
+| 5 | Ich komme aus Österreich. | **Vengo de Austria.** |  |  |
+| 6 | Woher kommst du? | **¿De dónde vienes?** |  |  |
+| 7 | Andrés kommt aus Caracas. | **Andrés viene de Caracas.** |  |  |
 
 📐 **Grammatik kompakt: Das Verb venir (kommen)**
 
@@ -75,11 +80,11 @@ Bausteine: {from}: **Viena** = Wien / **Austria** = Österreich / **Madrid** = M
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich bleibe zwei Wochen. | **Me quedo dos semanas.** |  |  |
-| 11 | Ich bleibe zehn Tage. | **Me quedo diez días.** |  |  |
-| 12 | Ich bin im Urlaub. | **Estoy de vacaciones.** |  |  |
-| 13 | Ich besuche meine Familie. | **Visito a mi familia.** |  |  |
-| 14 | Wie lange bleibst du? | **¿Cuánto tiempo te quedas?** |  |  |
+| 8 | Ich bleibe zwei Wochen. | **Me quedo dos semanas.** |  |  |
+| 9 | Ich bleibe zehn Tage. | **Me quedo diez días.** |  |  |
+| 10 | Ich bin im Urlaub. | **Estoy de vacaciones.** |  |  |
+| 11 | Ich besuche meine Familie. | **Visito a mi familia.** |  |  |
+| 12 | Wie lange bleibst du? | **¿Cuánto tiempo te quedas?** |  |  |
 
 🧩 **Satzbau:** Ich bleibe drei Wochen. → **Me quedo tres semanas.** (Ablenkwörter: queda)
 
@@ -95,16 +100,16 @@ Bausteine: {time}: **una semana** = eine Woche / **dos semanas** = zwei Wochen /
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Wo ist mein Koffer? | **¿Dónde está mi maleta?** |  |  |
-| 16 | Hier ist mein Pass. | **Aquí está mi pasaporte.** |  |  |
-| 17 | Wo ist der Ausgang? | **¿Dónde está la salida?** |  |  |
-| 18 | Gibt es hier einen Geldautomaten? | **¿Hay un cajero automático por aquí?** |  |  |
+| 13 | Wo ist mein Koffer? | **¿Dónde está mi maleta?** |  |  |
+| 14 | Hier ist mein Pass. | **Aquí está mi pasaporte.** |  |  |
+| 15 | Wo ist der Ausgang? | **¿Dónde está la salida?** |  |  |
+| 16 | Gibt es hier einen Geldautomaten? | **¿Hay un cajero automático por aquí?** |  |  |
 
 > Und fürs Handy? In vielen Ländern Lateinamerikas heißt die SIM-Karte: **el chip.** **¿Dónde puedo comprar un chip?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Wo kann ich eine SIM-Karte kaufen? | **¿Dónde puedo comprar un chip?** |  |  |
+| 17 | Wo kann ich eine SIM-Karte kaufen? | **¿Dónde puedo comprar un chip?** |  |  |
 
 🔗 **Paare finden:** **la maleta** = der Koffer · **el pasaporte** = der Pass · **la salida** = der Ausgang · **el cajero automático** = der Geldautomat · **el chip** = die SIM-Karte
 
@@ -134,10 +139,10 @@ Gilt als richtig, wenn die Antwort enthält: semana / dias / mes / me quedo. Zum
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Ich komme aus Österreich und besuche die Familie meiner Frau. | **Vengo de Austria y visito a la familia de mi esposa.** |  | 🔁 Lektion 2 + 4 + 15 |
-| 21 | Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand. | **Me quedo dos semanas. El sábado voy a la playa.** |  | 🔁 Lektion 10 + 15 |
-| 22 | Entschuldigung, wo ist der Ausgang? Ist er weit? | **Disculpe, ¿dónde está la salida? ¿Está lejos?** |  | 🔁 Lektion 6 + 15 |
-| 23 | Ich muss einen Chip kaufen. | **Tengo que comprar un chip.** |  | 🔁 Lektion 12 + 15 |
+| 18 | Ich komme aus Österreich und besuche die Familie meiner Frau. | **Vengo de Austria y visito a la familia de mi esposa.** |  | 🔁 Lektion 2 + 4 + 15 |
+| 19 | Ich bleibe zwei Wochen. Am Samstag fahre ich an den Strand. | **Me quedo dos semanas. El sábado voy a la playa.** |  | 🔁 Lektion 10 + 15 |
+| 20 | Entschuldigung, wo ist der Ausgang? Ist er weit? | **Disculpe, ¿dónde está la salida? ¿Está lejos?** |  | 🔁 Lektion 6 + 15 |
+| 21 | Ich muss einen Chip kaufen. | **Tengo que comprar un chip.** |  | 🔁 Lektion 12 + 15 |
 
 ## 🔄 Umbauen
 

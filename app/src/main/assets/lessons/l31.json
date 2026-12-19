@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -108,9 +109,14 @@
    "es": "Creo que es una buena idea."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bin einverstanden.",
-   "es": "Estoy de acuerdo."
+   "es": "Estoy de acuerdo.",
+   "extra": [
+    "no",
+    "fiebre"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -118,9 +124,14 @@
    "es": "Antes vivía en el campo."
   },
   {
-   "type": "practice",
-   "de": "Ich muss arbeiten.",
-   "es": "Tengo que trabajar."
+   "type": "listen",
+   "es": "Tengo que trabajar.",
+   "options": [
+    "Ich empfehle dir, Mérida zu besuchen.",
+    "Warum rufst du Andrés nicht an?",
+    "Ich muss arbeiten."
+   ],
+   "answer": 2
   },
   {
    "type": "section",

@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich glaube, das ist eine gute Idee. | **Creo que es una buena idea.** |  |  |
-| 2 | Ich finde es zu teuer. | **Me parece muy caro.** |  |  |
-| 3 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
-| 4 | Gestern war ich am Strand. | **Ayer fui a la playa.** |  |  |
+
+🧩 **Satzbau:** Ich finde es zu teuer. → **Me parece muy caro.** (Ablenkwörter: había, sonó)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
+
+👂 **Hören:** **Ayer fui a la playa.** → Gestern war ich am Strand.  (Auswahl: Gestern war ich am Strand. / Wir aßen gerade, als das Telefon klingelte. / Ich ging durchs Zentrum und sah Carmen.)
 
 ## Erst mal zuhören
 
@@ -47,13 +52,13 @@ Frage: Was beschreibt das Imperfekt (estaba, hacía, caminaba)? → Den Hintergr
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich war am Strand, als es anfing zu regnen. | **Estaba en la playa cuando empezó a llover.** |  |  |
-| 6 | Die Sonne schien. | **Hacía sol.** |  |  |
-| 7 | Es gab viele Leute. | **Había mucha gente.** |  |  |
-| 8 | Plötzlich kam Andrés. | **De repente, llegó Andrés.** |  |  |
-| 9 | Ich ging durchs Zentrum und sah Carmen. | **Caminaba por el centro y vi a Carmen.** |  |  |
-| 10 | Es war spät und ich war müde. | **Era tarde y estaba cansado.** | Era tarde y estaba cansada. |  |
-| 11 | Wir aßen gerade, als das Telefon klingelte. | **Comíamos cuando sonó el teléfono.** |  |  |
+| 3 | Ich war am Strand, als es anfing zu regnen. | **Estaba en la playa cuando empezó a llover.** |  |  |
+| 4 | Die Sonne schien. | **Hacía sol.** |  |  |
+| 5 | Es gab viele Leute. | **Había mucha gente.** |  |  |
+| 6 | Plötzlich kam Andrés. | **De repente, llegó Andrés.** |  |  |
+| 7 | Ich ging durchs Zentrum und sah Carmen. | **Caminaba por el centro y vi a Carmen.** |  |  |
+| 8 | Es war spät und ich war müde. | **Era tarde y estaba cansado.** | Era tarde y estaba cansada. |  |
+| 9 | Wir aßen gerade, als das Telefon klingelte. | **Comíamos cuando sonó el teléfono.** |  |  |
 
 📐 **Grammatik kompakt: Bühne und Handlung**
 
@@ -76,11 +81,11 @@ Bausteine: {bg}: **estaba en la playa** = ich war am Strand / **comíamos** = wi
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Zuerst gingen wir zum Markt. | **Primero fuimos al mercado.** |  |  |
-| 13 | Dann aßen wir Arepas. | **Luego comimos arepas.** |  |  |
-| 14 | Plötzlich fing es an zu regnen. | **De repente, empezó a llover.** |  |  |
-| 15 | Deshalb kam ich spät. | **Por eso llegué tarde.** |  |  |
-| 16 | Am Ende tanzten wir. | **Al final, bailamos.** |  |  |
+| 10 | Zuerst gingen wir zum Markt. | **Primero fuimos al mercado.** |  |  |
+| 11 | Dann aßen wir Arepas. | **Luego comimos arepas.** |  |  |
+| 12 | Plötzlich fing es an zu regnen. | **De repente, empezó a llover.** |  |  |
+| 13 | Deshalb kam ich spät. | **Por eso llegué tarde.** |  |  |
+| 14 | Am Ende tanzten wir. | **Al final, bailamos.** |  |  |
 
 🧱 **Satzbaukasten „Erzählfluss“:** primero …, luego … y al final …  
 Muster: **{a}, luego {b} y al final {c}.** = {a}, dann {b} und am Ende {c}.  
@@ -96,7 +101,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | So ein Mist! (Venezuela) | **¡Qué vaina!** |  |  |
+| 15 | So ein Mist! (Venezuela) | **¡Qué vaina!** |  |  |
 
 > **🇻🇪 Typisch Venezuela** In den Llanos erzählt man sich gruselige Legenden. Zum Beispiel von **La Sayona,** einer Geisterfrau, die nachts untreuen Männern erscheint. Eine Geschichte, die jedes Kind in Venezuela kennt!
 
@@ -122,10 +127,10 @@ Gilt als richtig, wenn die Antwort enthält: porque / estaba / perdi / empezo. Z
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Gestern war ich müde, deshalb bin ich früh schlafen gegangen. | **Ayer estaba cansado, por eso me acosté temprano.** |  | 🔁 Lektion 11 + 29 |
-| 19 | Als ich in Mérida war, war es sehr kalt. | **Cuando estuve en Mérida, hacía mucho frío.** |  | 🔁 Lektion 21 + 25 + 29 |
-| 20 | Zuerst haben wir Arepas gegessen, danach haben wir getanzt. | **Primero comimos arepas, luego bailamos.** |  | 🔁 Lektion 23 + 29 |
-| 21 | Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde. | **Iba al banco cuando me robaron el celular.** |  | 🔁 Lektion 23 + 29 |
+| 16 | Gestern war ich müde, deshalb bin ich früh schlafen gegangen. | **Ayer estaba cansado, por eso me acosté temprano.** |  | 🔁 Lektion 11 + 29 |
+| 17 | Als ich in Mérida war, war es sehr kalt. | **Cuando estuve en Mérida, hacía mucho frío.** |  | 🔁 Lektion 21 + 25 + 29 |
+| 18 | Zuerst haben wir Arepas gegessen, danach haben wir getanzt. | **Primero comimos arepas, luego bailamos.** |  | 🔁 Lektion 23 + 29 |
+| 19 | Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde. | **Iba al banco cuando me robaron el celular.** |  | 🔁 Lektion 23 + 29 |
 
 ## 🔄 Umbauen
 

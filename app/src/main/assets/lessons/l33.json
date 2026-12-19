@@ -96,7 +96,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -104,9 +105,14 @@
    "es": "¡Ojalá haga sol!"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Alles Gute!",
-   "es": "¡Que te vaya bien!"
+   "es": "¡Que te vaya bien!",
+   "extra": [
+    "austria",
+    "ojalá"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -114,9 +120,14 @@
    "es": "Deberías descansar."
   },
   {
-   "type": "practice",
-   "de": "Prost!",
-   "es": "¡Salud!"
+   "type": "listen",
+   "es": "¡Salud!",
+   "options": [
+    "Prost!",
+    "Hier spricht man Spanisch.",
+    "Das ist für Sie."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
