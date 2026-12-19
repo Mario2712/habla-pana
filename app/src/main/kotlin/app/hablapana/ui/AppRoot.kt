@@ -34,6 +34,11 @@ sealed interface Screen {
     data object Dictation : Screen
     data object Speaking : Screen
     data object Stats : Screen
+    data object Grammar : Screen
+    data class Topic(val id: String) : Screen
+    data object Verbs : Screen
+    data class VerbPage(val infinitive: String) : Screen
+    data object Conjugation : Screen
     data class Story(val id: String) : Screen
     data class Scene(val id: String) : Screen
     data object Book : Screen
@@ -71,7 +76,7 @@ private fun AppContent(app: HablaApp) {
             }
         }
     }
-    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; else -> Screen.Home } }
+    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; is Screen.Topic, Screen.Verbs, Screen.Conjugation -> Screen.Grammar; is Screen.VerbPage -> Screen.Verbs; else -> Screen.Home } }
     val home = { screen = Screen.Home }
 
     when (val s = screen) {
@@ -87,6 +92,7 @@ private fun AppContent(app: HablaApp) {
             openDictation = { screen = Screen.Dictation },
             openSpeaking = { screen = Screen.Speaking },
             openStats = { screen = Screen.Stats },
+            openGrammar = { screen = Screen.Grammar },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -121,6 +127,29 @@ private fun AppContent(app: HablaApp) {
             SpeakingScreen(app, onBack = home)
         }
         Screen.Stats -> StatsScreen(app, onBack = home)
+        Screen.Grammar -> GrammarCornerScreen(
+            app,
+            openTopic = { screen = Screen.Topic(it) },
+            openVerbs = { screen = Screen.Verbs },
+            openTrainer = { screen = Screen.Conjugation },
+            openBook = { screen = Screen.Book },
+            onBack = home,
+        )
+        is Screen.Topic -> {
+            val topic = app.grammar.topic(s.id)
+            if (topic == null) LaunchedEffect(s) { screen = Screen.Grammar } else {
+                GrammarTopicScreen(app, topic, openLesson = { screen = Screen.Lesson(it) }, onBack = { screen = Screen.Grammar })
+            }
+        }
+        Screen.Verbs -> VerbsScreen(app, openVerb = { screen = Screen.VerbPage(it) }, onBack = { screen = Screen.Grammar })
+        is Screen.VerbPage -> {
+            val verb = app.grammar.verb(s.infinitive)
+            if (verb == null) LaunchedEffect(s) { screen = Screen.Verbs } else VerbScreen(app, verb, onBack = { screen = Screen.Verbs })
+        }
+        Screen.Conjugation -> {
+            StudyTimer(app)
+            ConjugationScreen(app, progress.reachedLesson(app.lessons.all).coerceAtLeast(2), onExit = { screen = Screen.Grammar })
+        }
         Screen.Shadow -> {
             StudyTimer(app)
             val done = app.lessons.everything.filter { progress.isCompleted(it.id) }

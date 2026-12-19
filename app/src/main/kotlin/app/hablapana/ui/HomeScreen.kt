@@ -73,6 +73,7 @@ fun HomeScreen(
     openDictation: () -> Unit,
     openSpeaking: () -> Unit,
     openStats: () -> Unit,
+    openGrammar: () -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -135,7 +136,7 @@ fun HomeScreen(
                         Tile("🧱", "Satzbaukasten", Modifier.weight(1f), enabled = progress.completed.isNotEmpty(), onClick = openPatterns)
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
+                        Tile("📐", "Grammatik", Modifier.weight(1f), onClick = openGrammar)
                         Tile("🧳", "Spickzettel", Modifier.weight(1f), onClick = openPhrasebook)
                     }
                     val sceneInfo = remember(progress) {

@@ -1,0 +1,1937 @@
+[
+ {
+  "id": "artikel",
+  "title": "Artikel und Geschlecht",
+  "cover": "📘",
+  "after": 3,
+  "intro": "Jedes Nomen ist männlich oder weiblich. Der Artikel zeigt es an.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "männlich",
+     "weiblich"
+    ],
+    "rows": [
+     [
+      "der / die / das",
+      "el",
+      "la"
+     ],
+     [
+      "ein / eine",
+      "un",
+      "una"
+     ],
+     [
+      "die (Mehrzahl)",
+      "los",
+      "las"
+     ],
+     [
+      "einige",
+      "unos",
+      "unas"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Faustregel: Wörter auf -o sind meist männlich, auf -a meist weiblich. Auf -ción, -dad und -tad immer weiblich."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "el café, el pollo",
+      "de": "der Kaffee, das Huhn"
+     },
+     {
+      "es": "la casa, la leche",
+      "de": "das Haus, die Milch"
+     },
+     {
+      "es": "la habitación, la ciudad",
+      "de": "das Zimmer, die Stadt"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Ausnahmen, die man sich merken muss: el día, el problema, el mapa (männlich trotz -a), la mano, la foto, la radio (weiblich trotz -o)."
+   },
+   {
+    "type": "text",
+    "de": "Mehrzahl: Nach Vokal -s, nach Konsonant -es: el café → los cafés, la ciudad → las ciudades."
+   },
+   {
+    "type": "text",
+    "de": "Zusammenziehen: a + el = al, de + el = del: Voy al mercado. Vengo del banco."
+   }
+  ],
+  "lessons": [
+   3,
+   19
+  ],
+  "quiz": [
+   {
+    "question": "Welcher Artikel passt? ___ problema",
+    "options": [
+     "el",
+     "la"
+    ],
+    "answer": 0,
+    "explanation": "Ausnahme: el problema."
+   },
+   {
+    "question": "Welcher Artikel passt? ___ ciudad",
+    "options": [
+     "la",
+     "el"
+    ],
+    "answer": 0,
+    "explanation": "Auf -dad immer weiblich."
+   },
+   {
+    "question": "Mehrzahl von „la habitación“?",
+    "options": [
+     "las habitaciones",
+     "las habitacións",
+     "los habitaciones"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich gehe auf den Markt“",
+    "options": [
+     "Voy al mercado.",
+     "Voy a el mercado.",
+     "Voy en mercado."
+    ],
+    "answer": 0,
+    "explanation": "a + el = al"
+   },
+   {
+    "question": "Welcher Artikel passt? ___ mano",
+    "options": [
+     "la",
+     "el"
+    ],
+    "answer": 0,
+    "explanation": "Ausnahme: la mano."
+   }
+  ]
+ },
+ {
+  "id": "adjektive",
+  "title": "Adjektive",
+  "cover": "🎨",
+  "after": 19,
+  "intro": "Adjektive stehen meist nach dem Nomen und passen sich an: männlich oder weiblich, Einzahl oder Mehrzahl.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "Einzahl",
+     "Mehrzahl"
+    ],
+    "rows": [
+     [
+      "männlich",
+      "un vestido blanco",
+      "unos vestidos blancos"
+     ],
+     [
+      "weiblich",
+      "una camisa blanca",
+      "unas camisas blancas"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Adjektive auf -e oder Konsonant haben für beide Geschlechter dieselbe Form: un chico amable, una chica amable; un pantalón azul, una camisa azul."
+   },
+   {
+    "type": "text",
+    "de": "Mehrzahl wie beim Nomen: -s nach Vokal, -es nach Konsonant: azul → azules."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Los zapatos son negros.",
+      "de": "Die Schuhe sind schwarz."
+     },
+     {
+      "es": "Mi casa es muy bonita.",
+      "de": "Mein Haus ist sehr schön."
+     },
+     {
+      "es": "Tengo dos camisas azules.",
+      "de": "Ich habe zwei blaue Hemden."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Ein paar stehen gern vor dem Nomen: buen (gut) und mal (schlecht) verkürzt: un buen día, un mal día."
+   }
+  ],
+  "lessons": [
+   19,
+   27
+  ],
+  "quiz": [
+   {
+    "question": "„Eine rote Bluse“: una blusa ___",
+    "options": [
+     "roja",
+     "rojo",
+     "rojas"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Zwei grüne Hemden“: dos camisas ___",
+    "options": [
+     "verdes",
+     "verde",
+     "verdas"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ein netter Mann, eine nette Frau“",
+    "options": [
+     "amable – amable",
+     "amablo – amabla",
+     "amable – amabla"
+    ],
+    "answer": 0,
+    "explanation": "Auf -e: gleiche Form."
+   },
+   {
+    "question": "Wo steht das Adjektiv meistens?",
+    "options": [
+     "Nach dem Nomen",
+     "Vor dem Nomen",
+     "Am Satzende"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ein guter Tag“",
+    "options": [
+     "un buen día",
+     "un bueno día",
+     "un día buen"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "ser-estar",
+  "title": "ser oder estar?",
+  "cover": "⚖️",
+  "after": 6,
+  "intro": "Beide heißen „sein“. ser beschreibt, wer oder was etwas ist. estar sagt, wo etwas ist oder wie es gerade ist.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "ser",
+     "estar"
+    ],
+    "rows": [
+     [
+      "yo",
+      "soy",
+      "estoy"
+     ],
+     [
+      "tú",
+      "eres",
+      "estás"
+     ],
+     [
+      "él / ella / usted",
+      "es",
+      "está"
+     ],
+     [
+      "nosotros",
+      "somos",
+      "estamos"
+     ],
+     [
+      "ellos / ustedes",
+      "son",
+      "están"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "ser: Herkunft, Beruf, Charakter, Aussehen, Uhrzeit. Eher dauerhaft."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Soy de Austria.",
+      "de": "Ich bin aus Österreich."
+     },
+     {
+      "es": "Es médica.",
+      "de": "Sie ist Ärztin."
+     },
+     {
+      "es": "Andrés es simpático.",
+      "de": "Andrés ist nett."
+     },
+     {
+      "es": "Son las tres.",
+      "de": "Es ist drei Uhr."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "estar: Ort und Zustand, auch Gefühle. Eher vorübergehend."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "El banco está a la derecha.",
+      "de": "Die Bank ist rechts."
+     },
+     {
+      "es": "Estoy cansado.",
+      "de": "Ich bin müde."
+     },
+     {
+      "es": "Hoy está triste.",
+      "de": "Heute ist er traurig."
+     },
+     {
+      "es": "Estoy de vacaciones.",
+      "de": "Ich bin im Urlaub."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Achtung, Bedeutungswechsel: Es aburrido = er ist langweilig, está aburrido = ihm ist langweilig. Es listo = er ist klug, está listo = er ist fertig."
+   }
+  ],
+  "lessons": [
+   2,
+   6,
+   27,
+   36
+  ],
+  "quiz": [
+   {
+    "question": "„Ich bin müde.“",
+    "options": [
+     "Estoy cansado.",
+     "Soy cansado."
+    ],
+    "answer": 0,
+    "explanation": "Zustand: estar."
+   },
+   {
+    "question": "„Wir sind aus Wien.“",
+    "options": [
+     "Somos de Viena.",
+     "Estamos de Viena."
+    ],
+    "answer": 0,
+    "explanation": "Herkunft: ser."
+   },
+   {
+    "question": "„Wo ist das Bad?“",
+    "options": [
+     "¿Dónde está el baño?",
+     "¿Dónde es el baño?"
+    ],
+    "answer": 0,
+    "explanation": "Ort: estar."
+   },
+   {
+    "question": "„Er ist Mechaniker.“",
+    "options": [
+     "Es mecánico.",
+     "Está mecánico."
+    ],
+    "answer": 0,
+    "explanation": "Beruf: ser."
+   },
+   {
+    "question": "„Die Arepa ist fertig.“",
+    "options": [
+     "La arepa está lista.",
+     "La arepa es lista."
+    ],
+    "answer": 0,
+    "explanation": "estar listo = fertig."
+   }
+  ]
+ },
+ {
+  "id": "praesens",
+  "title": "Gegenwart (presente)",
+  "cover": "▶️",
+  "after": 12,
+  "intro": "Die Endung zeigt die Person. Deshalb lässt man yo, tú usw. meistens weg: Hablo español.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "-ar: hablar",
+     "-er: comer",
+     "-ir: vivir"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablo",
+      "como",
+      "vivo"
+     ],
+     [
+      "tú",
+      "hablas",
+      "comes",
+      "vives"
+     ],
+     [
+      "él / ella / usted",
+      "habla",
+      "come",
+      "vive"
+     ],
+     [
+      "nosotros",
+      "hablamos",
+      "comemos",
+      "vivimos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablan",
+      "comen",
+      "viven"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Stammwechsel: Bei manchen Verben ändert sich der Stamm, außer bei nosotros. o → ue (poder: puedo, puedes … podemos), e → ie (querer: quiero … queremos), e → i (pedir: pido … pedimos)."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¿Puedes mañana?",
+      "de": "Kannst du morgen?"
+     },
+     {
+      "es": "Queremos ir a la playa.",
+      "de": "Wir wollen an den Strand."
+     },
+     {
+      "es": "Duermo mal.",
+      "de": "Ich schlafe schlecht."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Ich-Form auf -go: tener → tengo, hacer → hago, salir → salgo, poner → pongo, decir → digo, venir → vengo."
+   },
+   {
+    "type": "text",
+    "de": "Ganz unregelmäßig: ser (soy), estar (estoy), ir (voy), dar (doy), saber (sé), ver (veo). Alle Formen: siehe Verbtabellen."
+   },
+   {
+    "type": "text",
+    "de": "In Lateinamerika sagt man für „ihr“ immer ustedes, mit der Form von ellos: ¿Ustedes vienen? Die Form vosotros brauchst du nicht."
+   }
+  ],
+  "lessons": [
+   7,
+   11,
+   12
+  ],
+  "quiz": [
+   {
+    "question": "„Wir wohnen in Wien.“",
+    "options": [
+     "Vivimos en Viena.",
+     "Vivemos en Viena.",
+     "Vivamos en Viena."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich kann nicht.“",
+    "options": [
+     "No puedo.",
+     "No podo.",
+     "No pueda."
+    ],
+    "answer": 0,
+    "explanation": "o → ue"
+   },
+   {
+    "question": "„Ich mache Arepas.“",
+    "options": [
+     "Hago arepas.",
+     "Haco arepas.",
+     "Hace arepas."
+    ],
+    "answer": 0,
+    "explanation": "Ich-Form auf -go."
+   },
+   {
+    "question": "„Ihr kommt mit?“ (Lateinamerika)",
+    "options": [
+     "¿Ustedes vienen?",
+     "¿Vosotros venís?",
+     "¿Ustedes venimos?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Wir wollen tanzen.“",
+    "options": [
+     "Queremos bailar.",
+     "Quieremos bailar.",
+     "Quiero bailar."
+    ],
+    "answer": 0,
+    "explanation": "Bei nosotros kein Stammwechsel."
+   }
+  ]
+ },
+ {
+  "id": "indefinido",
+  "title": "Vergangenheit (indefinido)",
+  "cover": "⏮️",
+  "after": 25,
+  "intro": "Für abgeschlossene Ereignisse: gestern, letzte Woche, 2020. In Lateinamerika die übliche Vergangenheit, auch für „heute habe ich …“.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "-ar: hablar",
+     "-er: comer",
+     "-ir: vivir"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablé",
+      "comí",
+      "viví"
+     ],
+     [
+      "tú",
+      "hablaste",
+      "comiste",
+      "viviste"
+     ],
+     [
+      "él / ella / usted",
+      "habló",
+      "comió",
+      "vivió"
+     ],
+     [
+      "nosotros",
+      "hablamos",
+      "comimos",
+      "vivimos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablaron",
+      "comieron",
+      "vivieron"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Der Akzent zählt: hablo (ich spreche) ↔ habló (er sprach)."
+   },
+   {
+    "type": "text",
+    "de": "Schreibung: -car → -qué, -gar → -gué, -zar → -cé in der Ich-Form: busqué, llegué, pagué, empecé."
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "ser / ir",
+     "estar",
+     "tener",
+     "hacer"
+    ],
+    "rows": [
+     [
+      "yo",
+      "fui",
+      "estuve",
+      "tuve",
+      "hice"
+     ],
+     [
+      "tú",
+      "fuiste",
+      "estuviste",
+      "tuviste",
+      "hiciste"
+     ],
+     [
+      "él / ella / usted",
+      "fue",
+      "estuvo",
+      "tuvo",
+      "hizo"
+     ],
+     [
+      "nosotros",
+      "fuimos",
+      "estuvimos",
+      "tuvimos",
+      "hicimos"
+     ],
+     [
+      "ellos / ustedes",
+      "fueron",
+      "estuvieron",
+      "tuvieron",
+      "hicieron"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "text",
+    "de": "ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la playa (ich ging) – Fue un placer (es war)."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Ayer trabajé mucho.",
+      "de": "Gestern habe ich viel gearbeitet."
+     },
+     {
+      "es": "¿Qué hiciste el sábado?",
+      "de": "Was hast du am Samstag gemacht?"
+     },
+     {
+      "es": "Llegamos a las ocho.",
+      "de": "Wir sind um acht angekommen."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   13,
+   23,
+   25
+  ],
+  "quiz": [
+   {
+    "question": "„Gestern habe ich gegessen.“",
+    "options": [
+     "Ayer comí.",
+     "Ayer comé.",
+     "Ayer como."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich bin um acht angekommen.“",
+    "options": [
+     "Llegué a las ocho.",
+     "Llegé a las ocho.",
+     "Llegó a las ocho."
+    ],
+    "answer": 0,
+    "explanation": "-gar → -gué"
+   },
+   {
+    "question": "„Er hat gesprochen.“",
+    "options": [
+     "habló",
+     "hablo",
+     "hablé"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Wir waren am Strand.“",
+    "options": [
+     "Estuvimos en la playa.",
+     "Estamos en la playa.",
+     "Estábamos playa."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Was hast du gemacht?“",
+    "options": [
+     "¿Qué hiciste?",
+     "¿Qué haciste?",
+     "¿Qué hizo tú?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "imperfecto",
+  "title": "Imperfekt und Indefinido",
+  "cover": "🎞️",
+  "after": 29,
+  "intro": "Beim Erzählen arbeiten zwei Vergangenheiten zusammen: das Imperfekt für die Bühne, das Indefinido für die Handlung.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "-ar: hablar",
+     "-er/-ir: comer"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablaba",
+      "comía"
+     ],
+     [
+      "tú",
+      "hablabas",
+      "comías"
+     ],
+     [
+      "él / ella / usted",
+      "hablaba",
+      "comía"
+     ],
+     [
+      "nosotros",
+      "hablábamos",
+      "comíamos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablaban",
+      "comían"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Nur drei Ausnahmen: ser (era), ir (iba), ver (veía)."
+   },
+   {
+    "type": "text",
+    "de": "Imperfekt: wie es war, was man immer tat, was gerade lief. Signalwörter: antes, siempre, todos los días, de niño."
+   },
+   {
+    "type": "text",
+    "de": "Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repente, una vez, en 2020."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "De niño vivía en el campo.",
+      "de": "Als Kind wohnte ich auf dem Land."
+     },
+     {
+      "es": "Estaba en la playa cuando empezó a llover.",
+      "de": "Ich war am Strand, als es zu regnen begann."
+     },
+     {
+      "es": "Hacía sol y había mucha gente.",
+      "de": "Die Sonne schien, und es waren viele Leute da."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   26,
+   29,
+   30
+  ],
+  "quiz": [
+   {
+    "question": "„Als Kind spielte ich Fußball.“",
+    "options": [
+     "De niño jugaba fútbol.",
+     "De niño jugué fútbol."
+    ],
+    "answer": 0,
+    "explanation": "Gewohnheit: Imperfekt."
+   },
+   {
+    "question": "„Plötzlich kam Andrés.“",
+    "options": [
+     "De repente llegó Andrés.",
+     "De repente llegaba Andrés."
+    ],
+    "answer": 0,
+    "explanation": "Ereignis: Indefinido."
+   },
+   {
+    "question": "Imperfekt von „ir“, yo:",
+    "options": [
+     "iba",
+     "fui",
+     "iría"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Es war heiß.“ (Hintergrund)",
+    "options": [
+     "Hacía calor.",
+     "Hizo calor ayer una vez."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich schlief, als das Telefon klingelte.“",
+    "options": [
+     "Dormía cuando sonó el teléfono.",
+     "Dormí cuando sonaba el teléfono."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "zukunft",
+  "title": "Zukunft",
+  "cover": "⏭️",
+  "after": 34,
+  "intro": "Zwei Wege in die Zukunft: ir a + Infinitiv für Pläne (im Alltag am häufigsten) und das Futur für Vorhersagen und feste Vorsätze.",
+  "blocks": [
+   {
+    "type": "text",
+    "de": "ir a + Infinitiv: voy a comer, vas a ver, vamos a bailar."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Mañana voy a trabajar.",
+      "de": "Morgen werde ich arbeiten."
+     },
+     {
+      "es": "¿Qué vas a hacer?",
+      "de": "Was hast du vor?"
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "regelmäßig: hablar",
+     "tener",
+     "hacer",
+     "poder"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablaré",
+      "tendré",
+      "haré",
+      "podré"
+     ],
+     [
+      "tú",
+      "hablarás",
+      "tendrás",
+      "harás",
+      "podrás"
+     ],
+     [
+      "él / ella / usted",
+      "hablará",
+      "tendrá",
+      "hará",
+      "podrá"
+     ],
+     [
+      "nosotros",
+      "hablaremos",
+      "tendremos",
+      "haremos",
+      "podremos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablarán",
+      "tendrán",
+      "harán",
+      "podrán"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Das Futur hängt die Endung an den ganzen Infinitiv: hablar + é. Unregelmäßige Stämme: tendr-, har-, podr-, querr-, vendr-, dir-, sabr-, pondr-, saldr-."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "El próximo año viajaré a Venezuela.",
+      "de": "Nächstes Jahr werde ich nach Venezuela reisen."
+     },
+     {
+      "es": "Mañana lloverá.",
+      "de": "Morgen wird es regnen."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   10,
+   34
+  ],
+  "quiz": [
+   {
+    "question": "„Morgen werde ich arbeiten.“ (Plan)",
+    "options": [
+     "Mañana voy a trabajar.",
+     "Mañana voy trabajar.",
+     "Mañana trabajaba."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Futur von „tener“, yo:",
+    "options": [
+     "tendré",
+     "teneré",
+     "tuve"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Wir werden reisen.“",
+    "options": [
+     "Viajaremos.",
+     "Viajamos ayer.",
+     "Viajaramos."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Futur von „hacer“, él:",
+    "options": [
+     "hará",
+     "hacerá",
+     "hizo"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Was ist im Alltag häufiger für Pläne?",
+    "options": [
+     "ir a + Infinitiv",
+     "Futur",
+     "Imperfekt"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "befehl",
+  "title": "Befehlsform",
+  "cover": "👉",
+  "after": 24,
+  "intro": "Aufforderungen an tú (Freunde) und usted (höflich).",
+  "blocks": [
+   {
+    "type": "text",
+    "de": "tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé."
+   },
+   {
+    "type": "text",
+    "de": "usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo → hable, tengo → tenga, salgo → salga."
+   },
+   {
+    "type": "table",
+    "header": [
+     "Verb",
+     "tú",
+     "usted"
+    ],
+    "rows": [
+     [
+      "hablar",
+      "habla",
+      "hable"
+     ],
+     [
+      "esperar",
+      "espera",
+      "espere"
+     ],
+     [
+      "comer",
+      "come",
+      "coma"
+     ],
+     [
+      "tener",
+      "ten",
+      "tenga"
+     ],
+     [
+      "venir",
+      "ven",
+      "venga"
+     ],
+     [
+      "hacer",
+      "haz",
+      "haga"
+     ],
+     [
+      "ir",
+      "ve",
+      "vaya"
+     ],
+     [
+      "decir",
+      "di",
+      "diga"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Pronomen hängen sich hinten an, oft mit Akzent: llámame, escríbeme, espérame."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¡Llámame mañana!",
+      "de": "Ruf mich morgen an!"
+     },
+     {
+      "es": "Pare aquí, por favor.",
+      "de": "Halten Sie hier, bitte."
+     },
+     {
+      "es": "Siga derecho.",
+      "de": "Fahren Sie geradeaus."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   17,
+   24,
+   37
+  ],
+  "quiz": [
+   {
+    "question": "„Komm!“ (tú)",
+    "options": [
+     "¡Ven!",
+     "¡Viene!",
+     "¡Venga tú!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Warten Sie!“ (usted)",
+    "options": [
+     "¡Espere!",
+     "¡Espera!",
+     "¡Esperar!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ruf mich an!“",
+    "options": [
+     "¡Llámame!",
+     "¡Me llama!",
+     "¡Llama me!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Mach es!“ (tú)",
+    "options": [
+     "¡Hazlo!",
+     "¡Hácelo!",
+     "¡Hago!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Sagen Sie mir …“ (usted)",
+    "options": [
+     "Dígame …",
+     "Dime …",
+     "Decir me …"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "wunsch",
+  "title": "Wunschform (subjuntivo)",
+  "cover": "🌠",
+  "after": 32,
+  "intro": "Nach Wünschen und Hoffnungen steht eine eigene Verbform. Für den Anfang reichen drei Auslöser: ojalá, espero que und ¡que …!",
+  "blocks": [
+   {
+    "type": "text",
+    "de": "Bildung: Ich-Form der Gegenwart, -o weg, dann die „falsche“ Endung: -ar → -e, -er/-ir → -a."
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "hablar",
+     "tener",
+     "ser",
+     "ir"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hable",
+      "tenga",
+      "sea",
+      "vaya"
+     ],
+     [
+      "tú",
+      "hables",
+      "tengas",
+      "seas",
+      "vayas"
+     ],
+     [
+      "él / ella / usted",
+      "hable",
+      "tenga",
+      "sea",
+      "vaya"
+     ],
+     [
+      "nosotros",
+      "hablemos",
+      "tengamos",
+      "seamos",
+      "vayamos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablen",
+      "tengan",
+      "sean",
+      "vayan"
+     ]
+    ],
+    "speak": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¡Ojalá haga sol!",
+      "de": "Hoffentlich scheint die Sonne!"
+     },
+     {
+      "es": "Espero que estés bien.",
+      "de": "Ich hoffe, es geht dir gut."
+     },
+     {
+      "es": "¡Que te mejores!",
+      "de": "Gute Besserung!"
+     },
+     {
+      "es": "¡Que tengas un buen día!",
+      "de": "Hab einen schönen Tag!"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, ¡Que disfrutes!, ¡Que descanses!"
+   }
+  ],
+  "lessons": [
+   32,
+   35
+  ],
+  "quiz": [
+   {
+    "question": "„Hoffentlich regnet es nicht!“",
+    "options": [
+     "¡Ojalá no llueva!",
+     "¡Ojalá no llueve!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich hoffe, es gefällt dir.“",
+    "options": [
+     "Espero que te guste.",
+     "Espero que te gusta."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Wunschform von „tener“, tú:",
+    "options": [
+     "tengas",
+     "tienes",
+     "tenes"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Gute Besserung!“",
+    "options": [
+     "¡Que te mejores!",
+     "¡Que te mejoras!"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Wunschform von „ir“, nosotros:",
+    "options": [
+     "vayamos",
+     "vamos",
+     "íbamos"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "pronomen",
+  "title": "Pronomen: me, te, lo, le, se",
+  "cover": "🧩",
+  "after": 19,
+  "intro": "Kurze Wörter für „mich, dich, ihn, ihm“. Sie stehen vor dem Verb, beim Infinitiv und bei Befehlen hinten dran.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "Akkusativ (wen?)",
+     "Dativ (wem?)"
+    ],
+    "rows": [
+     [
+      "mich / mir",
+      "me",
+      "me"
+     ],
+     [
+      "dich / dir",
+      "te",
+      "te"
+     ],
+     [
+      "ihn, sie, es / ihm, ihr",
+      "lo, la",
+      "le"
+     ],
+     [
+      "uns",
+      "nos",
+      "nos"
+     ],
+     [
+      "sie / ihnen",
+      "los, las",
+      "les"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¿El pasaporte? Lo tengo.",
+      "de": "Der Pass? Ich habe ihn."
+     },
+     {
+      "es": "Le escribo a mi mamá.",
+      "de": "Ich schreibe meiner Mama."
+     },
+     {
+      "es": "Quiero comprarla.",
+      "de": "Ich will es kaufen."
+     },
+     {
+      "es": "¡Llámame!",
+      "de": "Ruf mich an!"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Zwei auf einmal: Dativ zuerst. Aus le + lo wird se lo: Se lo doy (ich gebe es ihm)."
+   },
+   {
+    "type": "text",
+    "de": "gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me duele, me encanta, me queda."
+   }
+  ],
+  "lessons": [
+   8,
+   19,
+   22
+  ],
+  "quiz": [
+   {
+    "question": "„Die Tickets? Ich habe sie.“",
+    "options": [
+     "¿Los boletos? Los tengo.",
+     "¿Los boletos? Les tengo.",
+     "¿Los boletos? Lo tengo."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich schreibe ihm.“",
+    "options": [
+     "Le escribo.",
+     "Lo escribo.",
+     "Me escribo."
+    ],
+    "answer": 0,
+    "explanation": "Wem? → le"
+   },
+   {
+    "question": "„Ich mag Arepas.“",
+    "options": [
+     "Me gustan las arepas.",
+     "Me gusta las arepas.",
+     "Yo gusto las arepas."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich gebe es ihm.“",
+    "options": [
+     "Se lo doy.",
+     "Le lo doy.",
+     "Lo le doy."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Mir tun die Füße weh.“",
+    "options": [
+     "Me duelen los pies.",
+     "Me duele los pies.",
+     "Duelo los pies."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "praepositionen",
+  "title": "Präpositionen: a, en, de, por, para",
+  "cover": "🔀",
+  "after": 24,
+  "intro": "Kleine Wörter, große Wirkung. Die fünf wichtigsten im Überblick.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "wofür",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "a",
+      "Richtung, Uhrzeit, Personen als Objekt",
+      "Voy a Caracas. A las ocho. Visito a mi mamá."
+     ],
+     [
+      "en",
+      "Ort, Verkehrsmittel, Monat",
+      "Estoy en casa. En bus. En mayo."
+     ],
+     [
+      "de",
+      "Herkunft, Besitz, Material",
+      "Soy de Viena. La casa de Rosa. De queso."
+     ],
+     [
+      "para",
+      "Ziel, Empfänger, Zweck, Frist",
+      "Para Mérida. Para ti. Para aprender."
+     ],
+     [
+      "por",
+      "Weg, Mittel, Grund, Tageszeit, Preis",
+      "Por el centro. Por WhatsApp. Gracias por todo. Por la tarde."
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Das „persönliche a“: Wenn eine Person das Objekt ist, steht a davor: Visito a mi familia. Conozco a Andrés. Bei Dingen nicht: Visito Mérida."
+   },
+   {
+    "type": "text",
+    "de": "Mit Verkehrsmitteln en, ohne Artikel: en bus, en taxi, en carro. Aber zu Fuß: a pie."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Un boleto para Mérida.",
+      "de": "Ein Ticket nach Mérida."
+     },
+     {
+      "es": "Te llamo por la noche.",
+      "de": "Ich ruf dich am Abend an."
+     },
+     {
+      "es": "Una arepa de queso.",
+      "de": "Eine Käse-Arepa."
+     }
+    ]
+   }
+  ],
+  "lessons": [
+   6,
+   10,
+   17
+  ],
+  "quiz": [
+   {
+    "question": "„Ich besuche meine Familie.“",
+    "options": [
+     "Visito a mi familia.",
+     "Visito mi familia.",
+     "Visito en mi familia."
+    ],
+    "answer": 0,
+    "explanation": "Persönliches a."
+   },
+   {
+    "question": "„Mit dem Bus.“",
+    "options": [
+     "En bus.",
+     "Con el bus.",
+     "Por bus."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Danke für alles.“",
+    "options": [
+     "Gracias por todo.",
+     "Gracias para todo."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ein Geschenk für dich.“",
+    "options": [
+     "Un regalo para ti.",
+     "Un regalo por ti."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Im Mai.“",
+    "options": [
+     "En mayo.",
+     "A mayo.",
+     "De mayo."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "fragen",
+  "title": "Fragewörter",
+  "cover": "❓",
+  "after": 7,
+  "intro": "Fragewörter haben immer einen Akzent. Fragen beginnen mit ¿ und enden mit ?.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Spanisch",
+     "Deutsch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "¿qué?",
+      "was?",
+      "¿Qué haces?"
+     ],
+     [
+      "¿quién?",
+      "wer?",
+      "¿Quién habla?"
+     ],
+     [
+      "¿dónde?",
+      "wo?",
+      "¿Dónde vives?"
+     ],
+     [
+      "¿adónde?",
+      "wohin?",
+      "¿Adónde vas?"
+     ],
+     [
+      "¿de dónde?",
+      "woher?",
+      "¿De dónde eres?"
+     ],
+     [
+      "¿cuándo?",
+      "wann?",
+      "¿Cuándo es tu cumpleaños?"
+     ],
+     [
+      "¿cómo?",
+      "wie?",
+      "¿Cómo estás?"
+     ],
+     [
+      "¿cuánto?",
+      "wie viel?",
+      "¿Cuánto cuesta?"
+     ],
+     [
+      "¿por qué?",
+      "warum?",
+      "¿Por qué estudias español?"
+     ],
+     [
+      "¿cuál?",
+      "welcher?",
+      "¿Cuál es tu número?"
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Antwort auf ¿por qué? ist porque (weil), zusammengeschrieben und ohne Akzent."
+   },
+   {
+    "type": "text",
+    "de": "Ja-Nein-Fragen haben oft die Wortstellung eines Aussagesatzes. Die Frage hört man nur an der Satzmelodie: ¿Tienes hermanos?"
+   }
+  ],
+  "lessons": [
+   2,
+   7,
+   12
+  ],
+  "quiz": [
+   {
+    "question": "„Woher bist du?“",
+    "options": [
+     "¿De dónde eres?",
+     "¿Dónde eres?",
+     "¿Adónde eres?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Wohin gehst du?“",
+    "options": [
+     "¿Adónde vas?",
+     "¿Dónde vas?",
+     "¿Cuándo vas?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Warum?“ – „Weil …“",
+    "options": [
+     "¿Por qué? – Porque …",
+     "¿Porque? – Por qué …"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Wie viel kostet das?“",
+    "options": [
+     "¿Cuánto cuesta?",
+     "¿Cuándo cuesta?",
+     "¿Cómo cuesta?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Welche ist deine Nummer?“",
+    "options": [
+     "¿Cuál es tu número?",
+     "¿Qué es tu número?"
+    ],
+    "answer": 0,
+    "explanation": "Bei Auswahl aus mehreren: cuál."
+   }
+  ]
+ },
+ {
+  "id": "vergleich",
+  "title": "Vergleichen und Steigern",
+  "cover": "📏",
+  "after": 38,
+  "intro": "Mehr, weniger, genauso, am meisten.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "Spanisch",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "größer als",
+      "más … que",
+      "Caracas es más grande que Acarigua."
+     ],
+     [
+      "kleiner als",
+      "menos … que",
+      "Es menos caro que el taxi."
+     ],
+     [
+      "so … wie",
+      "tan … como",
+      "No es tan difícil como el ruso."
+     ],
+     [
+      "der/die … -ste",
+      "el/la más …",
+      "Es la cascada más alta del mundo."
+     ],
+     [
+      "sehr, super",
+      "-ísimo",
+      "La playa es bonitísima."
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Unregelmäßig: bueno → mejor (besser), malo → peor (schlechter), el mejor (der beste)."
+   },
+   {
+    "type": "text",
+    "de": "Bei -ísimo fällt der Endvokal weg: alto → altísimo, rico → riquísimo (c → qu), largo → larguísimo (g → gu)."
+   }
+  ],
+  "lessons": [
+   27,
+   38
+  ],
+  "quiz": [
+   {
+    "question": "„Mérida ist schöner als Caracas.“",
+    "options": [
+     "Mérida es más bonita que Caracas.",
+     "Mérida es más bonita como Caracas."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Der Kaffee hier ist besser.“",
+    "options": [
+     "El café aquí es mejor.",
+     "El café aquí es más bueno que."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„So groß wie ich.“",
+    "options": [
+     "tan alto como yo",
+     "tan alto que yo",
+     "más alto como yo"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Superlecker“",
+    "options": [
+     "riquísimo",
+     "ricoísimo",
+     "ricísimo"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Der höchste Wasserfall der Welt“",
+    "options": [
+     "la cascada más alta del mundo",
+     "la cascada más alta en el mundo de",
+     "la más cascada alta"
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "gerundium",
+  "title": "Gerade jetzt: estar + -ando",
+  "cover": "⏳",
+  "after": 21,
+  "intro": "Was gerade in diesem Moment passiert.",
+  "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "Verb",
+     "Gerundium",
+     "Beispiel"
+    ],
+    "rows": [
+     [
+      "hablar",
+      "hablando",
+      "Estoy hablando por teléfono."
+     ],
+     [
+      "comer",
+      "comiendo",
+      "Estamos comiendo."
+     ],
+     [
+      "vivir",
+      "viviendo",
+      "Ahora estoy viviendo en Viena."
+     ],
+     [
+      "leer",
+      "leyendo",
+      "Está leyendo un libro."
+     ],
+     [
+      "dormir",
+      "durmiendo",
+      "Andrés está durmiendo."
+     ],
+     [
+      "decir",
+      "diciendo",
+      "¿Qué estás diciendo?"
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Bildung: -ar → -ando, -er/-ir → -iendo. Ein paar ändern den Stamm wie im Indefinido: dormir → durmiendo, pedir → pidiendo, decir → diciendo."
+   },
+   {
+    "type": "text",
+    "de": "Nur für das, was gerade läuft. Für Gewohnheiten die normale Gegenwart: Trabajo en un banco (immer), Estoy trabajando (gerade jetzt)."
+   }
+  ],
+  "lessons": [
+   21
+  ],
+  "quiz": [
+   {
+    "question": "„Ich esse gerade.“",
+    "options": [
+     "Estoy comiendo.",
+     "Estoy comando.",
+     "Soy comiendo."
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Gerundium von „dormir“:",
+    "options": [
+     "durmiendo",
+     "dormiendo",
+     "duermiendo"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Was machst du gerade?“",
+    "options": [
+     "¿Qué estás haciendo?",
+     "¿Qué eres haciendo?",
+     "¿Qué haces haciendo?"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "Gerundium von „leer“:",
+    "options": [
+     "leyendo",
+     "leiendo",
+     "leendo"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„Ich arbeite (immer) in einer Bank.“",
+    "options": [
+     "Trabajo en un banco.",
+     "Estoy trabajando en un banco siempre."
+    ],
+    "answer": 0,
+    "explanation": ""
+   }
+  ]
+ }
+]

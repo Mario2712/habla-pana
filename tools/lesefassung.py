@@ -133,3 +133,21 @@ if stories:
         md += [""]
     (out / "geschichten.md").write_text("\n".join(md), encoding="utf-8")
     print("geschrieben:", out / "geschichten.md")
+
+# Grammatikecke
+gfile = root / "app/src/main/assets/grammar/topics.json"
+if gfile.exists():
+    md = ["# Grammatikecke", "", "Themen zum Nachschlagen. Bitte prüfen: Stimmen Regeln und Beispiele für Lateinamerika?", ""]
+    for t in json.loads(gfile.read_text(encoding="utf-8")):
+        md += [f"## {t['cover']} {t['title']} (ab Lektion {t['after']})", "", f"*{t['intro']}*", ""]
+        for b in t["blocks"]:
+            if b["type"] == "text":
+                md += [b["de"], ""]
+            elif b["type"] == "examples":
+                md += [f"- **{e['es']}** – {e['de']}" for e in b["items"]] + [""]
+            elif b["type"] == "table":
+                md += ["| " + " | ".join(b["header"]) + " |", "|" + "---|" * len(b["header"])]
+                md += ["| " + " | ".join(cell(c) for c in r) + " |" for r in b["rows"]] + [""]
+        md += ["**Kurztest:**", ""] + [f"- {q['question']} → **{q['options'][q['answer']]}**" for q in t["quiz"]] + [""]
+    (out / "grammatik.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / "grammatik.md")

@@ -1,0 +1,239 @@
+"""Grammatikecke: Themen zum Nachschlagen mit Regeln, Tabellen, Beispielen und Kurztest.
+Schreibt app/src/main/assets/grammar/topics.json."""
+import json, pathlib
+
+OUT = pathlib.Path(__file__).resolve().parents[2] / "app/src/main/assets/grammar/topics.json"
+
+def TX(de): return {"type": "text", "de": de}
+def TB(header, rows, speak=(0,)): return {"type": "table", "header": header, "rows": [list(r) for r in rows], "speak": list(speak)}
+def EX(*pairs): return {"type": "examples", "items": [{"es": a, "de": b} for a, b in pairs]}
+def Q(question, options, answer=0, expl=""): return {"question": question, "options": options, "answer": answer, "explanation": expl}
+
+TOPICS = []
+def topic(id, title, cover, after, intro, blocks, lessons, quiz):
+    assert len(quiz) == 5, id
+    TOPICS.append({"id": id, "title": title, "cover": cover, "after": after, "intro": intro, "blocks": blocks, "lessons": lessons, "quiz": quiz})
+
+topic("artikel", "Artikel und Geschlecht", "📘", 3,
+      "Jedes Nomen ist männlich oder weiblich. Der Artikel zeigt es an.", [
+    TB(["", "männlich", "weiblich"], [("der / die / das", "el", "la"), ("ein / eine", "un", "una"), ("die (Mehrzahl)", "los", "las"), ("einige", "unos", "unas")], speak=(1, 2)),
+    TX("Faustregel: Wörter auf -o sind meist männlich, auf -a meist weiblich. Auf -ción, -dad und -tad immer weiblich."),
+    EX(("el café, el pollo", "der Kaffee, das Huhn"), ("la casa, la leche", "das Haus, die Milch"), ("la habitación, la ciudad", "das Zimmer, die Stadt")),
+    TX("Ausnahmen, die man sich merken muss: el día, el problema, el mapa (männlich trotz -a), la mano, la foto, la radio (weiblich trotz -o)."),
+    TX("Mehrzahl: Nach Vokal -s, nach Konsonant -es: el café → los cafés, la ciudad → las ciudades."),
+    TX("Zusammenziehen: a + el = al, de + el = del: Voy al mercado. Vengo del banco."),
+], [3, 19], [
+    Q("Welcher Artikel passt? ___ problema", ["el", "la"], 0, "Ausnahme: el problema."),
+    Q("Welcher Artikel passt? ___ ciudad", ["la", "el"], 0, "Auf -dad immer weiblich."),
+    Q("Mehrzahl von „la habitación“?", ["las habitaciones", "las habitacións", "los habitaciones"], 0),
+    Q("„Ich gehe auf den Markt“", ["Voy al mercado.", "Voy a el mercado.", "Voy en mercado."], 0, "a + el = al"),
+    Q("Welcher Artikel passt? ___ mano", ["la", "el"], 0, "Ausnahme: la mano."),
+])
+
+topic("adjektive", "Adjektive", "🎨", 19,
+      "Adjektive stehen meist nach dem Nomen und passen sich an: männlich oder weiblich, Einzahl oder Mehrzahl.", [
+    TB(["", "Einzahl", "Mehrzahl"], [("männlich", "un vestido blanco", "unos vestidos blancos"), ("weiblich", "una camisa blanca", "unas camisas blancas")], speak=(1, 2)),
+    TX("Adjektive auf -e oder Konsonant haben für beide Geschlechter dieselbe Form: un chico amable, una chica amable; un pantalón azul, una camisa azul."),
+    TX("Mehrzahl wie beim Nomen: -s nach Vokal, -es nach Konsonant: azul → azules."),
+    EX(("Los zapatos son negros.", "Die Schuhe sind schwarz."), ("Mi casa es muy bonita.", "Mein Haus ist sehr schön."), ("Tengo dos camisas azules.", "Ich habe zwei blaue Hemden.")),
+    TX("Ein paar stehen gern vor dem Nomen: buen (gut) und mal (schlecht) verkürzt: un buen día, un mal día."),
+], [19, 27], [
+    Q("„Eine rote Bluse“: una blusa ___", ["roja", "rojo", "rojas"], 0),
+    Q("„Zwei grüne Hemden“: dos camisas ___", ["verdes", "verde", "verdas"], 0),
+    Q("„Ein netter Mann, eine nette Frau“", ["amable – amable", "amablo – amabla", "amable – amabla"], 0, "Auf -e: gleiche Form."),
+    Q("Wo steht das Adjektiv meistens?", ["Nach dem Nomen", "Vor dem Nomen", "Am Satzende"], 0),
+    Q("„Ein guter Tag“", ["un buen día", "un bueno día", "un día buen"], 0),
+])
+
+topic("ser-estar", "ser oder estar?", "⚖️", 6,
+      "Beide heißen „sein“. ser beschreibt, wer oder was etwas ist. estar sagt, wo etwas ist oder wie es gerade ist.", [
+    TB(["", "ser", "estar"], [("yo", "soy", "estoy"), ("tú", "eres", "estás"), ("él / ella / usted", "es", "está"), ("nosotros", "somos", "estamos"), ("ellos / ustedes", "son", "están")], speak=(1, 2)),
+    TX("ser: Herkunft, Beruf, Charakter, Aussehen, Uhrzeit. Eher dauerhaft."),
+    EX(("Soy de Austria.", "Ich bin aus Österreich."), ("Es médica.", "Sie ist Ärztin."), ("Andrés es simpático.", "Andrés ist nett."), ("Son las tres.", "Es ist drei Uhr.")),
+    TX("estar: Ort und Zustand, auch Gefühle. Eher vorübergehend."),
+    EX(("El banco está a la derecha.", "Die Bank ist rechts."), ("Estoy cansado.", "Ich bin müde."), ("Hoy está triste.", "Heute ist er traurig."), ("Estoy de vacaciones.", "Ich bin im Urlaub.")),
+    TX("Achtung, Bedeutungswechsel: Es aburrido = er ist langweilig, está aburrido = ihm ist langweilig. Es listo = er ist klug, está listo = er ist fertig."),
+], [2, 6, 27, 36], [
+    Q("„Ich bin müde.“", ["Estoy cansado.", "Soy cansado."], 0, "Zustand: estar."),
+    Q("„Wir sind aus Wien.“", ["Somos de Viena.", "Estamos de Viena."], 0, "Herkunft: ser."),
+    Q("„Wo ist das Bad?“", ["¿Dónde está el baño?", "¿Dónde es el baño?"], 0, "Ort: estar."),
+    Q("„Er ist Mechaniker.“", ["Es mecánico.", "Está mecánico."], 0, "Beruf: ser."),
+    Q("„Die Arepa ist fertig.“", ["La arepa está lista.", "La arepa es lista."], 0, "estar listo = fertig."),
+])
+
+topic("praesens", "Gegenwart (presente)", "▶️", 12,
+      "Die Endung zeigt die Person. Deshalb lässt man yo, tú usw. meistens weg: Hablo español.", [
+    TB(["", "-ar: hablar", "-er: comer", "-ir: vivir"], [("yo", "hablo", "como", "vivo"), ("tú", "hablas", "comes", "vives"), ("él / ella / usted", "habla", "come", "vive"),
+        ("nosotros", "hablamos", "comemos", "vivimos"), ("ellos / ustedes", "hablan", "comen", "viven")], speak=(1, 2, 3)),
+    TX("Stammwechsel: Bei manchen Verben ändert sich der Stamm, außer bei nosotros. o → ue (poder: puedo, puedes … podemos), e → ie (querer: quiero … queremos), e → i (pedir: pido … pedimos)."),
+    EX(("¿Puedes mañana?", "Kannst du morgen?"), ("Queremos ir a la playa.", "Wir wollen an den Strand."), ("Duermo mal.", "Ich schlafe schlecht.")),
+    TX("Ich-Form auf -go: tener → tengo, hacer → hago, salir → salgo, poner → pongo, decir → digo, venir → vengo."),
+    TX("Ganz unregelmäßig: ser (soy), estar (estoy), ir (voy), dar (doy), saber (sé), ver (veo). Alle Formen: siehe Verbtabellen."),
+    TX("In Lateinamerika sagt man für „ihr“ immer ustedes, mit der Form von ellos: ¿Ustedes vienen? Die Form vosotros brauchst du nicht."),
+], [7, 11, 12], [
+    Q("„Wir wohnen in Wien.“", ["Vivimos en Viena.", "Vivemos en Viena.", "Vivamos en Viena."], 0),
+    Q("„Ich kann nicht.“", ["No puedo.", "No podo.", "No pueda."], 0, "o → ue"),
+    Q("„Ich mache Arepas.“", ["Hago arepas.", "Haco arepas.", "Hace arepas."], 0, "Ich-Form auf -go."),
+    Q("„Ihr kommt mit?“ (Lateinamerika)", ["¿Ustedes vienen?", "¿Vosotros venís?", "¿Ustedes venimos?"], 0),
+    Q("„Wir wollen tanzen.“", ["Queremos bailar.", "Quieremos bailar.", "Quiero bailar."], 0, "Bei nosotros kein Stammwechsel."),
+])
+
+topic("indefinido", "Vergangenheit (indefinido)", "⏮️", 25,
+      "Für abgeschlossene Ereignisse: gestern, letzte Woche, 2020. In Lateinamerika die übliche Vergangenheit, auch für „heute habe ich …“.", [
+    TB(["", "-ar: hablar", "-er: comer", "-ir: vivir"], [("yo", "hablé", "comí", "viví"), ("tú", "hablaste", "comiste", "viviste"), ("él / ella / usted", "habló", "comió", "vivió"),
+        ("nosotros", "hablamos", "comimos", "vivimos"), ("ellos / ustedes", "hablaron", "comieron", "vivieron")], speak=(1, 2, 3)),
+    TX("Der Akzent zählt: hablo (ich spreche) ↔ habló (er sprach)."),
+    TX("Schreibung: -car → -qué, -gar → -gué, -zar → -cé in der Ich-Form: busqué, llegué, pagué, empecé."),
+    TB(["", "ser / ir", "estar", "tener", "hacer"], [("yo", "fui", "estuve", "tuve", "hice"), ("tú", "fuiste", "estuviste", "tuviste", "hiciste"), ("él / ella / usted", "fue", "estuvo", "tuvo", "hizo"),
+        ("nosotros", "fuimos", "estuvimos", "tuvimos", "hicimos"), ("ellos / ustedes", "fueron", "estuvieron", "tuvieron", "hicieron")], speak=(1, 2, 3, 4)),
+    TX("ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la playa (ich ging) – Fue un placer (es war)."),
+    EX(("Ayer trabajé mucho.", "Gestern habe ich viel gearbeitet."), ("¿Qué hiciste el sábado?", "Was hast du am Samstag gemacht?"), ("Llegamos a las ocho.", "Wir sind um acht angekommen.")),
+], [13, 23, 25], [
+    Q("„Gestern habe ich gegessen.“", ["Ayer comí.", "Ayer comé.", "Ayer como."], 0),
+    Q("„Ich bin um acht angekommen.“", ["Llegué a las ocho.", "Llegé a las ocho.", "Llegó a las ocho."], 0, "-gar → -gué"),
+    Q("„Er hat gesprochen.“", ["habló", "hablo", "hablé"], 0),
+    Q("„Wir waren am Strand.“", ["Estuvimos en la playa.", "Estamos en la playa.", "Estábamos playa."], 0),
+    Q("„Was hast du gemacht?“", ["¿Qué hiciste?", "¿Qué haciste?", "¿Qué hizo tú?"], 0),
+])
+
+topic("imperfecto", "Imperfekt und Indefinido", "🎞️", 29,
+      "Beim Erzählen arbeiten zwei Vergangenheiten zusammen: das Imperfekt für die Bühne, das Indefinido für die Handlung.", [
+    TB(["", "-ar: hablar", "-er/-ir: comer"], [("yo", "hablaba", "comía"), ("tú", "hablabas", "comías"), ("él / ella / usted", "hablaba", "comía"),
+        ("nosotros", "hablábamos", "comíamos"), ("ellos / ustedes", "hablaban", "comían")], speak=(1, 2)),
+    TX("Nur drei Ausnahmen: ser (era), ir (iba), ver (veía)."),
+    TX("Imperfekt: wie es war, was man immer tat, was gerade lief. Signalwörter: antes, siempre, todos los días, de niño."),
+    TX("Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repente, una vez, en 2020."),
+    EX(("De niño vivía en el campo.", "Als Kind wohnte ich auf dem Land."), ("Estaba en la playa cuando empezó a llover.", "Ich war am Strand, als es zu regnen begann."),
+       ("Hacía sol y había mucha gente.", "Die Sonne schien, und es waren viele Leute da.")),
+], [26, 29, 30], [
+    Q("„Als Kind spielte ich Fußball.“", ["De niño jugaba fútbol.", "De niño jugué fútbol."], 0, "Gewohnheit: Imperfekt."),
+    Q("„Plötzlich kam Andrés.“", ["De repente llegó Andrés.", "De repente llegaba Andrés."], 0, "Ereignis: Indefinido."),
+    Q("Imperfekt von „ir“, yo:", ["iba", "fui", "iría"], 0),
+    Q("„Es war heiß.“ (Hintergrund)", ["Hacía calor.", "Hizo calor ayer una vez."], 0),
+    Q("„Ich schlief, als das Telefon klingelte.“", ["Dormía cuando sonó el teléfono.", "Dormí cuando sonaba el teléfono."], 0),
+])
+
+topic("zukunft", "Zukunft", "⏭️", 34,
+      "Zwei Wege in die Zukunft: ir a + Infinitiv für Pläne (im Alltag am häufigsten) und das Futur für Vorhersagen und feste Vorsätze.", [
+    TX("ir a + Infinitiv: voy a comer, vas a ver, vamos a bailar."),
+    EX(("Mañana voy a trabajar.", "Morgen werde ich arbeiten."), ("¿Qué vas a hacer?", "Was hast du vor?")),
+    TB(["", "regelmäßig: hablar", "tener", "hacer", "poder"], [("yo", "hablaré", "tendré", "haré", "podré"), ("tú", "hablarás", "tendrás", "harás", "podrás"),
+        ("él / ella / usted", "hablará", "tendrá", "hará", "podrá"), ("nosotros", "hablaremos", "tendremos", "haremos", "podremos"), ("ellos / ustedes", "hablarán", "tendrán", "harán", "podrán")], speak=(1, 2, 3, 4)),
+    TX("Das Futur hängt die Endung an den ganzen Infinitiv: hablar + é. Unregelmäßige Stämme: tendr-, har-, podr-, querr-, vendr-, dir-, sabr-, pondr-, saldr-."),
+    EX(("El próximo año viajaré a Venezuela.", "Nächstes Jahr werde ich nach Venezuela reisen."), ("Mañana lloverá.", "Morgen wird es regnen.")),
+], [10, 34], [
+    Q("„Morgen werde ich arbeiten.“ (Plan)", ["Mañana voy a trabajar.", "Mañana voy trabajar.", "Mañana trabajaba."], 0),
+    Q("Futur von „tener“, yo:", ["tendré", "teneré", "tuve"], 0),
+    Q("„Wir werden reisen.“", ["Viajaremos.", "Viajamos ayer.", "Viajaramos."], 0),
+    Q("Futur von „hacer“, él:", ["hará", "hacerá", "hizo"], 0),
+    Q("Was ist im Alltag häufiger für Pläne?", ["ir a + Infinitiv", "Futur", "Imperfekt"], 0),
+])
+
+topic("befehl", "Befehlsform", "👉", 24,
+      "Aufforderungen an tú (Freunde) und usted (höflich).", [
+    TX("tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé."),
+    TX("usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo → hable, tengo → tenga, salgo → salga."),
+    TB(["Verb", "tú", "usted"], [("hablar", "habla", "hable"), ("esperar", "espera", "espere"), ("comer", "come", "coma"), ("tener", "ten", "tenga"), ("venir", "ven", "venga"),
+        ("hacer", "haz", "haga"), ("ir", "ve", "vaya"), ("decir", "di", "diga")], speak=(1, 2)),
+    TX("Pronomen hängen sich hinten an, oft mit Akzent: llámame, escríbeme, espérame."),
+    EX(("¡Llámame mañana!", "Ruf mich morgen an!"), ("Pare aquí, por favor.", "Halten Sie hier, bitte."), ("Siga derecho.", "Fahren Sie geradeaus.")),
+], [17, 24, 37], [
+    Q("„Komm!“ (tú)", ["¡Ven!", "¡Viene!", "¡Venga tú!"], 0),
+    Q("„Warten Sie!“ (usted)", ["¡Espere!", "¡Espera!", "¡Esperar!"], 0),
+    Q("„Ruf mich an!“", ["¡Llámame!", "¡Me llama!", "¡Llama me!"], 0),
+    Q("„Mach es!“ (tú)", ["¡Hazlo!", "¡Hácelo!", "¡Hago!"], 0),
+    Q("„Sagen Sie mir …“ (usted)", ["Dígame …", "Dime …", "Decir me …"], 0),
+])
+
+topic("wunsch", "Wunschform (subjuntivo)", "🌠", 32,
+      "Nach Wünschen und Hoffnungen steht eine eigene Verbform. Für den Anfang reichen drei Auslöser: ojalá, espero que und ¡que …!", [
+    TX("Bildung: Ich-Form der Gegenwart, -o weg, dann die „falsche“ Endung: -ar → -e, -er/-ir → -a."),
+    TB(["", "hablar", "tener", "ser", "ir"], [("yo", "hable", "tenga", "sea", "vaya"), ("tú", "hables", "tengas", "seas", "vayas"), ("él / ella / usted", "hable", "tenga", "sea", "vaya"),
+        ("nosotros", "hablemos", "tengamos", "seamos", "vayamos"), ("ellos / ustedes", "hablen", "tengan", "sean", "vayan")], speak=(1, 2, 3, 4)),
+    EX(("¡Ojalá haga sol!", "Hoffentlich scheint die Sonne!"), ("Espero que estés bien.", "Ich hoffe, es geht dir gut."), ("¡Que te mejores!", "Gute Besserung!"), ("¡Que tengas un buen día!", "Hab einen schönen Tag!")),
+    TX("Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, ¡Que disfrutes!, ¡Que descanses!"),
+], [32, 35], [
+    Q("„Hoffentlich regnet es nicht!“", ["¡Ojalá no llueva!", "¡Ojalá no llueve!"], 0),
+    Q("„Ich hoffe, es gefällt dir.“", ["Espero que te guste.", "Espero que te gusta."], 0),
+    Q("Wunschform von „tener“, tú:", ["tengas", "tienes", "tenes"], 0),
+    Q("„Gute Besserung!“", ["¡Que te mejores!", "¡Que te mejoras!"], 0),
+    Q("Wunschform von „ir“, nosotros:", ["vayamos", "vamos", "íbamos"], 0),
+])
+
+topic("pronomen", "Pronomen: me, te, lo, le, se", "🧩", 19,
+      "Kurze Wörter für „mich, dich, ihn, ihm“. Sie stehen vor dem Verb, beim Infinitiv und bei Befehlen hinten dran.", [
+    TB(["", "Akkusativ (wen?)", "Dativ (wem?)"], [("mich / mir", "me", "me"), ("dich / dir", "te", "te"), ("ihn, sie, es / ihm, ihr", "lo, la", "le"),
+        ("uns", "nos", "nos"), ("sie / ihnen", "los, las", "les")], speak=(1, 2)),
+    EX(("¿El pasaporte? Lo tengo.", "Der Pass? Ich habe ihn."), ("Le escribo a mi mamá.", "Ich schreibe meiner Mama."), ("Quiero comprarla.", "Ich will es kaufen."), ("¡Llámame!", "Ruf mich an!")),
+    TX("Zwei auf einmal: Dativ zuerst. Aus le + lo wird se lo: Se lo doy (ich gebe es ihm)."),
+    TX("gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me duele, me encanta, me queda."),
+], [8, 19, 22], [
+    Q("„Die Tickets? Ich habe sie.“", ["¿Los boletos? Los tengo.", "¿Los boletos? Les tengo.", "¿Los boletos? Lo tengo."], 0),
+    Q("„Ich schreibe ihm.“", ["Le escribo.", "Lo escribo.", "Me escribo."], 0, "Wem? → le"),
+    Q("„Ich mag Arepas.“", ["Me gustan las arepas.", "Me gusta las arepas.", "Yo gusto las arepas."], 0),
+    Q("„Ich gebe es ihm.“", ["Se lo doy.", "Le lo doy.", "Lo le doy."], 0),
+    Q("„Mir tun die Füße weh.“", ["Me duelen los pies.", "Me duele los pies.", "Duelo los pies."], 0),
+])
+
+topic("praepositionen", "Präpositionen: a, en, de, por, para", "🔀", 24,
+      "Kleine Wörter, große Wirkung. Die fünf wichtigsten im Überblick.", [
+    TB(["", "wofür", "Beispiel"], [("a", "Richtung, Uhrzeit, Personen als Objekt", "Voy a Caracas. A las ocho. Visito a mi mamá."),
+        ("en", "Ort, Verkehrsmittel, Monat", "Estoy en casa. En bus. En mayo."), ("de", "Herkunft, Besitz, Material", "Soy de Viena. La casa de Rosa. De queso."),
+        ("para", "Ziel, Empfänger, Zweck, Frist", "Para Mérida. Para ti. Para aprender."), ("por", "Weg, Mittel, Grund, Tageszeit, Preis", "Por el centro. Por WhatsApp. Gracias por todo. Por la tarde.")], speak=(2,)),
+    TX("Das „persönliche a“: Wenn eine Person das Objekt ist, steht a davor: Visito a mi familia. Conozco a Andrés. Bei Dingen nicht: Visito Mérida."),
+    TX("Mit Verkehrsmitteln en, ohne Artikel: en bus, en taxi, en carro. Aber zu Fuß: a pie."),
+    EX(("Un boleto para Mérida.", "Ein Ticket nach Mérida."), ("Te llamo por la noche.", "Ich ruf dich am Abend an."), ("Una arepa de queso.", "Eine Käse-Arepa.")),
+], [6, 10, 17], [
+    Q("„Ich besuche meine Familie.“", ["Visito a mi familia.", "Visito mi familia.", "Visito en mi familia."], 0, "Persönliches a."),
+    Q("„Mit dem Bus.“", ["En bus.", "Con el bus.", "Por bus."], 0),
+    Q("„Danke für alles.“", ["Gracias por todo.", "Gracias para todo."], 0),
+    Q("„Ein Geschenk für dich.“", ["Un regalo para ti.", "Un regalo por ti."], 0),
+    Q("„Im Mai.“", ["En mayo.", "A mayo.", "De mayo."], 0),
+])
+
+topic("fragen", "Fragewörter", "❓", 7,
+      "Fragewörter haben immer einen Akzent. Fragen beginnen mit ¿ und enden mit ?.", [
+    TB(["Spanisch", "Deutsch", "Beispiel"], [("¿qué?", "was?", "¿Qué haces?"), ("¿quién?", "wer?", "¿Quién habla?"), ("¿dónde?", "wo?", "¿Dónde vives?"), ("¿adónde?", "wohin?", "¿Adónde vas?"),
+        ("¿de dónde?", "woher?", "¿De dónde eres?"), ("¿cuándo?", "wann?", "¿Cuándo es tu cumpleaños?"), ("¿cómo?", "wie?", "¿Cómo estás?"), ("¿cuánto?", "wie viel?", "¿Cuánto cuesta?"),
+        ("¿por qué?", "warum?", "¿Por qué estudias español?"), ("¿cuál?", "welcher?", "¿Cuál es tu número?")], speak=(2,)),
+    TX("Antwort auf ¿por qué? ist porque (weil), zusammengeschrieben und ohne Akzent."),
+    TX("Ja-Nein-Fragen haben oft die Wortstellung eines Aussagesatzes. Die Frage hört man nur an der Satzmelodie: ¿Tienes hermanos?"),
+], [2, 7, 12], [
+    Q("„Woher bist du?“", ["¿De dónde eres?", "¿Dónde eres?", "¿Adónde eres?"], 0),
+    Q("„Wohin gehst du?“", ["¿Adónde vas?", "¿Dónde vas?", "¿Cuándo vas?"], 0),
+    Q("„Warum?“ – „Weil …“", ["¿Por qué? – Porque …", "¿Porque? – Por qué …"], 0),
+    Q("„Wie viel kostet das?“", ["¿Cuánto cuesta?", "¿Cuándo cuesta?", "¿Cómo cuesta?"], 0),
+    Q("„Welche ist deine Nummer?“", ["¿Cuál es tu número?", "¿Qué es tu número?"], 0, "Bei Auswahl aus mehreren: cuál."),
+])
+
+topic("vergleich", "Vergleichen und Steigern", "📏", 38,
+      "Mehr, weniger, genauso, am meisten.", [
+    TB(["", "Spanisch", "Beispiel"], [("größer als", "más … que", "Caracas es más grande que Acarigua."), ("kleiner als", "menos … que", "Es menos caro que el taxi."),
+        ("so … wie", "tan … como", "No es tan difícil como el ruso."), ("der/die … -ste", "el/la más …", "Es la cascada más alta del mundo."), ("sehr, super", "-ísimo", "La playa es bonitísima.")], speak=(2,)),
+    TX("Unregelmäßig: bueno → mejor (besser), malo → peor (schlechter), el mejor (der beste)."),
+    TX("Bei -ísimo fällt der Endvokal weg: alto → altísimo, rico → riquísimo (c → qu), largo → larguísimo (g → gu)."),
+], [27, 38], [
+    Q("„Mérida ist schöner als Caracas.“", ["Mérida es más bonita que Caracas.", "Mérida es más bonita como Caracas."], 0),
+    Q("„Der Kaffee hier ist besser.“", ["El café aquí es mejor.", "El café aquí es más bueno que."], 0),
+    Q("„So groß wie ich.“", ["tan alto como yo", "tan alto que yo", "más alto como yo"], 0),
+    Q("„Superlecker“", ["riquísimo", "ricoísimo", "ricísimo"], 0),
+    Q("„Der höchste Wasserfall der Welt“", ["la cascada más alta del mundo", "la cascada más alta en el mundo de", "la más cascada alta"], 0),
+])
+
+topic("gerundium", "Gerade jetzt: estar + -ando", "⏳", 21,
+      "Was gerade in diesem Moment passiert.", [
+    TB(["Verb", "Gerundium", "Beispiel"], [("hablar", "hablando", "Estoy hablando por teléfono."), ("comer", "comiendo", "Estamos comiendo."), ("vivir", "viviendo", "Ahora estoy viviendo en Viena."),
+        ("leer", "leyendo", "Está leyendo un libro."), ("dormir", "durmiendo", "Andrés está durmiendo."), ("decir", "diciendo", "¿Qué estás diciendo?")], speak=(2,)),
+    TX("Bildung: -ar → -ando, -er/-ir → -iendo. Ein paar ändern den Stamm wie im Indefinido: dormir → durmiendo, pedir → pidiendo, decir → diciendo."),
+    TX("Nur für das, was gerade läuft. Für Gewohnheiten die normale Gegenwart: Trabajo en un banco (immer), Estoy trabajando (gerade jetzt)."),
+], [21], [
+    Q("„Ich esse gerade.“", ["Estoy comiendo.", "Estoy comando.", "Soy comiendo."], 0),
+    Q("Gerundium von „dormir“:", ["durmiendo", "dormiendo", "duermiendo"], 0),
+    Q("„Was machst du gerade?“", ["¿Qué estás haciendo?", "¿Qué eres haciendo?", "¿Qué haces haciendo?"], 0),
+    Q("Gerundium von „leer“:", ["leyendo", "leiendo", "leendo"], 0),
+    Q("„Ich arbeite (immer) in einer Bank.“", ["Trabajo en un banco.", "Estoy trabajando en un banco siempre."], 0),
+])
+
+OUT.parent.mkdir(parents=True, exist_ok=True)
+OUT.write_text(json.dumps(TOPICS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+print("geschrieben:", OUT, len(TOPICS), "Themen")

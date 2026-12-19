@@ -1,0 +1,59 @@
+package app.hablapana.core
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+import kotlin.random.Random
+
+class GrammarTest {
+    private val dir by lazy { File(System.getProperty("contentDir") ?: error("contentDir nicht gesetzt")).parentFile.resolve("grammar") }
+    private val book by lazy { Content.json.decodeFromString(VerbBook.serializer(), dir.resolve("verbs.json").readText()) }
+    private val topics by lazy {
+        Content.json.decodeFromString(kotlinx.serialization.builtins.ListSerializer(GrammarTopic.serializer()), dir.resolve("topics.json").readText())
+    }
+
+    private fun form(inf: String, tense: String, i: Int) = book.verbs.first { it.infinitive == inf }.forms.getValue(tense)[i]
+
+    @Test fun `25 Verben mit allen Formen`() {
+        assertEquals(25, book.verbs.size)
+        assertEquals(5, book.persons.size)
+        book.verbs.forEach { v ->
+            book.tenses.forEach { t ->
+                val f = v.forms[t.id] ?: error("${v.infinitive}: ${t.id} fehlt")
+                assertEquals("${v.infinitive}/${t.id}", if (t.id.startsWith("imperativo")) 1 else 5, f.size)
+                assertTrue(f.all { it.isNotBlank() })
+            }
+        }
+    }
+
+    @Test fun `Stichproben bekannter Formen`() {
+        assertEquals("tuvimos", form("tener", "indefinido", 3))
+        assertEquals("iba", form("ir", "imperfecto", 0))
+        assertEquals("podré", form("poder", "futuro", 0))
+        assertEquals("pidió", form("pedir", "indefinido", 2))
+        assertEquals("empecé", form("empezar", "indefinido", 0))
+        assertEquals("busque", form("buscar", "subjuntivo", 0))
+        assertEquals("sé", form("ser", "imperativo_tu", 0))
+        assertEquals("haga", form("hacer", "imperativo_usted", 0))
+        assertEquals("duermen", form("dormir", "presente", 4))
+        assertEquals("conozco", form("conocer", "presente", 0))
+        assertEquals("hablábamos", form("hablar", "imperfecto", 3))
+        assertEquals("vivieron", form("vivir", "indefinido", 4))
+    }
+
+    @Test fun `Themen sind gültig`() {
+        assertEquals(14, topics.size)
+        val problems = topics.flatMap { Grammar.validate(it) }
+        assertTrue(problems.joinToString("\n"), problems.isEmpty())
+    }
+
+    @Test fun `Trainer fragt nur Zeiten ab, die schon dran waren`() {
+        val early = ConjugationTrainer.round(book, 12, Random(1))
+        assertEquals(ConjugationTrainer.ROUND, early.size)
+        assertTrue(early.all { it.de.contains("Gegenwart") })
+        val all = ConjugationTrainer.round(book, 40, Random(2), n = 40)
+        assertEquals(4, all.map { it.de.substringAfterLast(" · ") }.toSet().size)
+        assertTrue(all.all { p -> p.alt.first() == p.es.substringAfter(" ") })
+    }
+}

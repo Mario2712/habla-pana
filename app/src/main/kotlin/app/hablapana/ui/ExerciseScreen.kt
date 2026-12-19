@@ -35,6 +35,7 @@ import androidx.compose.ui.unit.dp
 import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
+import app.hablapana.core.ConjugationTrainer
 import app.hablapana.core.DailyMix
 import app.hablapana.core.Dictation
 import app.hablapana.core.DailyTask
@@ -64,6 +65,18 @@ fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         title = "🧱 Satzbaukasten · alle Muster",
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = { Patterns.mixAll(lessons) },
+        onExit = onExit,
+    )
+}
+
+/** Konjugationstrainer: Verbformen der Zeiten, die schon dran waren. */
+@Composable
+fun ConjugationScreen(app: HablaApp, upTo: Int, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = "🏋️ Konjugationstrainer",
+        names = emptySet(),
+        makeTasks = { ConjugationTrainer.round(app.grammar.verbs, upTo) },
         onExit = onExit,
     )
 }

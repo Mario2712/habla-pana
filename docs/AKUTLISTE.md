@@ -14,6 +14,12 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 8. [x] **Statistik:** Lernminuten pro Woche, sichere Wörter, gespielte Szenen, Fehlerquote im Mix
 9. [x] **Übernahme in `main`:** Pull Request #1 übernommen
 
+10. [x] **Grammatikecke und Konjugationstrainer:** Nachschlagewerk nach Themen (Verben, ser/estar, Pronomen, Präpositionen …), vollständige Tabellen der wichtigsten 25 Verben, Kurztest pro Thema, Trainer für Verbformen
+11. [ ] **Fragen stellen:** Antwort vorgegeben, Frage bilden (Vivo en Viena → ¿Dónde vives?)
+12. [ ] **Mehr Personen:** zusätzliche Umbau-Aufgaben mit nosotros, ustedes, ellos
+13. [ ] **Zahlen hören:** Preise, Uhrzeiten, Telefonnummern, Daten in normalem Tempo heraushören
+14. [ ] **Fehlerjagd:** typische Fehler Deutschsprachiger finden (ser/estar, gustar, Artikel, falsche Freunde)
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`) und Geschichten (`geschichten.md`)

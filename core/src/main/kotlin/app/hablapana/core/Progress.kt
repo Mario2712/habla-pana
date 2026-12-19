@@ -46,11 +46,17 @@ data class Progress(
     val scenes: Map<String, Long> = emptyMap(),
     /** Geschichte → Tag, an dem sie zuletzt gehört wurde */
     val stories: Map<String, Long> = emptyMap(),
+    /** Grammatikecke: Thema → bestes Ergebnis im Kurztest (richtige von 5) */
+    val grammar: Map<String, Int> = emptyMap(),
     /** Gemeldete Stellen („Stimmt nicht“) */
     val reports: List<Report> = emptyList(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
+    /** Höchste abgeschlossene Hauptlektion (für Trainer und Grammatikecke); 40, wenn alles freigeschaltet ist */
+    fun reachedLesson(lessons: List<Lesson>): Int =
+        if (settings.unlockAll) 40 else lessons.filter { isCompleted(it.id) && !it.isToolbox }.maxOfOrNull { it.number } ?: 0
+
     /** Sicherung empfohlen: schon etwas gelernt und seit 30 Tagen (oder nie) gesichert */
     fun backupDue(today: Long): Boolean = completed.size >= 2 && (lastBackup < 0 || today - lastBackup >= 30)
 
