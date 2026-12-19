@@ -268,7 +268,10 @@
   {
    "type": "practice",
    "de": "Was wirst du machen?",
-   "es": "¿Qué harás?"
+   "es": "¿Qué harás?",
+   "alt": [
+    "¿Qué vas a hacer?"
+   ]
   },
   {
    "type": "practice",

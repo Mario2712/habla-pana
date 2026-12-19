@@ -88,7 +88,7 @@ Frage: Wie sagst du, was du vorhast? → voy a + Verb in der Grundform. Die Zuku
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 11 | Ich werde arbeiten. | **Voy a trabajar.** |  |  |
-| 12 | Was wirst du machen? | **¿Qué vas a hacer?** |  |  |
+| 12 | Was wirst du machen? | **¿Qué vas a hacer?** | ¿Qué harás? |  |
 | 13 | Am Samstag werde ich tanzen. | **El sábado voy a bailar.** |  |  |
 | 14 | Wir werden an den Strand gehen. | **Vamos a ir a la playa.** |  |  |
 | 15 | Andrés wird mit Carmen sprechen. | **Andrés va a hablar con Carmen.** |  |  |

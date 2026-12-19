@@ -65,4 +65,16 @@ class AnswerMatcherTest {
         assertTrue(AnswerMatcher.acceptsResponse(listOf("sí, trabajé mucho"), listOf("si", "no", "trabaje")))
         assertTrue(!AnswerMatcher.acceptsResponse(listOf("bueno, buenas noches"), listOf("si", "no", "trabaje")))
     }
+
+    @Test fun `große Zahlen und Uhrzeiten aus der Spracherkennung`() {
+        val ok = AnswerMatcher.Verdict.CORRECT
+        assertEquals(ok, AnswerMatcher.check(listOf("Cuesta 150 pesos"), listOf("Cuesta ciento cincuenta pesos.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("Nací en 1990"), listOf("Nací en mil novecientos noventa.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("cuesta 1.250 bolívares"), listOf("Cuesta mil doscientos cincuenta bolívares.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("son las 3:15"), listOf("Son las tres y cuarto.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("son las 2:45"), listOf("Son las tres menos cuarto.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("es la 1:30"), listOf("Es la una y media.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("a las 20:00"), listOf("A las ocho.")).verdict)
+        assertEquals("dieciseis", AnswerMatcher.normalize("16"))
+    }
 }

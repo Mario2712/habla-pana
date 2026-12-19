@@ -54,7 +54,7 @@ Frage: Was haben viajaré, hablaré und será gemeinsam? → Die Endung -é oder
 | 5 | In zehn Jahren werde ich in Mérida wohnen. | **En diez años viviré en Mérida.** |  |  |
 | 6 | Das wird schön. | **Será bonito.** |  |  |
 | 7 | Ich werde Zeit haben. | **Tendré tiempo.** |  |  |
-| 8 | Was wirst du machen? | **¿Qué harás?** |  |  |
+| 8 | Was wirst du machen? | **¿Qué harás?** | ¿Qué vas a hacer? |  |
 | 9 | Wir werden sehen. | **Ya veremos.** |  |  |
 | 10 | Morgen wird es regnen. | **Mañana lloverá.** | Mañana va a llover. |  |
 

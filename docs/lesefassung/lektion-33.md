@@ -59,7 +59,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 7 | Wie alt wirst du? | **¿Cuántos años cumples?** |  |  |
 | 8 | Ich werde vierzig. | **Cumplo cuarenta años.** |  |  |
 | 9 | Das ist für dich, ein Geschenk. | **Es para ti, un regalo.** |  |  |
-| 10 | Das ist für Sie. | **Es para usted.** |  |  |
+| 10 | Das ist für Sie. | **Es para usted.** | Esto es para usted. |  |
 
 🧱 **Satzbaukasten „Glückwünsche“:** ¡Feliz + Anlass!  
 Muster: **¡Feliz {x}!** = {x}!  

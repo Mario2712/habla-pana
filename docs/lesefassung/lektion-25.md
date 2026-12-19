@@ -45,7 +45,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 |---|---|---|---|---|
 | 4 | Danke für die Einladung. | **Gracias por la invitación.** |  |  |
 | 5 | Was für ein schönes Haus! | **¡Qué casa tan bonita!** |  |  |
-| 6 | Das ist für Sie. | **Esto es para usted.** |  |  |
+| 6 | Das ist für Sie. | **Esto es para usted.** | Es para usted. |  |
 | 7 | Das ist für dich. | **Esto es para ti.** |  |  |
 
 ## Ich würde gern …

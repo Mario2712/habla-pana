@@ -18,14 +18,37 @@ object AnswerMatcher {
     private val nonWord = Regex("[^\\p{L}\\p{N} ]")
     private val spaces = Regex("\\s+")
 
-    private val digits = Regex("\\b\\d{1,3}\\b")
+    private val digits = Regex("\\b\\d{1,6}\\b")
+    /** 1.250 oder 1,250 (Tausendertrennzeichen) → 1250 */
+    private val thousands = Regex("\\b(\\d{1,3})[.,](\\d{3})\\b")
+    /** Uhrzeit wie 3:15 oder 20:45 */
+    private val clock = Regex("\\b(\\d{1,2}):(\\d{2})\\b")
 
-    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen; Ziffern bis 100 als spanische Wörter. */
+    /**
+     * Uhrzeit, wie man sie sagt: 3:15 → tres y cuarto, 3:30 → tres y media, 2:45 → tres menos cuarto,
+     * 8:00 → ocho, 1:10 → una y diez. 24-Stunden-Zeiten werden auf 12 Stunden umgerechnet.
+     */
+    fun clockWords(h: Int, m: Int): String? {
+        if (h !in 0..23 || m !in 0..59) return null
+        fun hour(x: Int): String { val h12 = ((x + 11) % 12) + 1; return if (h12 == 1) "una" else SpanishNumbers.words(h12) }
+        return when {
+            m == 0 -> hour(h)
+            m == 15 -> "${hour(h)} y cuarto"
+            m == 30 -> "${hour(h)} y media"
+            m == 45 -> "${hour(h + 1)} menos cuarto"
+            m < 30 -> "${hour(h)} y ${SpanishNumbers.words(m)}"
+            else -> "${hour(h + 1)} menos ${SpanishNumbers.words(60 - m)}"
+        }
+    }
+
+    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen; Ziffern (bis 999 999) und Uhrzeiten als spanische Wörter. */
     fun normalize(s: String): String {
         val lower = s.lowercase(Locale.ROOT)
-        val noAccents = Normalizer.normalize(lower, Normalizer.Form.NFD).replace(marks, "")
-        val words = noAccents.replace(digits) { m -> numberWords(m.value.toInt()) ?: m.value }
-        return words.replace(nonWord, " ").replace(spaces, " ").trim()
+        val grouped = lower.replace(thousands) { m -> m.groupValues[1] + m.groupValues[2] }
+        val timed = grouped.replace(clock) { m -> clockWords(m.groupValues[1].toInt(), m.groupValues[2].toInt()) ?: m.value }
+        val words = timed.replace(digits) { m -> m.value.toIntOrNull()?.takeIf { it <= 999_999 }?.let { SpanishNumbers.words(it) } ?: m.value }
+        val noAccents = Normalizer.normalize(words, Normalizer.Form.NFD).replace(marks, "")
+        return noAccents.replace(nonWord, " ").replace(spaces, " ").trim()
     }
 
     private val small = listOf(

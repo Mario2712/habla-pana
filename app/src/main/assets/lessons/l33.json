@@ -274,7 +274,10 @@
   {
    "type": "practice",
    "de": "Das ist für Sie.",
-   "es": "Es para usted."
+   "es": "Es para usted.",
+   "alt": [
+    "Esto es para usted."
+   ]
   },
   {
    "type": "pattern",

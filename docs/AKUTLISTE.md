@@ -38,6 +38,11 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 29. [x] **Modus „Nur hören“:** Lösung bei Sprechübungen erst vorspielen, Text auf Antippen
 30. [x] **Nächster Schritt nach der Lektion:** passende Szene, Geschichte oder Übungsmix direkt anbieten
 
+31. [x] **Zahlen und Uhrzeiten beim Sprechen:** Ziffern bis 999 999 und Uhrzeiten (3:15 = tres y cuarto) richtig erkennen
+32. [x] **Mehrdeutige Aufgaben:** beide Formen gegenseitig erlauben (¿Qué vas a hacer? / ¿Qué harás?, Es / Esto es para usted)
+33. [x] **Fehlender Beispiel-Tipp** bei einer „Antworten“-Übung
+34. [ ] **Problemstellen automatisch sammeln:** hartnäckig gescheiterte Sätze mit dem Gehörten, teilbar zusammen mit den ⚑-Meldungen
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

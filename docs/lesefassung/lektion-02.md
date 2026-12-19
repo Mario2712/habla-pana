@@ -251,7 +251,7 @@ Er ist Venezolaner. · Er ist Deutscher. · ✔ Er ist Österreicher.
 Gilt als richtig, wenn die Antwort enthält: no soy de bogotá / no / soy de austria / soy de alemania. Zum Beispiel: No, no soy de Bogotá. Soy de Austria.
 
 💬 **Antworten:** Valentina fragt nach Andrés. Valentina: **¿De dónde es Andrés?**  
-Gilt als richtig, wenn die Antwort enthält: es de acarigua / de acarigua / de venezuela / es venezolano. Er ist aus Acarigua: Es de Acarigua.
+Gilt als richtig, wenn die Antwort enthält: es de acarigua / de acarigua / de venezuela / es venezolano. Er ist aus Acarigua. Zum Beispiel: Es de Acarigua, en Venezuela.
 
 💬 **Antworten:** Jemand fragt, ob du Mexikaner bist. Carmen: **¿Eres mexicano?**  
 Gilt als richtig, wenn die Antwort enthält: no soy mexicano / no / soy austriaco / soy austríaco / soy alemán. Zum Beispiel: No, soy austriaco.
