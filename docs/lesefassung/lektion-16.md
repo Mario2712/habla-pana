@@ -117,7 +117,7 @@ Bausteine: {thing}: **el aire acondicionado** = die Klimaanlage / **la ducha** =
 
 > **🇻🇪 Typisch Venezuela** In Venezuela übernachtest du oft nicht im Hotel, sondern in einer **posada.** Ein kleines, familiäres Gästehaus. Typisch in Los Roques oder in den Anden bei Mérida.
 
-> **🌎 Gut zu wissen** Steckdosen! In Venezuela, Kolumbien und Mexiko gibt es 110 bis 120 Volt. Und flache Stecker wie in den USA. Also: Adapter nicht vergessen!
+> **🌎 Gut zu wissen** Steckdosen! In Venezuela, Kolumbien und Mexiko gibt es etwa 110 bis 127 Volt. Und flache Stecker wie in den USA. Also: Adapter nicht vergessen!
 
 **Frage:** Was brauchst du in Venezuela für deine Steckdose?  
 Nichts · ✔ Einen Adapter · Ein Verlängerungskabel

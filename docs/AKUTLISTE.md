@@ -32,7 +32,7 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 23. [x] **Verständnisfragen mischen:** richtige Antwort stand meist oben
 24. [x] **Spanisch nicht mit deutscher Stimme:** spanische Ausdrücke in deutschen Erklärsätzen abtrennen
 25. [x] **Kleinigkeiten:** „Paare finden“ in Lektion 2, 3, 10; Stimme für „Todos“
-26. [ ] **Fakten prüfen:** Notrufnummern, Höhen, Zeitzone usw. im Wissenswerten gegen aktuelle Quellen
+26. [x] **Fakten prüfen:** Notrufnummern, Höhen, Zeitzone usw. im Wissenswerten gegen aktuelle Quellen
 27. [ ] **Ablenker überarbeiten:** falsche Antworten gleich lang und plausibel (≈110 Stellen)
 28. [ ] **Kapiteltest:** 15 gemischte Aufgaben pro Kapitel mit Auswertung; Schwächen in den täglichen Mix
 29. [ ] **Modus „Nur hören“:** Lösung bei Sprechübungen erst vorspielen, Text auf Antippen
