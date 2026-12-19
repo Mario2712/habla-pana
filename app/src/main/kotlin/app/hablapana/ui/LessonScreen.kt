@@ -110,7 +110,7 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
+fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit, navigate: (Screen) -> Unit = {}) {
     val progress by app.progress.state.collectAsState()
     val settings = progress.settings
     val last = lesson.steps.lastIndex
@@ -187,7 +187,7 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
         Box(Modifier.fillMaxSize().padding(padding)) {
             val r = review
             if (finished) {
-                Finished(lesson, onExit, onExercises)
+                Finished(lesson, onExit, onExercises, nextSteps(app, lesson), navigate)
             } else if (r != null && reviewPos < 0) {
                 StepLayout(buttons = {
                     BigButton("Los geht's", { reviewPos = 0 })
@@ -235,7 +235,7 @@ internal fun StepView(
         is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
         is Step.Section -> SectionStep(step, onNext, goals)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
-        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult)
+        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult, listenFirst = settings.listenFirst)
         is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
         is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext)
         is Step.Speak -> SpeakStep(step, speaker, listener, onNext)
@@ -254,6 +254,7 @@ internal fun StepView(
             onNext = onNext,
             label = step.label ?: "🔄 Umbauen",
             from = step.from,
+            listenFirst = settings.listenFirst,
             onResult = onResult,
         )
     }
@@ -392,6 +393,8 @@ internal fun PracticeStep(
     onResult: (Boolean) -> Unit = {},
     /** Beim Umbauen: der spanische Ausgangssatz, der abgewandelt wird */
     from: String? = null,
+    /** Lösung zuerst nur hören, Text erst auf Antippen */
+    listenFirst: Boolean = false,
 ) {
     val context = LocalContext.current
     val view = LocalView.current
@@ -545,6 +548,7 @@ internal fun PracticeStep(
             ResultSheet(
                 result = result,
                 es = step.es,
+                hideText = listenFirst,
                 note = step.note,
                 onReplay = { player.play { speaker.speak(step.es, Lang.ES) } },
                 onSlow = { player.play { speaker.speak(step.es, Lang.ES, slow = true) } },
@@ -585,6 +589,7 @@ private fun MicButton(listening: Boolean, level: Float, enabled: Boolean, onClic
 private fun ResultSheet(
     result: AnswerMatcher.Result?,
     es: String,
+    hideText: Boolean = false,
     note: String?,
     onReplay: () -> Unit,
     onSlow: () -> Unit,
@@ -611,11 +616,14 @@ private fun ResultSheet(
         val marked = result?.takeIf { it.verdict != AnswerMatcher.Verdict.CORRECT && it.heard.isNotBlank() }
             ?.let { Shadowing.compare(es, listOf(it.heard)) }
             ?.takeIf { words -> words.any { !it.heard } && words.any { it.heard } }
+        var shown by remember(es) { mutableStateOf(!hideText) }
         Box(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White.copy(alpha = 0.14f))
-                .clickable(onClick = onReplay).padding(12.dp),
+                .clickable { if (shown) onReplay() else shown = true }.padding(12.dp),
         ) {
-            Text(
+            if (!shown) {
+                Text("👂 Hör hin … Antippen zeigt die Lösung", color = Color.White, style = MaterialTheme.typography.titleMedium)
+            } else Text(
                 if (marked == null) AnnotatedString(es) else buildAnnotatedString {
                     marked.forEachIndexed { i, w ->
                         if (i > 0) append(" ")
@@ -626,7 +634,7 @@ private fun ResultSheet(
                 color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold,
             )
         }
-        if (marked != null) {
+        if (marked != null && shown) {
             Text("Gelb unterstrichen: hat gefehlt oder klang anders.", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
         }
         note?.let { Text(it, color = Color.White, style = MaterialTheme.typography.bodyMedium) }
@@ -847,9 +855,11 @@ private fun QuizStep(step: Step.Quiz, onResult: (Boolean) -> Unit, onNext: () ->
 }
 
 @Composable
-private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
+private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit, next: List<Pair<String, Screen>>, navigate: (Screen) -> Unit) {
     StepLayout(buttons = {
-        BigButton("🎯 Übungsmix starten", onExercises)
+        next.firstOrNull()?.let { (label, target) -> BigButton(label, { navigate(target) }) }
+        next.drop(1).forEach { (label, target) -> SmallButton(label, { navigate(target) }, Modifier.fillMaxWidth()) }
+        SmallButton("🎯 Übungsmix", onExercises, Modifier.fillMaxWidth())
         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
     }) {
         Spacer(Modifier.height(24.dp))
@@ -881,6 +891,25 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
             )
         }
     }
+}
+
+/** Was nach dieser Lektion neu dazukommt: Kapiteltest, Szene, Geschichte, Werkzeugkasten, Grammatik, nächste Lektion. */
+private fun nextSteps(app: HablaApp, lesson: Lesson): List<Pair<String, Screen>> {
+    val p = app.progress.state.value
+    val all = app.lessons.all
+    val out = mutableListOf<Pair<String, Screen>>()
+    if (!lesson.isToolbox) {
+        val chapter = all.filter { it.chapter == lesson.chapter }
+        if (chapter.lastOrNull()?.id == lesson.id && chapter.all { p.isCompleted(it.id) }) out += "📝 Kapiteltest: ${lesson.chapter}" to Screen.ChapterTest(lesson.chapter)
+        app.scenes.all.filter { it.after == lesson.number }.forEach { out += "🎭 Neue Szene: ${it.title}" to Screen.Scene(it.id) }
+        app.stories.all.filter { it.after == lesson.number }.forEach { out += "🎧 Neue Geschichte: ${it.title}" to Screen.Story(it.id) }
+        app.lessons.toolbox.filter { it.after == lesson.number }.forEach { out += "🧰 ${it.label}: ${it.title}" to Screen.Lesson(it.id) }
+        app.grammar.topics.filter { it.after == lesson.number }.forEach { out += "📐 Grammatik: ${it.title}" to Screen.Topic(it.id) }
+        all.getOrNull(lesson.number)?.let { out += "▶ Weiter mit Lektion ${it.number}: ${it.title}" to Screen.Lesson(it.id) }
+    } else {
+        all.firstOrNull { !p.isCompleted(it.id) }?.let { out += "▶ Weiter mit Lektion ${it.number}: ${it.title}" to Screen.Lesson(it.id) }
+    }
+    return out.take(4)
 }
 
 /** Aufgaben, die am Lektionsende wiederholt werden, wenn sie nicht geklappt haben. */

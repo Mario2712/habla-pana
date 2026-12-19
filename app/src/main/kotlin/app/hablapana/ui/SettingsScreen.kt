@@ -135,6 +135,9 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
             SwitchRow("Übersetzung in Dialogen sofort zeigen", "Sonst erst auf Knopfdruck.", settings.showTranslations) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(showTranslations = v)) }
             }
+            SwitchRow("Lösung zuerst nur hören", "Bei Sprechübungen kommt die Lösung erst als Ton, den Text zeigt ein Antippen. Trainiert das Hörverstehen.", settings.listenFirst) { v ->
+                app.progress.update { it.copy(settings = it.settings.copy(listenFirst = v)) }
+            }
             SwitchRow("Alle Lektionen freischalten", "Zum Vorausschauen oder Testen.", settings.unlockAll) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(unlockAll = v)) }
             }

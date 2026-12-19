@@ -35,6 +35,7 @@ import androidx.compose.ui.unit.dp
 import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
+import app.hablapana.core.ChapterTests
 import app.hablapana.core.ConjugationTrainer
 import app.hablapana.core.DailyMix
 import app.hablapana.core.NumberDrills
@@ -81,6 +82,46 @@ fun TrainingRoundScreen(app: HablaApp, category: String, title: String, reached:
         makeTasks = {
             if (category == "zahlen") NumberDrills.round(reached)
             else Training.round(app.training.drills, category, reached)
+        },
+        onExit = onExit,
+    )
+}
+
+/** Kapiteltest: 15 gemischte Aufgaben aus dem ganzen Kapitel, Auswertung je Lektion. */
+@Composable
+fun ChapterTestScreen(app: HablaApp, chapter: String, lessons: List<Lesson>, onExit: () -> Unit) {
+    val today = remember { ProgressRepository.today() }
+    val current = remember { mutableListOf<DailyTask>() }
+    TaskScreen(
+        app = app,
+        title = "📝 Kapiteltest",
+        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        makeTasks = {
+            val test = ChapterTests.build(lessons)
+            current.clear()
+            current.addAll(test)
+            test.map { it.step }
+        },
+        onTaskResult = { i, ok -> current.getOrNull(i)?.let { t -> app.progress.update { it.withItemResult(t.key, ok, today) } } },
+        onFinishedResults = { results ->
+            val pct = ChapterTests.percent(results)
+            app.progress.update { p -> p.copy(chapterTests = p.chapterTests + (chapter to maxOf(pct, p.chapterTests[chapter] ?: 0))) }
+        },
+        summary = { results ->
+            val by = ChapterTests.byLesson(current, results)
+            Text("$chapter · ${ChapterTests.percent(results)} %", fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+            by.forEach { (n, r) ->
+                val (right, total) = r
+                val title = lessons.firstOrNull { it.number == n }?.title.orEmpty()
+                Text(
+                    (if (right == total) "✅" else if (right * 2 >= total) "🟡" else "🔁") + " Lektion $n · $title: $right von $total",
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+            if (by.values.any { it.first < it.second }) {
+                Text("Was nicht geklappt hat, kommt ab morgen verstärkt im täglichen Mix.", style = MaterialTheme.typography.bodySmall,
+                    textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+            }
         },
         onExit = onExit,
     )
@@ -147,6 +188,8 @@ private fun TaskScreen(
     onExit: () -> Unit,
     onTaskResult: (Int, Boolean) -> Unit = { _, _ -> },
     onFinished: () -> Unit = {},
+    onFinishedResults: (Map<Int, Boolean>) -> Unit = {},
+    summary: (@Composable (Map<Int, Boolean>) -> Unit)? = null,
 ) {
     val progress by app.progress.state.collectAsState()
     val context = LocalContext.current
@@ -156,7 +199,7 @@ private fun TaskScreen(
     var index by remember(round) { mutableIntStateOf(0) }
     val results = remember(round) { mutableStateMapOf<Int, Boolean>() }
     var finished by remember(round) { mutableStateOf(false) }
-    LaunchedEffect(round, finished) { if (finished) onFinished() }
+    LaunchedEffect(round, finished) { if (finished) { onFinished(); onFinishedResults(results.toMap()) } }
 
     Scaffold(
         topBar = {
@@ -204,6 +247,7 @@ private fun TaskScreen(
                         else "Jeder Mix ist anders. Noch eine Runde?",
                         textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),
                     )
+                    summary?.invoke(results.toMap())
                 }
             } else {
                 key(round, index) {

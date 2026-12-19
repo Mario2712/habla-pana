@@ -34,9 +34,9 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 25. [x] **Kleinigkeiten:** „Paare finden“ in Lektion 2, 3, 10; Stimme für „Todos“
 26. [x] **Fakten prüfen:** Notrufnummern, Höhen, Zeitzone usw. im Wissenswerten gegen aktuelle Quellen
 27. [x] **Ablenker überarbeiten:** falsche Antworten gleich lang und plausibel (≈110 Stellen)
-28. [ ] **Kapiteltest:** 15 gemischte Aufgaben pro Kapitel mit Auswertung; Schwächen in den täglichen Mix
-29. [ ] **Modus „Nur hören“:** Lösung bei Sprechübungen erst vorspielen, Text auf Antippen
-30. [ ] **Nächster Schritt nach der Lektion:** passende Szene, Geschichte oder Übungsmix direkt anbieten
+28. [x] **Kapiteltest:** 15 gemischte Aufgaben pro Kapitel mit Auswertung; Schwächen in den täglichen Mix
+29. [x] **Modus „Nur hören“:** Lösung bei Sprechübungen erst vorspielen, Text auf Antippen
+30. [x] **Nächster Schritt nach der Lektion:** passende Szene, Geschichte oder Übungsmix direkt anbieten
 
 ## Laufend
 

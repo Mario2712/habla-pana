@@ -40,6 +40,7 @@ sealed interface Screen {
     data class VerbPage(val infinitive: String) : Screen
     data object Conjugation : Screen
     data object Training : Screen
+    data class ChapterTest(val chapter: String) : Screen
     data class TrainingRound(val kind: String) : Screen
     data class Story(val id: String) : Screen
     data class Scene(val id: String) : Screen
@@ -96,6 +97,7 @@ private fun AppContent(app: HablaApp) {
             openStats = { screen = Screen.Stats },
             openGrammar = { screen = Screen.Grammar },
             openTraining = { screen = Screen.Training },
+            openChapterTest = { screen = Screen.ChapterTest(it) },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -107,7 +109,7 @@ private fun AppContent(app: HablaApp) {
             if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
                 StudyTimer(app)
                 LessonTimer(app, lesson.id)
-                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) })
+                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) }, navigate = { screen = it })
             }
         }
         is Screen.Exercises -> {
@@ -149,6 +151,11 @@ private fun AppContent(app: HablaApp) {
         is Screen.VerbPage -> {
             val verb = app.grammar.verb(s.infinitive)
             if (verb == null) LaunchedEffect(s) { screen = Screen.Verbs } else VerbScreen(app, verb, onBack = { screen = Screen.Verbs })
+        }
+        is Screen.ChapterTest -> {
+            StudyTimer(app)
+            val chapterLessons = app.lessons.all.filter { it.chapter == s.chapter }
+            ChapterTestScreen(app, s.chapter, chapterLessons, onExit = home)
         }
         Screen.Training -> TrainingScreen(app, openRound = { screen = Screen.TrainingRound(it) }, onBack = home)
         is Screen.TrainingRound -> {

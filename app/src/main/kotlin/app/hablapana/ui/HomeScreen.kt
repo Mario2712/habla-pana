@@ -49,6 +49,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
+import app.hablapana.core.ChapterTests
 import app.hablapana.core.DailyMix
 import app.hablapana.core.Lesson
 import app.hablapana.core.Progress
@@ -75,6 +76,7 @@ fun HomeScreen(
     openStats: () -> Unit,
     openGrammar: () -> Unit,
     openTraining: () -> Unit,
+    openChapterTest: (String) -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -182,8 +184,16 @@ fun HomeScreen(
             app.lessons.byChapter.forEach { (chapter, list) ->
                 if (chapter.isNotBlank()) {
                     item {
-                        Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp, start = 4.dp))
+                        Row(Modifier.fillMaxWidth().padding(top = 6.dp, start = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
+                            if (ChapterTests.isUnlocked(list, progress)) {
+                                val best = progress.chapterTests[chapter]
+                                TextButton(onClick = { openChapterTest(chapter) }) {
+                                    Text(if (best == null) "📝 Kapiteltest" else "📝 Test · $best %", style = MaterialTheme.typography.labelLarge)
+                                }
+                            }
+                        }
                     }
                 }
                 items(list, key = { it.id }) { lesson ->

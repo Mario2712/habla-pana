@@ -23,6 +23,8 @@ data class Settings(
     val runAnnounce: Boolean = true,
     /** Lauf-Modus: ganze Lektion als Hörlektion (true) oder gemischtes Satztraining */
     val runEpisode: Boolean = true,
+    /** Sprechübungen: Lösung zuerst nur hören, Text erst auf Antippen */
+    val listenFirst: Boolean = false,
     /** Tägliche Erinnerung und ihre Uhrzeit in Minuten nach Mitternacht */
     val reminder: Boolean = false,
     val reminderMinute: Int = 18 * 60,
@@ -48,6 +50,8 @@ data class Progress(
     val stories: Map<String, Long> = emptyMap(),
     /** Grammatikecke: Thema → bestes Ergebnis im Kurztest (richtige von 5) */
     val grammar: Map<String, Int> = emptyMap(),
+    /** Kapitel → bestes Ergebnis im Kapiteltest in Prozent */
+    val chapterTests: Map<String, Int> = emptyMap(),
     /** Lektion → tatsächlich darin verbrachte Zeit in Sekunden */
     val lessonSeconds: Map<String, Long> = emptyMap(),
     /** Gemeldete Stellen („Stimmt nicht“) */
