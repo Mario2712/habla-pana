@@ -48,11 +48,37 @@ data class Progress(
     val stories: Map<String, Long> = emptyMap(),
     /** Grammatikecke: Thema → bestes Ergebnis im Kurztest (richtige von 5) */
     val grammar: Map<String, Int> = emptyMap(),
+    /** Lektion → tatsächlich darin verbrachte Zeit in Sekunden */
+    val lessonSeconds: Map<String, Long> = emptyMap(),
     /** Gemeldete Stellen („Stimmt nicht“) */
     val reports: List<Report> = emptyList(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
+    fun withLessonTime(lessonId: String, seconds: Long): Progress {
+        if (seconds <= 0) return this
+        val capped = seconds.coerceAtMost(90 * 60)
+        return copy(lessonSeconds = lessonSeconds + (lessonId to (lessonSeconds[lessonId] ?: 0) + capped))
+    }
+
+    /**
+     * Dein Tempo im Vergleich zur Schätzung, aus abgeschlossenen Lektionen mit gemessener Zeit
+     * (ab zwei Lektionen, Ausreißer ausgenommen). 1.0 = wie geschätzt.
+     */
+    fun pace(lessons: List<Lesson>): Double {
+        val pairs = lessons.filter { isCompleted(it.id) }.mapNotNull { l ->
+            val actual = lessonSeconds[l.id] ?: return@mapNotNull null
+            val ratio = actual.toDouble() / l.estimatedSeconds
+            if (actual >= 180 && ratio in 0.3..3.0) actual to l.estimatedSeconds else null
+        }
+        if (pairs.size < 2) return 1.0
+        return (pairs.sumOf { it.first }.toDouble() / pairs.sumOf { it.second }).coerceIn(0.6, 2.0)
+    }
+
+    /** Erwartete Dauer einer Lektion in Minuten, angepasst an dein Tempo. */
+    fun minutesFor(lesson: Lesson, lessons: List<Lesson>): Int =
+        (lesson.estimatedSeconds * pace(lessons) / 60).let { kotlin.math.round(it).toInt() }.coerceAtLeast(1)
+
     /** Höchste abgeschlossene Hauptlektion (für Trainer und Grammatikecke); 40, wenn alles freigeschaltet ist */
     fun reachedLesson(lessons: List<Lesson>): Int =
         if (settings.unlockAll) 40 else lessons.filter { isCompleted(it.id) && !it.isToolbox }.maxOfOrNull { it.number } ?: 0

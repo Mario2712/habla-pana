@@ -42,7 +42,7 @@ object Reminders {
         val title = if (streak >= 2) "¡Hola! Halte deine Serie: $streak Tage 🔥" else "¡Hola! Zeit für ein bisschen Spanisch"
         val text = when {
             progress.completed.isNotEmpty() && due > 0 -> "Dein täglicher Mix wartet · $due ${if (due == 1) "Aufgabe" else "Aufgaben"} fällig"
-            current != null -> "${current.label} wartet: ${current.title} · ${current.minutes} Min"
+            current != null -> "${current.label} wartet: ${current.title} · ${progress.minutesFor(current, lessons)} Min"
             else -> "Dein täglicher Mix wartet · etwa 10 Minuten"
         }
         return title to text

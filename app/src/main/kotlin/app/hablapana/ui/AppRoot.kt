@@ -106,6 +106,7 @@ private fun AppContent(app: HablaApp) {
             val lesson = app.lessons.byId(s.id)
             if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
                 StudyTimer(app)
+                LessonTimer(app, lesson.id)
                 LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) })
             }
         }
@@ -197,6 +198,18 @@ private fun AppContent(app: HablaApp) {
 }
 
 /** Zählt die Zeit, solange eine Lektion oder Wiederholung offen ist. */
+/** Misst die Zeit in einer Lektion, damit die Zeitangaben zu deinem Tempo passen. */
+@Composable
+private fun LessonTimer(app: HablaApp, lessonId: String) {
+    DisposableEffect(lessonId) {
+        val start = System.currentTimeMillis()
+        onDispose {
+            val seconds = (System.currentTimeMillis() - start) / 1000
+            app.progress.update { it.withLessonTime(lessonId, seconds) }
+        }
+    }
+}
+
 @Composable
 private fun StudyTimer(app: HablaApp) {
     DisposableEffect(Unit) {

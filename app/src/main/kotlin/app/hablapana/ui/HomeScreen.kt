@@ -104,7 +104,7 @@ fun HomeScreen(
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
+            item { Hero(current, progress, current?.let { progress.minutesFor(it, lessons) } ?: 0, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
             item { WeekStrip(progress, today) }
             item { DailyCard(progress, today, openDaily) }
             if (progress.backupDue(today)) {
@@ -192,6 +192,7 @@ fun HomeScreen(
                         lesson = lesson,
                         index = index,
                         progress = progress,
+                        minutes = progress.minutesFor(lesson, lessons),
                         unlocked = progress.isUnlocked(lessons, index),
                         onClick = { openLesson(lesson.id) },
                         onExercises = { openExercises(lesson.id) },
@@ -212,6 +213,7 @@ fun HomeScreen(
                         lesson = lesson,
                         index = lesson.number,
                         progress = progress,
+                        minutes = progress.minutesFor(lesson, lessons),
                         unlocked = progress.isToolboxUnlocked(lesson, lessons),
                         onClick = { openLesson(lesson.id) },
                         onExercises = { openExercises(lesson.id) },
@@ -234,7 +236,7 @@ private fun fraction(lesson: Lesson, progress: Progress): Float = when {
 }
 
 @Composable
-private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
+private fun Hero(current: Lesson?, progress: Progress, minutes: Int, onStart: () -> Unit) {
     val shape = RoundedCornerShape(24.dp)
     Box(
         Modifier.fillMaxWidth().clip(shape)
@@ -279,10 +281,10 @@ private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
             val label = when {
                 current == null -> "🧱 Neue Sätze bauen"
                 (progress.position[current.id] ?: 0) > 0 -> {
-                    val left = (current.minutes * (1 - fraction(current, progress))).roundToInt().coerceAtLeast(1)
+                    val left = (minutes * (1 - fraction(current, progress))).roundToInt().coerceAtLeast(1)
                     "▶ Weiterlernen · noch $left Min"
                 }
-                else -> "▶ Los geht's · ${current.minutes} Min"
+                else -> "▶ Los geht's · $minutes Min"
             }
             Button(
                 onClick = onStart,
@@ -382,6 +384,7 @@ private fun LessonRow(
     lesson: Lesson,
     index: Int,
     progress: Progress,
+    minutes: Int,
     unlocked: Boolean,
     onClick: () -> Unit,
     onExercises: () -> Unit,
@@ -404,7 +407,7 @@ private fun LessonRow(
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Text("${lesson.shortLabel} · ${lesson.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold)
-                Text(lesson.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("${lesson.subtitle} · ca. $minutes Min", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (unlocked) {
                     LinearProgressIndicator(
                         progress = { f },
