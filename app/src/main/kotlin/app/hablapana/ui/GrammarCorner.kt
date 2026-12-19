@@ -35,6 +35,7 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -74,26 +75,35 @@ fun GrammarCornerScreen(
     Page("📐 Grammatik", onBack) {
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
-                Text("Zum Nachschlagen, wenn du es genau wissen willst. Gelernt wird weiter in den Lektionen, hier ist der Nebenraum.",
+                Text("Zum Nachschlagen, wenn du es genau wissen willst. Gelernt wird weiter in den Lektionen, hier ist der Nebenraum. Themen und Abschnitte erscheinen, sobald sie in einer Lektion vorgekommen sind.",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             item {
+                val anyVerb = app.grammar.verbs.verbs.any { it.lesson <= reached }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    MenuCard("🏋️", "Konjugations-trainer", Modifier.weight(1f), openTrainer)
-                    MenuCard("📚", "Verbtabellen", Modifier.weight(1f), openVerbs)
-                    MenuCard("📐", "Musterbuch", Modifier.weight(1f), openBook)
+                    MenuCard("🏋️", "Konjugations-trainer", Modifier.weight(1f), reached >= 2, openTrainer)
+                    MenuCard("📚", "Verbtabellen", Modifier.weight(1f), anyVerb, openVerbs)
+                    MenuCard("📐", "Musterbuch", Modifier.weight(1f), true, openBook)
                 }
             }
             item { Text("THEMEN", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             items(app.grammar.topics, key = { it.id }) { t ->
                 val best = progress.grammar[t.id]
-                Card(onClick = { openTopic(t.id) }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp)) {
+                val open = t.after <= reached
+                Card(onClick = { openTopic(t.id) }, enabled = open, modifier = Modifier.fillMaxWidth().alpha(if (open) 1f else 0.5f),
+                    shape = RoundedCornerShape(16.dp)) {
                     Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text(t.cover, fontSize = 26.sp)
+                        Text(if (open) t.cover else "🔒", fontSize = 26.sp)
                         Column(Modifier.padding(start = 12.dp).weight(1f)) {
                             Text(t.title, fontWeight = FontWeight.Bold)
-                            Text(if (t.after > reached) "kommt in Lektion ${t.after}" else t.intro,
-                                style = MaterialTheme.typography.bodySmall, maxLines = 1)
+                            Text(
+                                when {
+                                    !open -> "Nach Lektion ${t.after}"
+                                    t.complete > reached -> "Teilweise · weitere Teile nach Lektion ${t.upcoming(reached).joinToString(", ")}"
+                                    else -> t.intro
+                                },
+                                style = MaterialTheme.typography.bodySmall, maxLines = 1,
+                            )
                         }
                         if (best != null) Text("$best/5", fontWeight = FontWeight.Bold, color = if (best == 5) Feedback.good else Brand.navyLight)
                     }
@@ -104,8 +114,8 @@ fun GrammarCornerScreen(
 }
 
 @Composable
-private fun MenuCard(icon: String, label: String, modifier: Modifier, onClick: () -> Unit) {
-    Card(onClick = onClick, modifier = modifier, shape = RoundedCornerShape(16.dp),
+private fun MenuCard(icon: String, label: String, modifier: Modifier, enabled: Boolean, onClick: () -> Unit) {
+    Card(onClick = onClick, enabled = enabled, modifier = modifier.alpha(if (enabled) 1f else 0.5f), shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
         Column(Modifier.fillMaxWidth().padding(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(icon, fontSize = 26.sp)
@@ -118,14 +128,20 @@ private fun MenuCard(icon: String, label: String, modifier: Modifier, onClick: (
 @Composable
 fun GrammarTopicScreen(app: HablaApp, topic: GrammarTopic, openLesson: (String) -> Unit, onBack: () -> Unit) {
     val progress by app.progress.state.collectAsState()
+    val reached = progress.reachedLesson(app.lessons.all)
     val player = rememberPlayer()
     val answers = remember(topic.id) { mutableStateMapOf<Int, Int>() }
     val orders = remember(topic.id) { topic.quiz.map { it.options.indices.shuffled() } }
     Page("${topic.cover} ${topic.title}", onBack) {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(topic.intro, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold)
-            topic.blocks.forEach { b -> Block(b) { text -> player.play { app.speaker.speak(text, Lang.ES) } } }
-            val lessons = topic.lessons.mapNotNull { n -> app.lessons.all.getOrNull(n - 1) }
+            topic.visibleBlocks(reached).forEach { b -> Block(b) { text -> player.play { app.speaker.speak(text, Lang.ES) } } }
+            val upcoming = topic.upcoming(reached)
+            if (upcoming.isNotEmpty()) {
+                Text("🔒 Mehr dazu kommt nach Lektion ${upcoming.joinToString(", ")}.", style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            val lessons = topic.lessons.filter { it <= maxOf(reached, topic.after) }.mapNotNull { n -> app.lessons.all.getOrNull(n - 1) }
             if (lessons.isNotEmpty()) {
                 Text("Geübt in", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
                 Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -138,7 +154,9 @@ fun GrammarTopicScreen(app: HablaApp, topic: GrammarTopic, openLesson: (String) 
             }
             HorizontalDivider()
             Label("Kurztest · 5 Fragen")
-            topic.quiz.forEachIndexed { qi, q ->
+            if (topic.complete > reached) {
+                Text("Den Kurztest gibt es, sobald das ganze Thema dran war: nach Lektion ${topic.complete}.", style = MaterialTheme.typography.bodySmall)
+            } else topic.quiz.forEachIndexed { qi, q ->
                 Text(q.question, fontWeight = FontWeight.Bold)
                 val chosen = answers[qi]
                 orders[qi].forEach { oi ->
@@ -210,16 +228,19 @@ private fun Table(header: List<String>, rows: List<List<String>>, onRow: (List<S
 @Composable
 fun VerbsScreen(app: HablaApp, openVerb: (String) -> Unit, onBack: () -> Unit) {
     val book = app.grammar.verbs
+    val progress by app.progress.state.collectAsState()
+    val reached = progress.reachedLesson(app.lessons.all)
     Page("📚 Verbtabellen", onBack) {
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             item { Text("Tipp auf ein Verb für alle Zeiten. Die Form für „ihr“ (vosotros) fehlt bewusst: In Lateinamerika sagt man ustedes.", style = MaterialTheme.typography.bodySmall) }
             listOf(true to "UNREGELMÄSSIG", false to "REGELMÄSSIG (mit Schreibbesonderheiten)").forEach { (irr, label) ->
                 item { Text(label, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 8.dp)) }
-                items(book.verbs.filter { it.irregular == irr }, key = { it.infinitive }) { v ->
-                    Card(onClick = { openVerb(v.infinitive) }, modifier = Modifier.fillMaxWidth()) {
+                items(book.verbs.filter { it.irregular == irr }.sortedBy { it.lesson }, key = { it.infinitive }) { v ->
+                    val open = v.lesson <= reached
+                    Card(onClick = { openVerb(v.infinitive) }, enabled = open, modifier = Modifier.fillMaxWidth().alpha(if (open) 1f else 0.5f)) {
                         Row(Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
-                            Text(v.infinitive, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                            Text(v.de, style = MaterialTheme.typography.bodySmall)
+                            Text(if (open) v.infinitive else "🔒 ${v.infinitive}", fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                            Text(if (open) v.de else "nach Lektion ${v.lesson}", style = MaterialTheme.typography.bodySmall)
                         }
                     }
                 }
@@ -232,17 +253,20 @@ fun VerbsScreen(app: HablaApp, openVerb: (String) -> Unit, onBack: () -> Unit) {
 @Composable
 fun VerbScreen(app: HablaApp, verb: Verb, onBack: () -> Unit) {
     val book = app.grammar.verbs
+    val progress by app.progress.state.collectAsState()
+    val reached = progress.reachedLesson(app.lessons.all)
     val player = rememberPlayer()
     val pronouns = listOf("yo", "tú", "él", "nosotros", "ellos")
     Page("${verb.infinitive} · ${verb.de}", onBack) {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text("Tipp auf eine Zeile zum Anhören.", style = MaterialTheme.typography.bodySmall)
-            book.tenses.forEach { t ->
+            val later = book.tenses.filter { it.lesson > reached }
+            book.tenses.filter { it.lesson <= reached }.forEach { t ->
                 val forms = verb.forms[t.id] ?: return@forEach
                 Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(12.dp)) {
                         Text(t.de, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
-                        Text("ab Lektion ${t.lesson}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("seit Lektion ${t.lesson}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         if (forms.size == 1) {
                             Text(forms[0], Modifier.clickable { player.play { app.speaker.speak(forms[0], Lang.ES) } }.padding(vertical = 4.dp),
                                 style = MaterialTheme.typography.titleMedium)
@@ -254,6 +278,10 @@ fun VerbScreen(app: HablaApp, verb: Verb, onBack: () -> Unit) {
                         }
                     }
                 }
+            }
+            if (later.isNotEmpty()) {
+                Text("🔒 Später: " + later.joinToString(" · ") { "${it.de} (Lektion ${it.lesson})" },
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
     }

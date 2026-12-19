@@ -82,21 +82,23 @@ ser: Herkunft, Beruf, Charakter, Aussehen, Uhrzeit. Eher dauerhaft.
 estar: Ort und Zustand, auch Gefühle. Eher vorübergehend.
 
 - **El banco está a la derecha.** – Die Bank ist rechts.
+- **Estoy bien.** – Mir geht es gut.
+- **Andrés está aquí.** – Andrés ist hier.
+
 - **Estoy cansado.** – Ich bin müde.
 - **Hoy está triste.** – Heute ist er traurig.
-- **Estoy de vacaciones.** – Ich bin im Urlaub.
 
 Achtung, Bedeutungswechsel: Es aburrido = er ist langweilig, está aburrido = ihm ist langweilig. Es listo = er ist klug, está listo = er ist fertig.
 
 **Kurztest:**
 
-- „Ich bin müde.“ → **Estoy cansado.**
+- „Mir geht es gut.“ → **Estoy bien.**
 - „Wir sind aus Wien.“ → **Somos de Viena.**
 - „Wo ist das Bad?“ → **¿Dónde está el baño?**
 - „Er ist Mechaniker.“ → **Es mecánico.**
-- „Die Arepa ist fertig.“ → **La arepa está lista.**
+- „Die Bank ist rechts.“ → **El banco está a la derecha.**
 
-## ▶️ Gegenwart (presente) (ab Lektion 12)
+## ▶️ Gegenwart (presente) (ab Lektion 7)
 
 *Die Endung zeigt die Person. Deshalb lässt man yo, tú usw. meistens weg: Hablo español.*
 
@@ -112,7 +114,6 @@ Stammwechsel: Bei manchen Verben ändert sich der Stamm, außer bei nosotros. o 
 
 - **¿Puedes mañana?** – Kannst du morgen?
 - **Queremos ir a la playa.** – Wir wollen an den Strand.
-- **Duermo mal.** – Ich schlafe schlecht.
 
 Ich-Form auf -go: tener → tengo, hacer → hago, salir → salgo, poner → pongo, decir → digo, venir → vengo.
 
@@ -128,9 +129,19 @@ In Lateinamerika sagt man für „ihr“ immer ustedes, mit der Form von ellos: 
 - „Ihr kommt mit?“ (Lateinamerika) → **¿Ustedes vienen?**
 - „Wir wollen tanzen.“ → **Queremos bailar.**
 
-## ⏮️ Vergangenheit (indefinido) (ab Lektion 25)
+## ⏮️ Vergangenheit (indefinido) (ab Lektion 13)
 
 *Für abgeschlossene Ereignisse: gestern, letzte Woche, 2020. In Lateinamerika die übliche Vergangenheit, auch für „heute habe ich …“.*
+
+|  | -ar: hablar |
+|---|---|
+| yo | hablé |
+| tú | hablaste |
+| él / ella / usted | habló |
+| nosotros | hablamos |
+| ellos / ustedes | hablaron |
+
+Dazu die beiden wichtigsten Ausnahmen: ir und ser: fui, fuiste, fue, fuimos, fueron.
 
 |  | -ar: hablar | -er: comer | -ir: vivir |
 |---|---|---|---|
@@ -155,8 +166,11 @@ Schreibung: -car → -qué, -gar → -gué, -zar → -cé in der Ich-Form: busqu
 ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la playa (ich ging) – Fue un placer (es war).
 
 - **Ayer trabajé mucho.** – Gestern habe ich viel gearbeitet.
+- **Fui a la playa.** – Ich war am Strand.
+- **Bailamos mucho.** – Wir haben viel getanzt.
+
 - **¿Qué hiciste el sábado?** – Was hast du am Samstag gemacht?
-- **Llegamos a las ocho.** – Wir sind um acht angekommen.
+- **Comimos pabellón.** – Wir haben Pabellón gegessen.
 
 **Kurztest:**
 
@@ -166,7 +180,7 @@ ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la pla
 - „Wir waren am Strand.“ → **Estuvimos en la playa.**
 - „Was hast du gemacht?“ → **¿Qué hiciste?**
 
-## 🎞️ Imperfekt und Indefinido (ab Lektion 29)
+## 🎞️ Imperfekt und Indefinido (ab Lektion 26)
 
 *Beim Erzählen arbeiten zwei Vergangenheiten zusammen: das Imperfekt für die Bühne, das Indefinido für die Handlung.*
 
@@ -182,9 +196,11 @@ Nur drei Ausnahmen: ser (era), ir (iba), ver (veía).
 
 Imperfekt: wie es war, was man immer tat, was gerade lief. Signalwörter: antes, siempre, todos los días, de niño.
 
+- **De niño vivía en el campo.** – Als Kind wohnte ich auf dem Land.
+- **Antes era tímido.** – Früher war ich schüchtern.
+
 Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repente, una vez, en 2020.
 
-- **De niño vivía en el campo.** – Als Kind wohnte ich auf dem Land.
 - **Estaba en la playa cuando empezó a llover.** – Ich war am Strand, als es zu regnen begann.
 - **Hacía sol y había mucha gente.** – Die Sonne schien, und es waren viele Leute da.
 
@@ -196,7 +212,7 @@ Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repe
 - „Es war heiß.“ (Hintergrund) → **Hacía calor.**
 - „Ich schlief, als das Telefon klingelte.“ → **Dormía cuando sonó el teléfono.**
 
-## ⏭️ Zukunft (ab Lektion 34)
+## ⏭️ Zukunft (ab Lektion 10)
 
 *Zwei Wege in die Zukunft: ir a + Infinitiv für Pläne (im Alltag am häufigsten) und das Futur für Vorhersagen und feste Vorsätze.*
 
@@ -226,13 +242,17 @@ Das Futur hängt die Endung an den ganzen Infinitiv: hablar + é. Unregelmäßig
 - Futur von „hacer“, él: → **hará**
 - Was ist im Alltag häufiger für Pläne? → **ir a + Infinitiv**
 
-## 👉 Befehlsform (ab Lektion 24)
+## 👉 Befehlsform (ab Lektion 17)
 
 *Aufforderungen an tú (Freunde) und usted (höflich).*
 
-tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé.
-
 usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo → hable, tengo → tenga, salgo → salga.
+
+- **Pare aquí, por favor.** – Halten Sie hier, bitte.
+- **Siga derecho.** – Fahren Sie geradeaus.
+- **Espere un momento.** – Warten Sie einen Moment.
+
+tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé.
 
 | Verb | tú | usted |
 |---|---|---|
@@ -248,8 +268,7 @@ usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo 
 Pronomen hängen sich hinten an, oft mit Akzent: llámame, escríbeme, espérame.
 
 - **¡Llámame mañana!** – Ruf mich morgen an!
-- **Pare aquí, por favor.** – Halten Sie hier, bitte.
-- **Siga derecho.** – Fahren Sie geradeaus.
+- **¡Escríbeme!** – Schreib mir!
 
 **Kurztest:**
 
@@ -288,7 +307,7 @@ Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, �
 - „Gute Besserung!“ → **¡Que te mejores!**
 - Wunschform von „ir“, nosotros: → **vayamos**
 
-## 🧩 Pronomen: me, te, lo, le, se (ab Lektion 19)
+## 🧩 Pronomen: me, te, lo, le, se (ab Lektion 8)
 
 *Kurze Wörter für „mich, dich, ihn, ihm“. Sie stehen vor dem Verb, beim Infinitiv und bei Befehlen hinten dran.*
 
@@ -303,11 +322,12 @@ Viele Wünsche sind feste Wendungen. Lern sie als Ganzes: ¡Que te vaya bien!, �
 - **¿El pasaporte? Lo tengo.** – Der Pass? Ich habe ihn.
 - **Le escribo a mi mamá.** – Ich schreibe meiner Mama.
 - **Quiero comprarla.** – Ich will es kaufen.
-- **¡Llámame!** – Ruf mich an!
 
 Zwei auf einmal: Dativ zuerst. Aus le + lo wird se lo: Se lo doy (ich gebe es ihm).
 
-gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me duele, me encanta, me queda.
+gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me encanta.
+
+Auch me queda (es passt mir) und me duele (es tut mir weh) funktionieren so: Me duelen los pies.
 
 **Kurztest:**
 
@@ -315,27 +335,32 @@ gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gust
 - „Ich schreibe ihm.“ → **Le escribo.**
 - „Ich mag Arepas.“ → **Me gustan las arepas.**
 - „Ich gebe es ihm.“ → **Se lo doy.**
-- „Mir tun die Füße weh.“ → **Me duelen los pies.**
+- „Andrés mag Baseball.“ → **A Andrés le gusta el béisbol.**
 
-## 🔀 Präpositionen: a, en, de, por, para (ab Lektion 24)
+## 🔀 Präpositionen: a, en, de, por, para (ab Lektion 10)
 
 *Kleine Wörter, große Wirkung. Die fünf wichtigsten im Überblick.*
 
 |  | wofür | Beispiel |
 |---|---|---|
-| a | Richtung, Uhrzeit, Personen als Objekt | Voy a Caracas. A las ocho. Visito a mi mamá. |
-| en | Ort, Verkehrsmittel, Monat | Estoy en casa. En bus. En mayo. |
+| a | Richtung, Uhrzeit | Voy a Caracas. A las ocho. |
+| en | Ort, Monat | Estoy en casa. Vivo en Viena. |
 | de | Herkunft, Besitz, Material | Soy de Viena. La casa de Rosa. De queso. |
-| para | Ziel, Empfänger, Zweck, Frist | Para Mérida. Para ti. Para aprender. |
-| por | Weg, Mittel, Grund, Tageszeit, Preis | Por el centro. Por WhatsApp. Gracias por todo. Por la tarde. |
+
+- **Voy a la playa.** – Ich fahre an den Strand.
+- **Una arepa de queso.** – Eine Käse-Arepa.
 
 Das „persönliche a“: Wenn eine Person das Objekt ist, steht a davor: Visito a mi familia. Conozco a Andrés. Bei Dingen nicht: Visito Mérida.
 
 Mit Verkehrsmitteln en, ohne Artikel: en bus, en taxi, en carro. Aber zu Fuß: a pie.
 
+|  | wofür | Beispiel |
+|---|---|---|
+| para | Ziel, Empfänger, Zweck, Frist | Para Mérida. Para ti. Para aprender. |
+| por | Weg, Mittel, Grund, Tageszeit, Preis | Por el centro. Por WhatsApp. Gracias por todo. Por la tarde. |
+
 - **Un boleto para Mérida.** – Ein Ticket nach Mérida.
 - **Te llamo por la noche.** – Ich ruf dich am Abend an.
-- **Una arepa de queso.** – Eine Käse-Arepa.
 
 **Kurztest:**
 
@@ -374,7 +399,7 @@ Ja-Nein-Fragen haben oft die Wortstellung eines Aussagesatzes. Die Frage hört m
 - „Wie viel kostet das?“ → **¿Cuánto cuesta?**
 - „Welche ist deine Nummer?“ → **¿Cuál es tu número?**
 
-## 📏 Vergleichen und Steigern (ab Lektion 38)
+## 📏 Vergleichen und Steigern (ab Lektion 27)
 
 *Mehr, weniger, genauso, am meisten.*
 
@@ -383,10 +408,13 @@ Ja-Nein-Fragen haben oft die Wortstellung eines Aussagesatzes. Die Frage hört m
 | größer als | más … que | Caracas es más grande que Acarigua. |
 | kleiner als | menos … que | Es menos caro que el taxi. |
 | so … wie | tan … como | No es tan difícil como el ruso. |
-| der/die … -ste | el/la más … | Es la cascada más alta del mundo. |
-| sehr, super | -ísimo | La playa es bonitísima. |
 
 Unregelmäßig: bueno → mejor (besser), malo → peor (schlechter), el mejor (der beste).
+
+|  | Spanisch | Beispiel |
+|---|---|---|
+| der/die … -ste | el/la más … | Es la cascada más alta del mundo. |
+| sehr, super | -ísimo | La playa es bonitísima. |
 
 Bei -ísimo fällt der Endvokal weg: alto → altísimo, rico → riquísimo (c → qu), largo → larguísimo (g → gu).
 

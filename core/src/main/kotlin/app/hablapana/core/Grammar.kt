@@ -35,7 +35,19 @@ data class GrammarTopic(
     val blocks: List<GrammarBlock>,
     val lessons: List<Int>,
     val quiz: List<StoryQuestion>,
-)
+) {
+    /** Ab welcher Lektion ein Abschnitt sichtbar ist */
+    fun blockAfter(b: GrammarBlock): Int = maxOf(after, b.after)
+
+    /** Nur die Abschnitte, die in den Lektionen bis [reached] schon vorkamen */
+    fun visibleBlocks(reached: Int): List<GrammarBlock> = blocks.filter { blockAfter(it) <= reached }
+
+    /** Ab dieser Lektion ist das ganze Thema sichtbar (und der Kurztest freigeschaltet) */
+    val complete: Int get() = blocks.maxOfOrNull { blockAfter(it) } ?: after
+
+    /** Lektionen, in denen noch Abschnitte dazukommen */
+    fun upcoming(reached: Int): List<Int> = blocks.map { blockAfter(it) }.filter { it > reached }.distinct().sorted()
+}
 
 /** Baustein eines Themas: type = text, table oder examples. */
 @Serializable
@@ -47,6 +59,8 @@ data class GrammarBlock(
     /** Spalten, die beim Antippen einer Zeile vorgelesen werden */
     val speak: List<Int> = emptyList(),
     val items: List<WordPair> = emptyList(),
+    /** Sichtbar ab dieser Lektion (0 = wie das Thema) */
+    val after: Int = 0,
 )
 
 object Grammar {
@@ -69,6 +83,8 @@ object Grammar {
         if (topic.quiz.size != 5) p += "$at: Kurztest braucht 5 Fragen"
         topic.quiz.forEachIndexed { i, q -> if (q.answer !in q.options.indices) p += "$at, Frage ${i + 1}: Antwort außerhalb" }
         if (topic.lessons.any { it !in 1..40 } || topic.after !in 1..40) p += "$at: Lektionsnummer außerhalb 1–40"
+        if (topic.blocks.any { it.after !in 0..40 }) p += "$at: Abschnitt mit Lektionsnummer außerhalb 0–40"
+        if (topic.blocks.none { it.after == 0 || it.after <= topic.after }) p += "$at: beim Freischalten ist noch kein Abschnitt sichtbar"
         return p
     }
 }
@@ -86,7 +102,8 @@ object ConjugationTrainer {
 
     fun round(book: VerbBook, upTo: Int, random: Random = Random.Default, n: Int = ROUND, tense: String? = null): List<Step.Practice> {
         val tenses = tense?.let { t -> book.tenses.filter { it.id == t } } ?: tenses(book, upTo)
-        val verbs = book.verbs.filter { it.lesson <= upTo }.ifEmpty { book.verbs.take(5) }.let { if (it.size < 3) book.verbs.take(5) else it }
+        val verbs = book.verbs.filter { it.lesson <= upTo }
+        if (verbs.isEmpty() || tenses.isEmpty()) return emptyList()
         val seen = mutableSetOf<String>()
         val out = mutableListOf<Step.Practice>()
         var guard = 0

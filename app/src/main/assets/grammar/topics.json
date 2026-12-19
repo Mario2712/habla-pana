@@ -71,7 +71,8 @@
    },
    {
     "type": "text",
-    "de": "Zusammenziehen: a + el = al, de + el = del: Voy al mercado. Vengo del banco."
+    "de": "Zusammenziehen: a + el = al, de + el = del: Voy al mercado. Vengo del banco.",
+    "after": 10
    }
   ],
   "lessons": [
@@ -329,22 +330,33 @@
       "de": "Die Bank ist rechts."
      },
      {
+      "es": "Estoy bien.",
+      "de": "Mir geht es gut."
+     },
+     {
+      "es": "Andrés está aquí.",
+      "de": "Andrés ist hier."
+     }
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
       "es": "Estoy cansado.",
       "de": "Ich bin müde."
      },
      {
       "es": "Hoy está triste.",
       "de": "Heute ist er traurig."
-     },
-     {
-      "es": "Estoy de vacaciones.",
-      "de": "Ich bin im Urlaub."
      }
-    ]
+    ],
+    "after": 27
    },
    {
     "type": "text",
-    "de": "Achtung, Bedeutungswechsel: Es aburrido = er ist langweilig, está aburrido = ihm ist langweilig. Es listo = er ist klug, está listo = er ist fertig."
+    "de": "Achtung, Bedeutungswechsel: Es aburrido = er ist langweilig, está aburrido = ihm ist langweilig. Es listo = er ist klug, está listo = er ist fertig.",
+    "after": 27
    }
   ],
   "lessons": [
@@ -355,10 +367,10 @@
   ],
   "quiz": [
    {
-    "question": "„Ich bin müde.“",
+    "question": "„Mir geht es gut.“",
     "options": [
-     "Estoy cansado.",
-     "Soy cansado."
+     "Estoy bien.",
+     "Soy bien."
     ],
     "answer": 0,
     "explanation": "Zustand: estar."
@@ -391,13 +403,13 @@
     "explanation": "Beruf: ser."
    },
    {
-    "question": "„Die Arepa ist fertig.“",
+    "question": "„Die Bank ist rechts.“",
     "options": [
-     "La arepa está lista.",
-     "La arepa es lista."
+     "El banco está a la derecha.",
+     "El banco es a la derecha."
     ],
     "answer": 0,
-    "explanation": "estar listo = fertig."
+    "explanation": "Ort: estar."
    }
   ]
  },
@@ -405,7 +417,7 @@
   "id": "praesens",
   "title": "Gegenwart (presente)",
   "cover": "▶️",
-  "after": 12,
+  "after": 7,
   "intro": "Die Endung zeigt die Person. Deshalb lässt man yo, tú usw. meistens weg: Hablo español.",
   "blocks": [
    {
@@ -456,7 +468,8 @@
    },
    {
     "type": "text",
-    "de": "Stammwechsel: Bei manchen Verben ändert sich der Stamm, außer bei nosotros. o → ue (poder: puedo, puedes … podemos), e → ie (querer: quiero … queremos), e → i (pedir: pido … pedimos)."
+    "de": "Stammwechsel: Bei manchen Verben ändert sich der Stamm, außer bei nosotros. o → ue (poder: puedo, puedes … podemos), e → ie (querer: quiero … queremos), e → i (pedir: pido … pedimos).",
+    "after": 12
    },
    {
     "type": "examples",
@@ -468,20 +481,19 @@
      {
       "es": "Queremos ir a la playa.",
       "de": "Wir wollen an den Strand."
-     },
-     {
-      "es": "Duermo mal.",
-      "de": "Ich schlafe schlecht."
      }
-    ]
+    ],
+    "after": 12
    },
    {
     "type": "text",
-    "de": "Ich-Form auf -go: tener → tengo, hacer → hago, salir → salgo, poner → pongo, decir → digo, venir → vengo."
+    "de": "Ich-Form auf -go: tener → tengo, hacer → hago, salir → salgo, poner → pongo, decir → digo, venir → vengo.",
+    "after": 12
    },
    {
     "type": "text",
-    "de": "Ganz unregelmäßig: ser (soy), estar (estoy), ir (voy), dar (doy), saber (sé), ver (veo). Alle Formen: siehe Verbtabellen."
+    "de": "Ganz unregelmäßig: ser (soy), estar (estoy), ir (voy), dar (doy), saber (sé), ver (veo). Alle Formen: siehe Verbtabellen.",
+    "after": 12
    },
    {
     "type": "text",
@@ -550,9 +562,45 @@
   "id": "indefinido",
   "title": "Vergangenheit (indefinido)",
   "cover": "⏮️",
-  "after": 25,
+  "after": 13,
   "intro": "Für abgeschlossene Ereignisse: gestern, letzte Woche, 2020. In Lateinamerika die übliche Vergangenheit, auch für „heute habe ich …“.",
   "blocks": [
+   {
+    "type": "table",
+    "header": [
+     "",
+     "-ar: hablar"
+    ],
+    "rows": [
+     [
+      "yo",
+      "hablé"
+     ],
+     [
+      "tú",
+      "hablaste"
+     ],
+     [
+      "él / ella / usted",
+      "habló"
+     ],
+     [
+      "nosotros",
+      "hablamos"
+     ],
+     [
+      "ellos / ustedes",
+      "hablaron"
+     ]
+    ],
+    "speak": [
+     1
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Dazu die beiden wichtigsten Ausnahmen: ir und ser: fui, fuiste, fue, fuimos, fueron."
+   },
    {
     "type": "table",
     "header": [
@@ -597,7 +645,8 @@
      1,
      2,
      3
-    ]
+    ],
+    "after": 23
    },
    {
     "type": "text",
@@ -658,11 +707,13 @@
      2,
      3,
      4
-    ]
+    ],
+    "after": 25
    },
    {
     "type": "text",
-    "de": "ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la playa (ich ging) – Fue un placer (es war)."
+    "de": "ser und ir haben dieselben Formen. Was gemeint ist, zeigt der Satz: Fui a la playa (ich ging) – Fue un placer (es war).",
+    "after": 25
    },
    {
     "type": "examples",
@@ -672,14 +723,28 @@
       "de": "Gestern habe ich viel gearbeitet."
      },
      {
+      "es": "Fui a la playa.",
+      "de": "Ich war am Strand."
+     },
+     {
+      "es": "Bailamos mucho.",
+      "de": "Wir haben viel getanzt."
+     }
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
       "es": "¿Qué hiciste el sábado?",
       "de": "Was hast du am Samstag gemacht?"
      },
      {
-      "es": "Llegamos a las ocho.",
-      "de": "Wir sind um acht angekommen."
+      "es": "Comimos pabellón.",
+      "de": "Wir haben Pabellón gegessen."
      }
-    ]
+    ],
+    "after": 25
    }
   ],
   "lessons": [
@@ -744,7 +809,7 @@
   "id": "imperfecto",
   "title": "Imperfekt und Indefinido",
   "cover": "🎞️",
-  "after": 29,
+  "after": 26,
   "intro": "Beim Erzählen arbeiten zwei Vergangenheiten zusammen: das Imperfekt für die Bühne, das Indefinido für die Handlung.",
   "blocks": [
    {
@@ -795,16 +860,26 @@
     "de": "Imperfekt: wie es war, was man immer tat, was gerade lief. Signalwörter: antes, siempre, todos los días, de niño."
    },
    {
-    "type": "text",
-    "de": "Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repente, una vez, en 2020."
-   },
-   {
     "type": "examples",
     "items": [
      {
       "es": "De niño vivía en el campo.",
       "de": "Als Kind wohnte ich auf dem Land."
      },
+     {
+      "es": "Antes era tímido.",
+      "de": "Früher war ich schüchtern."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Indefinido: was passierte, einmalig, abgeschlossen. Signalwörter: ayer, de repente, una vez, en 2020.",
+    "after": 29
+   },
+   {
+    "type": "examples",
+    "items": [
      {
       "es": "Estaba en la playa cuando empezó a llover.",
       "de": "Ich war am Strand, als es zu regnen begann."
@@ -813,7 +888,8 @@
       "es": "Hacía sol y había mucha gente.",
       "de": "Die Sonne schien, und es waren viele Leute da."
      }
-    ]
+    ],
+    "after": 29
    }
   ],
   "lessons": [
@@ -874,7 +950,7 @@
   "id": "zukunft",
   "title": "Zukunft",
   "cover": "⏭️",
-  "after": 34,
+  "after": 10,
   "intro": "Zwei Wege in die Zukunft: ir a + Infinitiv für Pläne (im Alltag am häufigsten) und das Futur für Vorhersagen und feste Vorsätze.",
   "blocks": [
    {
@@ -945,11 +1021,13 @@
      2,
      3,
      4
-    ]
+    ],
+    "after": 34
    },
    {
     "type": "text",
-    "de": "Das Futur hängt die Endung an den ganzen Infinitiv: hablar + é. Unregelmäßige Stämme: tendr-, har-, podr-, querr-, vendr-, dir-, sabr-, pondr-, saldr-."
+    "de": "Das Futur hängt die Endung an den ganzen Infinitiv: hablar + é. Unregelmäßige Stämme: tendr-, har-, podr-, querr-, vendr-, dir-, sabr-, pondr-, saldr-.",
+    "after": 34
    },
    {
     "type": "examples",
@@ -962,7 +1040,8 @@
       "es": "Mañana lloverá.",
       "de": "Morgen wird es regnen."
      }
-    ]
+    ],
+    "after": 34
    }
   ],
   "lessons": [
@@ -1026,16 +1105,34 @@
   "id": "befehl",
   "title": "Befehlsform",
   "cover": "👉",
-  "after": 24,
+  "after": 17,
   "intro": "Aufforderungen an tú (Freunde) und usted (höflich).",
   "blocks": [
    {
     "type": "text",
-    "de": "tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé."
+    "de": "usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo → hable, tengo → tenga, salgo → salga."
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Pare aquí, por favor.",
+      "de": "Halten Sie hier, bitte."
+     },
+     {
+      "es": "Siga derecho.",
+      "de": "Fahren Sie geradeaus."
+     },
+     {
+      "es": "Espere un momento.",
+      "de": "Warten Sie einen Moment."
+     }
+    ]
    },
    {
     "type": "text",
-    "de": "usted: -ar-Verben bekommen -e, -er/-ir-Verben -a, vom Stamm der Ich-Form: hablo → hable, tengo → tenga, salgo → salga."
+    "de": "tú: wie die er-Form der Gegenwart: habla, come, escribe. Unregelmäßig: ten, ven, ve, haz, pon, sal, di, sé.",
+    "after": 24
    },
    {
     "type": "table",
@@ -1089,11 +1186,13 @@
     "speak": [
      1,
      2
-    ]
+    ],
+    "after": 24
    },
    {
     "type": "text",
-    "de": "Pronomen hängen sich hinten an, oft mit Akzent: llámame, escríbeme, espérame."
+    "de": "Pronomen hängen sich hinten an, oft mit Akzent: llámame, escríbeme, espérame.",
+    "after": 24
    },
    {
     "type": "examples",
@@ -1103,14 +1202,11 @@
       "de": "Ruf mich morgen an!"
      },
      {
-      "es": "Pare aquí, por favor.",
-      "de": "Halten Sie hier, bitte."
-     },
-     {
-      "es": "Siga derecho.",
-      "de": "Fahren Sie geradeaus."
+      "es": "¡Escríbeme!",
+      "de": "Schreib mir!"
      }
-    ]
+    ],
+    "after": 24
    }
   ],
   "lessons": [
@@ -1319,7 +1415,7 @@
   "id": "pronomen",
   "title": "Pronomen: me, te, lo, le, se",
   "cover": "🧩",
-  "after": 19,
+  "after": 8,
   "intro": "Kurze Wörter für „mich, dich, ihn, ihm“. Sie stehen vor dem Verb, beim Infinitiv und bei Befehlen hinten dran.",
   "blocks": [
    {
@@ -1359,7 +1455,8 @@
     "speak": [
      1,
      2
-    ]
+    ],
+    "after": 19
    },
    {
     "type": "examples",
@@ -1375,20 +1472,23 @@
      {
       "es": "Quiero comprarla.",
       "de": "Ich will es kaufen."
-     },
-     {
-      "es": "¡Llámame!",
-      "de": "Ruf mich an!"
      }
-    ]
+    ],
+    "after": 19
    },
    {
     "type": "text",
-    "de": "Zwei auf einmal: Dativ zuerst. Aus le + lo wird se lo: Se lo doy (ich gebe es ihm)."
+    "de": "Zwei auf einmal: Dativ zuerst. Aus le + lo wird se lo: Se lo doy (ich gebe es ihm).",
+    "after": 19
    },
    {
     "type": "text",
-    "de": "gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me duele, me encanta, me queda."
+    "de": "gustar funktioniert umgekehrt: Das Ding gefällt mir. Me gusta el café, me gustan las arepas, ¿te gusta?, a Andrés le gusta. Genauso: me encanta."
+   },
+   {
+    "type": "text",
+    "de": "Auch me queda (es passt mir) und me duele (es tut mir weh) funktionieren so: Me duelen los pies.",
+    "after": 22
    }
   ],
   "lessons": [
@@ -1438,11 +1538,11 @@
     "explanation": ""
    },
    {
-    "question": "„Mir tun die Füße weh.“",
+    "question": "„Andrés mag Baseball.“",
     "options": [
-     "Me duelen los pies.",
-     "Me duele los pies.",
-     "Duelo los pies."
+     "A Andrés le gusta el béisbol.",
+     "Andrés gusta el béisbol.",
+     "A Andrés lo gusta el béisbol."
     ],
     "answer": 0,
     "explanation": ""
@@ -1453,7 +1553,7 @@
   "id": "praepositionen",
   "title": "Präpositionen: a, en, de, por, para",
   "cover": "🔀",
-  "after": 24,
+  "after": 10,
   "intro": "Kleine Wörter, große Wirkung. Die fünf wichtigsten im Überblick.",
   "blocks": [
    {
@@ -1466,19 +1566,55 @@
     "rows": [
      [
       "a",
-      "Richtung, Uhrzeit, Personen als Objekt",
-      "Voy a Caracas. A las ocho. Visito a mi mamá."
+      "Richtung, Uhrzeit",
+      "Voy a Caracas. A las ocho."
      ],
      [
       "en",
-      "Ort, Verkehrsmittel, Monat",
-      "Estoy en casa. En bus. En mayo."
+      "Ort, Monat",
+      "Estoy en casa. Vivo en Viena."
      ],
      [
       "de",
       "Herkunft, Besitz, Material",
       "Soy de Viena. La casa de Rosa. De queso."
-     ],
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "Voy a la playa.",
+      "de": "Ich fahre an den Strand."
+     },
+     {
+      "es": "Una arepa de queso.",
+      "de": "Eine Käse-Arepa."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Das „persönliche a“: Wenn eine Person das Objekt ist, steht a davor: Visito a mi familia. Conozco a Andrés. Bei Dingen nicht: Visito Mérida.",
+    "after": 15
+   },
+   {
+    "type": "text",
+    "de": "Mit Verkehrsmitteln en, ohne Artikel: en bus, en taxi, en carro. Aber zu Fuß: a pie.",
+    "after": 17
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "wofür",
+     "Beispiel"
+    ],
+    "rows": [
      [
       "para",
       "Ziel, Empfänger, Zweck, Frist",
@@ -1492,15 +1628,8 @@
     ],
     "speak": [
      2
-    ]
-   },
-   {
-    "type": "text",
-    "de": "Das „persönliche a“: Wenn eine Person das Objekt ist, steht a davor: Visito a mi familia. Conozco a Andrés. Bei Dingen nicht: Visito Mérida."
-   },
-   {
-    "type": "text",
-    "de": "Mit Verkehrsmitteln en, ohne Artikel: en bus, en taxi, en carro. Aber zu Fuß: a pie."
+    ],
+    "after": 24
    },
    {
     "type": "examples",
@@ -1512,12 +1641,9 @@
      {
       "es": "Te llamo por la noche.",
       "de": "Ich ruf dich am Abend an."
-     },
-     {
-      "es": "Una arepa de queso.",
-      "de": "Eine Käse-Arepa."
      }
-    ]
+    ],
+    "after": 24
    }
   ],
   "lessons": [
@@ -1715,7 +1841,7 @@
   "id": "vergleich",
   "title": "Vergleichen und Steigern",
   "cover": "📏",
-  "after": 38,
+  "after": 27,
   "intro": "Mehr, weniger, genauso, am meisten.",
   "blocks": [
    {
@@ -1740,7 +1866,24 @@
       "so … wie",
       "tan … como",
       "No es tan difícil como el ruso."
-     ],
+     ]
+    ],
+    "speak": [
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Unregelmäßig: bueno → mejor (besser), malo → peor (schlechter), el mejor (der beste)."
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "Spanisch",
+     "Beispiel"
+    ],
+    "rows": [
      [
       "der/die … -ste",
       "el/la más …",
@@ -1754,15 +1897,13 @@
     ],
     "speak": [
      2
-    ]
+    ],
+    "after": 38
    },
    {
     "type": "text",
-    "de": "Unregelmäßig: bueno → mejor (besser), malo → peor (schlechter), el mejor (der beste)."
-   },
-   {
-    "type": "text",
-    "de": "Bei -ísimo fällt der Endvokal weg: alto → altísimo, rico → riquísimo (c → qu), largo → larguísimo (g → gu)."
+    "de": "Bei -ísimo fällt der Endvokal weg: alto → altísimo, rico → riquísimo (c → qu), largo → larguísimo (g → gu).",
+    "after": 38
    }
   ],
   "lessons": [

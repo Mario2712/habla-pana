@@ -48,6 +48,23 @@ class GrammarTest {
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
     }
 
+    @Test fun `Abschnitte erscheinen erst nach ihrer Lektion`() {
+        val future = topics.first { it.id == "zukunft" }
+        assertEquals(10, future.after)
+        assertEquals(34, future.complete)
+        assertTrue(future.visibleBlocks(12).none { b -> b.rows.any { r -> r.contains("tendré") } })
+        assertTrue(future.visibleBlocks(34).any { b -> b.rows.any { r -> r.contains("tendré") } })
+        assertEquals(listOf(34), future.upcoming(12))
+        topics.forEach { t -> assertTrue(t.id, t.visibleBlocks(t.after).isNotEmpty()) }
+    }
+
+    @Test fun `Trainer fragt nur Verben und Zeiten ab, die schon dran waren`() {
+        assertTrue(ConjugationTrainer.round(book, 1, Random(3)).isEmpty() || ConjugationTrainer.round(book, 1, Random(3)).all { it.de.startsWith("estar") })
+        val r = ConjugationTrainer.round(book, 7, Random(4), n = 30)
+        val allowed = book.verbs.filter { it.lesson <= 7 }.map { it.infinitive }.toSet()
+        assertTrue(r.all { it.de.substringBefore(" ·") in allowed })
+    }
+
     @Test fun `Trainer fragt nur Zeiten ab, die schon dran waren`() {
         val early = ConjugationTrainer.round(book, 12, Random(1))
         assertEquals(ConjugationTrainer.ROUND, early.size)
