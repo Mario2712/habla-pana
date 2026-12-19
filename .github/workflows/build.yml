@@ -55,9 +55,20 @@ jobs:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
           set -o pipefail
-          ./gradlew --no-daemon :core:test :app:assembleRelease :app:assembleDebug \
-            -PversionName=${{ steps.ver.outputs.name }} \
-            -PversionCode=${{ github.run_number }} 2>&1 | tee build.log
+          # Bis zu drei Versuche, aber nur bei Download-Fehlern (z. B. Maven Central kurz nicht erreichbar)
+          for attempt in 1 2 3; do
+            if ./gradlew --no-daemon :core:test :app:assembleRelease :app:assembleDebug \
+                -PversionName=${{ steps.ver.outputs.name }} \
+                -PversionCode=${{ github.run_number }} 2>&1 | tee build.log; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ] && grep -q "Could not resolve\|Could not GET\|Connection reset\|Read timed out" build.log; then
+              echo "::warning::Download-Fehler beim Bauen, neuer Versuch ($((attempt + 1)) von 3) in 90 Sekunden."
+              sleep 90
+            else
+              exit 1
+            fi
+          done
 
       - name: Fehler zusammenfassen
         if: failure()
