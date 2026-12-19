@@ -24,7 +24,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen:"
+     "de": "Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen"
     },
     {
      "es": "noche, leche, tarde."
@@ -55,7 +55,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“:"
+     "de": "Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“"
     },
     {
      "es": "nada, todo, cansado, usted, ciudad."
@@ -109,7 +109,22 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont: ca-sa, ha-blan. Alle anderen auf der letzten: ha-blar, ciu-dad. Ein Akzent zeigt Ausnahmen: ca-fé, mú-si-ca."
+     "de": "Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont"
+    },
+    {
+     "es": "casa, hablan."
+    },
+    {
+     "de": "Alle anderen auf der letzten"
+    },
+    {
+     "es": "hablar, ciudad."
+    },
+    {
+     "de": "Ein Akzent zeigt Ausnahmen"
+    },
+    {
+     "es": "café, música."
     }
    ]
   },

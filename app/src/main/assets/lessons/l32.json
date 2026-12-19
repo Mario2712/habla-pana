@@ -570,7 +570,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ojalá kommt aus dem Arabischen."
+     "es": "Ojalá"
+    },
+    {
+     "de": "kommt aus dem Arabischen."
     },
     {
      "de": "Es bedeutet ursprünglich: So Gott will."
@@ -915,13 +918,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 32 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 32 ist geschafft."
     },
     {
      "de": "Du wünschst, hoffst und schickst gute Wünsche."
     },
     {
-     "de": "In Lektion 33 wird gefeiert! ¡Felicidades!"
+     "de": "In Lektion 33 wird gefeiert!"
+    },
+    {
+     "es": "¡Felicidades!"
     }
    ]
   }

@@ -1202,13 +1202,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Teil 2 ist geschafft!"
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Teil 2 ist geschafft!"
     },
     {
      "de": "Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast."
     },
     {
-     "de": "Damit bist du bereit für deine Reise. ¡Buen viaje!"
+     "de": "Damit bist du bereit für deine Reise."
+    },
+    {
+     "es": "¡Buen viaje!"
     }
    ]
   }

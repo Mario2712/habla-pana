@@ -217,7 +217,10 @@
      "es": "Me gusta el café."
     },
     {
-     "de": "Und hier mit Artikel: el café."
+     "de": "Und hier mit Artikel:"
+    },
+    {
+     "es": "el café."
     }
    ]
   },
@@ -1054,13 +1057,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 8 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 8 ist geschafft!"
     },
     {
      "de": "Du sagst, was dir gefällt. Und was nicht."
     },
     {
-     "de": "Damit hast du schon richtig viel Spanisch im Gepäck. ¡Felicidades!"
+     "de": "Damit hast du schon richtig viel Spanisch im Gepäck."
+    },
+    {
+     "es": "¡Felicidades!"
     }
    ]
   }

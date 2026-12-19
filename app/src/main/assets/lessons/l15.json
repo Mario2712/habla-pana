@@ -1019,7 +1019,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Bienvenido! Lektion 15 ist geschafft."
+     "es": "¡Bienvenido!"
+    },
+    {
+     "de": "Lektion 15 ist geschafft."
     },
     {
      "de": "Du kommst an, beantwortest alle Fragen und findest Geld und Ausgang."

@@ -91,7 +91,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Rat, Wünsche, Feste, Zukunft: alles geschafft."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Rat, Wünsche, Feste, Zukunft: alles geschafft."
     },
     {
      "de": "Erst ein ehrlicher Blick:"
@@ -438,7 +441,8 @@
     "Rosa": "f",
     "Lukas": "m",
     "Andrés": "m",
-    "Valentina": "f"
+    "Valentina": "f",
+    "Todos": "m"
    },
    "lines": [
     {
@@ -734,7 +738,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Kapitel 7 ist rund."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Kapitel 7 ist rund."
     },
     {
      "de": "Du rätst, wünschst, feierst und planst, auf Spanisch."

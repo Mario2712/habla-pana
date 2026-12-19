@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Rat, Wünsche, Feste, Zukunft: alles geschafft. Erst ein ehrlicher Blick:
+> **¡Felicidades!** Rat, Wünsche, Feste, Zukunft: alles geschafft. Erst ein ehrlicher Blick:
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -148,7 +148,7 @@ Beispiel: **Muchas gracias por todo. El sábado fuimos a la playa y bailamos tod
 |---|---|---|
 | **precioso / preciosa** | wunderschön |  |
 
-> ¡Felicidades! Kapitel 7 ist rund. Du rätst, wünschst, feierst und planst, auf Spanisch. Noch fünf Lektionen bis zum großen Abschluss!
+> **¡Felicidades!** Kapitel 7 ist rund. Du rätst, wünschst, feierst und planst, auf Spanisch. Noch fünf Lektionen bis zum großen Abschluss!
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -8,8 +8,25 @@ CHAPTER = "🧰 Werkzeugkasten"
 MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 def S(title, text=""): return {"type": "section", "title": title, "text": text}
+import re as _re
+_SP = _re.compile(r"([¡¿][^!?]*[!?])")
+
+def _split_de(t):
+    """Spanische Ausrufe und Fragen (¡…! ¿…?) aus deutschem Text lösen, damit sie die spanische Stimme spricht."""
+    out = []
+    for part in [p.strip() for p in _SP.split(t) if p.strip()]:
+        if _SP.fullmatch(part):
+            out.append({"es": part})
+        else:
+            part = part.strip(" :,")
+            if part: out.append({"de": part})
+    return out
+
 def E(*segs, badge=None):
-    d = {"type": "explain", "segments": [{"es": t[3:]} if t.startswith("es:") else {"de": t} for t in segs]}
+    segments = []
+    for t in segs:
+        segments += [{"es": t[3:]}] if t.startswith("es:") else _split_de(t)
+    d = {"type": "explain", "segments": segments}
     if badge: d["badge"] = badge
     return d
 def P(de, es, alt=(), hint=None, note=None):
@@ -554,7 +571,8 @@ aussprache(9, 13, "La d suave", "Aussprache: weiches D, Vokale, Betonung", "🎵
     P("nichts", "nada"), P("alles", "todo"), P("müde", "cansado"), P("Sie", "usted"), P("die Stadt", "la ciudad"), P("Stimmt's?", "¿Verdad?"),
     E("In der Umgangssprache fällt es oft fast ganz weg: cansado klingt wie „cansao“. Das musst du nicht nachmachen, aber erkennen."),
     S("Die Betonung", "Wo liegt der Ton?"),
-    E("Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont: ca-sa, ha-blan. Alle anderen auf der letzten: ha-blar, ciu-dad. Ein Akzent zeigt Ausnahmen: ca-fé, mú-si-ca."),
+    E("Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont:", "es:casa, hablan.", "Alle anderen auf der letzten:", "es:hablar, ciudad.",
+      "Ein Akzent zeigt Ausnahmen:", "es:café, música."),
     P("das Haus", "la casa"), P("sprechen", "hablar"), P("der Kaffee", "el café"), P("die Musik", "la música"),
     L("hablo", ["hablo (ich spreche)", "habló (er sprach)"]), L("habló", ["habló (er sprach)", "hablo (ich spreche)"]),
     L("papá", ["papá (Papa)", "papa (Kartoffel)"]), L("papa", ["papa (Kartoffel)", "papá (Papa)"]),
@@ -572,7 +590,7 @@ aussprache(10, 20, "Escuchar Venezuela", "Hören: wie man in Venezuela wirklich 
     Q("Du hörst „¿cómo ehtá?“. Was ist gemeint?", ["¿Cómo estás? mit gehauchtem s", "Ein ganz anderes Wort", "Ein Fehler"], 0),
     Q("Du hörst „loh doh“. Was ist gemeint?", ["los dos (die beiden)", "lo do", "los ojos"], 0),
     S("Verschluckte Silben", "Schnell gesprochen"),
-    E("Silben fallen weg: para wird pa', nada wird na', está bien wird 'tá bien.", "es:¡Vamos pa' la playa!", "es:¡Na' guará!", badge=VE),
+    E("Silben fallen weg:", "es:para, pa'.", "es:nada, na'.", "es:está bien, 'tá bien.", "es:¡Vamos pa' la playa!", "es:¡Na' guará!", badge=VE),
     P("Lass uns an den Strand fahren!", "¡Vamos pa' la playa!", alt=["¡Vamos para la playa!", "Vamos a la playa."]),
     P("Ist gut.", "Está bien.", alt=["Tá bien."]), P("Wow!", "¡Na' guará!", alt=["¡Nada guará!"]),
     S("Typische Wörter", "Was du ständig hören wirst"),

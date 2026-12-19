@@ -70,7 +70,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Mein und dein
 
-> Mein: **mi.** Dein: **tu.** **Mi hermana. Tu hermano.** Kleiner Trick: tu ohne Akzent heißt dein. Tú mit Akzent heißt du.
+> Mein: **mi.** Dein: **tu.** **Mi hermana. Tu hermano.** Kleiner Trick: **tu** ohne Akzent heißt dein. **tú** mit Akzent heißt du.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -256,7 +256,7 @@ Carmen · ✔ Rosa · Daniela
 **Frage:** Hat Lukas Geschwister?  
 Ja, einen Bruder · ✔ Nein · Ja, eine Schwester
 
-> ¡Muy bien! Lektion 4 ist geschafft! Du erzählst von deiner Familie. Und du fragst nach. In Lektion 5 wird gezählt. Zahlen, Alter und Preise!
+> **¡Muy bien!** Lektion 4 ist geschafft! Du erzählst von deiner Familie. Und du fragst nach. In Lektion 5 wird gezählt. Zahlen, Alter und Preise!
 
 ## Zusatzaufgaben für den Übungsmix
 

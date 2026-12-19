@@ -604,7 +604,13 @@
      "de": "Bei Älteren, im Amt, im Hotel."
     },
     {
-     "de": "Und wenn jemand sagt: ¡Tutéame!, heißt das: Sag du zu mir!"
+     "de": "Und wenn jemand sagt."
+    },
+    {
+     "es": "¡Tutéame!"
+    },
+    {
+     "de": "heißt das: Sag du zu mir!"
     }
    ],
    "badge": "🌎 Gut zu wissen"
@@ -959,7 +965,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 16 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 16 ist geschafft."
     },
     {
      "de": "Du checkst ein, fragst höflich nach und meldest Probleme."

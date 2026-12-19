@@ -93,7 +93,7 @@ Frage: Wie sagst du, was du vorhast? → voy a + Verb in der Grundform. Die Zuku
 | 14 | Wir werden an den Strand gehen. | **Vamos a ir a la playa.** |  |  |
 | 15 | Andrés wird mit Carmen sprechen. | **Andrés va a hablar con Carmen.** |  |  |
 
-> Heute: **hoy.** Morgen: **mañana.** Heute Abend: **esta noche.** Und Achtung: mañana heißt auch Vormittag. **Mañana por la mañana:** morgen früh!
+> Heute: **hoy.** Morgen: **mañana.** Heute Abend: **esta noche.** Und Achtung: **mañana** heißt auch Vormittag. **Mañana por la mañana:** morgen früh!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -121,6 +121,8 @@ Bausteine: {when}: **mañana** = morgen / **hoy** = heute / **esta noche** = heu
 In Brasilien · ✔ In Venezuela · In Peru
 
 > **🌎 Gut zu wissen** Und zum Baden? Vor der Küste liegt **Los Roques.** Hunderte kleine Inseln, weißer Sand, türkises Wasser. Das ganze Gebiet ist ein Nationalpark.
+
+🔗 **Paare finden:** **el mercado** = der Markt · **la playa** = der Strand · **hoy** = heute · **mañana** = morgen · **esta noche** = heute Abend
 
 ## 🔁 Von früher
 
@@ -194,7 +196,7 @@ Beispiel: **El sábado voy a ir a la playa con mi esposa. Vamos a las ocho de la
 **Frage:** Warum fahren sie so früh?  
 ✔ Der Strand ist weit weg · Es wird heiß · Der Bus fährt nur um acht
 
-> ¡Muy bien! Lektion 10 ist geschafft! Du sagst, wohin du gehst. Und was du vorhast. In Lektion 11 erzählst du von deinem ganzen Tag.
+> **¡Muy bien!** Lektion 10 ist geschafft! Du sagst, wohin du gehst. Und was du vorhast. In Lektion 11 erzählst du von deinem ganzen Tag.
 
 ## Zusatzaufgaben für den Übungsmix
 

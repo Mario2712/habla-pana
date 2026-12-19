@@ -20,7 +20,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 4 | Venezuela | **Venezuela** |  |  |
 | 5 | Ich wohne in Viena. | **Vivo en Viena.** |  |  |
 
-> Zwischen zwei Vokalen wird es ganz weich, die Lippen berühren sich kaum: **la bebida, el sábado, la uva.**
+> Zwischen zwei Vokalen wird es ganz weich, die Lippen berühren sich kaum **la bebida, el sábado, la uva.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 13 | Es regnet. | **Llueve.** |  |  |
 | 14 | Wie heißt du? | **¿Cómo te llamas?** |  |  |
 
-> Allein stehendes y (und) klingt aber wie i: **café y leche.**
+> Allein stehendes y (und) klingt aber wie i **café y leche.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

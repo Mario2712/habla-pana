@@ -939,13 +939,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 13 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 13 ist geschafft!"
     },
     {
      "de": "Du erzählst von gestern, von heute und von morgen."
     },
     {
-     "de": "Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen. ¡Qué fino!"
+     "de": "Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen."
+    },
+    {
+     "es": "¡Qué fino!"
     }
    ]
   }

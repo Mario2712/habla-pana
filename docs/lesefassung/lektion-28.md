@@ -200,7 +200,7 @@ Beispiel: **Para mí, la montaña es mejor que la playa, porque no me gusta el c
 **Frage:** Was sagt Lukas?  
 Der Strand ist besser · ✔ Kommt drauf an, beides ist toll · Die Berge sind besser
 
-> ¡Muy bien! Lektion 28 ist geschafft. Du sagst deine Meinung, begründest sie und reagierst auf andere. In Lektion 29 erzählst du richtige Geschichten!
+> **¡Muy bien!** Lektion 28 ist geschafft. Du sagst deine Meinung, begründest sie und reagierst auf andere. In Lektion 29 erzählst du richtige Geschichten!
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -197,7 +197,7 @@ Beispiel: **De niño vivía en un pueblo pequeño. Jugaba fútbol todos los día
 **Frage:** Wo wohnte die Familie früher?  
 ✔ Auf dem Land bei Guanare · In Caracas · In Mérida
 
-> ¡Muy bien! Lektion 26 ist geschafft. Du erzählst, wie es früher war, und vergleichst mit heute. In Lektion 27 beschreibst du Menschen und Orte.
+> **¡Muy bien!** Lektion 26 ist geschafft. Du erzählst, wie es früher war, und vergleichst mit heute. In Lektion 27 beschreibst du Menschen und Orte.
 
 ## Zusatzaufgaben für den Übungsmix
 

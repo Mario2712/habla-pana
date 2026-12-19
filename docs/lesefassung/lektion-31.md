@@ -190,7 +190,7 @@ Beispiel: **Te recomiendo visitar el centro. Deberías probar la Sachertorte. Ha
 **Frage:** Wie kommt man am besten nach Los Roques?  
 ✔ Mit dem Kleinflugzeug · Mit dem Bus · Mit dem Auto
 
-> ¡Muy bien! Lektion 31 ist geschafft. Du gibst Ratschläge und holst dir welche. In Lektion 32 geht's um Wünsche und Hoffnungen. ¡Ojalá!
+> **¡Muy bien!** Lektion 31 ist geschafft. Du gibst Ratschläge und holst dir welche. In Lektion 32 geht's um Wünsche und Hoffnungen. **¡Ojalá!**
 
 ## Zusatzaufgaben für den Übungsmix
 

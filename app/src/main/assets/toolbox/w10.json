@@ -24,7 +24,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „¿Cómo estás?“ klingt wie „¿cómo ehtá?“, „los dos“ wie „loh doh“."
+     "de": "In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „"
+    },
+    {
+     "es": "¿Cómo estás?"
+    },
+    {
+     "de": "“ klingt wie „"
+    },
+    {
+     "es": "¿cómo ehtá?"
+    },
+    {
+     "de": "“, „los dos“ wie „loh doh“."
     },
     {
      "de": "Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin."
@@ -63,7 +75,16 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Silben fallen weg: para wird pa', nada wird na', está bien wird 'tá bien."
+     "de": "Silben fallen weg"
+    },
+    {
+     "es": "para, pa'."
+    },
+    {
+     "es": "nada, na'."
+    },
+    {
+     "es": "está bien, 'tá bien."
     },
     {
      "es": "¡Vamos pa' la playa!"
@@ -108,7 +129,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Diese Wörter hörst du in Venezuela ständig:"
+     "de": "Diese Wörter hörst du in Venezuela ständig"
     },
     {
      "es": "¿Qué más? ¡Chévere! Pana, chamo, ahorita."
@@ -163,7 +184,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Man spricht schnell. Nachfragen ist völlig normal und freundlich:"
+     "de": "Man spricht schnell. Nachfragen ist völlig normal und freundlich"
     },
     {
      "es": "¿Puedes hablar más despacio?"

@@ -37,7 +37,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## H und Ñ
 
-> Das h ist immer stumm: **hola, hermano, hoy.**
+> Das h ist immer stumm **hola, hermano, hoy.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 12 | heute | **hoy** |  |  |
 | 13 | der Bruder | **el hermano** |  |  |
 
-> Das ñ klingt wie nj in Champagner: **mañana, año, señora.**
+> Das ñ klingt wie nj in Champagner **mañana, año, señora.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## QU und GU
 
-> Bei que, qui, gue und gui hört man das u nicht: **queso, quiero, guitarra.**
+> Bei que, qui, gue und gui hört man das u nicht **queso, quiero, guitarra.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

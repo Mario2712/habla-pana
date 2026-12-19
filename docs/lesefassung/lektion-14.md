@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Du hast Teil 1 geschafft. Dreizehn Lektionen! Jetzt bringen wir alles zusammen. Erst ein ehrlicher Blick: Was kannst du schon?
+> **¡Felicidades!** Du hast Teil 1 geschafft. Dreizehn Lektionen! Jetzt bringen wir alles zusammen. Erst ein ehrlicher Blick: Was kannst du schon?
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -182,7 +182,7 @@ Gilt als richtig, wenn die Antwort enthält: soy de / austria / viena / vengo de
 Checkliste: Wer du bist (me llamo, soy de, vivo); Familie (tengo, mi esposa, mi esposo, hijo, hija, hermano, hermana); Arbeit (trabajo, soy); Was du magst (me gusta, me encanta); Gestern (ayer, fui, trabaje, baile); Morgen (voy a, manana)  
 Beispiel: **Me llamo Lukas, soy de Austria y vivo en Viena. Estoy casado y tengo una hija. Trabajo en un banco. Me encanta la salsa. Ayer fui al mercado. Mañana voy a ir a Mérida.**
 
-> ¡Felicidades! Teil 1 ist rund. Ab jetzt geht's auf Reisen: Ankunft, Unterkunft, Taxi, Restaurant, Einkaufen. ¡Buen viaje!
+> **¡Felicidades!** Teil 1 ist rund. Ab jetzt geht's auf Reisen: Ankunft, Unterkunft, Taxi, Restaurant, Einkaufen. **¡Buen viaje!**
 
 ## Zusatzaufgaben für den Übungsmix
 

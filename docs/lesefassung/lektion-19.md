@@ -216,7 +216,7 @@ Rot · ✔ Blau · Schwarz
 **Frage:** Was kostet das Kleid?  
 Dreizehn Dollar · ✔ Dreißig Dollar · Dreihundert Dollar
 
-> ¡Muy bien! Lektion 19 ist geschafft. Du findest Farben, Größen, probierst an und bezahlst. In Lektion 20 schauen wir zurück, bevor es mit Wetter, Arzt und Notfällen weitergeht.
+> **¡Muy bien!** Lektion 19 ist geschafft. Du findest Farben, Größen, probierst an und bezahlst. In Lektion 20 schauen wir zurück, bevor es mit Wetter, Arzt und Notfällen weitergeht.
 
 ## Zusatzaufgaben für den Übungsmix
 

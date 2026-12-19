@@ -202,7 +202,7 @@ Nach Caracas · ✔ Nach Acarigua · Nach Mérida
 **Frage:** Was kostet das Taxi?  
 ✔ Fünf Dollar · Zehn Dollar · Fünfzehn Dollar
 
-> ¡Muy bien! Lektion 17 ist geschafft. Du fährst Taxi, kaufst Bustickets und sagst, wo's langgeht. Hunger? In Lektion 18 geht's ins Restaurant!
+> **¡Muy bien!** Lektion 17 ist geschafft. Du fährst Taxi, kaufst Bustickets und sagst, wo's langgeht. Hunger? In Lektion 18 geht's ins Restaurant!
 
 ## Zusatzaufgaben für den Übungsmix
 

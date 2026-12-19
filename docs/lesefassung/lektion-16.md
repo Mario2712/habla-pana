@@ -122,7 +122,7 @@ Bausteine: {thing}: **el aire acondicionado** = die Klimaanlage / **la ducha** =
 **Frage:** Was brauchst du in Venezuela für deine Steckdose?  
 Nichts · ✔ Einen Adapter · Ein Verlängerungskabel
 
-> **🌎 Gut zu wissen** Mit usted bist du immer auf der sicheren Seite. Bei Älteren, im Amt, im Hotel. Und wenn jemand sagt: ¡Tutéame!, heißt das: Sag du zu mir!
+> **🌎 Gut zu wissen** Mit usted bist du immer auf der sicheren Seite. Bei Älteren, im Amt, im Hotel. Und wenn jemand sagt. **¡Tutéame!** heißt das: Sag du zu mir!
 
 ## 🎯 Noch mehr Übung
 
@@ -209,7 +209,7 @@ Eine Nacht · ✔ Drei Nächte · Eine Woche
 **Frage:** Wo steht das WLAN-Passwort?  
 An der Rezeption · ✔ Am Schlüssel · Im Zimmer
 
-> ¡Muy bien! Lektion 16 ist geschafft. Du checkst ein, fragst höflich nach und meldest Probleme. In Lektion 17 geht's mit Taxi und Bus weiter.
+> **¡Muy bien!** Lektion 16 ist geschafft. Du checkst ein, fragst höflich nach und meldest Probleme. In Lektion 17 geht's mit Taxi und Bus weiter.
 
 ## Zusatzaufgaben für den Übungsmix
 

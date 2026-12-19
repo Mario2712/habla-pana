@@ -3,7 +3,7 @@
  "number": 3,
  "title": "Un café, por favor",
  "subtitle": "Im Café bestellen",
- "minutes": 35,
+ "minutes": 36,
  "cover": "☕",
  "chapter": "Kapitel 1 · Ankommen",
  "goals": [
@@ -290,7 +290,16 @@
      "es": "una?"
     },
     {
-     "de": "Café ist männlich. Empanada ist weiblich. Fertig!"
+     "es": "el café"
+    },
+    {
+     "de": "ist männlich,"
+    },
+    {
+     "es": "la empanada"
+    },
+    {
+     "de": "ist weiblich. Fertig!"
     },
     {
      "de": "Also:"
@@ -904,6 +913,31 @@
    "es": "Quiero una arepa de queso."
   },
   {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la leche",
+     "de": "die Milch"
+    },
+    {
+     "es": "el azúcar",
+     "de": "der Zucker"
+    },
+    {
+     "es": "la cuenta",
+     "de": "die Rechnung"
+    },
+    {
+     "es": "la propina",
+     "de": "das Trinkgeld"
+    },
+    {
+     "es": "sin",
+     "de": "ohne"
+    }
+   ]
+  },
+  {
    "type": "section",
    "title": "🔁 Von früher",
    "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
@@ -1233,16 +1267,25 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Du hast es geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Du hast es geschafft!"
     },
     {
      "de": "Du bestellst. Du fragst nach. Und du zahlst."
     },
     {
-     "de": "Das waren die ersten drei Lektionen. ¡Qué bueno!"
+     "de": "Das waren die ersten drei Lektionen."
     },
     {
-     "de": "Probier jetzt den Übungsmix aus. ¡Buen provecho!"
+     "es": "¡Qué bueno!"
+    },
+    {
+     "de": "Probier jetzt den Übungsmix aus."
+    },
+    {
+     "es": "¡Buen provecho!"
     }
    ]
   }

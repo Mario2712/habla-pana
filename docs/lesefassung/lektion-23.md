@@ -210,7 +210,7 @@ Seinen Pass · ✔ Seine Brieftasche · Sein Handy
 **Frage:** Wo ist sein Pass?  
 ✔ In der Posada · In der Brieftasche · Bei der Polizei
 
-> ¡Muy bien! Lektion 23 ist geschafft. Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet! In Lektion 24 telefonierst du und schreibst Nachrichten.
+> **¡Muy bien!** Lektion 23 ist geschafft. Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet! In Lektion 24 telefonierst du und schreibst Nachrichten.
 
 ## Zusatzaufgaben für den Übungsmix
 

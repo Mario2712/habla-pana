@@ -90,7 +90,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du kannst jetzt richtig erzählen."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du kannst jetzt richtig erzählen."
     },
     {
      "de": "Früher, gestern, heute, morgen. Lass uns alles zusammenbringen."
@@ -716,7 +719,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Kapitel 6 ist rund."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Kapitel 6 ist rund."
     },
     {
      "de": "Du erzählst von früher, von gestern, von jetzt und von morgen."

@@ -899,6 +899,31 @@
    "badge": "🌎 Gut zu wissen"
   },
   {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "soy",
+     "de": "ich bin"
+    },
+    {
+     "es": "eres",
+     "de": "du bist"
+    },
+    {
+     "es": "Austria",
+     "de": "Österreich"
+    },
+    {
+     "es": "Alemania",
+     "de": "Deutschland"
+    },
+    {
+     "es": "musiú",
+     "de": "Ausländer (liebevoll)"
+    }
+   ]
+  },
+  {
    "type": "section",
    "title": "🔁 Von früher",
    "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
@@ -1174,7 +1199,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 2 sitzt!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 2 sitzt!"
     },
     {
      "de": "Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen."

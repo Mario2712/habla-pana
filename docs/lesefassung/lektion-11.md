@@ -200,7 +200,7 @@ Beispiel: **Me levanto a las seis. Primero me ducho, después desayuno. Trabajo 
 **Frage:** Was macht Andrés nach dem Mittagessen?  
 Er isst Garnelen · ✔ Er macht ein Nickerchen · Er geht zum Strand
 
-> ¡Muy bien! Lektion 11 ist geschafft! Du erzählst von deinem ganzen Tag. Vom Aufstehen bis ins Bett. In Lektion 12 lädst du jemanden ein. Oder sagst höflich ab.
+> **¡Muy bien!** Lektion 11 ist geschafft! Du erzählst von deinem ganzen Tag. Vom Aufstehen bis ins Bett. In Lektion 12 lädst du jemanden ein. Oder sagst höflich ab.
 
 ## Zusatzaufgaben für den Übungsmix
 

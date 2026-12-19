@@ -97,7 +97,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du hast Teil 1 geschafft."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du hast Teil 1 geschafft."
     },
     {
      "de": "Dreizehn Lektionen! Jetzt bringen wir alles zusammen."
@@ -861,13 +864,16 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Teil 1 ist rund."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Teil 1 ist rund."
     },
     {
      "de": "Ab jetzt geht's auf Reisen: Ankunft, Unterkunft, Taxi, Restaurant, Einkaufen."
     },
     {
-     "de": "¡Buen viaje!"
+     "es": "¡Buen viaje!"
     }
    ]
   }

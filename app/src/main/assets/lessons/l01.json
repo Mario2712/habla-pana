@@ -549,7 +549,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Und statt ¿qué tal? fragt Andrés gern:"
+     "de": "Und statt."
+    },
+    {
+     "es": "¿qué tal?"
+    },
+    {
+     "de": "fragt Andrés gern."
     },
     {
      "es": "¿Qué más?"
@@ -1101,7 +1107,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 1 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 1 ist geschafft!"
     },
     {
      "de": "Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor."

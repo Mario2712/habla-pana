@@ -1003,7 +1003,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 9 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 9 ist geschafft!"
     },
     {
      "de": "Du sagst die Uhrzeit, verabredest dich und planst deine Woche."

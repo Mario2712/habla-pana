@@ -195,7 +195,7 @@ Beispiel: **Hace un año no hablaba español. Estudio desde hace unos meses. Ant
 **Frage:** Was hat sich für Lukas geändert?  
 ✔ Er hat keine Angst mehr zu sprechen · Er wohnt nicht mehr in Wien · Er benutzt die App nicht mehr
 
-> ¡Muy bien! Lektion 39 ist geschafft. Du beschreibst Veränderungen. Und siehst, wie weit du selbst gekommen bist. Jetzt fehlt nur noch eine: der große Abschluss!
+> **¡Muy bien!** Lektion 39 ist geschafft. Du beschreibst Veränderungen. Und siehst, wie weit du selbst gekommen bist. Jetzt fehlt nur noch eine: der große Abschluss!
 
 ## Zusatzaufgaben für den Übungsmix
 

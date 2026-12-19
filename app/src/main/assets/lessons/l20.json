@@ -95,7 +95,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du hast fünf Reise-Lektionen geschafft."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du hast fünf Reise-Lektionen geschafft."
     },
     {
      "de": "Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden."
@@ -746,7 +749,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du kannst eine ganze Reise auf Spanisch erleben."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du kannst eine ganze Reise auf Spanisch erleben."
     },
     {
      "de": "In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie."

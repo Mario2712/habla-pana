@@ -200,7 +200,7 @@ Beispiel: **¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria.
 **Frage:** Wie feiert man in Venezuela einen Geburtstag?  
 ✔ Singen, tanzen, Torte essen · Nur zu Abend essen · Früh schlafen gehen
 
-> ¡Felicidades! Lektion 33 ist geschafft. Du gratulierst, feierst mit und fragst nach Bräuchen. In Lektion 34 blicken wir in die Zukunft.
+> **¡Felicidades!** Lektion 33 ist geschafft. Du gratulierst, feierst mit und fragst nach Bräuchen. In Lektion 34 blicken wir in die Zukunft.
 
 ## Zusatzaufgaben für den Übungsmix
 

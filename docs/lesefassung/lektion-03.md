@@ -49,7 +49,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 🔍 **Entdecke das Muster:** **un café** (ein Kaffee) · **un jugo** (ein Saft) · **una empanada** (eine Empanada) · **una arepa** (eine Arepa)  
 Frage: Wann steht una statt un? → Bei weiblichen Wörtern, oft auf -a. Wörter auf -a sind meist weiblich: una. Die meisten anderen sind männlich: un.
 
-> Ein Kaffee: **un café.** Eine Empanada: **una empanada.** Warum mal **un,** mal **una?** Café ist männlich. Empanada ist weiblich. Fertig! Also: **Quiero un café.**
+> Ein Kaffee: **un café.** Eine Empanada: **una empanada.** Warum mal **un,** mal **una?** **el café** ist männlich, **la empanada** ist weiblich. Fertig! Also: **Quiero un café.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -176,6 +176,8 @@ la cuenta · ✔ la propina · el azúcar
 |---|---|---|---|---|
 | 32 | Ich möchte eine Arepa mit Käse. (Venezuela) | **Quiero una arepa de queso.** |  |  |
 
+🔗 **Paare finden:** **la leche** = die Milch · **el azúcar** = der Zucker · **la cuenta** = die Rechnung · **la propina** = das Trinkgeld · **sin** = ohne
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -257,7 +259,7 @@ Einen Kaffee mit Milch · ✔ Eine Empanada mit Hähnchen und einen Saft · Eine
 **Frage:** Warum muss Andrés nichts bezahlen?  
 Das Café ist geschlossen. · Lukas bezahlt. · ✔ Carmen ist seine Tante und lädt ihn ein.
 
-> ¡Muy bien! Du hast es geschafft! Du bestellst. Du fragst nach. Und du zahlst. Das waren die ersten drei Lektionen. ¡Qué bueno! Probier jetzt den Übungsmix aus. ¡Buen provecho!
+> **¡Muy bien!** Du hast es geschafft! Du bestellst. Du fragst nach. Und du zahlst. Das waren die ersten drei Lektionen. **¡Qué bueno!** Probier jetzt den Übungsmix aus. **¡Buen provecho!**
 
 ## Zusatzaufgaben für den Übungsmix
 

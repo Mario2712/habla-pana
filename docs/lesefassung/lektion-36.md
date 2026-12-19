@@ -101,7 +101,7 @@ Bausteine: {x}: **la música** = die Musik / **el café** = der Kaffee / **el f�
 
 🔗 **Paare finden:** **estoy feliz** = ich bin glücklich · **estoy triste** = ich bin traurig · **¿qué te pasa?** = was ist los? · **¡no te preocupes!** = keine Sorge! · **me pone nervioso** = macht mich nervös
 
-> **🇻🇪 Typisch Venezuela** Wütend heißt in Venezuela oft: **bravo** oder **brava.** **¡Mi mamá está brava!** Nicht verwechseln mit ¡Bravo! im Theater.
+> **🇻🇪 Typisch Venezuela** Wütend heißt in Venezuela oft: **bravo** oder **brava.** **¡Mi mamá está brava!** Nicht verwechseln mit. **¡Bravo!** im Theater.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -197,7 +197,7 @@ Beispiel: **Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocu
 **Frage:** Was schlägt Lukas vor?  
 ✔ Sie im Dezember zu besuchen · Sie zu vergessen · Nach Österreich zu kommen
 
-> ¡Muy bien! Lektion 36 ist geschafft. Du sprichst über Gefühle und kannst trösten. In Lektion 37 kochst du mit Rosa Arepas!
+> **¡Muy bien!** Lektion 36 ist geschafft. Du sprichst über Gefühle und kannst trösten. In Lektion 37 kochst du mit Rosa Arepas!
 
 ## Zusatzaufgaben für den Übungsmix
 

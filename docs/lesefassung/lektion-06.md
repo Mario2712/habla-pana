@@ -227,7 +227,7 @@ Beispiel: **La farmacia está cerca. Derecho dos cuadras y después a la izquier
 **Frage:** Wie kommt Lukas hin?  
 Rechts und dann geradeaus · ✔ Geradeaus und dann links · Zehn Blocks nach rechts
 
-> ¡Muy bien! Lektion 6 ist geschafft! Du fragst nach dem Weg. Und du verstehst die Antwort. In Lektion 7 geht's um deinen Alltag. Arbeit, Wohnen, Sprachen!
+> **¡Muy bien!** Lektion 6 ist geschafft! Du fragst nach dem Weg. Und du verstehst die Antwort. In Lektion 7 geht's um deinen Alltag. Arbeit, Wohnen, Sprachen!
 
 ## Zusatzaufgaben für den Übungsmix
 

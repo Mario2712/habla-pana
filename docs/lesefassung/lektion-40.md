@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Großer Abschluss
 
-> ¡Felicidades! Du hast alle vierzig Lektionen geschafft. Du kannst grüßen, bestellen, Wege finden, erzählen, planen, trösten, kochen und feiern. Auf Spanisch! Zeit für einen letzten großen Rückblick.
+> **¡Felicidades!** Du hast alle vierzig Lektionen geschafft. Du kannst grüßen, bestellen, Wege finden, erzählen, planen, trösten, kochen und feiern. Auf Spanisch! Zeit für einen letzten großen Rückblick.
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -152,7 +152,7 @@ Gilt als richtig, wenn die Antwort enthält: entiendo / hablo / cada vez / mejor
 Checkliste: Wer du bist (me llamo, soy de, vivo); Familie (mi esposa, mi esposo, tengo); Letztes Jahr (fui, estuve, trabaje, aprendi, estudie); Früher und jetzt (antes, ahora, ya no, todavia, desde hace); Gefühle (estoy, me siento, feliz, contento, contenta); Meinung (me parece, creo que, me encanta, me gusta); Wünsche (ojala, que tengan, feliz navidad, espero que); Pläne (voy a, viajaremos, volveremos, el proximo ano)  
 Beispiel: **¡Hola a todos! Me llamo Lukas, soy de Austria y vivo en Viena con mi esposa. Este año estudié mucho español. Antes no entendía nada, pero ahora entiendo casi todo. Estoy muy feliz de estar aquí. Me encanta Venezuela, y creo que las hallacas de Rosa son las mejores. ¡Ojalá nos veamos cada Navidad! El próximo año volveremos, si Dios quiere. ¡Feliz Navidad y salud!**
 
-> ¡Lo lograste! Du hast den ganzen Kurs geschafft. Und jetzt? Bleib dran: Wiederholen, Satzbaukasten, Lauf-Modus. Und vor allem: Sprich mit deiner Frau, mit ihrer Familie, mit allen. Jeden Tag ein bisschen. ¡Buen viaje, pana! Y mucho éxito.
+> **¡Lo lograste!** Du hast den ganzen Kurs geschafft. Und jetzt? Bleib dran: Wiederholen, Satzbaukasten, Lauf-Modus. Und vor allem: Sprich mit deiner Frau, mit ihrer Familie, mit allen. Jeden Tag ein bisschen. **¡Buen viaje, pana!** **Y mucho éxito.**
 
 ## Zusatzaufgaben für den Übungsmix
 

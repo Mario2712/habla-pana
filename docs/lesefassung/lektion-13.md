@@ -207,7 +207,7 @@ Beispiel: **El sábado fui a la playa con mi esposa. Por la noche bailé salsa. 
 **Frage:** Was hat Valentina gestern Abend gemacht?  
 Gelernt · ✔ Salsa getanzt · Gearbeitet
 
-> ¡Muy bien! Lektion 13 ist geschafft! Du erzählst von gestern, von heute und von morgen. Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen. ¡Qué fino!
+> **¡Muy bien!** Lektion 13 ist geschafft! Du erzählst von gestern, von heute und von morgen. Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen. **¡Qué fino!**
 
 ## Zusatzaufgaben für den Übungsmix
 

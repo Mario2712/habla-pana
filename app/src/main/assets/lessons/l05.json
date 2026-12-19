@@ -1136,7 +1136,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 5 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 5 ist geschafft!"
     },
     {
      "de": "Du zählst bis hundert. Du sagst dein Alter. Und du fragst nach dem Preis."

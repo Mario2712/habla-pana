@@ -572,6 +572,9 @@
      "es": "pabellón a caballo."
     },
     {
+     "es": "Pabellón a caballo:"
+    },
+    {
      "de": "Pabellón zu Pferd!"
     }
    ],
@@ -1026,7 +1029,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Buen provecho! Lektion 18 ist geschafft."
+     "es": "¡Buen provecho!"
+    },
+    {
+     "de": "Lektion 18 ist geschafft."
     },
     {
      "de": "Du bestellst, fragst nach Empfehlungen und lobst den Koch."

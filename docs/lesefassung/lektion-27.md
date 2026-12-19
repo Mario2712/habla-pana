@@ -217,7 +217,7 @@ Beispiel: **Mi esposa es muy divertida y tiene el pelo negro. Viena es más frí
 **Frage:** Welcher Kaffee ist für Lukas der beste?  
 Der aus Wien · ✔ Der aus Mérida · Der aus Bogotá
 
-> ¡Muy bien! Lektion 27 ist geschafft. Du beschreibst Menschen und Orte und vergleichst sie. In Lektion 28 sagst du deine Meinung!
+> **¡Muy bien!** Lektion 27 ist geschafft. Du beschreibst Menschen und Orte und vergleichst sie. In Lektion 28 sagst du deine Meinung!
 
 ## Zusatzaufgaben für den Übungsmix
 

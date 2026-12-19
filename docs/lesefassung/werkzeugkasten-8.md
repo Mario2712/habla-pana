@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Kurz oder gerollt?
 
-> Ein einzelnes r zwischen Vokalen ist ein ganz kurzer Zungenschlag, fast wie ein schnelles d: **pero, caro, para.**
+> Ein einzelnes r zwischen Vokalen ist ein ganz kurzer Zungenschlag, fast wie ein schnelles d **pero, caro, para.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 3 | für | **para** |  |  |
 | 4 | Ich möchte eine Arepa. | **Quiero una arepa.** |  |  |
 
-> Das rr und ein r am Wortanfang werden gerollt: **perro, carro, Rosa, rico.**
+> Das rr und ein r am Wortanfang werden gerollt **perro, carro, Rosa, rico.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 👂 **Hören:** **carro** → carro (Auto)  (Auswahl: carro (Auto) / caro (teuer))
 
-> Trick zum Rollen: Sag schnell „Teddy, Teddy, Teddy“ und lass die Zunge locker flattern. Oder starte mit tr: **tres, tren, otro.**
+> Trick zum Rollen: Sag schnell „Teddy, Teddy, Teddy“ und lass die Zunge locker flattern. Oder starte mit tr **tres, tren, otro.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

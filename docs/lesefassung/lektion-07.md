@@ -240,7 +240,7 @@ Lehrer · ✔ Mechaniker · Arzt
 **Frage:** Was studiert Valentina?  
 ✔ Medizin · Englisch · Musik
 
-> ¡Muy bien! Lektion 7 ist geschafft! Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst. In Lektion 8 wird's gemütlich. Was magst du?
+> **¡Muy bien!** Lektion 7 ist geschafft! Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst. In Lektion 8 wird's gemütlich. Was magst du?
 
 ## Zusatzaufgaben für den Übungsmix
 

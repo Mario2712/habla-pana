@@ -192,7 +192,7 @@ Beispiel: **El próximo año voy a viajar a Venezuela con mi esposa. En diez añ
 **Frage:** Wo möchte Valentina eines Tages leben?  
 ✔ In Europa · In Acarigua · In Mérida
 
-> ¡Muy bien! Lektion 34 ist geschafft. Du sprichst über Pläne, Träume und Vermutungen. In Lektion 35 schauen wir zurück, auf Rat, Wünsche, Feste und Zukunft.
+> **¡Muy bien!** Lektion 34 ist geschafft. Du sprichst über Pläne, Träume und Vermutungen. In Lektion 35 schauen wir zurück, auf Rat, Wünsche, Feste und Zukunft.
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -197,7 +197,7 @@ Beispiel: **El año pasado estaba en Mérida. Hacía frío y había mucha gente.
 **Frage:** Wie kamen sie nach Hause?  
 ✔ Ein Mann nahm sie mit · Mit dem Bus · Mit ihrem Auto
 
-> ¡Muy bien! Lektion 29 ist geschafft. Du erzählst echte Geschichten: mit Bühne, Handlung und Ende. In Lektion 30 bringen wir alle Zeiten zusammen.
+> **¡Muy bien!** Lektion 29 ist geschafft. Du erzählst echte Geschichten: mit Bühne, Handlung und Ende. In Lektion 30 bringen wir alle Zeiten zusammen.
 
 ## Zusatzaufgaben für den Übungsmix
 

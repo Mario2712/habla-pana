@@ -1077,7 +1077,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 6 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 6 ist geschafft!"
     },
     {
      "de": "Du fragst nach dem Weg. Und du verstehst die Antwort."

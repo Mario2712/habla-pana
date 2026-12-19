@@ -166,6 +166,8 @@ Frage: Was fällt dir auf? → Männer enden auf -o, Frauen auf -a.
 
 > **🌎 Gut zu wissen** Venezuela hat in den letzten Jahren eine schwere wirtschaftliche und politische Krise erlebt. Mehr als sieben Millionen Menschen haben das Land verlassen. Viele leben heute in Kolumbien, Peru oder Spanien. Darum hörst du venezolanisches Spanisch inzwischen fast überall.
 
+🔗 **Paare finden:** **soy** = ich bin · **eres** = du bist · **Austria** = Österreich · **Alemania** = Deutschland · **musiú** = Ausländer (liebevoll)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
@@ -235,7 +237,7 @@ Aus Acarigua · ✔ Aus Bogotá · Aus Lima
 **Frage:** Was sagt Andrés über seinen Freund?  
 Er ist Venezolaner. · Er ist Deutscher. · ✔ Er ist Österreicher.
 
-> ¡Muy bien! Lektion 2 sitzt! Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen. Hunger? In Lektion 3 gehen wir mit Andrés ins Café!
+> **¡Muy bien!** Lektion 2 sitzt! Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen. Hunger? In Lektion 3 gehen wir mit Andrés ins Café!
 
 ## Zusatzaufgaben für den Übungsmix
 

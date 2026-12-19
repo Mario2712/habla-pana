@@ -107,7 +107,7 @@ Bausteine: {who}: **mí** = mich / **mi esposa** = meine Frau / **mi amigo** = m
 
 🔗 **Paare finden:** **la carta** = die Speisekarte · **el pollo** = das Hähnchen · **el pescado** = der Fisch · **sin picante** = nicht scharf · **¡está rico!** = es schmeckt!
 
-> **🇻🇪 Typisch Venezuela** Das Nationalgericht Venezuelas: **el pabellón criollo.** Reis, schwarze Bohnen, gezupftes Rindfleisch und gebratene Kochbananen. Mit Spiegelei obendrauf heißt es: **pabellón a caballo.** Pabellón zu Pferd!
+> **🇻🇪 Typisch Venezuela** Das Nationalgericht Venezuelas: **el pabellón criollo.** Reis, schwarze Bohnen, gezupftes Rindfleisch und gebratene Kochbananen. Mit Spiegelei obendrauf heißt es: **pabellón a caballo.** **Pabellón a caballo:** Pabellón zu Pferd!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -211,7 +211,7 @@ Ein Bier · ✔ Einen Mangosaft · Eine Limonade
 **Frage:** Warum sagt Andrés „¡tranquilo!“?  
 Lukas ist zu laut · ✔ Pabellón ist nicht scharf · Die Rechnung ist billig
 
-> ¡Buen provecho! Lektion 18 ist geschafft. Du bestellst, fragst nach Empfehlungen und lobst den Koch. In Lektion 19 gehen wir einkaufen!
+> **¡Buen provecho!** Lektion 18 ist geschafft. Du bestellst, fragst nach Empfehlungen und lobst den Koch. In Lektion 19 gehen wir einkaufen!
 
 ## Zusatzaufgaben für den Übungsmix
 

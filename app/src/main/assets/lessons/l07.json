@@ -1131,7 +1131,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 7 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 7 ist geschafft!"
     },
     {
      "de": "Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst."

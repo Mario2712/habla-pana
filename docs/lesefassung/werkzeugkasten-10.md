@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Das gehauchte S
 
-> **🇻🇪 Typisch Venezuela** In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „¿Cómo estás?“ klingt wie „¿cómo ehtá?“, „los dos“ wie „loh doh“. Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin.
+> **🇻🇪 Typisch Venezuela** In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „ **¿Cómo estás?** “ klingt wie „ **¿cómo ehtá?** “, „los dos“ wie „loh doh“. Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin.
 
 **Frage:** Du hörst „¿cómo ehtá?“. Was ist gemeint?  
 ✔ ¿Cómo estás? mit gehauchtem s · Ein ganz anderes Wort · Ein Fehler
@@ -20,7 +20,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Verschluckte Silben
 
-> **🇻🇪 Typisch Venezuela** Silben fallen weg: para wird pa', nada wird na', está bien wird 'tá bien. **¡Vamos pa' la playa!** **¡Na' guará!**
+> **🇻🇪 Typisch Venezuela** Silben fallen weg **para, pa'.** **nada, na'.** **está bien, 'tá bien.** **¡Vamos pa' la playa!** **¡Na' guará!**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Typische Wörter
 
-> Diese Wörter hörst du in Venezuela ständig: **¿Qué más? ¡Chévere! Pana, chamo, ahorita.** Ahorita heißt übrigens nicht sofort, sondern gleich, irgendwann bald.
+> Diese Wörter hörst du in Venezuela ständig **¿Qué más? ¡Chévere! Pana, chamo, ahorita.** Ahorita heißt übrigens nicht sofort, sondern gleich, irgendwann bald.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Nachfragen
 
-> Man spricht schnell. Nachfragen ist völlig normal und freundlich: **¿Puedes hablar más despacio?** **¿Me lo puedes repetir?**
+> Man spricht schnell. Nachfragen ist völlig normal und freundlich **¿Puedes hablar más despacio?** **¿Me lo puedes repetir?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

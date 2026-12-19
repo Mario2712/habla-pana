@@ -211,7 +211,7 @@ Beispiel: **Aquí hace frío y está lloviendo. Estoy tomando un café en la pos
 **Frage:** Wie ist das Wetter in Mérida?  
 Heiß und sonnig · ✔ Kalt und regnerisch · Bewölkt und warm
 
-> ¡Muy bien! Lektion 21 ist geschafft. Du sprichst übers Wetter und erzählst, was du gerade machst. In Lektion 22 geht's zum Arzt. Hoffentlich nur zum Üben!
+> **¡Muy bien!** Lektion 21 ist geschafft. Du sprichst übers Wetter und erzählst, was du gerade machst. In Lektion 22 geht's zum Arzt. Hoffentlich nur zum Üben!
 
 ## Zusatzaufgaben für den Übungsmix
 

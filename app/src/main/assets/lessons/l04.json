@@ -326,7 +326,19 @@
      "es": "Mi hermana. Tu hermano."
     },
     {
-     "de": "Kleiner Trick: tu ohne Akzent heißt dein. Tú mit Akzent heißt du."
+     "de": "Kleiner Trick:"
+    },
+    {
+     "es": "tu"
+    },
+    {
+     "de": "ohne Akzent heißt dein."
+    },
+    {
+     "es": "tú"
+    },
+    {
+     "de": "mit Akzent heißt du."
     }
    ]
   },
@@ -1215,7 +1227,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 4 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 4 ist geschafft!"
     },
     {
      "de": "Du erzählst von deiner Familie. Und du fragst nach."

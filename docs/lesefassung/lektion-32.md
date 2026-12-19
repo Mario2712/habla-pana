@@ -107,7 +107,7 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 |---|---|---|---|---|
 | 17 | Segen, bitte! (Begrüßung der Eltern, Venezuela) | **¡La bendición!** |  |  |
 
-> **🌎 Gut zu wissen** Ojalá kommt aus dem Arabischen. Es bedeutet ursprünglich: So Gott will. Ein Erbe von fast 800 Jahren arabischer Kultur in Spanien. Auch **azúcar** und **aceite** kommen daher.
+> **🌎 Gut zu wissen** **Ojalá** kommt aus dem Arabischen. Es bedeutet ursprünglich: So Gott will. Ein Erbe von fast 800 Jahren arabischer Kultur in Spanien. Auch **azúcar** und **aceite** kommen daher.
 
 **Frage:** Woher kommt das Wort „ojalá“?  
 ✔ Aus dem Arabischen · Aus dem Lateinischen · Aus einer indigenen Sprache
@@ -192,7 +192,7 @@ Beispiel: **¡Gracias por todo, Lukas! ¡Que tengas un buen viaje! Espero que vu
 **Frage:** Was bietet Andrés an?  
 ✔ Sie nach der Prüfung anzurufen · Mit zur Prüfung zu kommen · Mit ihr zu lernen
 
-> ¡Muy bien! Lektion 32 ist geschafft. Du wünschst, hoffst und schickst gute Wünsche. In Lektion 33 wird gefeiert! ¡Felicidades!
+> **¡Muy bien!** Lektion 32 ist geschafft. Du wünschst, hoffst und schickst gute Wünsche. In Lektion 33 wird gefeiert! **¡Felicidades!**
 
 ## Zusatzaufgaben für den Übungsmix
 

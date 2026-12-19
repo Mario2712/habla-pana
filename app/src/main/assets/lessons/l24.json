@@ -549,7 +549,10 @@
      "de": "Sprachnachrichten, gern auch mal fünf Minuten lang!"
     },
     {
-     "de": "Und wenn's schnell gehen soll: Mándame un audio."
+     "de": "Und wenn's schnell gehen soll:"
+    },
+    {
+     "es": "Mándame un audio."
     }
    ],
    "badge": "🇻🇪 Typisch Venezuela"
@@ -931,7 +934,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 24 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 24 ist geschafft."
     },
     {
      "de": "Du telefonierst, schreibst und verabredest dich."

@@ -113,13 +113,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Das Wohnzimmer:"
+     "de": "Das Wohnzimmer"
     },
     {
      "es": "la sala."
     },
     {
-     "de": "Die Küche:"
+     "de": "Die Küche"
     },
     {
      "es": "la cocina."
@@ -131,7 +131,7 @@
      "es": "el cuarto."
     },
     {
-     "de": "Und das Bad kennst du:"
+     "de": "Und das Bad kennst du"
     },
     {
      "es": "el baño."
@@ -234,19 +234,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Neben:"
+     "de": "Neben"
     },
     {
      "es": "al lado de."
     },
     {
-     "de": "Oben:"
+     "de": "Oben"
     },
     {
      "es": "arriba."
     },
     {
-     "de": "Unten:"
+     "de": "Unten"
     },
     {
      "es": "abajo."
@@ -305,7 +305,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Und die Dinge:"
+     "de": "Und die Dinge"
     },
     {
      "es": "la cama, la mesa, la silla."
@@ -337,13 +337,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Hilfe anbieten:"
+     "de": "Hilfe anbieten"
     },
     {
      "es": "¿Te ayudo?"
     },
     {
-     "de": "Soll ich dir helfen? Genauer:"
+     "de": "Soll ich dir helfen? Genauer"
     },
     {
      "es": "¿Te ayudo a lavar los platos?"
@@ -370,7 +370,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Um etwas bitten:"
+     "de": "Um etwas bitten"
     },
     {
      "es": "¿Me prestas una toalla?"

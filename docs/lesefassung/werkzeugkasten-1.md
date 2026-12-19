@@ -36,27 +36,27 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Die zwölf Monate
 
-> Die ersten drei: **enero, febrero, marzo.** Jänner, Februar, März. Und: Man schreibt sie klein!
+> Die ersten drei **enero, febrero, marzo.** Jänner, Februar, März. Und: Man schreibt sie klein!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 5 | Jänner, Februar, März | **enero, febrero, marzo** |  |  |
 
-> Weiter geht's: **abril, mayo, junio.** Mayo ist der Mai, junio der Juni.
+> Weiter geht's **abril, mayo, junio.** Mayo ist der Mai, junio der Juni.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 6 | April, Mai, Juni | **abril, mayo, junio** |  |  |
 | 7 | Juli, August | **julio, agosto** |  |  |
 
-> Der Herbst: **septiembre, octubre, noviembre, diciembre.** Septiembre schreibt man in Lateinamerika fast immer mit p.
+> Der Herbst **septiembre, octubre, noviembre, diciembre.** Septiembre schreibt man in Lateinamerika fast immer mit p.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 8 | September, Oktober | **septiembre, octubre** |  |  |
 | 9 | November, Dezember | **noviembre, diciembre** |  |  |
 
-> Im Mai heißt einfach: **en mayo.** Ohne Artikel.
+> Im Mai heißt einfach **en mayo.** Ohne Artikel.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 🔍 **Entdecke das Muster:** **el cinco de mayo** (der 5. Mai) · **el doce de marzo** (der 12. März) · **el veinte de julio** (der 20. Juli)  
 Frage: Wie baut man ein Datum? → el + normale Zahl + de + Monat. Ganz einfach: el + Zahl + de + Monat. Keine Ordnungszahlen wie „fünfter“!
 
-> Nach dem Datum fragt man: **¿Qué fecha es hoy?** Antwort: **Hoy es el cinco de mayo.**
+> Nach dem Datum fragt man **¿Qué fecha es hoy?** Antwort **Hoy es el cinco de mayo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ Frage: Wie baut man ein Datum? → el + normale Zahl + de + Monat. Ganz einfach:
 | 16 | Heute ist der 20. Juli. | **Hoy es el veinte de julio.** |  |  |
 | 17 | Am 3. Juni. | **El tres de junio.** |  | „am“ = el, ohne extra Wort |
 
-> Nur beim Ersten sagt man in Lateinamerika meistens: **el primero de enero.** Also „der Erste“. El uno de enero versteht man aber auch.
+> Nur beim Ersten sagt man in Lateinamerika meistens **el primero de enero.** Also „der Erste“. El uno de enero versteht man aber auch.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -105,7 +105,7 @@ Frage: Wie baut man ein Datum? → el + normale Zahl + de + Monat. Ganz einfach:
 
 ## Geburtstag
 
-> Wann hast du Geburtstag? **¿Cuándo es tu cumpleaños?** Antwort: **Mi cumpleaños es el doce de marzo.**
+> Wann hast du Geburtstag? **¿Cuándo es tu cumpleaños?** Antwort **Mi cumpleaños es el doce de marzo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

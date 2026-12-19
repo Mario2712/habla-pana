@@ -219,7 +219,7 @@ Beispiel: **Los lunes trabajo a las ocho de la mañana. El sábado no trabajo. E
 **Frage:** Wann telefonieren die beiden wieder?  
 ✔ Am Samstag um zehn · Am Sonntag um acht · Heute um neun
 
-> ¡Muy bien! Lektion 9 ist geschafft! Du sagst die Uhrzeit, verabredest dich und planst deine Woche. In Lektion 10 geht's raus: an den Strand!
+> **¡Muy bien!** Lektion 9 ist geschafft! Du sagst die Uhrzeit, verabredest dich und planst deine Woche. In Lektion 10 geht's raus: an den Strand!
 
 ## Zusatzaufgaben für den Übungsmix
 

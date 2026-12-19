@@ -236,7 +236,7 @@ Beispiel: **Tengo cuarenta años y tengo dos hermanos. ¿Cuánto cuestan los man
 **Frage:** Wie viel bezahlt Andrés insgesamt?  
 Zwei Dollar · ✔ Vier Dollar · Fünf Dollar
 
-> ¡Muy bien! Lektion 5 ist geschafft! Du zählst bis hundert. Du sagst dein Alter. Und du fragst nach dem Preis. In Lektion 6 findest du dich in der Stadt zurecht!
+> **¡Muy bien!** Lektion 5 ist geschafft! Du zählst bis hundert. Du sagst dein Alter. Und du fragst nach dem Preis. In Lektion 6 findest du dich in der Stadt zurecht!
 
 ## Zusatzaufgaben für den Übungsmix
 

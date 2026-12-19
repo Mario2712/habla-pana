@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Kurze, klare Vokale
 
-> Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen: **noche, leche, tarde.**
+> Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen **noche, leche, tarde.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Das weiche D
 
-> Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“: **nada, todo, cansado, usted, ciudad.**
+> Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“ **nada, todo, cansado, usted, ciudad.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Die Betonung
 
-> Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont: ca-sa, ha-blan. Alle anderen auf der letzten: ha-blar, ciu-dad. Ein Akzent zeigt Ausnahmen: ca-fé, mú-si-ca.
+> Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont **casa, hablan.** Alle anderen auf der letzten **hablar, ciudad.** Ein Akzent zeigt Ausnahmen **café, música.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

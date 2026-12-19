@@ -207,7 +207,7 @@ Beispiel: **Primero mezcla dos tazas de harina con agua y un poco de sal. Luego 
 **Frage:** Wann sind die Arepas fertig?  
 ✔ Wenn sie hohl klingen · Nach einer Stunde · Wenn sie schwarz sind
 
-> ¡Buen provecho! Lektion 37 ist geschafft. Du verstehst Rezepte und erklärst selbst, wie man kocht. In Lektion 38 geht's raus in die Natur!
+> **¡Buen provecho!** Lektion 37 ist geschafft. Du verstehst Rezepte und erklärst selbst, wie man kocht. In Lektion 38 geht's raus in die Natur!
 
 ## Zusatzaufgaben für den Übungsmix
 

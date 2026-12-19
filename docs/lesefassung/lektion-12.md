@@ -195,7 +195,7 @@ Sie muss arbeiten · ✔ Sie muss lernen · Sie ist krank
 **Frage:** Wer zahlt im Kino?  
 Valentina · ✔ Andrés · Jeder selbst
 
-> ¡Muy bien! Lektion 12 ist geschafft! Du lädst ein, sagst zu oder höflich ab. In Lektion 13 erzählst du, was du gestern gemacht hast!
+> **¡Muy bien!** Lektion 12 ist geschafft! Du lädst ein, sagst zu oder höflich ab. In Lektion 13 erzählst du, was du gestern gemacht hast!
 
 ## Zusatzaufgaben für den Übungsmix
 

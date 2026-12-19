@@ -94,7 +94,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du hast alle vierzig Lektionen geschafft."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du hast alle vierzig Lektionen geschafft."
     },
     {
      "de": "Du kannst grüßen, bestellen, Wege finden, erzählen, planen, trösten, kochen und feiern. Auf Spanisch!"
@@ -489,7 +492,8 @@
     "Lukas": "m",
     "Andrés": "m",
     "Valentina": "f",
-    "Carmen": "f"
+    "Carmen": "f",
+    "Todos": "m"
    },
    "lines": [
     {
@@ -811,7 +815,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Lo lograste! Du hast den ganzen Kurs geschafft."
+     "es": "¡Lo lograste!"
+    },
+    {
+     "de": "Du hast den ganzen Kurs geschafft."
     },
     {
      "de": "Und jetzt? Bleib dran: Wiederholen, Satzbaukasten, Lauf-Modus."
@@ -820,7 +827,10 @@
      "de": "Und vor allem: Sprich mit deiner Frau, mit ihrer Familie, mit allen. Jeden Tag ein bisschen."
     },
     {
-     "de": "¡Buen viaje, pana! Y mucho éxito."
+     "es": "¡Buen viaje, pana!"
+    },
+    {
+     "es": "Y mucho éxito."
     }
    ]
   }

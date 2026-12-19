@@ -29,6 +29,15 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 21. [x] **Aussprache-Reihe:** r/rr, ll/y, weiches d, b/v, venezolanisches s
 22. [x] **Weniger Doppelungen:** Sätze in „Kurze Wiederholung“ abwandeln
 
+23. [x] **Verständnisfragen mischen:** richtige Antwort stand meist oben
+24. [x] **Spanisch nicht mit deutscher Stimme:** spanische Ausdrücke in deutschen Erklärsätzen abtrennen
+25. [x] **Kleinigkeiten:** „Paare finden“ in Lektion 2, 3, 10; Stimme für „Todos“
+26. [ ] **Fakten prüfen:** Notrufnummern, Höhen, Zeitzone usw. im Wissenswerten gegen aktuelle Quellen
+27. [ ] **Ablenker überarbeiten:** falsche Antworten gleich lang und plausibel (≈110 Stellen)
+28. [ ] **Kapiteltest:** 15 gemischte Aufgaben pro Kapitel mit Auswertung; Schwächen in den täglichen Mix
+29. [ ] **Modus „Nur hören“:** Lösung bei Sprechübungen erst vorspielen, Text auf Antippen
+30. [ ] **Nächster Schritt nach der Lektion:** passende Szene, Geschichte oder Übungsmix direkt anbieten
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

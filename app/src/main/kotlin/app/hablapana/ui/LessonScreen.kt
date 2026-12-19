@@ -242,7 +242,7 @@ internal fun StepView(
         is Step.Grammar -> GrammarStep(step, speaker, onNext)
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
-        is Step.Quiz -> QuizStep(step, onNext)
+        is Step.Quiz -> QuizStep(step, onResult, onNext)
         is Step.Transform -> PracticeStep(
             step = remember(step) {
                 Step.Practice(de = step.task, es = step.es, alt = step.alt, hint = step.hint,
@@ -806,12 +806,15 @@ internal fun ToggleChip(text: String, on: Boolean, onClick: () -> Unit) {
 }
 
 @Composable
-private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
+private fun QuizStep(step: Step.Quiz, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     var chosen by remember { mutableStateOf<Int?>(null) }
+    // Antworten gemischt anzeigen, sonst stünde die richtige meist oben
+    val order = remember(step) { step.options.indices.shuffled() }
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = chosen != null) }) {
         Label("Verständnisfrage")
         Text(step.question, style = MaterialTheme.typography.headlineSmall)
-        step.options.forEachIndexed { i, option ->
+        order.forEach { i ->
+            val option = step.options[i]
             val color = when {
                 chosen == null -> null
                 i == step.answer -> Feedback.good
@@ -819,7 +822,7 @@ private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
                 else -> null
             }
             OutlinedButton(
-                onClick = { if (chosen == null) chosen = i },
+                onClick = { if (chosen == null) { chosen = i; onResult(i == step.answer) } },
                 modifier = Modifier.fillMaxWidth(),
                 colors = if (color != null) {
                     androidx.compose.material3.ButtonDefaults.outlinedButtonColors(containerColor = color.copy(alpha = 0.15f))

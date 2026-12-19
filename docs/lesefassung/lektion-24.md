@@ -107,7 +107,7 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 
 🔗 **Paare finden:** **¿aló?** = Hallo? (Telefon) · **se cortó** = die Verbindung ist weg · **llámame** = ruf mich an · **escríbeme** = schreib mir · **un audio** = eine Sprachnachricht
 
-> **🇻🇪 Typisch Venezuela** Venezolaner lieben **audios.** Sprachnachrichten, gern auch mal fünf Minuten lang! Und wenn's schnell gehen soll: Mándame un audio.
+> **🇻🇪 Typisch Venezuela** Venezolaner lieben **audios.** Sprachnachrichten, gern auch mal fünf Minuten lang! Und wenn's schnell gehen soll: **Mándame un audio.**
 
 > **🌎 Gut zu wissen** In ganz Lateinamerika läuft fast alles über WhatsApp. Auch Ärzte, Läden, Taxis und Posadas. Und am Telefon? In Mexiko meldet man sich übrigens mit **¿Bueno?**
 
@@ -201,7 +201,7 @@ Beispiel: **¿Aló? ¡Hola, Valentina! Habla Lukas. ¿Quieres ir al cine el sáb
 **Frage:** Was soll Valentina schicken, wenn sie ankommt?  
 ✔ Eine Sprachnachricht · Ein Foto · Die Adresse
 
-> ¡Muy bien! Lektion 24 ist geschafft. Du telefonierst, schreibst und verabredest dich. In Lektion 25 bist du zu Gast bei Andrés' Familie!
+> **¡Muy bien!** Lektion 24 ist geschafft. Du telefonierst, schreibst und verabredest dich. In Lektion 25 bist du zu Gast bei Andrés' Familie!
 
 ## Zusatzaufgaben für den Übungsmix
 

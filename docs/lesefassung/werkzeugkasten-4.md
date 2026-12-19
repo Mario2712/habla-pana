@@ -47,7 +47,7 @@ Frage: Was haben die para-Sätze gemeinsam? → Sie zeigen ein Ziel: wohin, für
 | 8 | Ich lerne Spanisch, um nach Venezuela zu reisen. | **Estudio español para viajar a Venezuela.** |  |  |
 | 9 | Wozu lernst du Spanisch? | **¿Para qué estudias español?** |  |  |
 
-> Auch eine Frist: **para el lunes** heißt „bis Montag“. Und **para mí** heißt „für mich, meiner Meinung nach“.
+> Auch eine Frist **para el lunes** heißt „bis Montag“. Und **para mí** heißt „für mich, meiner Meinung nach“.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Frage: Was zeigt por? → Weg, Mittel, Grund oder Tageszeit. por schaut auf das 
 | 15 | Wir spazieren durchs Zentrum. | **Caminamos por el centro.** |  |  |
 | 16 | Gibt es hier in der Nähe eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
 
-> Und zwei ganz häufige: **por eso** heißt „deshalb“, und **¿por qué?** heißt „warum?“. Die Antwort: **porque, zusammengeschrieben.**
+> Und zwei ganz häufige **por eso** heißt „deshalb“, und **¿por qué?** heißt „warum?“. Die Antwort **porque, zusammengeschrieben.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

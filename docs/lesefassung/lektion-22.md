@@ -102,7 +102,7 @@ Bausteine: {x}: **el dolor de cabeza** = Kopfschmerzen / **la tos** = Husten / *
 
 🔗 **Paare finden:** **la cabeza** = der Kopf · **el estómago** = der Bauch · **la garganta** = der Hals · **la fiebre** = das Fieber · **la pastilla** = die Tablette
 
-> **🇻🇪 Typisch Venezuela** Zu viel gefeiert? In Venezuela hat man dann eine Maus! **Tengo un ratón.** Ratón heißt dort auch: Kater, nach einer langen Nacht.
+> **🇻🇪 Typisch Venezuela** Zu viel gefeiert? In Venezuela hat man dann eine Maus! **Tengo un ratón.** **Ratón** heißt dort auch: Kater, nach einer langen Nacht.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -203,7 +203,7 @@ Beispiel: **Me duele mucho la garganta y tengo tos. Tengo fiebre desde ayer. ¿T
 **Frage:** Wie oft soll er eine Tablette nehmen?  
 ✔ Alle acht Stunden · Zweimal am Tag · Nur morgens
 
-> ¡Muy bien! Lektion 22 ist geschafft. Du sagst, was dir fehlt, und bekommst Hilfe. In Lektion 23 geht's um echte Notfälle. ¡Pilas!
+> **¡Muy bien!** Lektion 22 ist geschafft. Du sagst, was dir fehlt, und bekommst Hilfe. In Lektion 23 geht's um echte Notfälle. **¡Pilas!**
 
 ## Zusatzaufgaben für den Übungsmix
 

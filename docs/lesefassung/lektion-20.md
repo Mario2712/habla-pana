@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Du hast fünf Reise-Lektionen geschafft. Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden. Erst ein ehrlicher Blick:
+> **¡Felicidades!** Du hast fünf Reise-Lektionen geschafft. Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden. Erst ein ehrlicher Blick:
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -150,7 +150,7 @@ Gilt als richtig, wenn die Antwort enthält: noche / me quedo. Zum Beispiel: Me 
 Checkliste: Ankunft (vengo de, me quedo, llegue); Unterkunft (posada, hotel, habitacion); Fahren (taxi, bus); Essen (comi, pollo, pescado, arepa, sopa, rico, delicioso); Einkaufen (compre, camisa, vestido, chaqueta, talla)  
 Beispiel: **Vengo de Viena y me quedo dos semanas. Estoy en una posada muy bonita. Ayer fui en taxi al centro y comí una arepa muy rica. Compré una chaqueta azul.**
 
-> ¡Felicidades! Du kannst eine ganze Reise auf Spanisch erleben. In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie.
+> **¡Felicidades!** Du kannst eine ganze Reise auf Spanisch erleben. In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie.
 
 ## Zusatzaufgaben für den Übungsmix
 

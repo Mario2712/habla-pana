@@ -241,7 +241,7 @@ Beispiel: **Muchas gracias por todo. Estuve en Mérida y en Los Roques. Hice muc
 **Frage:** Wann will Lukas wiederkommen?  
 ✔ Nächstes Jahr mit seiner Frau · Nie · Nächste Woche
 
-> ¡Felicidades! Teil 2 ist geschafft! Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast. Damit bist du bereit für deine Reise. ¡Buen viaje!
+> **¡Felicidades!** Teil 2 ist geschafft! Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast. Damit bist du bereit für deine Reise. **¡Buen viaje!**
 
 ## Zusatzaufgaben für den Übungsmix
 

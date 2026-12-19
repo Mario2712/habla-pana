@@ -196,7 +196,7 @@ Beispiel: **El año pasado fui a los Alpes. El paisaje era bonitísimo y había 
 **Frage:** Wie kam Lukas zum Wasserfall?  
 ✔ Mit dem Einbaum auf dem Fluss · Mit dem Bus · Zu Fuß
 
-> ¡Muy bien! Lektion 38 ist geschafft. Du beschreibst Landschaften und erzählst von Ausflügen. In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!
+> **¡Muy bien!** Lektion 38 ist geschafft. Du beschreibst Landschaften und erzählst von Ausflügen. In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!
 
 ## Zusatzaufgaben für den Übungsmix
 

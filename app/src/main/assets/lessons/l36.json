@@ -576,7 +576,13 @@
      "es": "¡Mi mamá está brava!"
     },
     {
-     "de": "Nicht verwechseln mit ¡Bravo! im Theater."
+     "de": "Nicht verwechseln mit."
+    },
+    {
+     "es": "¡Bravo!"
+    },
+    {
+     "de": "im Theater."
     }
    ],
    "badge": "🇻🇪 Typisch Venezuela"
@@ -950,7 +956,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 36 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 36 ist geschafft."
     },
     {
      "de": "Du sprichst über Gefühle und kannst trösten."

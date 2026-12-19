@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Du kannst jetzt richtig erzählen. Früher, gestern, heute, morgen. Lass uns alles zusammenbringen. Erst ein ehrlicher Blick:
+> **¡Felicidades!** Du kannst jetzt richtig erzählen. Früher, gestern, heute, morgen. Lass uns alles zusammenbringen. Erst ein ehrlicher Blick:
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -142,7 +142,7 @@ Gilt als richtig, wenn die Antwort enthält: me parece / creo que / de acuerdo /
 Checkliste: Früher (era, vivia, tenia, jugaba, antes); Ein Erlebnis (fui, conoci, estuve, hice, llegue); Jetzt (ahora, vivo, trabajo, estoy); Meinung (creo que, me parece, para mi); Pläne (voy a, me gustaria)  
 Beispiel: **De niño vivía en un pueblo y era muy tímido. Hace diez años conocí a mi esposa en Viena. Ahora vivo en Viena y estoy estudiando español. Creo que es muy bonito. El próximo año voy a ir a Venezuela.**
 
-> ¡Felicidades! Kapitel 6 ist rund. Du erzählst von früher, von gestern, von jetzt und von morgen. Als Nächstes: Ratschläge, Wünsche, Feste und Gefühle.
+> **¡Felicidades!** Kapitel 6 ist rund. Du erzählst von früher, von gestern, von jetzt und von morgen. Als Nächstes: Ratschläge, Wünsche, Feste und Gefühle.
 
 ## Zusatzaufgaben für den Übungsmix
 

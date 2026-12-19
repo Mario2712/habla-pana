@@ -42,7 +42,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Was gefällt dir?
 
-> Heute wird's gemütlich! Auf Spanisch dreht man's um. Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir. **Me gusta el café.** Und hier mit Artikel: el café.
+> Heute wird's gemütlich! Auf Spanisch dreht man's um. Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir. **Me gusta el café.** Und hier mit Artikel: **el café.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -224,7 +224,7 @@ Fußball spielen · ✔ Baseball mit Freunden spielen · Tanzen gehen
 **Frage:** Was liebt Lukas?  
 ✔ Salsa · Joropo · Baseball
 
-> ¡Muy bien! Lektion 8 ist geschafft! Du sagst, was dir gefällt. Und was nicht. Damit hast du schon richtig viel Spanisch im Gepäck. ¡Felicidades!
+> **¡Muy bien!** Lektion 8 ist geschafft! Du sagst, was dir gefällt. Und was nicht. Damit hast du schon richtig viel Spanisch im Gepäck. **¡Felicidades!**
 
 ## Zusatzaufgaben für den Übungsmix
 

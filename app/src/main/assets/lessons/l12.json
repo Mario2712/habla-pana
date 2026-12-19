@@ -941,7 +941,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 12 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 12 ist geschafft!"
     },
     {
      "de": "Du lädst ein, sagst zu oder höflich ab."

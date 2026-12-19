@@ -208,7 +208,7 @@ Zehn Tage · ✔ Zwei Wochen · Einen Monat
 **Frage:** Wen besucht Lukas?  
 Seine Familie · ✔ Freunde in Acarigua · Niemanden, er arbeitet
 
-> ¡Bienvenido! Lektion 15 ist geschafft. Du kommst an, beantwortest alle Fragen und findest Geld und Ausgang. In Lektion 16 checkst du ein.
+> **¡Bienvenido!** Lektion 15 ist geschafft. Du kommst an, beantwortest alle Fragen und findest Geld und Ausgang. In Lektion 16 checkst du ein.
 
 ## Zusatzaufgaben für den Übungsmix
 

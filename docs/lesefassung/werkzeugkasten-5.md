@@ -37,7 +37,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Die Zimmer
 
-> Das Wohnzimmer: **la sala.** Die Küche: **la cocina.** Das Schlafzimmer, einfach **el cuarto.** Und das Bad kennst du: **el baño.**
+> Das Wohnzimmer **la sala.** Die Küche **la cocina.** Das Schlafzimmer, einfach **el cuarto.** Und das Bad kennst du **el baño.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Wo ist was?
 
-> Neben: **al lado de.** Oben: **arriba.** Unten: **abajo.**
+> Neben **al lado de.** Oben **arriba.** Unten **abajo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 Muster: **¿Dónde está {raum}?** = Wo ist {raum}?  
 Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cuarto** = mein Zimmer / **la sala** = das Wohnzimmer
 
-> Und die Dinge: **la cama, la mesa, la silla.** Bett, Tisch, Stuhl. Der Kühlschrank heißt in Venezuela **la nevera.**
+> Und die Dinge **la cama, la mesa, la silla.** Bett, Tisch, Stuhl. Der Kühlschrank heißt in Venezuela **la nevera.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@ Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cu
 
 ## Mithelfen und bitten
 
-> Hilfe anbieten: **¿Te ayudo?** Soll ich dir helfen? Genauer: **¿Te ayudo a lavar los platos?**
+> Hilfe anbieten **¿Te ayudo?** Soll ich dir helfen? Genauer **¿Te ayudo a lavar los platos?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cu
 | 21 | Soll ich dir beim Abwaschen helfen? | **¿Te ayudo a lavar los platos?** |  |  |
 | 22 | Soll ich den Tisch decken? | **¿Pongo la mesa?** |  | poner la mesa = den Tisch decken |
 
-> Um etwas bitten: **¿Me prestas una toalla?** Leihst du mir ein Handtuch? Prestar heißt leihen.
+> Um etwas bitten **¿Me prestas una toalla?** Leihst du mir ein Handtuch? Prestar heißt leihen.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
