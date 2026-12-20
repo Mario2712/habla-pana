@@ -33,7 +33,7 @@ data class Attempts(
 
 object Reports {
     val REASONS = listOf(
-        "Das Spanisch klingt falsch oder unnatürlich",
+        "Das ${Language.current.name} klingt falsch oder unnatürlich",
         "Die Übersetzung passt nicht",
         "Die Spracherkennung hat mich falsch bewertet",
         "Die Erklärung ist unklar",

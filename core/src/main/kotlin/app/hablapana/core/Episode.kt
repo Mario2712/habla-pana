@@ -17,7 +17,7 @@ object Episode {
         val out = mutableListOf<Cue>()
         fun de(t: String) { clean(t).takeIf { it.isNotBlank() }?.let { out += Cue.Say(it, Lang.DE) } }
         fun es(t: String, pitch: Float = 1f) { clean(t).takeIf { it.isNotBlank() }?.let { out += Cue.Say(it, Lang.ES, pitch) } }
-        fun auto(t: String) = if (looksSpanish(t)) es(t) else de(t)
+        fun auto(t: String) = if (looksTarget(t)) es(t) else de(t)
         fun prompt(item: RunItem) { out += Cue.Prompt(item.copy(de = clean(item.de), es = clean(item.es), from = item.from?.let(::clean))) }
         fun example(tip: String) {
             val ex = tip.substringAfter("Zum Beispiel:", "").trim()
@@ -46,8 +46,8 @@ object Episode {
                 is Step.Gap -> prompt(RunItem(step.de, step.solved))
                 is Step.Pattern -> Patterns.generate(step, random, 3).forEach { prompt(RunItem(it.de, it.es)) }
                 is Step.Dialog -> {
-                    de(if (step.title.isNotBlank() && !looksSpanish(step.title)) "Hör zu: ${step.title}." else "Hör zu.")
-                    if (step.title.isNotBlank() && looksSpanish(step.title)) es(step.title)
+                    de(if (step.title.isNotBlank() && !looksTarget(step.title)) "Hör zu: ${step.title}." else "Hör zu.")
+                    if (step.title.isNotBlank() && looksTarget(step.title)) es(step.title)
                     step.lines.forEach { es(it.es, if (step.isFemale(it.speaker)) FEMALE else MALE) }
                     out += Cue.Pause(600)
                 }
@@ -82,15 +82,16 @@ object Episode {
                 is Step.Quiz, is Step.Match, is Step.Goals -> Unit
             }
         }
-        de("Das war ${if (lesson.isToolbox) lesson.label else "Hörlektion ${lesson.number}"}. ¡Muy bien!")
+        de("Das war ${if (lesson.isToolbox) lesson.label else "Hörlektion ${lesson.number}"}.")
+        es(Language.current.phrases.veryGood)
         return out
     }
 
     const val FEMALE = 1.25f
     const val MALE = 0.85f
 
-    /** Spanische Überschriften erkennt man an ¿ und ¡ am Anfang. */
-    fun looksSpanish(text: String): Boolean = text.trimStart().firstOrNull()?.let { it == '¿' || it == '¡' } == true
+    /** Überschriften in der Zielsprache bekommen die Stimme der Zielsprache (siehe [LanguagePack.looksLikeTarget]). */
+    fun looksTarget(text: String): Boolean = Language.current.looksLikeTarget(text)
 
     /**
      * Macht Text vorlesbar: ohne Emojis und Symbole (die Sprachausgabe würde sie vorlesen),

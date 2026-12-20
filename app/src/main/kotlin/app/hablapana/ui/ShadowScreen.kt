@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -107,7 +108,7 @@ fun ShadowScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
                 val avg = if (scores.isEmpty()) 0 else scores.sum() / scores.size
                 Spacer(Modifier.height(40.dp))
                 Text(
-                    when { avg >= 90 -> "¡Excelente!"; avg >= 70 -> "¡Muy bien!"; else -> "¡Vamos!" },
+                    when { avg >= 90 -> Language.current.phrases.excellent; avg >= 70 -> Language.current.phrases.veryGood; else -> Language.current.phrases.letsGo },
                     style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),
                 )

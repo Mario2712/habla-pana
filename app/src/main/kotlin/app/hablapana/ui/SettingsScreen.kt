@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.app.TimePickerDialog
 import android.os.Build
@@ -108,7 +109,7 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                 } else null,
             )
             VoiceCard(
-                title = "Spanische Stimme",
+                title = Language.current.voiceTitle,
                 options = voices[Lang.ES].orEmpty(),
                 selected = settings.spanishVoice,
                 onSelect = { name ->
@@ -121,7 +122,7 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                 rate = rateEs,
                 onRate = { rateEs = it; app.speaker.rate = it },
                 onRateDone = { app.progress.update { p -> p.copy(settings = p.settings.copy(speechRate = rateEs)) } },
-                warning = if (voice == null) "Keine spanische Stimme gefunden. Installiere unter „Weitere Stimmen“ Spanisch (USA oder Mexiko)." else null,
+                warning = if (voice == null) Language.current.voiceMissing else null,
             )
             SmallButton("Weitere Stimmen installieren", {
                 runCatching {
@@ -153,8 +154,8 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
     }
 }
 
-private const val SAMPLE_DE = "Hallo! Schön, dass du da bist. Heute gehen wir mit Andrés in die Arepera und bestellen Frühstück."
-private const val SAMPLE_ES = "¡Epa, pana! ¿Qué más? Quiero una arepa de queso y un marrón, por favor."
+private val SAMPLE_DE = Language.current.sampleGerman
+private val SAMPLE_ES = Language.current.sampleTarget
 
 /**
  * Kompakte Stimmenauswahl: mit ‹ › durch die Stimmen blättern (jede wird sofort vorgelesen),

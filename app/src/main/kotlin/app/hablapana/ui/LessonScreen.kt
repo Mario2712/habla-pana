@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.os.Build
 import android.view.HapticFeedbackConstants
@@ -324,7 +325,7 @@ private fun GoalsStep(step: Step.Goals, onNext: () -> Unit) {
         }
         Text(
             when {
-                done.size == step.items.size -> "¡Excelente! Alles sitzt."
+                done.size == step.items.size -> "${Language.current.phrases.excellent} Alles sitzt."
                 done.size >= step.items.size / 2 -> "${done.size} von ${step.items.size}. Den Rest holt der Rückblick nach!"
                 else -> "${done.size} von ${step.items.size}. Kein Problem: Wiederhole die Lektionen, bei denen du unsicher bist."
             },
@@ -389,7 +390,7 @@ internal fun PracticeStep(
     listener: Listener,
     autoPlay: Boolean,
     onNext: () -> Unit,
-    label: String = "Sag auf Spanisch",
+    label: String = "Sag auf ${Language.current.name}",
     onResult: (Boolean) -> Unit = {},
     /** Beim Umbauen: der spanische Ausgangssatz, der abgewandelt wird */
     from: String? = null,
@@ -599,8 +600,8 @@ private fun ResultSheet(
     onNext: () -> Unit,
 ) {
     val (bg, title) = when (result?.verdict) {
-        AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ¡Muy bien!"
-        AnswerMatcher.Verdict.ALMOST -> Feedback.almost to "🟡 ¡Casi! Fast richtig."
+        AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ${Language.current.phrases.veryGood}"
+        AnswerMatcher.Verdict.ALMOST -> Feedback.almost to "🟡 ${Language.current.phrases.almost} Fast richtig."
         AnswerMatcher.Verdict.WRONG -> Feedback.wrong to "❌ Noch nicht ganz."
         null -> Brand.navyLight to "Die Lösung"
     }
@@ -702,7 +703,7 @@ private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, 
     var showDe by remember { mutableStateOf(settings.showTranslations) }
     var slow by remember { mutableStateOf(false) }
     var current by remember { mutableIntStateOf(-1) }
-    val me = if (step.lines.any { it.speaker == "Andrés" }) "Andrés" else step.lines.first().speaker
+    val me = if (step.lines.any { it.speaker == Language.current.mentor }) Language.current.mentor else step.lines.first().speaker
     val listState = rememberLazyListState()
 
     fun play(from: Int, single: Boolean) {
@@ -865,7 +866,7 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
     }) {
         Spacer(Modifier.height(24.dp))
-        Text("¡Muy bien!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
+        Text(Language.current.phrases.veryGood, style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         Text("${lesson.label} geschafft.", style = MaterialTheme.typography.titleLarge,
             textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())

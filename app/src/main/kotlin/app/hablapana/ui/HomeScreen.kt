@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -235,9 +236,9 @@ fun HomeScreen(
 }
 
 private fun greeting(): String = when (LocalTime.now().hour) {
-    in 5..11 -> "¡Buenos días!"
-    in 12..18 -> "¡Buenas tardes!"
-    else -> "¡Buenas noches!"
+    in 5..11 -> Language.current.phrases.morning
+    in 12..18 -> Language.current.phrases.afternoon
+    else -> Language.current.phrases.evening
 }
 
 private fun fraction(lesson: Lesson, progress: Progress): Float = when {
@@ -257,11 +258,11 @@ private fun Hero(current: Lesson?, progress: Progress, minutes: Int, onStart: ()
             modifier = Modifier.align(Alignment.TopEnd))
         Column {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Avatar("Andrés", size = 42, color = Brand.gold, textColor = Brand.goldInk)
+                Avatar(Language.current.mentor, size = 42, color = Brand.gold, textColor = Brand.goldInk)
                 Spacer(Modifier.width(10.dp))
                 Column {
                     Text(greeting(), color = Color.White, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                    Text(if (current != null) "Andrés wartet schon auf dich" else "Du hast alle Lektionen geschafft!",
+                    Text(if (current != null) "${Language.current.mentor} wartet schon auf dich" else "Du hast alle Lektionen geschafft!",
                         color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.bodySmall)
                 }
             }
@@ -359,7 +360,7 @@ private fun DailyCard(progress: Progress, today: Long, onClick: () -> Unit) {
                 Text(
                     when {
                         !ready -> "Nach deiner ersten Lektion geht's los."
-                        done -> "Heute geschafft. ¡Chévere! Noch eine Runde geht immer."
+                        done -> "Heute geschafft. ${Language.current.phrases.great} Noch eine Runde geht immer."
                         due > 0 -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · $due fällig"
                         else -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · etwa 10 Minuten"
                     },

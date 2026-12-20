@@ -55,6 +55,11 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 43. [x] **Aussprache in Teil 4:** spanische Wörter in deutschen Erklärungen (Este, cuando, usted, lo que, sobremesa) von der spanischen Stimme sprechen lassen
 
+44. [ ] **Sprachpaket:** alle spanischspezifischen Stellen im Code (Bewertung, Zahlen, Uhrzeit, Stimmen, Spracherkennung, Ausrufe in der Oberfläche) in einer Datei bündeln
+45. [ ] **Konzept im Repo:** `docs/KONZEPT.md` als maßgebliche Fassung des Konzeptdokuments
+46. [ ] **Checkliste für eine neue Sprache:** `docs/NEUE-SPRACHE.md` mit konkreten Dateien und Schritten
+47. [ ] **`CLAUDE.md`:** Einstieg für neue Sitzungen mit Verweisen, Befehlen und Regeln
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

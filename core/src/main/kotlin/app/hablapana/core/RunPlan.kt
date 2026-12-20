@@ -81,7 +81,7 @@ object RunPlan {
         val extra = hard.filter { h -> items.none { it.es == h.es } }
         val all = items + extra
         if (all.isEmpty()) return emptyList()
-        val out = mutableListOf<Cue>(Cue.Say("Lauf-Modus. Hör den deutschen Satz und sag ihn laut auf Spanisch. Los geht's!", Lang.DE))
+        val out = mutableListOf<Cue>(Cue.Say("Lauf-Modus. Hör den deutschen Satz und sag ihn laut auf ${Language.current.name}. Los geht's!", Lang.DE))
         all.forEachIndexed { i, item ->
             if (extra.isNotEmpty() && i == items.size) {
                 out += Cue.Say("Und jetzt nochmal die schwierigen Wörter aus deinem Wiederholungsstapel.", Lang.DE)
@@ -91,7 +91,8 @@ object RunPlan {
             }
             out += Cue.Prompt(item)
         }
-        out += Cue.Say("¡Muy bien! Geschafft. Bis zum nächsten Lauf!", Lang.DE)
+        out += Cue.Say(Language.current.phrases.veryGood, Lang.ES)
+        out += Cue.Say("Geschafft. Bis zum nächsten Lauf!", Lang.DE)
         return out
     }
 

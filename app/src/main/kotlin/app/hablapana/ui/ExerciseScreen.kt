@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -233,9 +234,9 @@ private fun TaskScreen(
                     Spacer(Modifier.height(60.dp))
                     Text(
                         when {
-                            right == results.size -> "¡Perfecto!"
-                            right >= results.size * 0.7 -> "¡Chévere!"
-                            else -> "¡Vamos!"
+                            right == results.size -> Language.current.phrases.perfect
+                            right >= results.size * 0.7 -> Language.current.phrases.great
+                            else -> Language.current.phrases.letsGo
                         },
                         style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),

@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -107,7 +108,7 @@ internal fun MicStatus(mic: MicState) {
 }
 
 @Composable
-internal fun ResultLine(ok: Boolean, good: String = "✅ ¡Muy bien!", bad: String = "❌ Nicht ganz.") {
+internal fun ResultLine(ok: Boolean, good: String = "✅ ${Language.current.phrases.veryGood}", bad: String = "❌ Nicht ganz.") {
     Text(if (ok) good else bad, color = if (ok) Feedback.good else Feedback.wrong,
         style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
 }
@@ -216,7 +217,7 @@ fun MatchStep(step: Step.Match, speaker: Speaker, onResult: (Boolean) -> Unit, o
     LaunchedEffect(done) { if (done) onResult(mistakes == 0) }
 
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = done) }) {
-        Label("🔗 Paare finden · erst Spanisch, dann Deutsch antippen")
+        Label("🔗 Paare finden · erst ${Language.current.name}, dann Deutsch antippen")
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 left.forEach { i ->
@@ -376,7 +377,7 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
         }
         MicStatus(mic)
         heard?.let { h ->
-            ResultLine(ok == true, good = "✅ ¡Chévere! Das passt.", bad = "🟡 Hmm, das habe ich nicht erwartet. Schau dir das Beispiel an.")
+            ResultLine(ok == true, good = "✅ ${Language.current.phrases.great} Das passt.", bad = "🟡 Hmm, das habe ich nicht erwartet. Schau dir das Beispiel an.")
             Text("Gehört: „$h“", fontStyle = FontStyle.Italic)
         }
         if (showTip && step.tip.isNotBlank()) {

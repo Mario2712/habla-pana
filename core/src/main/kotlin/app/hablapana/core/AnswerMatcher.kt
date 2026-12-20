@@ -24,52 +24,21 @@ object AnswerMatcher {
     /** Uhrzeit wie 3:15 oder 20:45 */
     private val clock = Regex("\\b(\\d{1,2}):(\\d{2})\\b")
 
-    /**
-     * Uhrzeit, wie man sie sagt: 3:15 → tres y cuarto, 3:30 → tres y media, 2:45 → tres menos cuarto,
-     * 8:00 → ocho, 1:10 → una y diez. 24-Stunden-Zeiten werden auf 12 Stunden umgerechnet.
-     */
-    fun clockWords(h: Int, m: Int): String? {
-        if (h !in 0..23 || m !in 0..59) return null
-        fun hour(x: Int): String { val h12 = ((x + 11) % 12) + 1; return if (h12 == 1) "una" else SpanishNumbers.words(h12) }
-        return when {
-            m == 0 -> hour(h)
-            m == 15 -> "${hour(h)} y cuarto"
-            m == 30 -> "${hour(h)} y media"
-            m == 45 -> "${hour(h + 1)} menos cuarto"
-            m < 30 -> "${hour(h)} y ${SpanishNumbers.words(m)}"
-            else -> "${hour(h + 1)} menos ${SpanishNumbers.words(60 - m)}"
-        }
-    }
+    /** Uhrzeit, wie man sie in der Zielsprache sagt (siehe [LanguagePack.clock]). */
+    fun clockWords(h: Int, m: Int): String? = Language.current.clock(h, m)
 
-    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen; Ziffern (bis 999 999) und Uhrzeiten als spanische Wörter. */
+    /** Kleinschreibung, ohne Akzente, ohne Satzzeichen; Ziffern (bis 999 999) und Uhrzeiten als Wörter der Zielsprache. */
     fun normalize(s: String): String {
         val lower = s.lowercase(Locale.ROOT)
         val grouped = lower.replace(thousands) { m -> m.groupValues[1] + m.groupValues[2] }
         val timed = grouped.replace(clock) { m -> clockWords(m.groupValues[1].toInt(), m.groupValues[2].toInt()) ?: m.value }
-        val words = timed.replace(digits) { m -> m.value.toIntOrNull()?.takeIf { it <= 999_999 }?.let { SpanishNumbers.words(it) } ?: m.value }
+        val words = timed.replace(digits) { m -> m.value.toIntOrNull()?.takeIf { it <= 999_999 }?.let { Language.current.number(it) } ?: m.value }
         val noAccents = Normalizer.normalize(words, Normalizer.Form.NFD).replace(marks, "")
         return noAccents.replace(nonWord, " ").replace(spaces, " ").trim()
     }
 
-    private val small = listOf(
-        "cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve",
-        "diez", "once", "doce", "trece", "catorce", "quince", "dieciseis", "diecisiete", "dieciocho", "diecinueve",
-        "veinte", "veintiuno", "veintidos", "veintitres", "veinticuatro", "veinticinco", "veintiseis",
-        "veintisiete", "veintiocho", "veintinueve",
-    )
-    private val tens = mapOf(
-        3 to "treinta", 4 to "cuarenta", 5 to "cincuenta", 6 to "sesenta",
-        7 to "setenta", 8 to "ochenta", 9 to "noventa",
-    )
-
-    /** Spanisches Zahlwort (ohne Akzente) für 0 bis 100, sonst null. */
-    fun numberWords(n: Int): String? = when {
-        n < 0 -> null
-        n < 30 -> small[n]
-        n < 100 -> tens.getValue(n / 10) + if (n % 10 == 0) "" else " y " + small[n % 10]
-        n == 100 -> "cien"
-        else -> null
-    }
+    /** Zahlwort der Zielsprache (ohne Akzente) für 0 bis 100, sonst null. */
+    fun numberWords(n: Int): String? = if (n in 0..100) normalize(Language.current.number(n)) else null
 
     fun similarity(a: String, b: String): Double {
         val x = normalize(a)
@@ -92,8 +61,6 @@ object AnswerMatcher {
         return best
     }
 
-    private val subjectPronouns = setOf("yo", "tu", "el", "ella", "usted", "nosotros", "nosotras", "ellos", "ellas", "ustedes")
-    private val fillers = setOf("si", "bueno", "pues", "oye", "mira", "ah", "eh", "ay", "este", "entonces")
 
     /**
      * Was beim Sprechen nicht als Fehler zählt: Subjektpronomen am Satzanfang (yo trabajo = trabajo),
@@ -101,9 +68,11 @@ object AnswerMatcher {
      * „no“ bleibt immer erhalten, weil es die Bedeutung ändert.
      */
     fun relax(s: String): String {
-        val words = normalize(s).replace("por favor", " ").split(" ").filter { it.isNotBlank() }.toMutableList()
-        while (words.size > 1 && words.first() in fillers) words.removeAt(0)
-        if (words.size > 1 && words.first() in subjectPronouns) words.removeAt(0)
+        val lang = Language.current
+        val cleaned = lang.ignoredPhrases.fold(" " + normalize(s) + " ") { t, p -> t.replace(" " + normalize(p) + " ", " ") }
+        val words = cleaned.split(" ").filter { it.isNotBlank() }.toMutableList()
+        while (words.size > 1 && words.first() in lang.fillers) words.removeAt(0)
+        if (words.size > 1 && words.first() in lang.subjectPronouns) words.removeAt(0)
         return words.joinToString(" ")
     }
 

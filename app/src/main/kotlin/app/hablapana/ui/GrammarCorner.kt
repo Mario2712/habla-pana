@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -175,7 +176,7 @@ fun GrammarTopicScreen(app: HablaApp, topic: GrammarTopic, openLesson: (String) 
             }
             if (answers.size == topic.quiz.size) {
                 val right = answers.count { (k, v) -> topic.quiz[k].answer == v }
-                Text("$right von 5 richtig. " + if (right == 5) "¡Perfecto!" else "Schau dir die Regeln oben nochmal an.",
+                Text("$right von 5 richtig. " + if (right == 5) Language.current.phrases.perfect else "Schau dir die Regeln oben nochmal an.",
                     fontWeight = FontWeight.Bold, color = if (right == 5) Feedback.good else MaterialTheme.colorScheme.onSurface)
                 SmallButton("Nochmal", { answers.clear() }, Modifier.fillMaxWidth())
             }

@@ -1,5 +1,6 @@
 package app.hablapana.audio
 
+import app.hablapana.core.Language
 import android.content.Context
 import android.media.AudioAttributes
 import android.speech.tts.TextToSpeech
@@ -68,8 +69,8 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             override fun onError(utteranceId: String?, errorCode: Int) = finish(utteranceId)
             override fun onStop(utteranceId: String?, interrupted: Boolean) = finish(utteranceId)
         })
-        // Lateinamerikanische Stimmen bevorzugen
-        spanish = listOf("es-US", "es-MX", "es-419", "es-CO", "es")
+        // Bevorzugte Stimmen der Zielsprache (Sprachpaket)
+        spanish = Language.current.voiceLocales
             .map { Locale.forLanguageTag(it) }
             .firstOrNull { tts.isLanguageAvailable(it) >= TextToSpeech.LANG_AVAILABLE }
         _spanishVoice.value = spanish?.toLanguageTag()
@@ -100,7 +101,7 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             }
         _voices.value = mapOf(
             Lang.DE to options("de", listOf("DE", "AT", "CH")),
-            Lang.ES to options("es", listOf("US", "MX", "CO", "VE", "419", "AR", "ES")),
+            Lang.ES to options(Language.current.voiceLanguage, Language.current.voiceCountries),
         )
     }
 
@@ -112,7 +113,7 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
     suspend fun speak(text: String, lang: Lang, slow: Boolean = false, pitch: Float = 1f, speed: Float? = null) {
         if (text.isBlank() || !ready.await()) return
         val locale = when (lang) {
-            Lang.ES -> spanish ?: Locale.forLanguageTag("es")
+            Lang.ES -> spanish ?: Locale.forLanguageTag(Language.current.voiceLanguage)
             Lang.DE -> Locale.GERMANY
         }
         val id = UUID.randomUUID().toString()

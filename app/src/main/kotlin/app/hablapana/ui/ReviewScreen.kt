@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -104,7 +105,7 @@ fun ReviewScreen(app: HablaApp, onExit: () -> Unit) {
         ) {
             if (card == null) {
                 Spacer(Modifier.height(80.dp))
-                Text("¡Listo!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
+                Text(Language.current.phrases.done, style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
                 Text(
                     if (total == 0) "Heute ist nichts fällig." else "Für heute ist alles wiederholt.",
@@ -116,7 +117,7 @@ fun ReviewScreen(app: HablaApp, onExit: () -> Unit) {
             }
             Card(Modifier.fillMaxWidth().weight(1f).clickable { speakSpanishSide(card) }) {
                 Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                    Text(if (card.frontLang == Lang.ES) "Was heißt das?" else "Wie sagt man auf Spanisch?",
+                    Text(if (card.frontLang == Lang.ES) "Was heißt das?" else "Wie sagt man auf ${Language.current.name}?",
                         style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
                     Text(card.front, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
                     if (revealed) {

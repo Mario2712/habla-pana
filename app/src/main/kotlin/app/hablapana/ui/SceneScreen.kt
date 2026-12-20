@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -227,7 +228,7 @@ fun SceneScreen(app: HablaApp, scene: Scene, onExit: () -> Unit) {
                             color = MaterialTheme.colorScheme.primary)
                         Text(
                             "$spoken von ${spoken + helped} Antworten hast du selbst gesprochen." +
-                                if (helped == 0) " ¡Excelente!" else " Beim nächsten Mal vielleicht ohne Hilfe?",
+                                if (helped == 0) " ${Language.current.phrases.excellent}" else " Beim nächsten Mal vielleicht ohne Hilfe?",
                         )
                         BigButton("🔁 Nochmal, anders antworten", { round++ })
                         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
