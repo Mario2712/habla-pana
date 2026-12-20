@@ -60,6 +60,8 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 46. [x] **Checkliste für eine neue Sprache:** `docs/NEUE-SPRACHE.md` mit konkreten Dateien und Schritten
 47. [x] **`CLAUDE.md`:** Einstieg für neue Sitzungen mit Verweisen, Befehlen und Regeln
 
+48. [x] **Übernahme in `main`:** Pull Request #2 übernommen (Teil 4, Lauf-Modus-Fix, Sprachpaket, Konzept, Checkliste, CLAUDE.md)
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)
