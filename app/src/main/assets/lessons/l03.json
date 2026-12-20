@@ -3,7 +3,7 @@
  "number": 3,
  "title": "Un café, por favor",
  "subtitle": "Im Café bestellen",
- "minutes": 18,
+ "minutes": 36,
  "cover": "☕",
  "chapter": "Kapitel 1 · Ankommen",
  "goals": [
@@ -108,7 +108,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -116,9 +117,14 @@
    "es": "¿De dónde eres?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bin aus Österreich.",
-   "es": "Soy de Austria."
+   "es": "Soy de Austria.",
+   "extra": [
+    "una",
+    "sí"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -126,9 +132,14 @@
    "es": "No, no soy de México."
   },
   {
-   "type": "practice",
-   "de": "Guten Morgen! Wie geht's dir?",
-   "es": "¡Buenos días! ¿Cómo estás?"
+   "type": "listen",
+   "es": "¡Buenos días! ¿Cómo estás?",
+   "options": [
+    "Guten Morgen! Wie geht's dir?",
+    "Woher bist du?",
+    "Ich möchte eine Empanada."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -279,7 +290,16 @@
      "es": "una?"
     },
     {
-     "de": "Café ist männlich. Empanada ist weiblich. Fertig!"
+     "es": "el café"
+    },
+    {
+     "de": "ist männlich,"
+    },
+    {
+     "es": "la empanada"
+    },
+    {
+     "de": "ist weiblich. Fertig!"
     },
     {
      "de": "Also:"
@@ -893,6 +913,31 @@
    "es": "Quiero una arepa de queso."
   },
   {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "la leche",
+     "de": "die Milch"
+    },
+    {
+     "es": "el azúcar",
+     "de": "der Zucker"
+    },
+    {
+     "es": "la cuenta",
+     "de": "die Rechnung"
+    },
+    {
+     "es": "la propina",
+     "de": "das Trinkgeld"
+    },
+    {
+     "es": "sin",
+     "de": "ohne"
+    }
+   ]
+  },
+  {
    "type": "section",
    "title": "🔁 Von früher",
    "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
@@ -1200,38 +1245,47 @@
    "type": "quiz",
    "question": "Was bestellt Lukas?",
    "options": [
-    "Einen Kaffee mit Milch",
     "Eine Empanada mit Hähnchen und einen Saft",
-    "Eine Arepa mit Käse"
+    "Einen Kaffee mit Milch und eine Arepa",
+    "Eine Empanada mit Käse und einen Tee"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„¿Me da una empanada de pollo? Y un jugo.“"
   },
   {
    "type": "quiz",
    "question": "Warum muss Andrés nichts bezahlen?",
    "options": [
-    "Das Café ist geschlossen.",
-    "Lukas bezahlt.",
-    "Carmen ist seine Tante und lädt ihn ein."
+    "Carmen ist seine Tante und lädt ihn ein.",
+    "Lukas lädt ihn zum Kaffee ein.",
+    "Das Café ist heute geschlossen."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "„¡Nada, mijo!“: Für den Neffen ist es gratis. „Mijo“ ist eine liebevolle Kurzform von „mi hijo“, mein Sohn."
   },
   {
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Du hast es geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Du hast es geschafft!"
     },
     {
      "de": "Du bestellst. Du fragst nach. Und du zahlst."
     },
     {
-     "de": "Das waren die ersten drei Lektionen. ¡Qué bueno!"
+     "de": "Das waren die ersten drei Lektionen."
     },
     {
-     "de": "Probier jetzt den Übungsmix aus. ¡Buen provecho!"
+     "es": "¡Qué bueno!"
+    },
+    {
+     "de": "Probier jetzt den Übungsmix aus."
+    },
+    {
+     "es": "¡Buen provecho!"
     }
    ]
   }

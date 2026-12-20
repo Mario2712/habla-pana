@@ -48,4 +48,18 @@ class ProgressTest {
     }
 
     private fun lesson(id: String, n: Int) = Lesson(id, n, "T$n", steps = listOf(Step.Section("x")))
+
+    @Test fun `Zeitangabe passt sich dem eigenen Tempo an`() {
+        val a = Lesson(id = "a", number = 1, title = "A", steps = List(30) { Step.Practice("x", "y") })
+        val b = Lesson(id = "b", number = 2, title = "B", steps = List(30) { Step.Practice("x", "y") })
+        val c = Lesson(id = "c", number = 3, title = "C", steps = List(60) { Step.Practice("x", "y") })
+        val all = listOf(a, b, c)
+        assertEquals(11, a.estimatedMinutes)
+        val p = Progress(completed = mapOf("a" to 1L, "b" to 2L))
+        assertEquals(22, p.minutesFor(c, all))
+        val slow = p.withLessonTime("a", 990).withLessonTime("b", 990)
+        assertEquals(33, slow.minutesFor(c, all))
+        val oneOnly = Progress(completed = mapOf("a" to 1L)).withLessonTime("a", 990)
+        assertEquals(22, oneOnly.minutesFor(c, all))
+    }
 }

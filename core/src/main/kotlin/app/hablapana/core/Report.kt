@@ -14,9 +14,26 @@ data class Report(
     val note: String = "",
 )
 
+/** Lernstand einer Sprechübung über alle Versuche: für die automatische Liste der Problemstellen. */
+@Serializable
+data class Attempts(
+    val es: String,
+    val de: String = "",
+    val right: Int = 0,
+    val almost: Int = 0,
+    val wrong: Int = 0,
+    /** Die letzten drei Dinge, die die Spracherkennung gehört hat (bei Fehlversuchen) */
+    val heard: List<String> = emptyList(),
+) {
+    val misses: Int get() = almost + wrong
+
+    /** Hartnäckig: mindestens drei Fehlversuche und öfter daneben als getroffen */
+    val isProblem: Boolean get() = misses >= 3 && misses > right
+}
+
 object Reports {
     val REASONS = listOf(
-        "Das Spanisch klingt falsch oder unnatürlich",
+        "Das ${Language.current.name} klingt falsch oder unnatürlich",
         "Die Übersetzung passt nicht",
         "Die Spracherkennung hat mich falsch bewertet",
         "Die Erklärung ist unklar",
@@ -45,8 +62,12 @@ object Reports {
         is Step.Section -> "" to step.title
     }
 
-    /** Alle Meldungen als Text zum Teilen (z. B. per WhatsApp oder E-Mail). */
-    fun asText(reports: List<Report>): String = buildString {
+    /** Problemstellen: hartnäckige Sätze zuerst. */
+    fun problems(attempts: Map<String, Attempts>): List<Attempts> =
+        attempts.values.filter { it.isProblem }.sortedWith(compareByDescending<Attempts> { it.misses - it.right }.thenBy { it.es })
+
+    /** Alle Meldungen und Problemstellen als Text zum Teilen (z. B. per WhatsApp oder E-Mail). */
+    fun asText(reports: List<Report>, problems: List<Attempts> = emptyList()): String = buildString {
         appendLine("Habla Pana · gemeldete Stellen (${reports.size})")
         reports.forEachIndexed { i, r ->
             appendLine()
@@ -55,6 +76,17 @@ object Reports {
             if (r.de.isNotBlank()) appendLine("   DE: ${r.de}")
             appendLine("   Grund: ${r.reason}")
             if (r.note.isNotBlank()) appendLine("   Notiz: ${r.note}")
+        }
+        if (problems.isNotEmpty()) {
+            appendLine()
+            appendLine("Problemstellen, automatisch gesammelt (${problems.size})")
+            problems.forEachIndexed { i, a ->
+                appendLine()
+                appendLine("${i + 1}. ES: ${a.es}")
+                if (a.de.isNotBlank()) appendLine("   DE: ${a.de}")
+                appendLine("   ${a.right}× richtig, ${a.almost}× fast, ${a.wrong}× falsch")
+                if (a.heard.isNotEmpty()) appendLine("   Gehört: " + a.heard.joinToString(" | ") { "„$it“" })
+            }
         }
     }.trimEnd()
 }

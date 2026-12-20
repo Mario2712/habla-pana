@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -120,7 +121,7 @@ private fun Setup(app: HablaApp) {
             Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text("So geht's", fontWeight = FontWeight.Bold)
-                    Text("Du hörst einen deutschen Satz. In der Pause sagst du ihn laut auf Spanisch. Dann kommt die Lösung, und du sprichst nach.")
+                    Text("Du hörst einen deutschen Satz. In der Pause sagst du ihn laut auf ${Language.current.name}. Dann kommt die Lösung, und du sprichst nach.")
                     Text("Läuft ganz von selbst, auch bei gesperrtem Bildschirm. Wer möchte, steuert über die Kopfhörertaste oder die Benachrichtigung.",
                         style = MaterialTheme.typography.bodySmall)
                 }
@@ -135,8 +136,8 @@ private fun Setup(app: HablaApp) {
         }
         item {
             Text(
-                if (episode) "Eine ganze Lektion zum Anhören, wie eine Podcast-Folge: Andrés erklärt, du sprichst, er löst auf. Dialoge, Umbauen und „Erzähl mal“ inklusive."
-                else "Nur Sätze: deutsch hören, spanisch sagen. Gemischt aus einer oder allen abgeschlossenen Lektionen.",
+                if (episode) "Eine ganze Lektion zum Anhören, wie eine Podcast-Folge: ${Language.current.mentor} erklärt, du sprichst, er löst auf. Dialoge, Umbauen und „Erzähl mal“ inklusive."
+                else "Nur Sätze: deutsch hören, auf ${Language.current.name} sagen. Gemischt aus einer oder allen abgeschlossenen Lektionen.",
                 style = MaterialTheme.typography.bodySmall,
             )
         }
@@ -162,7 +163,7 @@ private fun Setup(app: HablaApp) {
                 Column(Modifier.weight(1f)) {
                     Text("Schwierige Wörter am Ende", fontWeight = FontWeight.Bold)
                     Text(
-                        if (hardCount == 0) "Aus deinem Wiederholungsstapel. Im Moment ist nichts schwierig. ¡Bien!"
+                        if (hardCount == 0) "Aus deinem Wiederholungsstapel. Im Moment ist nichts schwierig. ${Language.current.phrases.good}"
                         else "$hardCount aus deinem Wiederholungsstapel, möglichst als ganzer Satz",
                         style = MaterialTheme.typography.bodySmall,
                     )
@@ -242,9 +243,9 @@ private fun Running(app: HablaApp, s: RunController.State) {
     val item = s.item
     val (label, color) = when (s.phase) {
         RunController.Phase.INTRO -> "Gleich geht's los …" to Brand.navyLight
-        RunController.Phase.NARRATE -> (if (s.textLang == Lang.ES) "🇪🇸 Hör zu" else "🎧 Andrés erklärt") to Brand.navy
+        RunController.Phase.NARRATE -> (if (s.textLang == Lang.ES) "${Language.current.flag} Hör zu" else "🎧 ${Language.current.mentor} erklärt") to Brand.navy
         RunController.Phase.PROMPT -> "🇩🇪 Hör zu" to Brand.navyLight
-        RunController.Phase.THINK -> "🗣️ Jetzt du! Auf Spanisch" to Brand.sun
+        RunController.Phase.THINK -> "🗣️ Jetzt du! Auf ${Language.current.name}" to Brand.sun
         RunController.Phase.SOLUTION -> "🇪🇸 Lösung" to Color(0xFF2E7D4F)
         RunController.Phase.REPEAT -> "🔁 Nachsprechen" to Color(0xFF2E7D4F)
         RunController.Phase.DONE -> "🎉 Geschafft!" to Brand.gold

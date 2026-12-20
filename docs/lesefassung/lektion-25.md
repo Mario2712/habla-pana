@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Hallo? (am Telefon) | **¿Aló?** |  |  |
 | 2 | Ruf mich morgen an. | **Llámame mañana.** |  |  |
 | 3 | Schick mir eine Sprachnachricht. | **Mándame un audio.** |  |  |
-| 4 | Gestern habe ich Arepas gegessen. | **Ayer comí arepas.** |  |  |
+
+👂 **Hören:** **Ayer comí arepas.** → Gestern habe ich Arepas gegessen.  (Auswahl: Hallo? (am Telefon) / Schick mir eine Sprachnachricht. / Gestern habe ich Arepas gegessen.)
 
 ## Erst mal zuhören
 
@@ -42,10 +43,10 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Danke für die Einladung. | **Gracias por la invitación.** |  |  |
-| 6 | Was für ein schönes Haus! | **¡Qué casa tan bonita!** |  |  |
-| 7 | Das ist für Sie. | **Esto es para usted.** |  |  |
-| 8 | Das ist für dich. | **Esto es para ti.** |  |  |
+| 4 | Danke für die Einladung. | **Gracias por la invitación.** |  |  |
+| 5 | Was für ein schönes Haus! | **¡Qué casa tan bonita!** |  |  |
+| 6 | Das ist für Sie. | **Esto es para usted.** | Es para usted. |  |
+| 7 | Das ist für dich. | **Esto es para ti.** |  |  |
 
 ## Ich würde gern …
 
@@ -56,11 +57,11 @@ Frage: Was ist der Unterschied? → Me gustaría ist höflicher: ich würde gern
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Ich hätte gern einen Kaffee. | **Me gustaría un café.** |  |  |
-| 10 | Ich würde gern die Fotos sehen. | **Me gustaría ver las fotos.** |  |  |
-| 11 | Ich würde gern Venezuela kennenlernen. | **Me gustaría conocer Venezuela.** |  |  |
-| 12 | Würdest du gern tanzen? | **¿Te gustaría bailar?** |  |  |
-| 13 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
+| 8 | Ich hätte gern einen Kaffee. | **Me gustaría un café.** |  |  |
+| 9 | Ich würde gern die Fotos sehen. | **Me gustaría ver las fotos.** |  |  |
+| 10 | Ich würde gern Venezuela kennenlernen. | **Me gustaría conocer Venezuela.** |  |  |
+| 11 | Würdest du gern tanzen? | **¿Te gustaría bailar?** |  |  |
+| 12 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
 
 📐 **Grammatik kompakt: Ich würde gern: gustaría**
 
@@ -87,10 +88,10 @@ Bausteine: {act}: **ir al cine** = ins Kino gehen / **bailar** = tanzen / **ir a
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Möchtest du mehr? | **¿Quieres más?** |  |  |
-| 15 | Ja, ein bisschen. | **Sí, un poquito.** |  |  |
-| 16 | Nein danke, ich bin satt. | **No, gracias, estoy lleno.** | No, gracias, estoy llena. |  |
-| 17 | Prost! | **¡Salud!** |  |  |
+| 13 | Möchtest du mehr? | **¿Quieres más?** |  |  |
+| 14 | Ja, ein bisschen. | **Sí, un poquito.** |  |  |
+| 15 | Nein danke, ich bin satt. | **No, gracias, estoy lleno.** | No, gracias, estoy llena. |  |
+| 16 | Prost! | **¡Salud!** |  |  |
 
 ## Erzählen, was war
 
@@ -101,11 +102,11 @@ Frage: Was fällt bei estuve, tuve und hice auf? → Sie sind unregelmäßig und
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Gestern war ich in Mérida. | **Ayer estuve en Mérida.** |  |  |
-| 19 | Ich hatte eine lange Reise. | **Tuve un viaje largo.** |  |  |
-| 20 | Was hast du heute gemacht? | **¿Qué hiciste hoy?** |  |  |
-| 21 | Ich habe viele Fotos gemacht. | **Hice muchas fotos.** | Tomé muchas fotos. |  |
-| 22 | Es war köstlich! | **¡Estuvo delicioso!** |  |  |
+| 17 | Gestern war ich in Mérida. | **Ayer estuve en Mérida.** |  |  |
+| 18 | Ich hatte eine lange Reise. | **Tuve un viaje largo.** |  |  |
+| 19 | Was hast du heute gemacht? | **¿Qué hiciste hoy?** |  |  |
+| 20 | Ich habe viele Fotos gemacht. | **Hice muchas fotos.** | Tomé muchas fotos. |  |
+| 21 | Es war köstlich! | **¡Estuvo delicioso!** |  |  |
 
 📐 **Grammatik kompakt: Unregelmäßige Vergangenheit**
 
@@ -127,13 +128,13 @@ Bausteine: {when}: **ayer** = gestern / **el lunes** = am Montag / **la semana p
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Es war mir ein Vergnügen. | **Fue un placer.** |  |  |
-| 24 | Vielen Dank für alles. | **Muchas gracias por todo.** |  |  |
-| 25 | Bis bald! | **¡Hasta pronto!** |  |  |
+| 22 | Es war mir ein Vergnügen. | **Fue un placer.** |  |  |
+| 23 | Vielen Dank für alles. | **Muchas gracias por todo.** |  |  |
+| 24 | Bis bald! | **¡Hasta pronto!** |  |  |
 
 🧩 **Satzbau:** Ich würde gern wiederkommen. → **Me gustaría volver.** (Ablenkwörter: gusta)
 
-👂 **Hören:** **Gracias por todo. Me gustaría volver el año que viene.** → Danke für alles. Ich würde gern nächstes Jahr wiederkommen.  (Auswahl: Danke für alles. Ich würde gern nächstes Jahr wiederkommen. / Danke für das Essen. Ich komme morgen wieder. / Ich war letztes Jahr hier.)
+👂 **Hören:** **Gracias por todo. Me gustaría volver el año que viene.** → Danke für alles. Ich würde gern nächstes Jahr wiederkommen.  (Auswahl: Danke für alles. Ich würde gern nächstes Jahr wiederkommen. / Danke für das Essen. Ich komme morgen Abend wieder. / Danke für alles. Ich war letztes Jahr schon einmal hier.)
 
 🔗 **Paare finden:** **me gustaría** = ich würde gern · **estoy lleno** = ich bin satt · **¡salud!** = Prost! · **estuve** = ich war · **fue un placer** = es war mir ein Vergnügen
 
@@ -143,20 +144,20 @@ Bausteine: {when}: **ayer** = gestern / **el lunes** = am Montag / **la semana p
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Das ist super gut! (Venezuela) | **¡Está full bueno!** |  |  |
+| 25 | Das ist super gut! (Venezuela) | **¡Está full bueno!** |  |  |
 
 > **🌎 Gut zu wissen** Zu Gast in Lateinamerika: Bring etwas mit, zum Beispiel einen Nachtisch. Begrüß jeden einzeln. Und nach dem Essen bleibt man sitzen und redet: **la sobremesa.**
 
 **Frage:** Was ist „la sobremesa“?  
-Die Tischdecke · ✔ Das gemütliche Plaudern nach dem Essen · Der Nachtisch
+✔ Das gemütliche Plaudern nach dem Essen · Die Tischdecke für besondere Feste · Der Nachtisch, den man gemeinsam isst
 
 > **🌎 Gut zu wissen** Ein Satz, den du oft hören wirst: **Mi casa es tu casa.** Mein Haus ist dein Haus. Das ist ernst gemeint. Fühl dich wie zu Hause!
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Me gustaría conocer Mérida, pero no tengo tiempo.** → Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.  (Auswahl: Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit. / Ich kenne Mérida schon gut. / Ich war gestern in Mérida.)
+👂 **Hören:** **Me gustaría conocer Mérida, pero no tengo tiempo.** → Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit.  (Auswahl: Ich würde gern Mérida kennenlernen, aber ich habe keine Zeit. / Ich kenne Mérida schon gut, aber ich habe keine Zeit. / Ich war gestern in Mérida, aber nur für kurze Zeit.)
 
-👂 **Hören:** **Ayer estuve en la playa e hice muchas fotos.** → Gestern war ich am Strand und habe viele Fotos gemacht.  (Auswahl: Gestern war ich am Strand und habe viele Fotos gemacht. / Morgen fahre ich an den Strand. / Am Strand darf man keine Fotos machen.)
+👂 **Hören:** **Ayer estuve en la playa e hice muchas fotos.** → Gestern war ich am Strand und habe viele Fotos gemacht.  (Auswahl: Gestern war ich am Strand und habe viele Fotos gemacht. / Morgen fahre ich an den Strand und mache viele Fotos. / Gestern war ich am Strand, aber Fotos waren verboten.)
 
 ✏️ **Lücke:** Ich würde gern tanzen. → **Me ___ bailar.**  (Auswahl: gustaría / gusta / gustan; richtig: gustaría)
 
@@ -169,10 +170,10 @@ Gilt als richtig, wenn die Antwort enthält: un poquito / estoy lleno / estoy ll
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Ich würde gern Venezuela kennenlernen, ich liebe Arepas. | **Me gustaría conocer Venezuela, me encantan las arepas.** |  | 🔁 Lektion 8 + 25 |
-| 28 | Gestern war ich krank, heute geht es mir gut. | **Ayer estuve enfermo, hoy estoy bien.** |  | 🔁 Lektion 1 + 22 + 25 |
-| 29 | Was hast du am Samstag gemacht? Ich war am Strand. | **¿Qué hiciste el sábado? Fui a la playa.** | ¿Qué hiciste el sábado? Estuve en la playa. | 🔁 Lektion 13 + 25 |
-| 30 | Ich hatte keine Zeit, ich musste arbeiten. | **No tuve tiempo, tuve que trabajar.** |  | 🔁 Lektion 12 + 25: tengo que → tuve que |
+| 26 | Ich würde gern Venezuela kennenlernen, ich liebe Arepas. | **Me gustaría conocer Venezuela, me encantan las arepas.** |  | 🔁 Lektion 8 + 25 |
+| 27 | Gestern war ich krank, heute geht es mir gut. | **Ayer estuve enfermo, hoy estoy bien.** |  | 🔁 Lektion 1 + 22 + 25 |
+| 28 | Was hast du am Samstag gemacht? Ich war am Strand. | **¿Qué hiciste el sábado? Fui a la playa.** | ¿Qué hiciste el sábado? Estuve en la playa. | 🔁 Lektion 13 + 25 |
+| 29 | Ich hatte keine Zeit, ich musste arbeiten. | **No tuve tiempo, tuve que trabajar.** |  | 🔁 Lektion 12 + 25: tengo que → tuve que |
 
 ## 🔄 Umbauen
 
@@ -235,12 +236,12 @@ Beispiel: **Muchas gracias por todo. Estuve en Mérida y en Los Roques. Hice muc
 | Rosa | **¡Aquí tienes tu casa, mijo!** | Hier hast du ein Zuhause, mein Junge! |
 
 **Frage:** Was hat Lukas heute gemacht?  
-✔ Fotos an der Plaza Bolívar · Er war am Strand · Er hat gearbeitet
+✔ Fotos an der Plaza Bolívar · Er war den ganzen Tag am Strand · Er hat bei Andrés gearbeitet
 
 **Frage:** Wann will Lukas wiederkommen?  
-✔ Nächstes Jahr mit seiner Frau · Nie · Nächste Woche
+✔ Nächstes Jahr mit seiner Frau · Nächste Woche, ganz allein · Nie, die Reise ist zu weit
 
-> ¡Felicidades! Teil 2 ist geschafft! Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast. Damit bist du bereit für deine Reise. ¡Buen viaje!
+> **¡Felicidades!** Teil 2 ist geschafft! Du kommst an, findest dich zurecht, isst, kaufst ein, löst Probleme. Und du bist ein guter Gast. Damit bist du bereit für deine Reise. **¡Buen viaje!**
 
 ## Zusatzaufgaben für den Übungsmix
 

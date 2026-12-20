@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Wie fühlst du dich? | **¿Cómo te sientes?** |  |  |
 | 2 | Ich bin glücklich. | **Estoy feliz.** |  |  |
 | 3 | An Weihnachten isst man Hallaca. | **En Navidad se come hallaca.** |  |  |
-| 4 | Schick mir eine Sprachnachricht. | **Mándame un audio.** |  |  |
+
+👂 **Hören:** **Mándame un audio.** → Schick mir eine Sprachnachricht.  (Auswahl: Schick mir eine Sprachnachricht. / Fertig! / Die Arepas deiner Mama sind die besten.)
 
 ## Erst mal zuhören
 
@@ -45,11 +46,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Man braucht zwei Tassen Mehl. | **Se necesitan dos tazas de harina.** |  |  |
-| 6 | Ein bisschen Salz. | **Un poco de sal.** |  |  |
-| 7 | Ein Esslöffel Öl. | **Una cucharada de aceite.** |  |  |
-| 8 | Ungefähr zwei Tassen Wasser. | **Más o menos dos tazas de agua.** |  |  |
-| 9 | Was ist da drin? | **¿Qué lleva esto?** |  |  |
+| 4 | Man braucht zwei Tassen Mehl. | **Se necesitan dos tazas de harina.** |  |  |
+| 5 | Ein bisschen Salz. | **Un poco de sal.** |  |  |
+| 6 | Ein Esslöffel Öl. | **Una cucharada de aceite.** |  |  |
+| 7 | Ungefähr zwei Tassen Wasser. | **Más o menos dos tazas de agua.** |  |  |
+| 8 | Was ist da drin? | **¿Qué lleva esto?** |  |  |
 
 🧱 **Satzbaukasten „Mengen“:** Se necesita + Menge + de + Zutat  
 Muster: **Se necesita {q} de {ing}.** = Man braucht {q} {ing}.  
@@ -64,13 +65,13 @@ Frage: Welche zwei Arten gibt es, ein Rezept zu erklären? → Du-Aufforderung (
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Misch das Mehl mit Wasser. | **Mezcla la harina con agua.** |  |  |
-| 11 | Gib ein bisschen Salz dazu. | **Agrega un poco de sal.** |  |  |
-| 12 | Knete den Teig. | **Amasa la masa.** |  |  |
-| 13 | Erhitz die Pfanne. | **Calienta la sartén.** | Calienta el sartén. / Calienta el budare. |  |
-| 14 | Schneid den Käse. | **Corta el queso.** |  |  |
-| 15 | Probier mal! | **¡Prueba!** |  |  |
-| 16 | Fertig! | **¡Listo!** |  |  |
+| 9 | Misch das Mehl mit Wasser. | **Mezcla la harina con agua.** |  |  |
+| 10 | Gib ein bisschen Salz dazu. | **Agrega un poco de sal.** |  |  |
+| 11 | Knete den Teig. | **Amasa la masa.** |  |  |
+| 12 | Erhitz die Pfanne. | **Calienta la sartén.** | Calienta el sartén. / Calienta el budare. |  |
+| 13 | Schneid den Käse. | **Corta el queso.** |  |  |
+| 14 | Probier mal! | **¡Prueba!** |  |  |
+| 15 | Fertig! | **¡Listo!** |  |  |
 
 📐 **Grammatik kompakt: Rezept-Verben**
 
@@ -92,13 +93,13 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Wie lange? | **¿Cuánto tiempo?** |  |  |
-| 18 | Ungefähr zehn Minuten. | **Más o menos diez minutos.** |  |  |
-| 19 | Das riecht lecker! | **¡Qué rico huele!** |  |  |
+| 16 | Wie lange? | **¿Cuánto tiempo?** |  |  |
+| 17 | Ungefähr zehn Minuten. | **Más o menos diez minutos.** |  |  |
+| 18 | Das riecht lecker! | **¡Qué rico huele!** |  |  |
 
 🧩 **Satzbau:** Misch das Mehl mit Wasser. → **Mezcla la harina con agua.** (Ablenkwörter: mezclo)
 
-👂 **Hören:** **Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.** → Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.  (Auswahl: Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut. / Zuerst knetet man, dann gibt man Salz dazu. / Man braucht kein Wasser.)
+👂 **Hören:** **Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.** → Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.  (Auswahl: Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut. / Zuerst knetet man den Teig. Dann gibt man Mehl und Salz dazu. / Zuerst mischt man Mehl mit Öl. Dann gibt man kein Wasser dazu.)
 
 🔗 **Paare finden:** **la harina** = das Mehl · **mezcla** = misch · **agrega** = gib dazu · **la taza** = die Tasse · **más o menos** = ungefähr
 
@@ -106,7 +107,7 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Die Arepa ist fertig, wenn sie hohl klingt. | **La arepa está lista cuando suena hueca.** |  |  |
+| 19 | Die Arepa ist fertig, wenn sie hohl klingt. | **La arepa está lista cuando suena hueca.** |  |  |
 
 > **🌎 Gut zu wissen** Der Mais stammt aus Mexiko und ist seit Jahrtausenden Grundnahrungsmittel in ganz Lateinamerika. Tortillas in Mexiko, Arepas in Venezuela und Kolumbien, Tamales und Hallacas.
 
@@ -117,7 +118,7 @@ Bausteine: {v}: **mezcla** = misch / **corta** = schneid / **calienta** = erhitz
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Mezcla dos tazas de harina con agua y un poco de sal.** → Misch zwei Tassen Mehl mit Wasser und etwas Salz.  (Auswahl: Misch zwei Tassen Mehl mit Wasser und etwas Salz. / Misch zwei Löffel Salz mit Öl. / Back zwei Arepas mit Käse.)
+👂 **Hören:** **Mezcla dos tazas de harina con agua y un poco de sal.** → Misch zwei Tassen Mehl mit Wasser und etwas Salz.  (Auswahl: Misch zwei Tassen Mehl mit Wasser und etwas Salz. / Misch zwei Löffel Salz mit Öl und etwas Mehl. / Misch zwei Tassen Wasser mit Käse und Salz.)
 
 👂 **Hören:** **Cuando la arepa suena hueca, está lista.** → Wenn die Arepa hohl klingt, ist sie fertig.  (Auswahl: Wenn die Arepa hohl klingt, ist sie fertig. / Die Arepa muss noch zehn Minuten backen. / Die Arepa ist innen leer.)
 
@@ -132,10 +133,10 @@ Gilt als richtig, wenn die Antwort enthält: claro / dale / si. Zum Beispiel: ¡
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Als Kind habe ich mit meiner Oma gekocht. | **De niño cocinaba con mi abuela.** |  | 🔁 Lektion 26 + 37 |
-| 22 | Die Arepas deiner Mama sind die besten. | **Las arepas de tu mamá son las mejores.** |  | 🔁 Lektion 27 + 37 |
-| 23 | Morgen kochen wir Pabellón. | **Mañana vamos a cocinar pabellón.** |  | 🔁 Lektion 10 + 18 + 37 |
-| 24 | Probier mal! Ich hoffe, es schmeckt dir. | **¡Prueba! Espero que te guste.** |  | 🔁 Lektion 32 + 37 |
+| 20 | Als Kind habe ich mit meiner Oma gekocht. | **De niño cocinaba con mi abuela.** |  | 🔁 Lektion 26 + 37 |
+| 21 | Die Arepas deiner Mama sind die besten. | **Las arepas de tu mamá son las mejores.** |  | 🔁 Lektion 27 + 37 |
+| 22 | Morgen kochen wir Pabellón. | **Mañana vamos a cocinar pabellón.** |  | 🔁 Lektion 10 + 18 + 37 |
+| 23 | Probier mal! Ich hoffe, es schmeckt dir. | **¡Prueba! Espero que te guste.** |  | 🔁 Lektion 32 + 37 |
 
 ## 🔄 Umbauen
 
@@ -181,6 +182,8 @@ Beispiel: **Primero mezcla dos tazas de harina con agua y un poco de sal. Luego 
 | **¡listo!** | fertig! |  |
 | **el budare** | Eisenplatte für Arepas | Venezuela |
 | **hueco / hueca** | hohl |  |
+| **la sartén** | die Pfanne |  |
+| **estar listo / lista** | fertig sein | La arepa está lista. |
 
 ### Dialog: Arepas mit Rosa
 
@@ -204,7 +207,7 @@ Beispiel: **Primero mezcla dos tazas de harina con agua y un poco de sal. Luego 
 **Frage:** Wann sind die Arepas fertig?  
 ✔ Wenn sie hohl klingen · Nach einer Stunde · Wenn sie schwarz sind
 
-> ¡Buen provecho! Lektion 37 ist geschafft. Du verstehst Rezepte und erklärst selbst, wie man kocht. In Lektion 38 geht's raus in die Natur!
+> **¡Buen provecho!** Lektion 37 ist geschafft. Du verstehst Rezepte und erklärst selbst, wie man kocht. In Lektion 38 geht's raus in die Natur!
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Es ist sehr heiß. | **Hace mucho calor.** |  |  |
 | 2 | Es regnet gerade. | **Está lloviendo.** |  |  |
 | 3 | Was machst du gerade? | **¿Qué estás haciendo?** |  |  |
-| 4 | Ich brauche einen Regenschirm. | **Necesito un paraguas.** |  |  |
+
+👂 **Hören:** **Necesito un paraguas.** → Ich brauche einen Regenschirm.  (Auswahl: Es regnet gerade. / Ich brauche einen Regenschirm. / Ich habe einen Kater. (Venezuela))
 
 ## Erst mal zuhören
 
@@ -45,12 +46,12 @@ Frage: Was haben gustar und doler gemeinsam? → Gleiches Muster: me + duele ode
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Mir tut der Kopf weh. | **Me duele la cabeza.** |  |  |
-| 6 | Mir tut der Bauch weh. | **Me duele el estómago.** |  |  |
-| 7 | Mir tut der Hals weh. | **Me duele la garganta.** |  |  |
-| 8 | Mir tun die Füße weh. | **Me duelen los pies.** |  |  |
-| 9 | Was tut Ihnen weh? | **¿Qué le duele?** |  |  |
-| 10 | Mir tut alles weh. | **Me duele todo.** |  |  |
+| 4 | Mir tut der Kopf weh. | **Me duele la cabeza.** |  |  |
+| 5 | Mir tut der Bauch weh. | **Me duele el estómago.** |  |  |
+| 6 | Mir tut der Hals weh. | **Me duele la garganta.** |  |  |
+| 7 | Mir tun die Füße weh. | **Me duelen los pies.** |  |  |
+| 8 | Was tut Ihnen weh? | **¿Qué le duele?** |  |  |
+| 9 | Mir tut alles weh. | **Me duele todo.** |  |  |
 
 📐 **Grammatik kompakt: Wehtun: doler**
 
@@ -73,11 +74,11 @@ Bausteine: {who}: **me** = mir / **a mi esposa le** = meiner Frau / **a Andrés 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Ich bin krank. | **Estoy enfermo.** | Estoy enferma. |  |
-| 12 | Ich habe Fieber. | **Tengo fiebre.** |  |  |
-| 13 | Ich habe Husten. | **Tengo tos.** |  |  |
-| 14 | Meine Frau ist krank. | **Mi esposa está enferma.** |  |  |
-| 15 | Ich habe seit gestern Fieber. | **Tengo fiebre desde ayer.** |  |  |
+| 10 | Ich bin krank. | **Estoy enfermo.** | Estoy enferma. |  |
+| 11 | Ich habe Fieber. | **Tengo fiebre.** |  |  |
+| 12 | Ich habe Husten. | **Tengo tos.** |  |  |
+| 13 | Meine Frau ist krank. | **Mi esposa está enferma.** |  |  |
+| 14 | Ich habe seit gestern Fieber. | **Tengo fiebre desde ayer.** |  |  |
 
 ## In der Apotheke
 
@@ -85,11 +86,11 @@ Bausteine: {who}: **me** = mir / **a mi esposa le** = meiner Frau / **a Andrés 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Haben Sie etwas gegen Kopfschmerzen? | **¿Tiene algo para el dolor de cabeza?** |  |  |
-| 17 | Haben Sie etwas gegen Husten? | **¿Tiene algo para la tos?** |  |  |
-| 18 | Eine Tablette alle acht Stunden. | **Una pastilla cada ocho horas.** |  |  |
-| 19 | Ich brauche einen Arzt. | **Necesito un médico.** |  |  |
-| 20 | Ich bin allergisch gegen Penicillin. | **Soy alérgico a la penicilina.** | Soy alérgica a la penicilina. |  |
+| 15 | Haben Sie etwas gegen Kopfschmerzen? | **¿Tiene algo para el dolor de cabeza?** |  |  |
+| 16 | Haben Sie etwas gegen Husten? | **¿Tiene algo para la tos?** |  |  |
+| 17 | Eine Tablette alle acht Stunden. | **Una pastilla cada ocho horas.** |  |  |
+| 18 | Ich brauche einen Arzt. | **Necesito un médico.** |  |  |
+| 19 | Ich bin allergisch gegen Penicillin. | **Soy alérgico a la penicilina.** | Soy alérgica a la penicilina. |  |
 
 🧱 **Satzbaukasten „In der Apotheke“:** ¿Tiene algo para … ?  
 Muster: **¿Tiene algo para {x}?** = Haben Sie etwas gegen {x}?  
@@ -97,22 +98,22 @@ Bausteine: {x}: **el dolor de cabeza** = Kopfschmerzen / **la tos** = Husten / *
 
 🧩 **Satzbau:** Ich habe seit gestern Fieber. → **Tengo fiebre desde ayer.** (Ablenkwörter: tos)
 
-👂 **Hören:** **Tome una pastilla cada ocho horas y beba mucha agua.** → Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.  (Auswahl: Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser. / Nehmen Sie acht Tabletten. / Trinken Sie kein Wasser.)
+👂 **Hören:** **Tome una pastilla cada ocho horas y beba mucha agua.** → Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.  (Auswahl: Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser. / Nehmen Sie acht Tabletten am Tag und trinken Sie kein Wasser. / Nehmen Sie eine Tablette um acht Uhr und trinken Sie viel Tee.)
 
 🔗 **Paare finden:** **la cabeza** = der Kopf · **el estómago** = der Bauch · **la garganta** = der Hals · **la fiebre** = das Fieber · **la pastilla** = die Tablette
 
-> **🇻🇪 Typisch Venezuela** Zu viel gefeiert? In Venezuela hat man dann eine Maus! **Tengo un ratón.** Ratón heißt dort auch: Kater, nach einer langen Nacht.
+> **🇻🇪 Typisch Venezuela** Zu viel gefeiert? In Venezuela hat man dann eine Maus! **Tengo un ratón.** **Ratón** heißt dort auch: Kater, nach einer langen Nacht.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Ich habe einen Kater. (Venezuela) | **Tengo un ratón.** |  |  |
+| 20 | Ich habe einen Kater. (Venezuela) | **Tengo un ratón.** |  |  |
 
 > **🌎 Gut zu wissen** In vielen Ländern Lateinamerikas bekommst du in der Apotheke viele Medikamente ohne Rezept. Praktisch! Aber lass dich beraten und nimm nichts auf gut Glück.
 
 > **🌎 Gut zu wissen** In tropischen Gebieten gibt es Dengue, übertragen von Mücken. Abends lange Kleidung und Mückenschutz helfen. Mückenschutz heißt: **el repelente.**
 
 **Frage:** Was hilft in den Tropen gegen Mückenstiche?  
-✔ Mückenschutz und lange Kleidung · Kaltes Wasser · Nichts
+✔ Mückenschutz und lange Kleidung · Kaltes Wasser und viel Sonne · Nichts, man gewöhnt sich daran
 
 ## 🎯 Noch mehr Übung
 
@@ -131,10 +132,10 @@ Gilt als richtig, wenn die Antwort enthält: me duele / tengo / estoy enfermo / 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Es ist kalt, und mir tut der Hals weh. | **Hace frío y me duele la garganta.** |  | 🔁 Lektion 21 + 22 |
-| 23 | Ich bin krank, heute kann ich nicht arbeiten. | **Estoy enfermo, hoy no puedo trabajar.** |  | 🔁 Lektion 12 + 22 |
-| 24 | Gestern habe ich viel getanzt, heute tun mir die Füße weh. | **Ayer bailé mucho, hoy me duelen los pies.** |  | 🔁 Lektion 13 + 22 |
-| 25 | Entschuldigung, wo ist die Apotheke? Mein Sohn hat Fieber. | **Disculpe, ¿dónde está la farmacia? Mi hijo tiene fiebre.** |  | 🔁 Lektion 4 + 6 + 22 |
+| 21 | Es ist kalt, und mir tut der Hals weh. | **Hace frío y me duele la garganta.** |  | 🔁 Lektion 21 + 22 |
+| 22 | Ich bin krank, heute kann ich nicht arbeiten. | **Estoy enfermo, hoy no puedo trabajar.** |  | 🔁 Lektion 12 + 22 |
+| 23 | Gestern habe ich viel getanzt, heute tun mir die Füße weh. | **Ayer bailé mucho, hoy me duelen los pies.** |  | 🔁 Lektion 13 + 22 |
+| 24 | Entschuldigung, wo ist die Apotheke? Mein Sohn hat Fieber. | **Disculpe, ¿dónde está la farmacia? Mi hijo tiene fiebre.** |  | 🔁 Lektion 4 + 6 + 22 |
 
 ## 🔄 Umbauen
 
@@ -179,6 +180,7 @@ Beispiel: **Me duele mucho la garganta y tengo tos. Tengo fiebre desde ayer. ¿T
 | **soy alérgico a …** | ich bin allergisch gegen … |  |
 | **el repelente** | der Mückenschutz |  |
 | **tener un ratón** | einen Kater haben | Venezuela |
+| **todo** | alles | Me duele todo. |
 
 ### Dialog: In der Apotheke
 
@@ -201,7 +203,7 @@ Beispiel: **Me duele mucho la garganta y tengo tos. Tengo fiebre desde ayer. ¿T
 **Frage:** Wie oft soll er eine Tablette nehmen?  
 ✔ Alle acht Stunden · Zweimal am Tag · Nur morgens
 
-> ¡Muy bien! Lektion 22 ist geschafft. Du sagst, was dir fehlt, und bekommst Hilfe. In Lektion 23 geht's um echte Notfälle. ¡Pilas!
+> **¡Muy bien!** Lektion 22 ist geschafft. Du sagst, was dir fehlt, und bekommst Hilfe. In Lektion 23 geht's um echte Notfälle. **¡Pilas!**
 
 ## Zusatzaufgaben für den Übungsmix
 

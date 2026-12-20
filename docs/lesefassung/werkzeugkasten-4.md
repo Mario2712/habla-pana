@@ -47,7 +47,7 @@ Frage: Was haben die para-Sätze gemeinsam? → Sie zeigen ein Ziel: wohin, für
 | 8 | Ich lerne Spanisch, um nach Venezuela zu reisen. | **Estudio español para viajar a Venezuela.** |  |  |
 | 9 | Wozu lernst du Spanisch? | **¿Para qué estudias español?** |  |  |
 
-> Auch eine Frist: **para el lunes** heißt „bis Montag“. Und **para mí** heißt „für mich, meiner Meinung nach“.
+> Auch eine Frist **para el lunes** heißt „bis Montag“. Und **para mí** heißt „für mich, meiner Meinung nach“.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Frage: Was zeigt por? → Weg, Mittel, Grund oder Tageszeit. por schaut auf das 
 | 15 | Wir spazieren durchs Zentrum. | **Caminamos por el centro.** |  |  |
 | 16 | Gibt es hier in der Nähe eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
 
-> Und zwei ganz häufige: **por eso** heißt „deshalb“, und **¿por qué?** heißt „warum?“. Die Antwort: **porque, zusammengeschrieben.**
+> Und zwei ganz häufige **por eso** heißt „deshalb“, und **¿por qué?** heißt „warum?“. Die Antwort **porque, zusammengeschrieben.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ Frage: Was zeigt por? → Weg, Mittel, Grund oder Tageszeit. por schaut auf das 
 Muster: **Te llamo {dia} por {tiempo}.** = Ich ruf dich {dia} {tiempo} an.  
 Bausteine: {dia}: **mañana** = morgen / **el lunes** = am Montag / **el sábado** = am Samstag; {tiempo}: **la mañana** = am Vormittag / **la tarde** = am Nachmittag / **la noche** = am Abend
 
-👂 **Hören:** **Gracias por todo. Este regalo es para ti.** → Danke für alles. Dieses Geschenk ist für dich.  (Auswahl: Danke für alles. Dieses Geschenk ist für dich. / Danke, das Geschenk ist für mich. / Warum ist das Geschenk für dich?)
+👂 **Hören:** **Gracias por todo. Este regalo es para ti.** → Danke für alles. Dieses Geschenk ist für dich.  (Auswahl: Danke für alles. Dieses Geschenk ist für dich. / Danke für alles. Dieses Geschenk ist für mich. / Danke für das Geschenk. Warum ist es für dich?)
 
 👂 **Hören:** **El bus para Caracas pasa por Valencia.** → Der Bus nach Caracas fährt über Valencia.  (Auswahl: Der Bus nach Caracas fährt über Valencia. / Der Bus nach Valencia fährt über Caracas. / Der Bus fährt nicht nach Caracas.)
 
@@ -138,7 +138,7 @@ Bausteine: {dia}: **mañana** = morgen / **el lunes** = am Montag / **el sábado
 Gilt als richtig, wenn die Antwort enthält: para. Zum Beispiel: Para hablar con la familia de mi esposa.
 
 💬 **Antworten:** Andrés wartet schon. Andrés: **¿Por qué llegaste tarde?**  
-Gilt als richtig, wenn die Antwort enthält: porque / por . Zum Beispiel: Porque había mucho tráfico.
+Gilt als richtig, wenn die Antwort enthält: porque / por el / por la / por eso. Zum Beispiel: Porque había mucho tráfico.
 
 🗣️ **Erzähl mal:** Erzähl: Wofür lernst du Spanisch, und wann übst du?  
 Checkliste: para … (para); por … (Tageszeit, Mittel) (por la manana, por la tarde, por la noche, por whatsapp, por eso, por telefono)  

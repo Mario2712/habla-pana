@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
-| 2 | Gestern war ich in Mérida. | **Ayer estuve en Mérida.** |  |  |
-| 3 | Was hast du heute gemacht? | **¿Qué hiciste hoy?** |  |  |
-| 4 | Es regnet gerade. | **Está lloviendo.** |  |  |
+
+🧩 **Satzbau:** Gestern war ich in Mérida. → **Ayer estuve en Mérida.** (Ablenkwörter: domingos, jugaba)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Was hast du heute gemacht? | **¿Qué hiciste hoy?** |  |  |
+
+👂 **Hören:** **Está lloviendo.** → Es regnet gerade.  (Auswahl: Jeden Sommer fuhren wir ans Meer. / Ich war sehr schüchtern. / Es regnet gerade.)
 
 ## Erst mal zuhören
 
@@ -46,15 +51,15 @@ Frage: Woran erkennst du: früher, immer wieder? → An den Endungen -aba und -�
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Früher wohnte ich in Linz. | **Antes vivía en Linz.** |  |  |
-| 6 | Als ich ein Kind war, spielte ich Fußball. | **Cuando era niño, jugaba fútbol.** | Cuando era niño, jugaba al fútbol. / Cuando era niña, jugaba fútbol. |  |
-| 7 | Ich hatte einen Hund. | **Tenía un perro.** |  |  |
-| 8 | Wir wohnten auf dem Land. | **Vivíamos en el campo.** |  |  |
-| 9 | Meine Oma kochte jeden Sonntag. | **Mi abuela cocinaba todos los domingos.** |  |  |
-| 10 | Ich war sehr schüchtern. | **Era muy tímido.** | Era muy tímida. |  |
-| 11 | Jeden Sommer fuhren wir ans Meer. | **Todos los veranos íbamos al mar.** |  |  |
-| 12 | Was hast du als Kind gern gemacht? | **¿Qué te gustaba hacer de niño?** | ¿Qué te gustaba hacer de niña? |  |
-| 13 | Ich mochte Schokolade. | **Me gustaba el chocolate.** |  |  |
+| 3 | Früher wohnte ich in Linz. | **Antes vivía en Linz.** |  |  |
+| 4 | Als ich ein Kind war, spielte ich Fußball. | **Cuando era niño, jugaba fútbol.** | Cuando era niño, jugaba al fútbol. / Cuando era niña, jugaba fútbol. |  |
+| 5 | Ich hatte einen Hund. | **Tenía un perro.** |  |  |
+| 6 | Wir wohnten auf dem Land. | **Vivíamos en el campo.** |  |  |
+| 7 | Meine Oma kochte jeden Sonntag. | **Mi abuela cocinaba todos los domingos.** |  |  |
+| 8 | Ich war sehr schüchtern. | **Era muy tímido.** | Era muy tímida. |  |
+| 9 | Jeden Sommer fuhren wir ans Meer. | **Todos los veranos íbamos al mar.** |  |  |
+| 10 | Was hast du als Kind gern gemacht? | **¿Qué te gustaba hacer de niño?** | ¿Qué te gustaba hacer de niña? |  |
+| 11 | Ich mochte Schokolade. | **Me gustaba el chocolate.** |  |  |
 
 📐 **Grammatik kompakt: Das Imperfekt: wie es früher war**
 
@@ -78,9 +83,9 @@ Bausteine: {when}: **de niño** = als Kind / **antes** = früher / **todos los v
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Früher wohnte ich in Linz, aber jetzt wohne ich in Wien. | **Antes vivía en Linz, pero ahora vivo en Viena.** |  |  |
-| 15 | Früher sprach ich kein Spanisch, aber jetzt schon. | **Antes no hablaba español, pero ahora sí.** |  |  |
-| 16 | Früher war ich schüchtern, aber jetzt nicht mehr. | **Antes era tímido, pero ahora no.** | Antes era tímida, pero ahora no. |  |
+| 12 | Früher wohnte ich in Linz, aber jetzt wohne ich in Wien. | **Antes vivía en Linz, pero ahora vivo en Viena.** |  |  |
+| 13 | Früher sprach ich kein Spanisch, aber jetzt schon. | **Antes no hablaba español, pero ahora sí.** |  |  |
+| 14 | Früher war ich schüchtern, aber jetzt nicht mehr. | **Antes era tímido, pero ahora no.** | Antes era tímida, pero ahora no. |  |
 
 🧱 **Satzbaukasten „Früher und heute“:** Antes + Imperfekt, pero ahora + Gegenwart  
 Muster: **Antes {past}, pero ahora {now}.** = Früher {past}, aber jetzt {now}.  
@@ -88,7 +93,7 @@ Bausteine: {past}: **vivía en Linz** = wohnte ich in Linz / **trabajaba mucho**
 
 🧩 **Satzbau:** Als Kind hatte ich einen Hund. → **De niño tenía un perro.** (Ablenkwörter: tuve)
 
-👂 **Hören:** **Cuando era niña, vivía con mis abuelos en el campo.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Meine Großeltern wohnen auf dem Land. / Ich war gestern bei meinen Großeltern.)
+👂 **Hören:** **Cuando era niña, vivía con mis abuelos en el campo.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Meine Großeltern wohnen jetzt bei uns auf dem Land. / Als Kind besuchte ich meine Großeltern in der Stadt.)
 
 🔗 **Paare finden:** **antes** = früher · **de niño** = als Kind · **era** = ich war, er war · **tenía** = ich hatte · **íbamos** = wir gingen, fuhren
 
@@ -96,7 +101,7 @@ Bausteine: {past}: **vivía en Linz** = wohnte ich in Linz / **trabajaba mucho**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Als Kind spielte ich mit Murmeln. (Venezuela) | **De niño jugaba metras.** |  |  |
+| 15 | Als Kind spielte ich mit Murmeln. (Venezuela) | **De niño jugaba metras.** |  |  |
 
 > **🌎 Gut zu wissen** Warum heißt Venezuela eigentlich Venezuela? Klein-Venedig! Die ersten Europäer sahen 1499 Pfahlbauten im Maracaibo-See und dachten an Venedig.
 
@@ -109,7 +114,7 @@ Land der Sonne · ✔ Klein-Venedig · Großer Fluss
 
 👂 **Hören:** **Cuando era niño, vivía en el campo con mis abuelos.** → Als Kind wohnte ich mit meinen Großeltern auf dem Land.  (Auswahl: Als Kind wohnte ich mit meinen Großeltern auf dem Land. / Als Kind besuchte ich oft meine Großeltern. / Meine Großeltern wohnen jetzt auf dem Land.)
 
-👂 **Hören:** **Antes trabajaba mucho, pero ahora tengo más tiempo.** → Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.  (Auswahl: Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit. / Jetzt arbeite ich mehr als früher. / Früher hatte ich viel Zeit.)
+👂 **Hören:** **Antes trabajaba mucho, pero ahora tengo más tiempo.** → Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.  (Auswahl: Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit. / Jetzt arbeite ich mehr als früher und habe wenig Zeit. / Früher hatte ich viel Zeit, aber jetzt arbeite ich viel.)
 
 ✏️ **Lücke:** Als Kind war ich sehr schüchtern. → **De niño ___ muy tímido.**  (Auswahl: era / fui / soy; richtig: era)
 
@@ -122,10 +127,10 @@ Gilt als richtig, wenn die Antwort enthält: vivia / viviamos. Zum Beispiel: De 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Als Kind mochte ich Fußball, jetzt mag ich Baseball. | **De niño me gustaba el fútbol, ahora me gusta el béisbol.** |  | 🔁 Lektion 8 + 26 |
-| 19 | Früher bin ich früh aufgestanden, jetzt stehe ich spät auf. | **Antes me levantaba temprano, ahora me levanto tarde.** |  | 🔁 Lektion 11 + 26 |
-| 20 | Jeden Sonntag fuhren wir an den Strand. | **Todos los domingos íbamos a la playa.** |  | 🔁 Lektion 10 + 26 |
-| 21 | Mein Opa hatte einen Hund und eine Katze. | **Mi abuelo tenía un perro y un gato.** |  | 🔁 Lektion 4 + 8 + 26 |
+| 16 | Als Kind mochte ich Fußball, jetzt mag ich Baseball. | **De niño me gustaba el fútbol, ahora me gusta el béisbol.** |  | 🔁 Lektion 8 + 26 |
+| 17 | Früher bin ich früh aufgestanden, jetzt stehe ich spät auf. | **Antes me levantaba temprano, ahora me levanto tarde.** |  | 🔁 Lektion 11 + 26 |
+| 18 | Jeden Sonntag fuhren wir an den Strand. | **Todos los domingos íbamos a la playa.** |  | 🔁 Lektion 10 + 26 |
+| 19 | Mein Opa hatte einen Hund und eine Katze. | **Mi abuelo tenía un perro y un gato.** |  | 🔁 Lektion 4 + 8 + 26 |
 
 ## 🔄 Umbauen
 
@@ -170,6 +175,7 @@ Beispiel: **De niño vivía en un pueblo pequeño. Jugaba fútbol todos los día
 | **diferente** | anders |  |
 | **las metras** | Murmeln | Venezuela |
 | **el papagayo** | der Drachen (Spielzeug) | Venezuela |
+| **el mar** | das Meer |  |
 
 ### Dialog: Als Andrés klein war
 
@@ -186,12 +192,12 @@ Beispiel: **De niño vivía en un pueblo pequeño. Jugaba fútbol todos los día
 | Andrés | **¡Qué tiempos! Ahora todo es diferente.** | Was für Zeiten! Jetzt ist alles anders. |
 
 **Frage:** Wie war Andrés als Kind?  
-✔ Frech und verspielt · Schüchtern · Sehr ernst
+✔ Frech und verspielt · Schüchtern und still · Sehr ernst und fleißig
 
 **Frage:** Wo wohnte die Familie früher?  
-✔ Auf dem Land bei Guanare · In Caracas · In Mérida
+✔ Auf dem Land bei Guanare · In Caracas, im Zentrum · In Mérida, in den Bergen
 
-> ¡Muy bien! Lektion 26 ist geschafft. Du erzählst, wie es früher war, und vergleichst mit heute. In Lektion 27 beschreibst du Menschen und Orte.
+> **¡Muy bien!** Lektion 26 ist geschafft. Du erzählst, wie es früher war, und vergleichst mit heute. In Lektion 27 beschreibst du Menschen und Orte.
 
 ## Zusatzaufgaben für den Übungsmix
 

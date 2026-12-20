@@ -1,0 +1,958 @@
+{
+ "id": "l48",
+ "number": 48,
+ "title": "Me dijo que…",
+ "subtitle": "Weitererzählen und heikle Themen",
+ "minutes": 31,
+ "cover": "🗣️",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann weitererzählen, was jemand gesagt oder gefragt hat.",
+  "Ich kann taktvoll mit heiklen Themen umgehen.",
+  "Ich kann ein längeres Gespräch mit allen Strategien aus diesem Kapitel führen."
+ ],
+ "homework": "Erzähl deiner Frau heute ein Gespräch von der Arbeit nach, auf Spanisch: Mi jefe me dijo que … Me preguntó si … Und frag sie, wie sie über ihr Heimatland reden möchte.",
+ "travel": [
+  {
+   "es": "Me dijo que venía.",
+   "de": "Er/Sie hat mir gesagt, dass er/sie kommt."
+  },
+  {
+   "es": "Me preguntó si quería café.",
+   "de": "Er/Sie hat mich gefragt, ob ich Kaffee will."
+  },
+  {
+   "es": "Prefiero no hablar de política.",
+   "de": "Ich rede lieber nicht über Politik."
+  },
+  {
+   "es": "Debe ser muy difícil.",
+   "de": "Das muss sehr schwer sein."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Sie hat gesagt, dass sie müde ist. (gerade eben, am Telefon)",
+   "es": "Dice que ___ cansada.",
+   "options": [
+    "está",
+    "estaba",
+    "esté"
+   ],
+   "answer": 0,
+   "explanation": "dice que: Zeit bleibt gleich."
+  },
+  {
+   "type": "gap",
+   "de": "Er hat mir gesagt, dass er kommt.",
+   "es": "Me dijo que ___.",
+   "options": [
+    "venía",
+    "viene",
+    "vino"
+   ],
+   "answer": 0,
+   "explanation": "dijo que + Imperfekt: venía."
+  },
+  {
+   "type": "gap",
+   "de": "Sie hat mich gefragt, ob ich Kaffee will.",
+   "es": "Me preguntó ___ quería café.",
+   "options": [
+    "si",
+    "que",
+    "cuando"
+   ],
+   "answer": 0,
+   "explanation": "Ja/Nein-Frage: si = ob."
+  },
+  {
+   "type": "gap",
+   "de": "Er hat gesagt, dass es regnen wird.",
+   "es": "Dijo que ___ a llover.",
+   "options": [
+    "iba",
+    "va",
+    "fue"
+   ],
+   "answer": 0,
+   "explanation": "va a → iba a"
+  },
+  {
+   "type": "respond",
+   "situation": "Ana fragt, was ihre Mutter am Telefon gesagt hat.",
+   "speaker": "Ana",
+   "prompt": "¿Qué te dijo mi mamá?",
+   "accepted": [
+    "me dijo que",
+    "dice que",
+    "me pregunto"
+   ],
+   "tip": "Zum Beispiel: Me dijo que estaba bien y que nos manda saludos.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Tío Ramón fängt beim Essen über Politik an.",
+   "speaker": "Tío Ramón",
+   "prompt": "¿Y tú qué piensas de la situación del país?",
+   "accepted": [
+    "prefiero no",
+    "no se mucho",
+    "debe ser",
+    "como lo vives",
+    "te entiendo"
+   ],
+   "tip": "Zum Beispiel: La verdad, no sé mucho. ¿Cómo lo vive usted?"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe die Schlüssel vergessen.",
+   "es": "Se me olvidaron las llaves."
+  },
+  {
+   "type": "build",
+   "de": "Der Strom ist weg!",
+   "es": "¡Se fue la luz!",
+   "extra": [
+    "fui",
+    "luces"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Was mir am besten gefällt, sind die Menschen.",
+   "es": "Lo que más me gusta es la gente."
+  },
+  {
+   "type": "listen",
+   "es": "Cuando llegues, avísame.",
+   "options": [
+    "Wenn du ankommst, sag Bescheid.",
+    "Als du ankamst, hast du Bescheid gesagt.",
+    "Immer wenn du kommst, sagst du Bescheid."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Sobremesa con el tío Ramón",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Tío Ramón": "m",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Tío Ramón",
+     "es": "Lukas, ¿tú sabías que mi hijo vive en Santiago de Chile?",
+     "de": "Lukas, wusstest du, dass mein Sohn in Santiago de Chile lebt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, no sabía. ¿Desde cuándo?",
+     "de": "Nein, wusste ich nicht. Seit wann?"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Desde hace cinco años. Me dijo que iba por un año… ¡y mira!",
+     "de": "Seit fünf Jahren. Er hat mir gesagt, dass er für ein Jahr geht … und schau!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Debe ser muy difícil. ¿Cómo lo vive usted?",
+     "de": "Das muss sehr schwer sein. Wie erleben Sie das?"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Lo extraño mucho. Pero hablamos todos los domingos por video.",
+     "de": "Ich vermisse ihn sehr. Aber wir reden jeden Sonntag per Video."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Y el domingo pasado le preguntó si ya tenía novia. ¡Pobre chamo!",
+     "de": "Und letzten Sonntag hat er ihn gefragt, ob er schon eine Freundin hat. Der arme Kerl!"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "¡Claro! Un padre tiene que preguntar. Él me contó que sí… ¡una chilena!",
+     "de": "Klar! Ein Vater muss fragen. Er hat mir erzählt, dass ja … eine Chilenin!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No me digas! ¡Qué bueno! Cuando lo vea, lo felicito.",
+     "de": "Was du nicht sagst! Wie schön! Wenn ich ihn sehe, gratuliere ich ihm."
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Cada familia tiene su historia, Lukas. Pero aquí seguimos, juntos.",
+     "de": "Jede Familie hat ihre Geschichte, Lukas. Aber wir halten zusammen."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Weitererzählen",
+   "text": "Wer hat was gesagt?"
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Andrés: „Estoy cansado.“",
+     "de": "Andrés: „Ich bin müde.“"
+    },
+    {
+     "es": "Andrés dice que está cansado.",
+     "de": "Andrés sagt, dass er müde ist."
+    },
+    {
+     "es": "Andrés me dijo que estaba cansado.",
+     "de": "Andrés hat mir gesagt, dass er müde war/ist."
+    }
+   ],
+   "question": "Was passiert mit dem Verb nach „me dijo que“?",
+   "options": [
+    "Es rutscht ins Imperfekt: está → estaba",
+    "Es bleibt gleich",
+    "Es kommt in die Wunschform"
+   ],
+   "answer": 0,
+   "explanation": "Nach dice que bleibt alles gleich. Nach dijo que rückt die Gegenwart ins Imperfekt."
+  },
+  {
+   "type": "grammar",
+   "title": "Weitererzählen",
+   "header": [
+    "Gesagt",
+    "Er sagt, dass …",
+    "Er hat gesagt, dass …"
+   ],
+   "rows": [
+    [
+     "Estoy cansado.",
+     "dice que está cansado",
+     "dijo que estaba cansado"
+    ],
+    [
+     "Tengo hambre.",
+     "dice que tiene hambre",
+     "dijo que tenía hambre"
+    ],
+    [
+     "Voy a llamar.",
+     "dice que va a llamar",
+     "dijo que iba a llamar"
+    ],
+    [
+     "Vengo mañana.",
+     "dice que viene mañana",
+     "dijo que venía al día siguiente"
+    ],
+    [
+     "¿Quieres café?",
+     "pregunta si quiero café",
+     "preguntó si quería café"
+    ]
+   ],
+   "note": "Im Alltag hörst du nach dijo que manchmal auch die Gegenwart, wenn es noch stimmt: Me dijo que viene mañana. Das ist auch richtig.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Andrés sagt, dass er müde ist.",
+   "es": "Andrés dice que está cansado."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat mir gesagt, dass er müde war.",
+   "es": "Andrés me dijo que estaba cansado."
+  },
+  {
+   "type": "practice",
+   "de": "Rosa hat gesagt, dass sie Hunger hatte.",
+   "es": "Rosa dijo que tenía hambre."
+  },
+  {
+   "type": "practice",
+   "de": "Er hat gesagt, dass er anrufen wird.",
+   "es": "Dijo que iba a llamar."
+  },
+  {
+   "type": "practice",
+   "de": "Sie hat mir gesagt, dass sie morgen kommt.",
+   "es": "Me dijo que venía mañana.",
+   "alt": [
+    "Me dijo que viene mañana."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Valentina sagt, dass sie dich grüßen lässt.",
+   "es": "Valentina dice que te manda saludos."
+  },
+  {
+   "type": "practice",
+   "de": "Er hat mir erzählt, dass er in Spanien gewohnt hat.",
+   "es": "Me contó que vivía en España.",
+   "alt": [
+    "Me contó que vivió en España."
+   ]
+  },
+  {
+   "type": "pattern",
+   "title": "Wer hat was gesagt?",
+   "formula": "… me dijo que …",
+   "es": "{quien} me dijo que {que}.",
+   "de": "{quien} hat mir gesagt, dass {que}.",
+   "slots": {
+    "quien": [
+     {
+      "es": "Rosa",
+      "de": "Rosa"
+     },
+     {
+      "es": "Andrés",
+      "de": "Andrés"
+     },
+     {
+      "es": "Mi jefe",
+      "de": "Mein Chef"
+     },
+     {
+      "es": "La vecina",
+      "de": "Die Nachbarin"
+     }
+    ],
+    "que": [
+     {
+      "es": "estaba cansado",
+      "de": "er/sie müde war"
+     },
+     {
+      "es": "iba a llover",
+      "de": "es regnen würde"
+     },
+     {
+      "es": "no tenía tiempo",
+      "de": "er/sie keine Zeit hatte"
+     },
+     {
+      "es": "venía el sábado",
+      "de": "er/sie am Samstag kommt"
+     },
+     {
+      "es": "se fue la luz",
+      "de": "der Strom ausgefallen ist"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "section",
+   "title": "Fragen weitererzählen",
+   "text": "ob, wo, wann"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei Ja-Nein-Fragen"
+    },
+    {
+     "es": "si"
+    },
+    {
+     "de": "(ob, ohne Akzent)."
+    },
+    {
+     "es": "Me preguntó si quería café."
+    },
+    {
+     "de": "Bei anderen Fragen bleibt das Fragewort"
+    },
+    {
+     "es": "Me preguntó dónde vivía."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Sie hat mich gefragt, ob ich Kaffee will.",
+   "es": "Me preguntó si quería café."
+  },
+  {
+   "type": "practice",
+   "de": "Er hat mich gefragt, wo ich wohne.",
+   "es": "Me preguntó dónde vivía.",
+   "alt": [
+    "Me preguntó dónde vivo."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Rosa hat gefragt, wann wir kommen.",
+   "es": "Rosa preguntó cuándo veníamos.",
+   "alt": [
+    "Rosa preguntó cuándo venimos."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Er hat mich gefragt, ob ich verheiratet bin.",
+   "es": "Me preguntó si estaba casado.",
+   "alt": [
+    "Me preguntó si soy casado.",
+    "Me preguntó si era casado."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich weiß nicht, ob er kommt.",
+   "es": "No sé si viene."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "me dijo que",
+     "de": "er/sie hat mir gesagt, dass"
+    },
+    {
+     "es": "me contó que",
+     "de": "er/sie hat mir erzählt, dass"
+    },
+    {
+     "es": "me preguntó si",
+     "de": "er/sie hat mich gefragt, ob"
+    },
+    {
+     "es": "dice que",
+     "de": "er/sie sagt, dass"
+    },
+    {
+     "es": "me preguntó dónde",
+     "de": "er/sie hat mich gefragt, wo"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "de": "Sie hat mich gefragt, ob ich Kaffee will.",
+   "es": "Me preguntó si quería café",
+   "extra": [
+    "que",
+    "quiero"
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Mi suegra me preguntó si me gustaba el pabellón.",
+   "options": [
+    "Meine Schwiegermutter hat mich gefragt, ob mir Pabellón schmeckt.",
+    "Meine Schwiegermutter hat mir gesagt, dass sie Pabellón mag.",
+    "Ich habe meine Schwiegermutter gefragt, ob sie Pabellón kocht."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Heikle Themen",
+   "text": "Politik, Krise, Auswanderung: Wie redet man darüber?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In fast jeder venezolanischen Familie gibt es jemanden, der ausgewandert ist. Laut UNHCR haben rund 7,9 Millionen Menschen das Land verlassen. Viele Familien sind über mehrere Länder verteilt."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Politik ist dort ein sehr persönliches und oft schmerzhaftes Thema, und Familien sind oft geteilter Meinung. Die wichtigste Regel für dich als Gast: Fang nicht selbst damit an, und urteile nicht. Hör zu und zeig Mitgefühl."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "practice",
+   "de": "Das muss sehr schwer sein.",
+   "es": "Debe ser muy difícil."
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe dich.",
+   "es": "Te entiendo."
+  },
+  {
+   "type": "practice",
+   "de": "Wie erlebst du das?",
+   "es": "¿Cómo lo vives tú?"
+  },
+  {
+   "type": "practice",
+   "de": "Hast du Familie im Ausland?",
+   "es": "¿Tienes familia afuera?",
+   "hint": "afuera = im Ausland, in Venezuela sehr üblich"
+  },
+  {
+   "type": "practice",
+   "de": "Ich weiß nicht viel darüber.",
+   "es": "No sé mucho del tema."
+  },
+  {
+   "type": "practice",
+   "de": "Ich rede lieber nicht über Politik.",
+   "es": "Prefiero no hablar de política."
+  },
+  {
+   "type": "practice",
+   "de": "Jede Familie hat ihre Geschichte.",
+   "es": "Cada familia tiene su historia."
+  },
+  {
+   "type": "practice",
+   "de": "Wechseln wir das Thema?",
+   "es": "¿Cambiamos de tema?"
+  },
+  {
+   "type": "pattern",
+   "title": "Taktvoll reagieren",
+   "formula": "…",
+   "es": "{reaccion} {pregunta}",
+   "de": "{reaccion} {pregunta}",
+   "slots": {
+    "reaccion": [
+     {
+      "es": "Te entiendo.",
+      "de": "Ich verstehe dich."
+     },
+     {
+      "es": "Debe ser muy difícil.",
+      "de": "Das muss sehr schwer sein."
+     },
+     {
+      "es": "Lo siento mucho.",
+      "de": "Das tut mir sehr leid."
+     }
+    ],
+    "pregunta": [
+     {
+      "es": "¿Cómo lo vives tú?",
+      "de": "Wie erlebst du das?"
+     },
+     {
+      "es": "¿Tienes familia afuera?",
+      "de": "Hast du Familie im Ausland?"
+     },
+     {
+      "es": "¿Cómo está tu familia?",
+      "de": "Wie geht es deiner Familie?"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "quiz",
+   "question": "Wie verhältst du dich als Gast am besten, wenn am Tisch über Politik geredet wird?",
+   "options": [
+    "Zuhören, nicht urteilen, Mitgefühl zeigen",
+    "Klar Position beziehen",
+    "Sofort das Zimmer verlassen"
+   ],
+   "answer": 0,
+   "explanation": "Viele Venezolaner haben schmerzhafte Erfahrungen gemacht. Zuhören ist das Wichtigste."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "El tío Ramón me contó que su hijo vive en Chile desde hace cinco años.",
+   "options": [
+    "Onkel Ramón hat mir erzählt, dass sein Sohn seit fünf Jahren in Chile lebt.",
+    "Onkel Ramón hat mir erzählt, dass er vor fünf Jahren in Chile war.",
+    "Der Sohn von Onkel Ramón will in fünf Jahren nach Chile ziehen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Debe ser muy difícil vivir lejos de tu familia.",
+   "options": [
+    "Es muss sehr schwer sein, weit weg von deiner Familie zu leben.",
+    "Es ist nicht schwer, weit weg von der Familie zu leben.",
+    "Deine Familie lebt weit weg, aber es geht ihr gut."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Er hat mich gefragt, wo ich wohne.",
+   "es": "Me preguntó ___ vivía.",
+   "options": [
+    "dónde",
+    "si",
+    "que"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt, was Valentina am Telefon gesagt hat.",
+   "speaker": "Andrés",
+   "prompt": "¿Y qué te dijo Valentina?",
+   "accepted": [
+    "me dijo que",
+    "dice que",
+    "me conto que",
+    "me pregunto"
+   ],
+   "tip": "Zum Beispiel: Me dijo que venía en diciembre y que te manda saludos."
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Andrés hat mir gesagt, dass ihm das Handy runtergefallen ist.",
+   "es": "Andrés me dijo que se le cayó el teléfono.",
+   "note": "🔁 Lektion 47 + 48"
+  },
+  {
+   "type": "practice",
+   "de": "Rosa hat gefragt, ob ich wieder nach Acarigua komme.",
+   "es": "Rosa preguntó si iba a volver a Acarigua.",
+   "alt": [
+    "Rosa me preguntó si volvía a Acarigua."
+   ],
+   "note": "🔁 Lektion 46 + 48"
+  },
+  {
+   "type": "practice",
+   "de": "Rosa sagt, du sollst sie anrufen, wenn du ankommst.",
+   "es": "Rosa dice que la llames cuando llegues.",
+   "hint": "Eine Bitte weitererzählen: dice que + Wunschform",
+   "note": "🔁 Lektion 43 + 48"
+  },
+  {
+   "type": "practice",
+   "de": "Er hat mir erzählt, was ihm an Wien am besten gefallen hat.",
+   "es": "Me contó lo que más le gustó de Viena.",
+   "note": "🔁 Lektion 45 + 48"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "Estoy cansado.",
+   "task": "Erzähl weiter: Andrés hat gesagt, dass …",
+   "es": "Andrés dijo que estaba cansado.",
+   "de": "Andrés hat gesagt, dass er müde war."
+  },
+  {
+   "type": "transform",
+   "from": "Voy a llamar.",
+   "task": "Erzähl weiter: Er hat gesagt, dass …",
+   "es": "Dijo que iba a llamar.",
+   "de": "Er hat gesagt, dass er anrufen wird."
+  },
+  {
+   "type": "transform",
+   "from": "¿Quieres café?",
+   "task": "Erzähl weiter: Sie hat mich gefragt, ob …",
+   "es": "Me preguntó si quería café.",
+   "de": "Sie hat mich gefragt, ob ich Kaffee will."
+  },
+  {
+   "type": "transform",
+   "from": "¿Dónde vives?",
+   "task": "Erzähl weiter: Er hat mich gefragt, wo …",
+   "es": "Me preguntó dónde vivía.",
+   "de": "Er hat mich gefragt, wo ich wohne.",
+   "alt": [
+    "Me preguntó dónde vivo."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Andrés me dijo que estaba cansado.",
+   "task": "Erzähl es in der Gegenwart: Andrés sagt, dass …",
+   "es": "Andrés dice que está cansado.",
+   "de": "Andrés sagt, dass er müde ist."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Tío Ramón erzählt von seinem Sohn in Chile.",
+   "speaker": "Tío Ramón",
+   "prompt": "Mi hijo se fue a Chile hace cinco años. Lo extraño mucho.",
+   "accepted": [
+    "debe ser",
+    "te entiendo",
+    "lo entiendo",
+    "lo siento",
+    "como esta"
+   ],
+   "tip": "Zum Beispiel: Debe ser muy difícil. ¿Y cómo está él allá?"
+  },
+  {
+   "type": "speak",
+   "situation": "Das Kapitelfinale: Erzähl ein Gespräch nach, das du mit jemandem in Venezuela hattest. Was hat die Person gesagt und gefragt? Wie hast du reagiert? Und was machst du, wenn du sie wiedersiehst?",
+   "checks": [
+    {
+     "label": "Gesagt",
+     "keywords": [
+      "me dijo que",
+      "dijo que",
+      "me conto que"
+     ]
+    },
+    {
+     "label": "Gefragt",
+     "keywords": [
+      "me pregunto si",
+      "me pregunto"
+     ]
+    },
+    {
+     "label": "Reagiert",
+     "keywords": [
+      "no me digas",
+      "en serio",
+      "debe ser",
+      "te entiendo",
+      "que bueno"
+     ]
+    },
+    {
+     "label": "Wiedersehen",
+     "keywords": [
+      "cuando lo vea",
+      "cuando la vea",
+      "cuando vuelva",
+      "cuando nos veamos"
+     ]
+    }
+   ],
+   "example": "Ayer hablé con el tío Ramón. Me contó que su hijo vive en Chile. Me preguntó si me gustaba Venezuela. Le dije: ¡Claro! Y cuando me habló de su hijo, le dije: Debe ser muy difícil. Cuando lo vea otra vez, le voy a llevar un regalo de Austria."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "decir que",
+     "de": "sagen, dass"
+    },
+    {
+     "es": "contar que",
+     "de": "erzählen, dass"
+    },
+    {
+     "es": "preguntar si",
+     "de": "fragen, ob"
+    },
+    {
+     "es": "mandar saludos",
+     "de": "grüßen lassen"
+    },
+    {
+     "es": "tener hambre",
+     "de": "Hunger haben"
+    },
+    {
+     "es": "al día siguiente",
+     "de": "am nächsten Tag"
+    },
+    {
+     "es": "la política",
+     "de": "die Politik"
+    },
+    {
+     "es": "la situación",
+     "de": "die Lage"
+    },
+    {
+     "es": "el país",
+     "de": "das Land"
+    },
+    {
+     "es": "afuera",
+     "de": "im Ausland",
+     "note": "Venezuela"
+    },
+    {
+     "es": "emigrar",
+     "de": "auswandern"
+    },
+    {
+     "es": "extrañar",
+     "de": "vermissen"
+    },
+    {
+     "es": "vivir algo",
+     "de": "etwas erleben"
+    },
+    {
+     "es": "el tema",
+     "de": "das Thema"
+    },
+    {
+     "es": "cambiar de tema",
+     "de": "das Thema wechseln"
+    },
+    {
+     "es": "debe ser",
+     "de": "es muss … sein"
+    },
+    {
+     "es": "la historia",
+     "de": "die Geschichte"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Sobremesa con el tío Ramón",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Nach dem Essen bleibt die Familie am Tisch sitzen. Tío Ramón erzählt.",
+   "voices": {
+    "Tío Ramón": "m",
+    "Lukas": "m",
+    "Andrés": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Tío Ramón",
+     "es": "Lukas, ¿tú sabías que mi hijo vive en Santiago de Chile?",
+     "de": "Lukas, wusstest du, dass mein Sohn in Santiago de Chile lebt?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "No, no sabía. ¿Desde cuándo?",
+     "de": "Nein, wusste ich nicht. Seit wann?"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Desde hace cinco años. Me dijo que iba por un año… ¡y mira!",
+     "de": "Seit fünf Jahren. Er hat mir gesagt, dass er für ein Jahr geht … und schau!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Debe ser muy difícil. ¿Cómo lo vive usted?",
+     "de": "Das muss sehr schwer sein. Wie erleben Sie das?"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Lo extraño mucho. Pero hablamos todos los domingos por video.",
+     "de": "Ich vermisse ihn sehr. Aber wir reden jeden Sonntag per Video."
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Y el domingo pasado le preguntó si ya tenía novia. ¡Pobre chamo!",
+     "de": "Und letzten Sonntag hat er ihn gefragt, ob er schon eine Freundin hat. Der arme Kerl!"
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "¡Claro! Un padre tiene que preguntar. Él me contó que sí… ¡una chilena!",
+     "de": "Klar! Ein Vater muss fragen. Er hat mir erzählt, dass ja … eine Chilenin!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No me digas! ¡Qué bueno! Cuando lo vea, lo felicito.",
+     "de": "Was du nicht sagst! Wie schön! Wenn ich ihn sehe, gratuliere ich ihm."
+    },
+    {
+     "speaker": "Tío Ramón",
+     "es": "Cada familia tiene su historia, Lukas. Pero aquí seguimos, juntos.",
+     "de": "Jede Familie hat ihre Geschichte, Lukas. Aber wir halten zusammen."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wie lange wollte der Sohn von Onkel Ramón ursprünglich in Chile bleiben?",
+   "options": [
+    "Ein Jahr",
+    "Fünf Jahre",
+    "Für immer"
+   ],
+   "answer": 0,
+   "explanation": "„Me dijo que iba por un año… ¡y mira!“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wie reagiert Lukas, als Ramón von seinem Sohn erzählt?",
+   "options": [
+    "Mit Mitgefühl und einer Frage",
+    "Mit seiner Meinung zur Politik",
+    "Er wechselt sofort das Thema"
+   ],
+   "answer": 0,
+   "explanation": "„Debe ser muy difícil. ¿Cómo lo vive usted?“"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die"
+    },
+    {
+     "es": "sobremesa"
+    },
+    {
+     "de": "ist in Lateinamerika fast heilig: Nach dem Essen steht niemand sofort auf. Man bleibt sitzen, trinkt Kaffee und redet, oft länger als das Essen selbst gedauert hat."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du hast Teil 4 geschafft. Du kannst jetzt Wörter umschreiben, nachhaken, Missverständnisse klären, höflich bitten, beschreiben und weitererzählen."
+    },
+    {
+     "de": "Das sind genau die Werkzeuge, die ein echtes Gespräch am Laufen halten. Jetzt heißt es: üben, üben, üben, am besten in jeder"
+    },
+    {
+     "es": "sobremesa."
+    }
+   ]
+  }
+ ]
+}

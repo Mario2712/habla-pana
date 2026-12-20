@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Was möchtest du? | **¿Qué quieres?** |  |  |
-| 2 | Ich möchte einen Kaffee mit Milch, bitte. | **Quiero un café con leche, por favor.** |  |  |
-| 3 | Woher bist du? | **¿De dónde eres?** |  |  |
-| 4 | Ich bin aus Österreich. | **Soy de Austria.** |  |  |
+
+🧩 **Satzbau:** Ich möchte einen Kaffee mit Milch, bitte. → **Quiero un café con leche, por favor.** (Ablenkwörter: son, hermana)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Woher bist du? | **¿De dónde eres?** |  |  |
+
+👂 **Hören:** **Soy de Austria.** → Ich bin aus Österreich.  (Auswahl: Ich bin aus Österreich. / Dein Bruder. / Meine Eltern. (liebevoll))
 
 ## Erst mal zuhören
 
@@ -42,43 +47,43 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich habe einen Bruder. | **Tengo un hermano.** |  |  |
-| 6 | Ich habe eine Schwester. | **Tengo una hermana.** |  |  |
-| 7 | Ich habe einen Bruder und eine Schwester. | **Tengo un hermano y una hermana.** |  |  |
+| 3 | Ich habe einen Bruder. | **Tengo un hermano.** |  |  |
+| 4 | Ich habe eine Schwester. | **Tengo una hermana.** |  |  |
+| 5 | Ich habe einen Bruder und eine Schwester. | **Tengo un hermano y una hermana.** |  |  |
 
 > Und du hast? **tienes.** Hast du Geschwister? **¿Tienes hermanos?** Praktisch: hermanos heißt Brüder. Und auch Geschwister!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Du hast eine Schwester. | **Tienes una hermana.** |  |  |
-| 9 | Hast du einen Bruder? | **¿Tienes un hermano?** |  |  |
-| 10 | Hast du Geschwister? | **¿Tienes hermanos?** |  |  |
+| 6 | Du hast eine Schwester. | **Tienes una hermana.** |  |  |
+| 7 | Hast du einen Bruder? | **¿Tienes un hermano?** |  |  |
+| 8 | Hast du Geschwister? | **¿Tienes hermanos?** |  |  |
 
 > Keine Geschwister? Wie beim Kaffee: einfach no davor. **No tengo hermanos.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Ich habe keine Geschwister. | **No tengo hermanos.** |  |  |
-| 12 | Nein, ich habe keine Geschwister. | **No, no tengo hermanos.** |  |  |
+| 9 | Ich habe keine Geschwister. | **No tengo hermanos.** |  |  |
+| 10 | Nein, ich habe keine Geschwister. | **No, no tengo hermanos.** |  |  |
 
 🧩 **Satzbau:** Ich habe einen Bruder und eine Schwester. → **Tengo un hermano y una hermana.** (Ablenkwörter: tienes)
 
 ## Mein und dein
 
-> Mein: **mi.** Dein: **tu.** **Mi hermana. Tu hermano.** Kleiner Trick: tu ohne Akzent heißt dein. Tú mit Akzent heißt du.
+> Mein: **mi.** Dein: **tu.** **Mi hermana. Tu hermano.** Kleiner Trick: **tu** ohne Akzent heißt dein. **tú** mit Akzent heißt du.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Meine Schwester. | **Mi hermana.** |  |  |
-| 14 | Dein Bruder. | **Tu hermano.** |  |  |
+| 11 | Meine Schwester. | **Mi hermana.** |  |  |
+| 12 | Dein Bruder. | **Tu hermano.** |  |  |
 
 > Er heißt, sie heißt: **se llama.** Wie bei me llamo. Nur für jemand anderen. **Mi hermana se llama Daniela.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Meine Schwester heißt Daniela. | **Mi hermana se llama Daniela.** |  |  |
-| 16 | Mein Bruder heißt Luis. | **Mi hermano se llama Luis.** |  |  |
-| 17 | Wie heißt dein Bruder? | **¿Cómo se llama tu hermano?** |  |  |
+| 13 | Meine Schwester heißt Daniela. | **Mi hermana se llama Daniela.** |  |  |
+| 14 | Mein Bruder heißt Luis. | **Mi hermano se llama Luis.** |  |  |
+| 15 | Wie heißt dein Bruder? | **¿Cómo se llama tu hermano?** |  |  |
 
 🧱 **Satzbaukasten „Nach Namen fragen“:** ¿Cómo se llama + tu …?  
 Muster: **¿Cómo se llama {fam}?** = Wie heißt {fam}?  
@@ -90,8 +95,8 @@ Bausteine: {fam}: **tu hermano** = dein Bruder / **tu hermana** = deine Schweste
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Mein Vater. | **Mi papá.** | Mi padre. |  |
-| 19 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** | Mi madre se llama Rosa. |  |
+| 16 | Mein Vater. | **Mi papá.** | Mi padre. |  |
+| 17 | Meine Mutter heißt Rosa. | **Mi mamá se llama Rosa.** | Mi madre se llama Rosa. |  |
 
 🔍 **Entdecke das Muster:** **mi hermano** (mein Bruder) · **mis hermanos** (meine Geschwister) · **mi hija** (meine Tochter) · **mis hijos** (meine Kinder)  
 Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind. 
@@ -100,8 +105,8 @@ Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Meine Eltern. | **Mis padres.** |  |  |
-| 21 | Meine Eltern sind aus Acarigua. | **Mis padres son de Acarigua.** |  |  |
+| 18 | Meine Eltern. | **Mis padres.** |  |  |
+| 19 | Meine Eltern sind aus Acarigua. | **Mis padres son de Acarigua.** |  |  |
 
 📐 **Grammatik kompakt: Mein und dein**
 
@@ -114,16 +119,16 @@ Frage: Wann sagt man mis statt mi? → Wenn es mehrere sind.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Meine Geschwister sind aus Wien. | **Mis hermanos son de Viena.** |  |  |
+| 20 | Meine Geschwister sind aus Wien. | **Mis hermanos son de Viena.** |  |  |
 
 > Sohn und Tochter: **el hijo, la hija.** Das H? Stumm, wie immer. Und Kinder: **los hijos.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Ich habe einen Sohn. | **Tengo un hijo.** |  |  |
-| 24 | Ich habe eine Tochter. | **Tengo una hija.** |  |  |
-| 25 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
-| 26 | Nein, ich habe keine Kinder. | **No, no tengo hijos.** |  |  |
+| 21 | Ich habe einen Sohn. | **Tengo un hijo.** |  |  |
+| 22 | Ich habe eine Tochter. | **Tengo una hija.** |  |  |
+| 23 | Hast du Kinder? | **¿Tienes hijos?** |  |  |
+| 24 | Nein, ich habe keine Kinder. | **No, no tengo hijos.** |  |  |
 
 📐 **Grammatik kompakt: Das Verb tener (haben)**
 
@@ -145,10 +150,10 @@ Bausteine: {v}: **Tengo** = Ich habe / **Tienes** = Du hast; {obj}: **un hermano
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Meine Frau heißt Ana. | **Mi esposa se llama Ana.** |  |  |
-| 28 | Ich bin verheiratet. | **Estoy casado.** | Estoy casada. |  |
-| 29 | Bist du verheiratet? | **¿Estás casado?** | ¿Estás casada? |  |
-| 30 | Meine Frau ist aus Venezuela. | **Mi esposa es de Venezuela.** |  |  |
+| 25 | Meine Frau heißt Ana. | **Mi esposa se llama Ana.** |  |  |
+| 26 | Ich bin verheiratet. | **Estoy casado.** | Estoy casada. |  |
+| 27 | Bist du verheiratet? | **¿Estás casado?** | ¿Estás casada? |  |
+| 28 | Meine Frau ist aus Venezuela. | **Mi esposa es de Venezuela.** |  |  |
 
 🧱 **Satzbaukasten „Familie und Herkunft“:** Familie + es de + Ort (aus Lektion 2)  
 Muster: **{fam} es de {place}.** = {fam} ist aus {place}.  
@@ -167,8 +172,8 @@ Vom Vater · ✔ Von der Mutter · Vom Geburtsort
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 31 | Mein Junge! (liebevoll, Venezuela) | **¡Mijo!** |  |  |
-| 32 | Meine Eltern. (liebevoll) | **Mis viejos.** |  |  |
+| 29 | Mein Junge! (liebevoll, Venezuela) | **¡Mijo!** |  |  |
+| 30 | Meine Eltern. (liebevoll) | **Mis viejos.** |  |  |
 
 > **🌎 Gut zu wissen** Familie ist in Lateinamerika riesig wichtig. Sonntags isst man oft mit allen zusammen. Großeltern, Tanten, Onkel, Cousins. Da wird's laut, eng und gemütlich!
 
@@ -181,10 +186,10 @@ Vom Vater · ✔ Von der Mutter · Vom Geburtsort
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 33 | Meine Schwester ist aus Mexiko. | **Mi hermana es de México.** |  | 🔁 Lektion 2 + 4 |
-| 34 | Hast du Geschwister? Ich habe eine Schwester. | **¿Tienes hermanos? Tengo una hermana.** | ¿Tienes hermanos? Yo tengo una hermana. | 🔁 Lektion 4 |
-| 35 | Ich bin verheiratet. Meine Frau heißt Ana und ist aus Venezuela. | **Estoy casado. Mi esposa se llama Ana y es de Venezuela.** |  | 🔁 Lektion 2 + 4 |
-| 36 | Wie heißt deine Mama? Sehr erfreut! | **¿Cómo se llama tu mamá? ¡Mucho gusto!** |  | 🔁 Lektion 1 + 4 |
+| 31 | Meine Schwester ist aus Mexiko. | **Mi hermana es de México.** |  | 🔁 Lektion 2 + 4 |
+| 32 | Hast du Geschwister? Ich habe eine Schwester. | **¿Tienes hermanos? Tengo una hermana.** | ¿Tienes hermanos? Yo tengo una hermana. | 🔁 Lektion 4 |
+| 33 | Ich bin verheiratet. Meine Frau heißt Ana und ist aus Venezuela. | **Estoy casado. Mi esposa se llama Ana y es de Venezuela.** |  | 🔁 Lektion 2 + 4 |
+| 34 | Wie heißt deine Mama? Sehr erfreut! | **¿Cómo se llama tu mamá? ¡Mucho gusto!** |  | 🔁 Lektion 1 + 4 |
 
 ## 🔄 Umbauen
 
@@ -251,7 +256,7 @@ Carmen · ✔ Rosa · Daniela
 **Frage:** Hat Lukas Geschwister?  
 Ja, einen Bruder · ✔ Nein · Ja, eine Schwester
 
-> ¡Muy bien! Lektion 4 ist geschafft! Du erzählst von deiner Familie. Und du fragst nach. In Lektion 5 wird gezählt. Zahlen, Alter und Preise!
+> **¡Muy bien!** Lektion 4 ist geschafft! Du erzählst von deiner Familie. Und du fragst nach. In Lektion 5 wird gezählt. Zahlen, Alter und Preise!
 
 ## Zusatzaufgaben für den Übungsmix
 

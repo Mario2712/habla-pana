@@ -3,7 +3,7 @@
  "number": 6,
  "title": "¿Dónde está?",
  "subtitle": "Den Weg finden",
- "minutes": 18,
+ "minutes": 31,
  "cover": "🗺️",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
  "goals": [
@@ -109,7 +109,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -117,9 +118,14 @@
    "es": "¿Cuánto cuesta?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bin dreißig Jahre alt.",
-   "es": "Tengo treinta años."
+   "es": "Tengo treinta años.",
+   "extra": [
+    "quiero",
+    "hay"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -127,9 +133,14 @@
    "es": "Dos cafés, por favor."
   },
   {
-   "type": "practice",
-   "de": "Hast du Geschwister?",
-   "es": "¿Tienes hermanos?"
+   "type": "listen",
+   "es": "¿Tienes hermanos?",
+   "options": [
+    "Die Bank ist drei Blocks entfernt.",
+    "Hast du Geschwister?",
+    "Was kostet das?"
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -725,11 +736,11 @@
    "type": "quiz",
    "question": "Wie beschreibt man in Costa Rica oft eine Adresse?",
    "options": [
-    "Mit Postleitzahl",
     "Mit Orientierungspunkten wie einer Kirche",
-    "Mit Koordinaten"
+    "Mit Straßennamen und Hausnummern",
+    "Mit Postleitzahl und Bezirksnummer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Adressen werden oft über bekannte Orte beschrieben."
   },
   {
@@ -1045,8 +1056,8 @@
    "question": "Wo ist die Apotheke?",
    "options": [
     "An der Plaza Bolívar",
-    "Neben der Bank",
-    "Am Busbahnhof"
+    "Neben der Bank, gleich links",
+    "Am Busbahnhof, gegenüber"
    ],
    "answer": 0,
    "explanation": "„Hay una en la Plaza Bolívar.“"
@@ -1066,7 +1077,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 6 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 6 ist geschafft!"
     },
     {
      "de": "Du fragst nach dem Weg. Und du verstehst die Antwort."

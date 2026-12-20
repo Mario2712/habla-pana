@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Hoffentlich ist es sonnig! | **¡Ojalá haga sol!** |  |  |
-| 2 | Alles Gute! | **¡Que te vaya bien!** |  |  |
-| 3 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
-| 4 | Prost! | **¡Salud!** |  |  |
+
+🧩 **Satzbau:** Alles Gute! → **¡Que te vaya bien!** (Ablenkwörter: austria, ojalá)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Du solltest dich ausruhen. | **Deberías descansar.** |  |  |
+
+👂 **Hören:** **¡Salud!** → Prost!  (Auswahl: Prost! / Hier spricht man Spanisch. / Das ist für Sie.)
 
 ## Erst mal zuhören
 
@@ -42,19 +47,19 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Herzlichen Glückwunsch! | **¡Felicidades!** |  |  |
-| 6 | Alles Gute zum Geburtstag! | **¡Feliz cumpleaños!** |  |  |
-| 7 | Frohe Weihnachten! | **¡Feliz Navidad!** |  |  |
-| 8 | Frohes neues Jahr! | **¡Feliz año nuevo!** |  |  |
+| 3 | Herzlichen Glückwunsch! | **¡Felicidades!** |  |  |
+| 4 | Alles Gute zum Geburtstag! | **¡Feliz cumpleaños!** |  |  |
+| 5 | Frohe Weihnachten! | **¡Feliz Navidad!** |  |  |
+| 6 | Frohes neues Jahr! | **¡Feliz año nuevo!** |  |  |
 
 > Und das Alter? Man wird nicht älter, man erfüllt Jahre: **cumplir años.** **¿Cuántos años cumples?** Wie alt wirst du?
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Wie alt wirst du? | **¿Cuántos años cumples?** |  |  |
-| 10 | Ich werde vierzig. | **Cumplo cuarenta años.** |  |  |
-| 11 | Das ist für dich, ein Geschenk. | **Es para ti, un regalo.** |  |  |
-| 12 | Das ist für Sie. | **Es para usted.** |  |  |
+| 7 | Wie alt wirst du? | **¿Cuántos años cumples?** |  |  |
+| 8 | Ich werde vierzig. | **Cumplo cuarenta años.** |  |  |
+| 9 | Das ist für dich, ein Geschenk. | **Es para ti, un regalo.** |  |  |
+| 10 | Das ist für Sie. | **Es para usted.** | Esto es para usted. |  |
 
 🧱 **Satzbaukasten „Glückwünsche“:** ¡Feliz + Anlass!  
 Muster: **¡Feliz {x}!** = {x}!  
@@ -69,11 +74,11 @@ Frage: Was bedeutet se + Verb in diesen Sätzen? → man …. Se + er-Form heiß
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Was feiert man in Venezuela? | **¿Qué se celebra en Venezuela?** |  |  |
-| 14 | In Mexiko feiert man den Tag der Toten. | **En México se celebra el Día de Muertos.** |  |  |
-| 15 | An Weihnachten isst man Hallaca. | **En Navidad se come hallaca.** |  |  |
-| 16 | Hier spricht man Spanisch. | **Aquí se habla español.** |  |  |
-| 17 | Wie sagt man das auf Spanisch? | **¿Cómo se dice esto en español?** |  |  |
+| 11 | Was feiert man in Venezuela? | **¿Qué se celebra en Venezuela?** |  |  |
+| 12 | In Mexiko feiert man den Tag der Toten. | **En México se celebra el Día de Muertos.** |  |  |
+| 13 | An Weihnachten isst man Hallaca. | **En Navidad se come hallaca.** |  |  |
+| 14 | Hier spricht man Spanisch. | **Aquí se habla español.** |  |  |
+| 15 | Wie sagt man das auf Spanisch? | **¿Cómo se dice esto en español?** |  |  |
 
 📐 **Grammatik kompakt: Man: se + Verb**
 
@@ -93,7 +98,7 @@ Bausteine: {when}: **en Navidad** = an Weihnachten / **en año nuevo** = an Neuj
 
 🧩 **Satzbau:** Wie sagt man das auf Spanisch? → **¿Cómo se dice esto en español?** (Ablenkwörter: es)
 
-👂 **Hören:** **En mi casa se celebra la Navidad con toda la familia.** → Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.  (Auswahl: Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie. / Ich feiere nie Weihnachten. / Meine Familie feiert Geburtstag.)
+👂 **Hören:** **En mi casa se celebra la Navidad con toda la familia.** → Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie.  (Auswahl: Bei mir zu Hause feiert man Weihnachten mit der ganzen Familie. / Bei mir zu Hause feiert man Weihnachten nie mit der Familie. / Bei mir zu Hause feiert man Geburtstag mit der ganzen Familie.)
 
 🔗 **Paare finden:** **¡felicidades!** = Glückwunsch! · **cumplir años** = Geburtstag haben · **el regalo** = das Geschenk · **se celebra** = man feiert · **¿cómo se dice …?** = wie sagt man …?
 
@@ -107,13 +112,13 @@ Bausteine: {when}: **en Navidad** = an Weihnachten / **en año nuevo** = an Neuj
 > **🌎 Gut zu wissen** In Mexiko feiert man am 1. und 2. November den **Día de Muertos.** Mit bunten Altären, Fotos, Blumen und Lieblingsessen der Verstorbenen. Kein trauriges Fest, sondern ein fröhliches Erinnern. Es ist sogar UNESCO-Kulturerbe.
 
 **Frage:** Wann feiert man in Mexiko den Día de Muertos?  
-✔ Am 1. und 2. November · Am 24. Dezember · Im Februar
+✔ Am 1. und 2. November · Am 24. und 25. Dezember · Am 1. und 2. Februar
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **En Venezuela, en Navidad se come hallaca y se escuchan gaitas.** → In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.  (Auswahl: In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas. / In Venezuela feiert man Weihnachten am Strand. / Gaitas isst man zu Weihnachten.)
+👂 **Hören:** **En Venezuela, en Navidad se come hallaca y se escuchan gaitas.** → In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas.  (Auswahl: In Venezuela isst man zu Weihnachten Hallacas und hört Gaitas. / In Venezuela feiert man Weihnachten am Strand und hört Gaitas. / In Venezuela isst man zu Weihnachten Gaitas und hört Hallacas.)
 
-👂 **Hören:** **Mañana cumplo treinta años y hago una fiesta en casa.** → Morgen werde ich dreißig und mache eine Party zu Hause.  (Auswahl: Morgen werde ich dreißig und mache eine Party zu Hause. / Gestern bin ich dreißig geworden. / Die Party ist bei Andrés.)
+👂 **Hören:** **Mañana cumplo treinta años y hago una fiesta en casa.** → Morgen werde ich dreißig und mache eine Party zu Hause.  (Auswahl: Morgen werde ich dreißig und mache eine Party zu Hause. / Gestern bin ich dreißig geworden und habe zu Hause gefeiert. / Morgen wird Andrés dreißig und macht eine Party bei sich.)
 
 ✏️ **Lücke:** Wie sagt man das auf Spanisch? → **¿Cómo ___ dice esto en español?**  (Auswahl: se / es / me; richtig: se)
 
@@ -126,10 +131,10 @@ Gilt als richtig, wenn die Antwort enthält: feliz cumpleanos / felicidades. Zum
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir. | **¡Feliz cumpleaños! Espero que te guste el regalo.** |  | 🔁 Lektion 32 + 33 |
-| 19 | Letztes Jahr habe ich Weihnachten in Acarigua gefeiert. | **El año pasado celebré la Navidad en Acarigua.** |  | 🔁 Lektion 13 + 33 |
-| 20 | Als Kind habe ich an meinem Geburtstag immer Torte gegessen. | **De niño, en mi cumpleaños siempre comía torta.** |  | 🔁 Lektion 26 + 33 |
-| 21 | In Österreich spricht man Deutsch. | **En Austria se habla alemán.** |  | 🔁 Lektion 2 + 33 |
+| 16 | Alles Gute zum Geburtstag! Ich hoffe, das Geschenk gefällt dir. | **¡Feliz cumpleaños! Espero que te guste el regalo.** |  | 🔁 Lektion 32 + 33 |
+| 17 | Letztes Jahr habe ich Weihnachten in Acarigua gefeiert. | **El año pasado celebré la Navidad en Acarigua.** |  | 🔁 Lektion 13 + 33 |
+| 18 | Als Kind habe ich an meinem Geburtstag immer Torte gegessen. | **De niño, en mi cumpleaños siempre comía torta.** |  | 🔁 Lektion 26 + 33 |
+| 19 | In Österreich spricht man Deutsch. | **En Austria se habla alemán.** |  | 🔁 Lektion 2 + 33 |
 
 ## 🔄 Umbauen
 
@@ -172,6 +177,7 @@ Beispiel: **¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria.
 | **picar la torta** | die Torte anschneiden | Venezuela |
 | **las gaitas** | Weihnachtsmusik | Venezuela |
 | **el pan de jamón** | Weihnachtsbrot | Venezuela |
+| **el año pasado** | letztes Jahr |  |
 
 ### Dialog: Rosas Geburtstag
 
@@ -189,12 +195,12 @@ Beispiel: **¡Feliz cumpleaños, Rosa! Esto es para usted, un regalo de Austria.
 | Rosa | **¡Vamos a picar la torta!** | Lasst uns die Torte anschneiden! |
 
 **Frage:** Was schenkt Lukas?  
-✔ Pralinen aus Wien · Blumen · Kaffee
+✔ Pralinen aus Wien · Blumen aus dem Garten · Kaffee aus Kolumbien
 
 **Frage:** Wie feiert man in Venezuela einen Geburtstag?  
-✔ Singen, tanzen, Torte essen · Nur zu Abend essen · Früh schlafen gehen
+✔ Singen, tanzen, Torte essen · Nur zu Abend essen, ganz still · Früh schlafen gehen und beten
 
-> ¡Felicidades! Lektion 33 ist geschafft. Du gratulierst, feierst mit und fragst nach Bräuchen. In Lektion 34 blicken wir in die Zukunft.
+> **¡Felicidades!** Lektion 33 ist geschafft. Du gratulierst, feierst mit und fragst nach Bräuchen. In Lektion 34 blicken wir in die Zukunft.
 
 ## Zusatzaufgaben für den Übungsmix
 

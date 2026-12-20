@@ -39,7 +39,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 🔍 **Entdecke das Muster:** **¿El pasaporte? Lo tengo.** (Der Pass? Ich habe ihn.) · **¿La camisa? La compro.** (Das Hemd? Ich kaufe es.) · **¿Los boletos? Los tengo.** (Die Tickets? Ich habe sie.) · **¿Las fotos? Las tengo.** (Die Fotos? Ich habe sie.)  
 Frage: Wann sagt man lo, la, los, las? → Wie der Artikel: el → lo, la → la, los → los, las → las. lo, la, los, las ersetzen das Ding und richten sich nach seinem Artikel.
 
-> Und das Wörtchen steht vor dem Verb: **Lo tengo.** Verneint: **No lo tengo.**
+> Und das Wörtchen steht vor dem Verb **Lo tengo.** Verneint **No lo tengo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -64,14 +64,14 @@ Frage: Wann sagt man lo, la, los, las? → Wie der Artikel: el → lo, la → la
 
 ## Me lo llevo
 
-> In **Me lo llevo** steckt lo: Ich nehme es mir mit. Bei einem Hemd, la camisa: **Me la llevo.**
+> In **Me lo llevo** steckt lo: Ich nehme es mir mit. Bei einem Hemd, la camisa **Me la llevo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 12 | Das Hemd? Ich nehme es. | **¿La camisa? Me la llevo.** |  |  |
 | 13 | Kann ich sie anprobieren? (die Hose) | **¿Me lo puedo probar?** |  | el pantalón → lo |
 
-> Mit Infinitiv darf das Wörtchen auch hinten dran: **Quiero comprarla.** Beides ist richtig: **La quiero comprar.**
+> Mit Infinitiv darf das Wörtchen auch hinten dran **Quiero comprarla.** Beides ist richtig **La quiero comprar.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -95,13 +95,13 @@ Frage: Was fällt dir an le auf? → le gilt für ihm und ihr gleich, les für m
 | 19 | Was ist mit ihr los? | **¿Qué le pasa?** |  |  |
 | 20 | Ich schreibe meinen Eltern. | **Les escribo a mis padres.** |  |  |
 
-> Treffen le und lo aufeinander, wird aus le ein se: **Se lo doy.** Ich gebe es ihm. Das musst du nicht selbst bauen, nur verstehen.
+> Treffen le und lo aufeinander, wird aus le ein se **Se lo doy.** Ich gebe es ihm. Das musst du nicht selbst bauen, nur verstehen.
 
 🧱 **Satzbaukasten „Wem schreibst du?“:** Le escribo a … por …  
 Muster: **Le escribo a {persona} por {medio}.** = Ich schreibe {persona} per {medio}.  
 Bausteine: {persona}: **Andrés** = Andrés / **mi mamá** = meiner Mama / **Valentina** = Valentina / **mi hermano** = meinem Bruder; {medio}: **WhatsApp** = WhatsApp / **correo** = E-Mail / **mensaje** = SMS
 
-👂 **Hören:** **¿La llave? No la tengo, la tiene Andrés.** → Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.  (Auswahl: Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn. / Der Schlüssel? Ich habe ihn hier. / Andrés sucht den Schlüssel.)
+👂 **Hören:** **¿La llave? No la tengo, la tiene Andrés.** → Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn.  (Auswahl: Der Schlüssel? Ich habe ihn nicht, Andrés hat ihn. / Der Schlüssel? Ich habe ihn hier, nicht Andrés. / Andrés sucht den Schlüssel, ich habe ihn nicht.)
 
 👂 **Hören:** **Le escribo a mi mamá todos los días.** → Ich schreibe meiner Mama jeden Tag.  (Auswahl: Ich schreibe meiner Mama jeden Tag. / Meine Mama schreibt mir jeden Tag. / Ich rufe meine Mama jeden Tag an.)
 

@@ -3,7 +3,7 @@
  "number": 23,
  "title": "¡Ayuda!",
  "subtitle": "Notfälle und Hilfe",
- "minutes": 20,
+ "minutes": 29,
  "cover": "🆘",
  "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
  "goals": [
@@ -112,7 +112,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,9 +121,14 @@
    "es": "Me duele la cabeza."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich habe seit gestern Fieber.",
-   "es": "Tengo fiebre desde ayer."
+   "es": "Tengo fiebre desde ayer.",
+   "extra": [
+    "la",
+    "puede"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -130,9 +136,14 @@
    "es": "Necesito un médico."
   },
   {
-   "type": "practice",
-   "de": "Halten Sie hier!",
-   "es": "¡Pare aquí!"
+   "type": "listen",
+   "es": "¡Pare aquí!",
+   "options": [
+    "Halten Sie hier!",
+    "Können Sie das bitte wiederholen?",
+    "Hast du dein Handy verloren?"
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -924,11 +935,11 @@
    "type": "quiz",
    "question": "Was hat Lukas verloren?",
    "options": [
-    "Seinen Pass",
     "Seine Brieftasche",
-    "Sein Handy"
+    "Seinen Reisepass",
+    "Sein Handy im Bus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Perdí mi cartera.“"
   },
   {
@@ -946,7 +957,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 23 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 23 ist geschafft."
     },
     {
      "de": "Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet!"

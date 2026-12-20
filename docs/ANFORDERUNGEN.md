@@ -198,17 +198,20 @@ Abstimmung.
 | AP10 | Inhalte Lektion 4–25 | In Blöcken zu je 5 Lektionen, jeweils gegengelesen. Stand: Lektion 4–13 erstellt, Gegenlesen offen | MVP |
 | AP13 | Teil 2 „Unterwegs“ (Lektion 14–25) | Siehe Roadmap (Abschnitt 11); Ziele, Alltagsaufgaben, Spickzettel, Rückblicke. Stand: Lektion 14–25 erstellt, Gegenlesen offen | MVP+ |
 | AP14 | Teil 3 „Erzählen“ (Lektion 26–40) | Siehe Roadmap (Abschnitt 11). Stand: Lektion 26–40 erstellt, Gegenlesen offen | MVP+ |
+| AP28 | Teil 4 „Gespräche meistern“ (Lektion 41–48) | Gesprächsstrategien, cuando + Wunschform, Möglichkeitsform, Relativsätze, Verbgruppen, Zufalls-se, Weitererzählen, heikle Themen; 3 Szenen, 1 Geschichte, 5 Grammatikthemen, Sprechprobe, Kapiteltest. Stand: erstellt, Gegenlesen offen | V2 |
 | AP11 | Lauf-Modus (e) | Freihändig bei gesperrtem Bildschirm. Stand: umgesetzt (Vordergrunddienst, Kopfhörertasten, Benachrichtigung; ohne Spracherkennung) | V2 |
 | AP15 | Übungen erweitern | Alle Lektionen: „Von früher“ (ältere Muster mit neuem Stoff verbinden), neue Übungsart „Umbauen“; Lektion 14–40 zusätzlich „Noch mehr Übung“ (Hören, Lückentext, Antworten). Stand: umgesetzt, Gegenlesen offen | MVP+ |
 | AP16 | Täglicher Mix | 15 Aufgaben aus allen abgeschlossenen Lektionen, Lernkartei mit Fächern (fällige und falsche zuerst, neue aus den letzten Lektionen). Stand: umgesetzt | MVP+ |
 | AP17 | Hörlektionen im Lauf-Modus | Jede Lektion als durchgehende Podcast-Folge (Erklärungen, Dialoge, Abfragen, Umbauen, „Erzähl mal“), 12–21 Minuten. Stand: umgesetzt | MVP+ |
 | AP18 | Szenen | Ganze Gespräche mit Verzweigungen durchspielen (ohne KI, Erkennung über Stichwörter). Stand: 19 Szenen umgesetzt (Café bis Abschied am Flughafen), Gegenlesen offen | V2 |
 | AP19 | Werkzeugkasten-Lektionen | Monate und Datum (nach L9), große Zahlen und Preise (nach L13), lo/la/le (nach L19), por/para (nach L24), Wohnen (nach L25). Eigene Reihe, Nummern 101–105. Stand: umgesetzt, Gegenlesen offen | V2 |
-| AP21 | Geschichten | Acht Hörgeschichten in normalem Tempo, eine pro Kapitel: erst hören, dann Fragen, dann mitlesen. Stand: umgesetzt | V2 |
+| AP21 | Geschichten | Neun Hörgeschichten in normalem Tempo, eine pro Kapitel: erst hören, dann Fragen, dann mitlesen. Stand: umgesetzt | V2 |
 | AP22 | Sicherung und Erinnerung | Lernstand als Datei sichern und wiederherstellen; tägliche Erinnerung. Stand: umgesetzt | V2 |
 | AP23 | Nachsprechen (Shadowing) | Satz in normalem Tempo hören, sofort mitsprechen, erkannte Wörter grün, fehlende rot. Stand: umgesetzt | V2 |
 | AP24 | „Stimmt nicht“-Knopf | ⚑ in Lektionen, Übungen, Szenen und Geschichten; Meldungen mit Grund und Notiz, in den Einstellungen als Liste zum Teilen. Stand: umgesetzt | V2 |
 | AP25 | Diktat, Sprechprobe, Statistik | Diktat (hören und zusammensetzen, auch im täglichen Mix), Sprechprobe pro Kapitel (1 Minute aufnehmen, später anhören), Statistik (Wochenminuten, Serien, Fortschritt, Wortschatz, Mix). Stand: umgesetzt | V2 |
+| AP26 | Grammatikecke | 14 Themen zum Nachschlagen mit Kurztest, Verbtabellen (25 Verben), Konjugationstrainer. Stand: umgesetzt | V2 |
+| AP27 | Training | Fragen stellen, andere Personen, Zahlen hören (generiert), Fehlerjagd; Fragen und Personen auch im täglichen Mix. Stand: umgesetzt | V2 |
 | AP20 | Aufnahmen | Wichtige Dialoge von einer Muttersprachlerin eingesprochen statt Sprachausgabe. Stand: geplant | später |
 | AP12 | KI-Gespräch (g) | Optional, Gratiskontingent | später |
 
@@ -223,6 +226,7 @@ nicht geplant; deshalb allgemeines lateinamerikanisches Spanisch mit Venezuela a
 | 1 · Grundlagen | 1–13 | Vorstellen, bestellen, Wege, Alltag, Vorlieben, Uhrzeit, Pläne, gestern | ca. 6 Wochen |
 | 2 · Unterwegs | 14–25 | 14 Rückblick · 15 Ankunft · 16 Unterkunft · 17 Taxi und Bus · 18 Restaurant · 19 Einkaufen · 20 Rückblick · 21 Wetter und Kleidung · 22 Apotheke und Arzt · 23 Notfälle und Hilfe · 24 Telefonieren und Nachrichten · 25 Zu Gast bei der Familie | ca. 2–3 Monate |
 | 3 · Erzählen | 26–40 | Erlebnisse ausführlich erzählen, beschreiben wie es früher war (*era, había*), Meinungen, Ratschläge, Vergleiche, Wünsche, Feste und Traditionen; Rückblicke bei 30, 35, 40 | ca. 3 Monate |
+| 4 · Gespräche meistern | 41–48 | Zeit gewinnen und umschreiben, nachhaken und Missverständnisse klären, *cuando* + Wunschform, Möglichkeitsform (*podría, sería*), Relativsätze, *acabar de / volver a / seguir*, *se me olvidó*, Weitererzählen, heikle Themen | ca. 1–2 Monate |
 
 **Grammatik in Teil 2** (immer entdecken → kompakt → anwenden): *venir*, höfliche *usted*-Formen,
 höfliche Aufforderungen (*pare, siga*), *me/te/le* (mir, dir, ihm), *este/ese*, Farben mit

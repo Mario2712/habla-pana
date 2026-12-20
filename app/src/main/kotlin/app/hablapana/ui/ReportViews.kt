@@ -76,24 +76,52 @@ fun ReportsSection(app: HablaApp) {
     val context = LocalContext.current
     val progress by app.progress.state.collectAsState()
     val reports = progress.reports
+    val problems = remember(progress.attempts) { Reports.problems(progress.attempts) }
     var showList by remember { mutableStateOf(false) }
+    var showProblems by remember { mutableStateOf(false) }
     var confirmClear by remember { mutableStateOf(false) }
 
-    Text("⚑ Gemeldete Stellen", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+    Text("⚑ Gemeldete Stellen und Problemstellen", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
     Text(
         if (reports.isEmpty()) "Noch nichts gemeldet. Wenn dir in einer Lektion, Szene oder Geschichte etwas falsch vorkommt: oben auf ⚑ tippen."
         else "${reports.size} ${if (reports.size == 1) "Stelle" else "Stellen"} gemeldet. Teile sie, damit sie korrigiert werden können.",
         style = MaterialTheme.typography.bodySmall,
     )
-    if (reports.isNotEmpty()) {
-        SmallButton("Liste ansehen", { showList = true }, Modifier.fillMaxWidth())
+    Text(
+        if (problems.isEmpty()) "🧩 Problemstellen: Noch keine. Hier sammelt die App von selbst Sätze, die beim Sprechen immer wieder nicht klappen."
+        else "🧩 ${problems.size} Problemstellen, automatisch gesammelt: Sätze, die beim Sprechen hartnäckig nicht klappen. Oft liegt es am Satz oder an der Spracherkennung, nicht an dir.",
+        style = MaterialTheme.typography.bodySmall,
+    )
+    if (problems.isNotEmpty()) SmallButton("Problemstellen ansehen", { showProblems = true }, Modifier.fillMaxWidth())
+    if (reports.isNotEmpty()) SmallButton("Liste ansehen", { showList = true }, Modifier.fillMaxWidth())
+    if (reports.isNotEmpty() || problems.isNotEmpty()) {
         SmallButton("Teilen (WhatsApp, E-Mail …)", {
             val send = Intent(Intent.ACTION_SEND).setType("text/plain")
                 .putExtra(Intent.EXTRA_SUBJECT, "Habla Pana: gemeldete Stellen")
-                .putExtra(Intent.EXTRA_TEXT, Reports.asText(reports))
+                .putExtra(Intent.EXTRA_TEXT, Reports.asText(reports, problems))
             runCatching { context.startActivity(Intent.createChooser(send, "Gemeldete Stellen teilen")) }
         }, Modifier.fillMaxWidth())
-        SmallButton("Alle löschen", { confirmClear = true }, Modifier.fillMaxWidth())
+        if (reports.isNotEmpty()) SmallButton("Alle Meldungen löschen", { confirmClear = true }, Modifier.fillMaxWidth())
+    }
+    if (showProblems) {
+        AlertDialog(
+            onDismissRequest = { showProblems = false },
+            title = { Text("Problemstellen") },
+            text = {
+                Column(Modifier.heightIn(max = 480.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    problems.forEach { a ->
+                        Column {
+                            Text(a.es, fontWeight = FontWeight.Bold)
+                            if (a.de.isNotBlank()) Text(a.de, style = MaterialTheme.typography.bodySmall)
+                            Text("${a.right}× richtig · ${a.almost}× fast · ${a.wrong}× falsch", style = MaterialTheme.typography.labelSmall)
+                            if (a.heard.isNotEmpty()) Text("Gehört: " + a.heard.joinToString(" | ") { "„$it“" }, style = MaterialTheme.typography.bodySmall)
+                            TextButton(onClick = { app.progress.update { p -> p.copy(attempts = p.attempts - a.es) } }) { Text("Entfernen") }
+                        }
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { showProblems = false }) { Text("Fertig") } },
+        )
     }
     if (showList) {
         AlertDialog(

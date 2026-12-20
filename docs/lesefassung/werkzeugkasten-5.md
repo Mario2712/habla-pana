@@ -37,7 +37,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Die Zimmer
 
-> Das Wohnzimmer: **la sala.** Die Küche: **la cocina.** Das Schlafzimmer, einfach **el cuarto.** Und das Bad kennst du: **el baño.**
+> Das Wohnzimmer **la sala.** Die Küche **la cocina.** Das Schlafzimmer, einfach **el cuarto.** Und das Bad kennst du **el baño.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Wo ist was?
 
-> Neben: **al lado de.** Oben: **arriba.** Unten: **abajo.**
+> Neben **al lado de.** Oben **arriba.** Unten **abajo.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 Muster: **¿Dónde está {raum}?** = Wo ist {raum}?  
 Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cuarto** = mein Zimmer / **la sala** = das Wohnzimmer
 
-> Und die Dinge: **la cama, la mesa, la silla.** Bett, Tisch, Stuhl. Der Kühlschrank heißt in Venezuela **la nevera.**
+> Und die Dinge **la cama, la mesa, la silla.** Bett, Tisch, Stuhl. Der Kühlschrank heißt in Venezuela **la nevera.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@ Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cu
 
 ## Mithelfen und bitten
 
-> Hilfe anbieten: **¿Te ayudo?** Soll ich dir helfen? Genauer: **¿Te ayudo a lavar los platos?**
+> Hilfe anbieten **¿Te ayudo?** Soll ich dir helfen? Genauer **¿Te ayudo a lavar los platos?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Bausteine: {raum}: **el baño** = das Bad / **la cocina** = die Küche / **mi cu
 | 21 | Soll ich dir beim Abwaschen helfen? | **¿Te ayudo a lavar los platos?** |  |  |
 | 22 | Soll ich den Tisch decken? | **¿Pongo la mesa?** |  | poner la mesa = den Tisch decken |
 
-> Um etwas bitten: **¿Me prestas una toalla?** Leihst du mir ein Handtuch? Prestar heißt leihen.
+> Um etwas bitten **¿Me prestas una toalla?** Leihst du mir ein Handtuch? Prestar heißt leihen.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ Gilt als richtig, wenn die Antwort enthält: me prestas / necesito / me regalas 
 Gilt als richtig, wenn die Antwort enthält: vivo en / tiene / apartamento / casa / cuarto. Zum Beispiel: Vivo en un apartamento. Tiene dos cuartos y un balcón.
 
 🗣️ **Erzähl mal:** Beschreib deine Wohnung in Wien.  
-Checkliste: Wohnung oder Haus (apartamento, casa); Zimmer (cuarto, cocina, sala, bano, balcon, comedor); Wo oder wie (arriba, abajo, al lado, grande, pequen, bonit)  
+Checkliste: Wohnung oder Haus (apartamento, casa); Zimmer (cuarto, cocina, sala, bano, balcon, comedor); Wo oder wie (arriba, abajo, al lado, grande, pequen*, bonit*)  
 Beispiel: **Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina pequeña y un balcón. El baño está al lado de la cocina.**
 
 ### Vokabeln
@@ -174,7 +174,7 @@ Beispiel: **Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina peque
 | **¿me regalas …?** | gibst du mir bitte …? | Venezuela |
 
 **Frage:** Was heißt „¿Me regalas un vaso de agua?“ in Venezuela?  
-✔ Gibst du mir bitte ein Glas Wasser? · Schenkst du mir ein Glas? · Kaufst du mir Wasser?
+✔ Gibst du mir bitte ein Glas Wasser? · Schenkst du mir ein Glas zum Mitnehmen? · Kaufst du mir bitte eine Flasche Wasser?
 
 **Frage:** Wie heißt der Kühlschrank in Venezuela?  
 ✔ la nevera · la lavadora · la cocina

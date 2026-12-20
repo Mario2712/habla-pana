@@ -83,3 +83,6 @@ fun rememberPlayer(): Player {
     val scope = rememberCoroutineScope()
     return remember { Player(scope) }
 }
+
+/** Meldet jeden Sprechversuch (Satz, Vorgabe, Ergebnis) für die automatische Liste der Problemstellen. */
+val LocalAttempts = androidx.compose.runtime.staticCompositionLocalOf<(String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit> { { _, _, _ -> } }

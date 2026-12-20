@@ -36,7 +36,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Sechzig bis hundert
 
-> Sechzig kennst du schon: **sesenta.** Dann: **setenta, ochenta, noventa.** Und hundert: **cien.**
+> Sechzig kennst du schon **sesenta.** Dann **setenta, ochenta, noventa.** Und hundert **cien.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Frage: Welche Hunderter tanzen aus der Reihe? → 500, 700 und 900. Regelmäßig
 
 ## Tausend und mehr
 
-> Tausend heißt einfach **mil.** Nicht un mil! Zweitausend: **dos mil.** Eine Million: **un millón.**
+> Tausend heißt einfach **mil.** Nicht un mil! Zweitausend **dos mil.** Eine Million **un millón.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ Bausteine: {num}: **ciento veinte** = 120 / **doscientos** = 200 / **quinientos*
 
 ## Jahreszahlen
 
-> Das Jahr 2020 sagt man **dos mil veinte.** 1990: **mil novecientos noventa.** Und: „Ich bin 1990 geboren“ heißt **Nací en mil novecientos noventa.**
+> Das Jahr 2020 sagt man **dos mil veinte.** 1990 **mil novecientos noventa.** Und: „Ich bin 1990 geboren“ heißt **Nací en mil novecientos noventa.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|

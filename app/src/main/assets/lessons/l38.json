@@ -3,7 +3,7 @@
  "number": 38,
  "title": "¡Qué paisaje!",
  "subtitle": "Natur und Ausflüge",
- "minutes": 20,
+ "minutes": 28,
  "cover": "🏞️",
  "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
  "goals": [
@@ -98,7 +98,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -106,9 +107,14 @@
    "es": "Mezcla la harina con agua."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ungefähr zehn Minuten.",
-   "es": "Más o menos diez minutos."
+   "es": "Más o menos diez minutos.",
+   "extra": [
+    "el",
+    "muchos"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -116,9 +122,14 @@
    "es": "Caracas es más grande que Acarigua."
   },
   {
-   "type": "practice",
-   "de": "Ich war am Strand, als es anfing zu regnen.",
-   "es": "Estaba en la playa cuando empezó a llover."
+   "type": "listen",
+   "es": "Estaba en la playa cuando empezó a llover.",
+   "options": [
+    "Ich war am Strand, als es anfing zu regnen.",
+    "Ich war am Strand, als es aufhörte zu regnen.",
+    "Es regnete am Strand, als ich ankam."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -476,8 +487,8 @@
    "es": "El paisaje era bonitísimo y había muchísimos pájaros.",
    "options": [
     "Die Landschaft war wunderschön und es gab sehr viele Vögel.",
-    "Es gab keine Vögel.",
-    "Die Landschaft war hässlich."
+    "Die Landschaft war hässlich und es gab keine Vögel.",
+    "Die Landschaft war schön, aber es gab kaum Vögel."
    ],
    "answer": 0
   },
@@ -599,8 +610,8 @@
    "es": "Ayer subimos la montaña y vimos muchos pájaros.",
    "options": [
     "Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.",
-    "Morgen gehen wir in die Berge.",
-    "Auf dem Berg gab es keine Vögel."
+    "Morgen steigen wir auf den Berg und sehen viele Vögel.",
+    "Gestern sind wir auf den Berg gestiegen, aber Vögel gab es keine."
    ],
    "answer": 0
   },
@@ -773,7 +784,14 @@
       "el mas",
       "la mas",
       "el mejor",
-      "la mejor"
+      "la mejor",
+      "mas bonito",
+      "mas bonita",
+      "mas alto",
+      "mas alta",
+      "mas grande",
+      "mas lindo",
+      "mas linda"
      ]
     }
    ],
@@ -914,8 +932,8 @@
    "question": "Was hat Lukas in Canaima gesehen?",
    "options": [
     "Den Salto Ángel",
-    "Den Roraima",
-    "Das Meer"
+    "Den Tepuy Roraima",
+    "Den Orinoco-Fluss"
    ],
    "answer": 0,
    "explanation": "„Vi el Salto Ángel.“"
@@ -925,8 +943,8 @@
    "question": "Wie kam Lukas zum Wasserfall?",
    "options": [
     "Mit dem Einbaum auf dem Fluss",
-    "Mit dem Bus",
-    "Zu Fuß"
+    "Mit dem Bus und dann zu Fuß",
+    "Mit dem Hubschrauber über den Fluss"
    ],
    "answer": 0,
    "explanation": "„Tres horas por el río“ in einer curiara."
@@ -935,7 +953,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 38 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 38 ist geschafft."
     },
     {
      "de": "Du beschreibst Landschaften und erzählst von Ausflügen."

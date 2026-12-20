@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Alles Gute zum Geburtstag! | **¡Feliz cumpleaños!** |  |  |
-| 2 | Hoffentlich sehen wir uns bald! | **¡Ojalá nos veamos pronto!** |  |  |
-| 3 | Morgen werde ich arbeiten. | **Mañana voy a trabajar.** |  |  |
-| 4 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
+
+🧩 **Satzbau:** Hoffentlich sehen wir uns bald! → **¡Ojalá nos veamos pronto!** (Ablenkwörter: quiero, tenga)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Morgen werde ich arbeiten. | **Mañana voy a trabajar.** |  |  |
+
+👂 **Hören:** **Me gustaría volver.** → Ich würde gern wiederkommen.  (Auswahl: Was wirst du machen? / Morgen reise ich, so Gott will. / Ich würde gern wiederkommen.)
 
 ## Erst mal zuhören
 
@@ -44,14 +49,14 @@ Frage: Was haben viajaré, hablaré und será gemeinsam? → Die Endung -é oder
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Eines Tages werde ich nach Venezuela reisen. | **Algún día viajaré a Venezuela.** |  |  |
-| 6 | Nächstes Jahr werde ich besser Spanisch sprechen. | **El próximo año hablaré mejor español.** |  |  |
-| 7 | In zehn Jahren werde ich in Mérida wohnen. | **En diez años viviré en Mérida.** |  |  |
-| 8 | Das wird schön. | **Será bonito.** |  |  |
-| 9 | Ich werde Zeit haben. | **Tendré tiempo.** |  |  |
-| 10 | Was wirst du machen? | **¿Qué harás?** |  |  |
-| 11 | Wir werden sehen. | **Ya veremos.** |  |  |
-| 12 | Morgen wird es regnen. | **Mañana lloverá.** | Mañana va a llover. |  |
+| 3 | Eines Tages werde ich nach Venezuela reisen. | **Algún día viajaré a Venezuela.** |  |  |
+| 4 | Nächstes Jahr werde ich besser Spanisch sprechen. | **El próximo año hablaré mejor español.** |  |  |
+| 5 | In zehn Jahren werde ich in Mérida wohnen. | **En diez años viviré en Mérida.** |  |  |
+| 6 | Das wird schön. | **Será bonito.** |  |  |
+| 7 | Ich werde Zeit haben. | **Tendré tiempo.** |  |  |
+| 8 | Was wirst du machen? | **¿Qué harás?** | ¿Qué vas a hacer? |  |
+| 9 | Wir werden sehen. | **Ya veremos.** |  |  |
+| 10 | Morgen wird es regnen. | **Mañana lloverá.** | Mañana va a llover. |  |
 
 📐 **Grammatik kompakt: Das Futur**
 
@@ -75,10 +80,10 @@ Bausteine: {when}: **algún día** = eines Tages / **el próximo año** = nächs
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Mein Traum ist, am Meer zu wohnen. | **Mi sueño es vivir cerca del mar.** |  |  |
-| 14 | Ich möchte Lehrer werden. | **Quiero ser profesor.** | Quiero ser profesora. |  |
-| 15 | Was ist dein Traum? | **¿Cuál es tu sueño?** |  |  |
-| 16 | Ich glaube, das wird ein gutes Jahr. | **Creo que será un buen año.** |  |  |
+| 11 | Mein Traum ist, am Meer zu wohnen. | **Mi sueño es vivir cerca del mar.** |  |  |
+| 12 | Ich möchte Lehrer werden. | **Quiero ser profesor.** | Quiero ser profesora. |  |
+| 13 | Was ist dein Traum? | **¿Cuál es tu sueño?** |  |  |
+| 14 | Ich glaube, das wird ein gutes Jahr. | **Creo que será un buen año.** |  |  |
 
 🧱 **Satzbaukasten „Vermutungen“:** creo que + Futur (Meinungen aus Lektion 28)  
 Muster: **Creo que {x}.** = Ich glaube, {x}.  
@@ -86,7 +91,7 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 🧩 **Satzbau:** Eines Tages werde ich nach Venezuela reisen. → **Algún día viajaré a Venezuela.** (Ablenkwörter: viajé)
 
-👂 **Hören:** **El próximo año tendré más tiempo y aprenderé a bailar.** → Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.  (Auswahl: Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen. / Letztes Jahr hatte ich Zeit zum Tanzen. / Ich tanze jedes Jahr.)
+👂 **Hören:** **El próximo año tendré más tiempo y aprenderé a bailar.** → Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.  (Auswahl: Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen. / Letztes Jahr hatte ich mehr Zeit und habe tanzen gelernt. / Nächstes Jahr habe ich keine Zeit, ich lerne nicht tanzen.)
 
 🔗 **Paare finden:** **algún día** = eines Tages · **viajaré** = ich werde reisen · **será** = es wird sein · **tendré** = ich werde haben · **ya veremos** = wir werden sehen
 
@@ -94,7 +99,7 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Morgen reise ich, so Gott will. | **Mañana viajo, si Dios quiere.** |  |  |
+| 15 | Morgen reise ich, so Gott will. | **Mañana viajo, si Dios quiere.** |  |  |
 
 > **🌎 Gut zu wissen** Lateinamerika ist jung. Das Durchschnittsalter liegt bei rund 30 Jahren. In Europa sind es über 40.
 
@@ -105,9 +110,9 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **El próximo año viajaré a Venezuela y conoceré a toda la familia.** → Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.  (Auswahl: Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen. / Letztes Jahr war ich in Venezuela. / Die Familie kommt nächstes Jahr nach Wien.)
+👂 **Hören:** **El próximo año viajaré a Venezuela y conoceré a toda la familia.** → Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.  (Auswahl: Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen. / Letztes Jahr reiste ich nach Venezuela und lernte die Familie kennen. / Nächstes Jahr kommt die ganze Familie aus Venezuela zu uns.)
 
-👂 **Hören:** **Mañana lloverá en Caracas, pero en Mérida hará sol.** → Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.  (Auswahl: Morgen regnet es in Caracas, aber in Mérida scheint die Sonne. / Heute regnet es in Mérida. / Morgen ist es überall sonnig.)
+👂 **Hören:** **Mañana lloverá en Caracas, pero en Mérida hará sol.** → Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.  (Auswahl: Morgen regnet es in Caracas, aber in Mérida scheint die Sonne. / Morgen scheint in Caracas die Sonne, aber in Mérida regnet es. / Heute regnet es in Caracas, und morgen auch in Mérida.)
 
 ✏️ **Lücke:** Nächstes Jahr werde ich besser Spanisch sprechen. → **El próximo año ___ mejor español.**  (Auswahl: hablaré / hablé / hablo; richtig: hablaré)
 
@@ -120,10 +125,10 @@ Gilt als richtig, wenn die Antwort enthält: viajare / hablare / voy a / estudia
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Nächstes Jahr werde ich mit meiner Frau nach Mérida reisen. | **El próximo año viajaré a Mérida con mi esposa.** |  | 🔁 Lektion 4 + 34 |
-| 19 | Früher wohnte ich in Linz, eines Tages werde ich am Meer wohnen. | **Antes vivía en Linz, algún día viviré cerca del mar.** |  | 🔁 Lektion 26 + 34 |
-| 20 | Hoffentlich habe ich nächstes Jahr mehr Zeit. | **Ojalá tenga más tiempo el próximo año.** |  | 🔁 Lektion 32 + 34 |
-| 21 | Ich glaube, morgen wird es regnen. | **Creo que mañana lloverá.** |  | 🔁 Lektion 28 + 34 |
+| 16 | Nächstes Jahr werde ich mit meiner Frau nach Mérida reisen. | **El próximo año viajaré a Mérida con mi esposa.** |  | 🔁 Lektion 4 + 34 |
+| 17 | Früher wohnte ich in Linz, eines Tages werde ich am Meer wohnen. | **Antes vivía en Linz, algún día viviré cerca del mar.** |  | 🔁 Lektion 26 + 34 |
+| 18 | Hoffentlich habe ich nächstes Jahr mehr Zeit. | **Ojalá tenga más tiempo el próximo año.** |  | 🔁 Lektion 32 + 34 |
+| 19 | Ich glaube, morgen wird es regnen. | **Creo que mañana lloverá.** |  | 🔁 Lektion 28 + 34 |
 
 ## 🔄 Umbauen
 
@@ -182,12 +187,12 @@ Beispiel: **El próximo año voy a viajar a Venezuela con mi esposa. En diez añ
 | Valentina | **¡Ya veremos!** | Wir werden sehen! |
 
 **Frage:** Was ist Andrés' Traum?  
-✔ Eine eigene Werkstatt · In Europa leben · Arzt werden
+✔ Eine eigene Werkstatt · In Europa leben · Arzt in Caracas werden
 
 **Frage:** Wo möchte Valentina eines Tages leben?  
 ✔ In Europa · In Acarigua · In Mérida
 
-> ¡Muy bien! Lektion 34 ist geschafft. Du sprichst über Pläne, Träume und Vermutungen. In Lektion 35 schauen wir zurück, auf Rat, Wünsche, Feste und Zukunft.
+> **¡Muy bien!** Lektion 34 ist geschafft. Du sprichst über Pläne, Träume und Vermutungen. In Lektion 35 schauen wir zurück, auf Rat, Wünsche, Feste und Zukunft.
 
 ## Zusatzaufgaben für den Übungsmix
 

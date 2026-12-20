@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Haben Sie das in Blau? | **¿Tiene esto en azul?** |  |  |
-| 2 | Es ist mir zu groß. | **Me queda grande.** |  |  |
-| 3 | Bringen Sie mir die Rechnung? | **¿Me trae la cuenta?** |  |  |
-| 4 | Halten Sie hier, bitte. | **Pare aquí, por favor.** |  |  |
+
+🧩 **Satzbau:** Es ist mir zu groß. → **Me queda grande.** (Ablenkwörter: acarigua, estoy)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Bringen Sie mir die Rechnung? | **¿Me trae la cuenta?** |  |  |
+
+👂 **Hören:** **Pare aquí, por favor.** → Halten Sie hier, bitte.  (Auswahl: Es ist heiß, ich fahre an den Strand. / Halten Sie hier, bitte. / Ich arbeite gerade.)
 
 ## Erst mal zuhören
 
@@ -41,20 +46,20 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Wie ist das Wetter? | **¿Qué tiempo hace?** |  |  |
-| 6 | Es ist heiß. | **Hace calor.** |  |  |
-| 7 | Es ist sehr heiß. | **Hace mucho calor.** |  |  |
-| 8 | Es ist kalt. | **Hace frío.** |  |  |
-| 9 | Heute ist es sonnig. | **Hoy hace sol.** |  |  |
+| 3 | Wie ist das Wetter? | **¿Qué tiempo hace?** |  |  |
+| 4 | Es ist heiß. | **Hace calor.** |  |  |
+| 5 | Es ist sehr heiß. | **Hace mucho calor.** |  |  |
+| 6 | Es ist kalt. | **Hace frío.** |  |  |
+| 7 | Heute ist es sonnig. | **Hoy hace sol.** |  |  |
 
 > Es regnet: **Llueve.** Bewölkt: **Está nublado.** Und immer: **siempre.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Es regnet. | **Llueve.** |  |  |
-| 11 | Es ist bewölkt. | **Está nublado.** |  |  |
-| 12 | In Mérida ist es kalt. | **En Mérida hace frío.** |  |  |
-| 13 | In Acarigua ist es immer heiß. | **En Acarigua siempre hace calor.** |  |  |
+| 8 | Es regnet. | **Llueve.** |  |  |
+| 9 | Es ist bewölkt. | **Está nublado.** |  |  |
+| 10 | In Mérida ist es kalt. | **En Mérida hace frío.** |  |  |
+| 11 | In Acarigua ist es immer heiß. | **En Acarigua siempre hace calor.** |  |  |
 
 ## Gerade jetzt
 
@@ -65,12 +70,12 @@ Frage: Was drückt estoy + -ando aus? → Was gerade in diesem Moment passiert. 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Es regnet gerade. | **Está lloviendo.** |  |  |
-| 15 | Ich arbeite gerade. | **Estoy trabajando.** |  |  |
-| 16 | Was machst du gerade? | **¿Qué estás haciendo?** |  |  |
-| 17 | Ich esse gerade. | **Estoy comiendo.** |  |  |
-| 18 | Andrés schläft gerade. | **Andrés está durmiendo.** |  | dormir wird zu durmiendo: Das o wird zu u. |
-| 19 | Wir lernen gerade Spanisch. | **Estamos estudiando español.** |  |  |
+| 12 | Es regnet gerade. | **Está lloviendo.** |  |  |
+| 13 | Ich arbeite gerade. | **Estoy trabajando.** |  |  |
+| 14 | Was machst du gerade? | **¿Qué estás haciendo?** |  |  |
+| 15 | Ich esse gerade. | **Estoy comiendo.** |  |  |
+| 16 | Andrés schläft gerade. | **Andrés está durmiendo.** |  | dormir wird zu durmiendo: Das o wird zu u. |
+| 17 | Wir lernen gerade Spanisch. | **Estamos estudiando español.** |  |  |
 
 📐 **Grammatik kompakt: Gerade jetzt: estar + -ando / -iendo**
 
@@ -98,15 +103,15 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Viena** = 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Ich brauche eine Jacke. | **Necesito una chaqueta.** |  |  |
-| 21 | Es ist kalt, ich brauche eine Jacke. | **Hace frío, necesito una chaqueta.** |  |  |
-| 22 | Es regnet, ich brauche einen Regenschirm. | **Está lloviendo, necesito un paraguas.** |  |  |
-| 23 | Ich trage ein T-Shirt. | **Llevo una camiseta.** |  |  |
-| 24 | Heute trage ich kurze Hosen. | **Hoy llevo pantalones cortos.** |  |  |
+| 18 | Ich brauche eine Jacke. | **Necesito una chaqueta.** |  |  |
+| 19 | Es ist kalt, ich brauche eine Jacke. | **Hace frío, necesito una chaqueta.** |  |  |
+| 20 | Es regnet, ich brauche einen Regenschirm. | **Está lloviendo, necesito un paraguas.** |  |  |
+| 21 | Ich trage ein T-Shirt. | **Llevo una camiseta.** |  |  |
+| 22 | Heute trage ich kurze Hosen. | **Hoy llevo pantalones cortos.** |  |  |
 
 🧩 **Satzbau:** Es regnet gerade. → **Está lloviendo.** (Ablenkwörter: llueve)
 
-👂 **Hören:** **Hoy hace mucho calor, pero en Mérida está lloviendo.** → Heute ist es sehr heiß, aber in Mérida regnet es gerade.  (Auswahl: Heute ist es sehr heiß, aber in Mérida regnet es gerade. / Heute regnet es überall. / In Mérida ist es heiß.)
+👂 **Hören:** **Hoy hace mucho calor, pero en Mérida está lloviendo.** → Heute ist es sehr heiß, aber in Mérida regnet es gerade.  (Auswahl: Heute ist es sehr heiß, aber in Mérida regnet es gerade. / Heute regnet es überall, aber in Mérida ist es sehr heiß. / Heute ist es kalt, aber in Mérida scheint gerade die Sonne.)
 
 🔗 **Paare finden:** **hace calor** = es ist heiß · **hace frío** = es ist kalt · **llueve** = es regnet · **la chaqueta** = die Jacke · **el paraguas** = der Regenschirm
 
@@ -114,7 +119,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Caracas** = Caracas / **Viena** = 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 25 | Es ist Regenzeit. (Venezuela) | **Estamos en invierno.** |  |  |
+| 23 | Es ist Regenzeit. (Venezuela) | **Estamos en invierno.** |  |  |
 
 > **🌎 Gut zu wissen** In den Anden hängt das Wetter vor allem von der Höhe ab. Unten ist es heiß, oben kühl. Mérida liegt auf etwa 1600 Metern. Und der Pico Bolívar daneben ist fast 5000 Meter hoch.
 
@@ -125,7 +130,7 @@ Von der Jahreszeit · ✔ Von der Höhe · Vom Wochentag
 
 👂 **Hören:** **En Mérida hace frío por la noche, necesitas una chaqueta.** → In Mérida ist es nachts kalt, du brauchst eine Jacke.  (Auswahl: In Mérida ist es nachts kalt, du brauchst eine Jacke. / In Mérida ist es heiß, du brauchst Sonnencreme. / In Mérida regnet es immer.)
 
-👂 **Hören:** **No puedo hablar ahora, estoy comiendo.** → Ich kann jetzt nicht reden, ich esse gerade.  (Auswahl: Ich kann jetzt nicht reden, ich esse gerade. / Ich esse jetzt nicht, ich rede. / Ich habe keinen Hunger.)
+👂 **Hören:** **No puedo hablar ahora, estoy comiendo.** → Ich kann jetzt nicht reden, ich esse gerade.  (Auswahl: Ich kann jetzt nicht reden, ich esse gerade. / Ich esse jetzt nicht, ich rede gerade mit dir. / Ich kann jetzt nicht essen, ich arbeite gerade.)
 
 ✏️ **Lücke:** Ich arbeite gerade. → **Estoy ___.**  (Auswahl: trabajando / trabajo / trabajé; richtig: trabajando)
 
@@ -138,10 +143,10 @@ Gilt als richtig, wenn die Antwort enthält: estoy. Zum Beispiel: Estoy estudian
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Es ist heiß, ich fahre an den Strand. | **Hace calor, voy a la playa.** |  | 🔁 Lektion 10 + 21 |
-| 27 | Es regnet, ich muss einen Regenschirm kaufen. | **Está lloviendo, tengo que comprar un paraguas.** |  | 🔁 Lektion 12 + 21 |
-| 28 | Ich trage gern Shorts, in Acarigua ist es immer heiß. | **Me gusta llevar pantalones cortos, en Acarigua siempre hace calor.** |  | 🔁 Lektion 8 + 21 |
-| 29 | Meine Schwester lernt gerade Deutsch. | **Mi hermana está estudiando alemán.** |  | 🔁 Lektion 4 + 7 + 21 |
+| 24 | Es ist heiß, ich fahre an den Strand. | **Hace calor, voy a la playa.** |  | 🔁 Lektion 10 + 21 |
+| 25 | Es regnet, ich muss einen Regenschirm kaufen. | **Está lloviendo, tengo que comprar un paraguas.** |  | 🔁 Lektion 12 + 21 |
+| 26 | Ich trage gern Shorts, in Acarigua ist es immer heiß. | **Me gusta llevar pantalones cortos, en Acarigua siempre hace calor.** |  | 🔁 Lektion 8 + 21 |
+| 27 | Meine Schwester lernt gerade Deutsch. | **Mi hermana está estudiando alemán.** |  | 🔁 Lektion 4 + 7 + 21 |
 
 ## 🔄 Umbauen
 
@@ -206,7 +211,7 @@ Beispiel: **Aquí hace frío y está lloviendo. Estoy tomando un café en la pos
 **Frage:** Wie ist das Wetter in Mérida?  
 Heiß und sonnig · ✔ Kalt und regnerisch · Bewölkt und warm
 
-> ¡Muy bien! Lektion 21 ist geschafft. Du sprichst übers Wetter und erzählst, was du gerade machst. In Lektion 22 geht's zum Arzt. Hoffentlich nur zum Üben!
+> **¡Muy bien!** Lektion 21 ist geschafft. Du sprichst übers Wetter und erzählst, was du gerade machst. In Lektion 22 geht's zum Arzt. Hoffentlich nur zum Üben!
 
 ## Zusatzaufgaben für den Übungsmix
 

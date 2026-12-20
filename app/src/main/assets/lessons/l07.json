@@ -3,7 +3,7 @@
  "number": 7,
  "title": "¿Qué haces?",
  "subtitle": "Arbeit, Wohnen, Sprachen",
- "minutes": 18,
+ "minutes": 34,
  "cover": "🔧",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
  "goals": [
@@ -112,7 +112,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,9 +121,14 @@
    "es": "¿Dónde está el baño?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Sie ist rechts.",
-   "es": "Está a la derecha."
+   "es": "Está a la derecha.",
+   "extra": [
+    "de",
+    "tengo"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -130,9 +136,14 @@
    "es": "¿Hay una farmacia por aquí?"
   },
   {
-   "type": "practice",
-   "de": "Ich habe zwei Brüder.",
-   "es": "Tengo dos hermanos."
+   "type": "listen",
+   "es": "Tengo dos hermanos.",
+   "options": [
+    "Wo wohnst du?",
+    "Gibt es hier eine Apotheke?",
+    "Ich habe zwei Brüder."
+   ],
+   "answer": 2
   },
   {
    "type": "section",
@@ -1098,11 +1109,11 @@
    "type": "quiz",
    "question": "Was ist Andrés von Beruf?",
    "options": [
-    "Lehrer",
     "Mechaniker",
-    "Arzt"
+    "Lehrer",
+    "Ingenieur"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Soy mecánico. Trabajo en un taller.“"
   },
   {
@@ -1120,7 +1131,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 7 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 7 ist geschafft!"
     },
     {
      "de": "Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst."

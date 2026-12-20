@@ -1,0 +1,1453 @@
+{
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros",
+  "ellos / ustedes"
+ ],
+ "tenses": [
+  {
+   "id": "presente",
+   "de": "Gegenwart",
+   "lesson": 2
+  },
+  {
+   "id": "indefinido",
+   "de": "Vergangenheit (abgeschlossen)",
+   "lesson": 13
+  },
+  {
+   "id": "imperfecto",
+   "de": "Imperfekt (früher, Hintergrund)",
+   "lesson": 26
+  },
+  {
+   "id": "futuro",
+   "de": "Futur",
+   "lesson": 34
+  },
+  {
+   "id": "condicional",
+   "de": "Möglichkeitsform (würde)",
+   "lesson": 44
+  },
+  {
+   "id": "subjuntivo",
+   "de": "Wunschform (nach ojalá, espero que)",
+   "lesson": 32
+  },
+  {
+   "id": "imperativo_tu",
+   "de": "Befehl (tú)",
+   "lesson": 24
+  },
+  {
+   "id": "imperativo_usted",
+   "de": "Befehl (usted)",
+   "lesson": 17
+  }
+ ],
+ "verbs": [
+  {
+   "infinitive": "ser",
+   "de": "sein (Wesen, Herkunft)",
+   "lesson": 2,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "soy",
+     "eres",
+     "es",
+     "somos",
+     "son"
+    ],
+    "indefinido": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fueron"
+    ],
+    "imperfecto": [
+     "era",
+     "eras",
+     "era",
+     "éramos",
+     "eran"
+    ],
+    "subjuntivo": [
+     "sea",
+     "seas",
+     "sea",
+     "seamos",
+     "sean"
+    ],
+    "futuro": [
+     "seré",
+     "serás",
+     "será",
+     "seremos",
+     "serán"
+    ],
+    "condicional": [
+     "sería",
+     "serías",
+     "sería",
+     "seríamos",
+     "serían"
+    ],
+    "imperativo_tu": [
+     "sé"
+    ],
+    "imperativo_usted": [
+     "sea"
+    ]
+   }
+  },
+  {
+   "infinitive": "estar",
+   "de": "sein (Ort, Zustand)",
+   "lesson": 1,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "estoy",
+     "estás",
+     "está",
+     "estamos",
+     "están"
+    ],
+    "indefinido": [
+     "estuve",
+     "estuviste",
+     "estuvo",
+     "estuvimos",
+     "estuvieron"
+    ],
+    "imperfecto": [
+     "estaba",
+     "estabas",
+     "estaba",
+     "estábamos",
+     "estaban"
+    ],
+    "subjuntivo": [
+     "esté",
+     "estés",
+     "esté",
+     "estemos",
+     "estén"
+    ],
+    "futuro": [
+     "estaré",
+     "estarás",
+     "estará",
+     "estaremos",
+     "estarán"
+    ],
+    "condicional": [
+     "estaría",
+     "estarías",
+     "estaría",
+     "estaríamos",
+     "estarían"
+    ],
+    "imperativo_tu": [
+     "está"
+    ],
+    "imperativo_usted": [
+     "esté"
+    ]
+   }
+  },
+  {
+   "infinitive": "tener",
+   "de": "haben",
+   "lesson": 4,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "tengo",
+     "tienes",
+     "tiene",
+     "tenemos",
+     "tienen"
+    ],
+    "indefinido": [
+     "tuve",
+     "tuviste",
+     "tuvo",
+     "tuvimos",
+     "tuvieron"
+    ],
+    "imperfecto": [
+     "tenía",
+     "tenías",
+     "tenía",
+     "teníamos",
+     "tenían"
+    ],
+    "subjuntivo": [
+     "tenga",
+     "tengas",
+     "tenga",
+     "tengamos",
+     "tengan"
+    ],
+    "futuro": [
+     "tendré",
+     "tendrás",
+     "tendrá",
+     "tendremos",
+     "tendrán"
+    ],
+    "condicional": [
+     "tendría",
+     "tendrías",
+     "tendría",
+     "tendríamos",
+     "tendrían"
+    ],
+    "imperativo_tu": [
+     "ten"
+    ],
+    "imperativo_usted": [
+     "tenga"
+    ]
+   }
+  },
+  {
+   "infinitive": "ir",
+   "de": "gehen, fahren",
+   "lesson": 10,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "voy",
+     "vas",
+     "va",
+     "vamos",
+     "van"
+    ],
+    "indefinido": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fueron"
+    ],
+    "imperfecto": [
+     "iba",
+     "ibas",
+     "iba",
+     "íbamos",
+     "iban"
+    ],
+    "subjuntivo": [
+     "vaya",
+     "vayas",
+     "vaya",
+     "vayamos",
+     "vayan"
+    ],
+    "futuro": [
+     "iré",
+     "irás",
+     "irá",
+     "iremos",
+     "irán"
+    ],
+    "condicional": [
+     "iría",
+     "irías",
+     "iría",
+     "iríamos",
+     "irían"
+    ],
+    "imperativo_tu": [
+     "ve"
+    ],
+    "imperativo_usted": [
+     "vaya"
+    ]
+   }
+  },
+  {
+   "infinitive": "hacer",
+   "de": "machen",
+   "lesson": 7,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "hago",
+     "haces",
+     "hace",
+     "hacemos",
+     "hacen"
+    ],
+    "indefinido": [
+     "hice",
+     "hiciste",
+     "hizo",
+     "hicimos",
+     "hicieron"
+    ],
+    "imperfecto": [
+     "hacía",
+     "hacías",
+     "hacía",
+     "hacíamos",
+     "hacían"
+    ],
+    "subjuntivo": [
+     "haga",
+     "hagas",
+     "haga",
+     "hagamos",
+     "hagan"
+    ],
+    "futuro": [
+     "haré",
+     "harás",
+     "hará",
+     "haremos",
+     "harán"
+    ],
+    "condicional": [
+     "haría",
+     "harías",
+     "haría",
+     "haríamos",
+     "harían"
+    ],
+    "imperativo_tu": [
+     "haz"
+    ],
+    "imperativo_usted": [
+     "haga"
+    ]
+   }
+  },
+  {
+   "infinitive": "poder",
+   "de": "können",
+   "lesson": 12,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "puedo",
+     "puedes",
+     "puede",
+     "podemos",
+     "pueden"
+    ],
+    "indefinido": [
+     "pude",
+     "pudiste",
+     "pudo",
+     "pudimos",
+     "pudieron"
+    ],
+    "imperfecto": [
+     "podía",
+     "podías",
+     "podía",
+     "podíamos",
+     "podían"
+    ],
+    "subjuntivo": [
+     "pueda",
+     "puedas",
+     "pueda",
+     "podamos",
+     "puedan"
+    ],
+    "futuro": [
+     "podré",
+     "podrás",
+     "podrá",
+     "podremos",
+     "podrán"
+    ],
+    "condicional": [
+     "podría",
+     "podrías",
+     "podría",
+     "podríamos",
+     "podrían"
+    ],
+    "imperativo_tu": [
+     "puede"
+    ],
+    "imperativo_usted": [
+     "pueda"
+    ]
+   }
+  },
+  {
+   "infinitive": "querer",
+   "de": "wollen, mögen",
+   "lesson": 3,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "quiero",
+     "quieres",
+     "quiere",
+     "queremos",
+     "quieren"
+    ],
+    "indefinido": [
+     "quise",
+     "quisiste",
+     "quiso",
+     "quisimos",
+     "quisieron"
+    ],
+    "imperfecto": [
+     "quería",
+     "querías",
+     "quería",
+     "queríamos",
+     "querían"
+    ],
+    "subjuntivo": [
+     "quiera",
+     "quieras",
+     "quiera",
+     "queramos",
+     "quieran"
+    ],
+    "futuro": [
+     "querré",
+     "querrás",
+     "querrá",
+     "querremos",
+     "querrán"
+    ],
+    "condicional": [
+     "querría",
+     "querrías",
+     "querría",
+     "querríamos",
+     "querrían"
+    ],
+    "imperativo_tu": [
+     "quiere"
+    ],
+    "imperativo_usted": [
+     "quiera"
+    ]
+   }
+  },
+  {
+   "infinitive": "venir",
+   "de": "kommen",
+   "lesson": 15,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "vengo",
+     "vienes",
+     "viene",
+     "venimos",
+     "vienen"
+    ],
+    "indefinido": [
+     "vine",
+     "viniste",
+     "vino",
+     "vinimos",
+     "vinieron"
+    ],
+    "imperfecto": [
+     "venía",
+     "venías",
+     "venía",
+     "veníamos",
+     "venían"
+    ],
+    "subjuntivo": [
+     "venga",
+     "vengas",
+     "venga",
+     "vengamos",
+     "vengan"
+    ],
+    "futuro": [
+     "vendré",
+     "vendrás",
+     "vendrá",
+     "vendremos",
+     "vendrán"
+    ],
+    "condicional": [
+     "vendría",
+     "vendrías",
+     "vendría",
+     "vendríamos",
+     "vendrían"
+    ],
+    "imperativo_tu": [
+     "ven"
+    ],
+    "imperativo_usted": [
+     "venga"
+    ]
+   }
+  },
+  {
+   "infinitive": "decir",
+   "de": "sagen",
+   "lesson": 23,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "digo",
+     "dices",
+     "dice",
+     "decimos",
+     "dicen"
+    ],
+    "indefinido": [
+     "dije",
+     "dijiste",
+     "dijo",
+     "dijimos",
+     "dijeron"
+    ],
+    "imperfecto": [
+     "decía",
+     "decías",
+     "decía",
+     "decíamos",
+     "decían"
+    ],
+    "subjuntivo": [
+     "diga",
+     "digas",
+     "diga",
+     "digamos",
+     "digan"
+    ],
+    "futuro": [
+     "diré",
+     "dirás",
+     "dirá",
+     "diremos",
+     "dirán"
+    ],
+    "condicional": [
+     "diría",
+     "dirías",
+     "diría",
+     "diríamos",
+     "dirían"
+    ],
+    "imperativo_tu": [
+     "di"
+    ],
+    "imperativo_usted": [
+     "diga"
+    ]
+   }
+  },
+  {
+   "infinitive": "dar",
+   "de": "geben",
+   "lesson": 18,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "doy",
+     "das",
+     "da",
+     "damos",
+     "dan"
+    ],
+    "indefinido": [
+     "di",
+     "diste",
+     "dio",
+     "dimos",
+     "dieron"
+    ],
+    "imperfecto": [
+     "daba",
+     "dabas",
+     "daba",
+     "dábamos",
+     "daban"
+    ],
+    "subjuntivo": [
+     "dé",
+     "des",
+     "dé",
+     "demos",
+     "den"
+    ],
+    "futuro": [
+     "daré",
+     "darás",
+     "dará",
+     "daremos",
+     "darán"
+    ],
+    "condicional": [
+     "daría",
+     "darías",
+     "daría",
+     "daríamos",
+     "darían"
+    ],
+    "imperativo_tu": [
+     "da"
+    ],
+    "imperativo_usted": [
+     "dé"
+    ]
+   }
+  },
+  {
+   "infinitive": "ver",
+   "de": "sehen",
+   "lesson": 25,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "veo",
+     "ves",
+     "ve",
+     "vemos",
+     "ven"
+    ],
+    "indefinido": [
+     "vi",
+     "viste",
+     "vio",
+     "vimos",
+     "vieron"
+    ],
+    "imperfecto": [
+     "veía",
+     "veías",
+     "veía",
+     "veíamos",
+     "veían"
+    ],
+    "subjuntivo": [
+     "vea",
+     "veas",
+     "vea",
+     "veamos",
+     "vean"
+    ],
+    "futuro": [
+     "veré",
+     "verás",
+     "verá",
+     "veremos",
+     "verán"
+    ],
+    "condicional": [
+     "vería",
+     "verías",
+     "vería",
+     "veríamos",
+     "verían"
+    ],
+    "imperativo_tu": [
+     "ve"
+    ],
+    "imperativo_usted": [
+     "vea"
+    ]
+   }
+  },
+  {
+   "infinitive": "saber",
+   "de": "wissen",
+   "lesson": 28,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "sé",
+     "sabes",
+     "sabe",
+     "sabemos",
+     "saben"
+    ],
+    "indefinido": [
+     "supe",
+     "supiste",
+     "supo",
+     "supimos",
+     "supieron"
+    ],
+    "imperfecto": [
+     "sabía",
+     "sabías",
+     "sabía",
+     "sabíamos",
+     "sabían"
+    ],
+    "subjuntivo": [
+     "sepa",
+     "sepas",
+     "sepa",
+     "sepamos",
+     "sepan"
+    ],
+    "futuro": [
+     "sabré",
+     "sabrás",
+     "sabrá",
+     "sabremos",
+     "sabrán"
+    ],
+    "condicional": [
+     "sabría",
+     "sabrías",
+     "sabría",
+     "sabríamos",
+     "sabrían"
+    ],
+    "imperativo_tu": [
+     "sabe"
+    ],
+    "imperativo_usted": [
+     "sepa"
+    ]
+   }
+  },
+  {
+   "infinitive": "poner",
+   "de": "stellen, legen",
+   "lesson": 37,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "pongo",
+     "pones",
+     "pone",
+     "ponemos",
+     "ponen"
+    ],
+    "indefinido": [
+     "puse",
+     "pusiste",
+     "puso",
+     "pusimos",
+     "pusieron"
+    ],
+    "imperfecto": [
+     "ponía",
+     "ponías",
+     "ponía",
+     "poníamos",
+     "ponían"
+    ],
+    "subjuntivo": [
+     "ponga",
+     "pongas",
+     "ponga",
+     "pongamos",
+     "pongan"
+    ],
+    "futuro": [
+     "pondré",
+     "pondrás",
+     "pondrá",
+     "pondremos",
+     "pondrán"
+    ],
+    "condicional": [
+     "pondría",
+     "pondrías",
+     "pondría",
+     "pondríamos",
+     "pondrían"
+    ],
+    "imperativo_tu": [
+     "pon"
+    ],
+    "imperativo_usted": [
+     "ponga"
+    ]
+   }
+  },
+  {
+   "infinitive": "salir",
+   "de": "hinausgehen, abfahren",
+   "lesson": 17,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "salgo",
+     "sales",
+     "sale",
+     "salimos",
+     "salen"
+    ],
+    "indefinido": [
+     "salí",
+     "saliste",
+     "salió",
+     "salimos",
+     "salieron"
+    ],
+    "imperfecto": [
+     "salía",
+     "salías",
+     "salía",
+     "salíamos",
+     "salían"
+    ],
+    "subjuntivo": [
+     "salga",
+     "salgas",
+     "salga",
+     "salgamos",
+     "salgan"
+    ],
+    "futuro": [
+     "saldré",
+     "saldrás",
+     "saldrá",
+     "saldremos",
+     "saldrán"
+    ],
+    "condicional": [
+     "saldría",
+     "saldrías",
+     "saldría",
+     "saldríamos",
+     "saldrían"
+    ],
+    "imperativo_tu": [
+     "sal"
+    ],
+    "imperativo_usted": [
+     "salga"
+    ]
+   }
+  },
+  {
+   "infinitive": "conocer",
+   "de": "kennen, kennenlernen",
+   "lesson": 25,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "conozco",
+     "conoces",
+     "conoce",
+     "conocemos",
+     "conocen"
+    ],
+    "indefinido": [
+     "conocí",
+     "conociste",
+     "conoció",
+     "conocimos",
+     "conocieron"
+    ],
+    "imperfecto": [
+     "conocía",
+     "conocías",
+     "conocía",
+     "conocíamos",
+     "conocían"
+    ],
+    "subjuntivo": [
+     "conozca",
+     "conozcas",
+     "conozca",
+     "conozcamos",
+     "conozcan"
+    ],
+    "futuro": [
+     "conoceré",
+     "conocerás",
+     "conocerá",
+     "conoceremos",
+     "conocerán"
+    ],
+    "condicional": [
+     "conocería",
+     "conocerías",
+     "conocería",
+     "conoceríamos",
+     "conocerían"
+    ],
+    "imperativo_tu": [
+     "conoce"
+    ],
+    "imperativo_usted": [
+     "conozca"
+    ]
+   }
+  },
+  {
+   "infinitive": "dormir",
+   "de": "schlafen",
+   "lesson": 31,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "duermo",
+     "duermes",
+     "duerme",
+     "dormimos",
+     "duermen"
+    ],
+    "indefinido": [
+     "dormí",
+     "dormiste",
+     "durmió",
+     "dormimos",
+     "durmieron"
+    ],
+    "imperfecto": [
+     "dormía",
+     "dormías",
+     "dormía",
+     "dormíamos",
+     "dormían"
+    ],
+    "subjuntivo": [
+     "duerma",
+     "duermas",
+     "duerma",
+     "durmamos",
+     "duerman"
+    ],
+    "futuro": [
+     "dormiré",
+     "dormirás",
+     "dormirá",
+     "dormiremos",
+     "dormirán"
+    ],
+    "condicional": [
+     "dormiría",
+     "dormirías",
+     "dormiría",
+     "dormiríamos",
+     "dormirían"
+    ],
+    "imperativo_tu": [
+     "duerme"
+    ],
+    "imperativo_usted": [
+     "duerma"
+    ]
+   }
+  },
+  {
+   "infinitive": "pedir",
+   "de": "bestellen, bitten",
+   "lesson": 18,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "pido",
+     "pides",
+     "pide",
+     "pedimos",
+     "piden"
+    ],
+    "indefinido": [
+     "pedí",
+     "pediste",
+     "pidió",
+     "pedimos",
+     "pidieron"
+    ],
+    "imperfecto": [
+     "pedía",
+     "pedías",
+     "pedía",
+     "pedíamos",
+     "pedían"
+    ],
+    "subjuntivo": [
+     "pida",
+     "pidas",
+     "pida",
+     "pidamos",
+     "pidan"
+    ],
+    "futuro": [
+     "pediré",
+     "pedirás",
+     "pedirá",
+     "pediremos",
+     "pedirán"
+    ],
+    "condicional": [
+     "pediría",
+     "pedirías",
+     "pediría",
+     "pediríamos",
+     "pedirían"
+    ],
+    "imperativo_tu": [
+     "pide"
+    ],
+    "imperativo_usted": [
+     "pida"
+    ]
+   }
+  },
+  {
+   "infinitive": "volver",
+   "de": "zurückkommen",
+   "lesson": 25,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "vuelvo",
+     "vuelves",
+     "vuelve",
+     "volvemos",
+     "vuelven"
+    ],
+    "indefinido": [
+     "volví",
+     "volviste",
+     "volvió",
+     "volvimos",
+     "volvieron"
+    ],
+    "imperfecto": [
+     "volvía",
+     "volvías",
+     "volvía",
+     "volvíamos",
+     "volvían"
+    ],
+    "subjuntivo": [
+     "vuelva",
+     "vuelvas",
+     "vuelva",
+     "volvamos",
+     "vuelvan"
+    ],
+    "futuro": [
+     "volveré",
+     "volverás",
+     "volverá",
+     "volveremos",
+     "volverán"
+    ],
+    "condicional": [
+     "volvería",
+     "volverías",
+     "volvería",
+     "volveríamos",
+     "volverían"
+    ],
+    "imperativo_tu": [
+     "vuelve"
+    ],
+    "imperativo_usted": [
+     "vuelva"
+    ]
+   }
+  },
+  {
+   "infinitive": "empezar",
+   "de": "anfangen",
+   "lesson": 29,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "empiezo",
+     "empiezas",
+     "empieza",
+     "empezamos",
+     "empiezan"
+    ],
+    "indefinido": [
+     "empecé",
+     "empezaste",
+     "empezó",
+     "empezamos",
+     "empezaron"
+    ],
+    "imperfecto": [
+     "empezaba",
+     "empezabas",
+     "empezaba",
+     "empezábamos",
+     "empezaban"
+    ],
+    "subjuntivo": [
+     "empiece",
+     "empieces",
+     "empiece",
+     "empecemos",
+     "empiecen"
+    ],
+    "futuro": [
+     "empezaré",
+     "empezarás",
+     "empezará",
+     "empezaremos",
+     "empezarán"
+    ],
+    "condicional": [
+     "empezaría",
+     "empezarías",
+     "empezaría",
+     "empezaríamos",
+     "empezarían"
+    ],
+    "imperativo_tu": [
+     "empieza"
+    ],
+    "imperativo_usted": [
+     "empiece"
+    ]
+   }
+  },
+  {
+   "infinitive": "llegar",
+   "de": "ankommen",
+   "lesson": 17,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "llego",
+     "llegas",
+     "llega",
+     "llegamos",
+     "llegan"
+    ],
+    "indefinido": [
+     "llegué",
+     "llegaste",
+     "llegó",
+     "llegamos",
+     "llegaron"
+    ],
+    "imperfecto": [
+     "llegaba",
+     "llegabas",
+     "llegaba",
+     "llegábamos",
+     "llegaban"
+    ],
+    "subjuntivo": [
+     "llegue",
+     "llegues",
+     "llegue",
+     "lleguemos",
+     "lleguen"
+    ],
+    "futuro": [
+     "llegaré",
+     "llegarás",
+     "llegará",
+     "llegaremos",
+     "llegarán"
+    ],
+    "condicional": [
+     "llegaría",
+     "llegarías",
+     "llegaría",
+     "llegaríamos",
+     "llegarían"
+    ],
+    "imperativo_tu": [
+     "llega"
+    ],
+    "imperativo_usted": [
+     "llegue"
+    ]
+   }
+  },
+  {
+   "infinitive": "pagar",
+   "de": "bezahlen",
+   "lesson": 19,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "pago",
+     "pagas",
+     "paga",
+     "pagamos",
+     "pagan"
+    ],
+    "indefinido": [
+     "pagué",
+     "pagaste",
+     "pagó",
+     "pagamos",
+     "pagaron"
+    ],
+    "imperfecto": [
+     "pagaba",
+     "pagabas",
+     "pagaba",
+     "pagábamos",
+     "pagaban"
+    ],
+    "subjuntivo": [
+     "pague",
+     "pagues",
+     "pague",
+     "paguemos",
+     "paguen"
+    ],
+    "futuro": [
+     "pagaré",
+     "pagarás",
+     "pagará",
+     "pagaremos",
+     "pagarán"
+    ],
+    "condicional": [
+     "pagaría",
+     "pagarías",
+     "pagaría",
+     "pagaríamos",
+     "pagarían"
+    ],
+    "imperativo_tu": [
+     "paga"
+    ],
+    "imperativo_usted": [
+     "pague"
+    ]
+   }
+  },
+  {
+   "infinitive": "buscar",
+   "de": "suchen",
+   "lesson": 19,
+   "irregular": true,
+   "forms": {
+    "presente": [
+     "busco",
+     "buscas",
+     "busca",
+     "buscamos",
+     "buscan"
+    ],
+    "indefinido": [
+     "busqué",
+     "buscaste",
+     "buscó",
+     "buscamos",
+     "buscaron"
+    ],
+    "imperfecto": [
+     "buscaba",
+     "buscabas",
+     "buscaba",
+     "buscábamos",
+     "buscaban"
+    ],
+    "subjuntivo": [
+     "busque",
+     "busques",
+     "busque",
+     "busquemos",
+     "busquen"
+    ],
+    "futuro": [
+     "buscaré",
+     "buscarás",
+     "buscará",
+     "buscaremos",
+     "buscarán"
+    ],
+    "condicional": [
+     "buscaría",
+     "buscarías",
+     "buscaría",
+     "buscaríamos",
+     "buscarían"
+    ],
+    "imperativo_tu": [
+     "busca"
+    ],
+    "imperativo_usted": [
+     "busque"
+    ]
+   }
+  },
+  {
+   "infinitive": "hablar",
+   "de": "sprechen",
+   "lesson": 7,
+   "irregular": false,
+   "forms": {
+    "presente": [
+     "hablo",
+     "hablas",
+     "habla",
+     "hablamos",
+     "hablan"
+    ],
+    "indefinido": [
+     "hablé",
+     "hablaste",
+     "habló",
+     "hablamos",
+     "hablaron"
+    ],
+    "imperfecto": [
+     "hablaba",
+     "hablabas",
+     "hablaba",
+     "hablábamos",
+     "hablaban"
+    ],
+    "subjuntivo": [
+     "hable",
+     "hables",
+     "hable",
+     "hablemos",
+     "hablen"
+    ],
+    "futuro": [
+     "hablaré",
+     "hablarás",
+     "hablará",
+     "hablaremos",
+     "hablarán"
+    ],
+    "condicional": [
+     "hablaría",
+     "hablarías",
+     "hablaría",
+     "hablaríamos",
+     "hablarían"
+    ],
+    "imperativo_tu": [
+     "habla"
+    ],
+    "imperativo_usted": [
+     "hable"
+    ]
+   }
+  },
+  {
+   "infinitive": "comer",
+   "de": "essen",
+   "lesson": 10,
+   "irregular": false,
+   "forms": {
+    "presente": [
+     "como",
+     "comes",
+     "come",
+     "comemos",
+     "comen"
+    ],
+    "indefinido": [
+     "comí",
+     "comiste",
+     "comió",
+     "comimos",
+     "comieron"
+    ],
+    "imperfecto": [
+     "comía",
+     "comías",
+     "comía",
+     "comíamos",
+     "comían"
+    ],
+    "subjuntivo": [
+     "coma",
+     "comas",
+     "coma",
+     "comamos",
+     "coman"
+    ],
+    "futuro": [
+     "comeré",
+     "comerás",
+     "comerá",
+     "comeremos",
+     "comerán"
+    ],
+    "condicional": [
+     "comería",
+     "comerías",
+     "comería",
+     "comeríamos",
+     "comerían"
+    ],
+    "imperativo_tu": [
+     "come"
+    ],
+    "imperativo_usted": [
+     "coma"
+    ]
+   }
+  },
+  {
+   "infinitive": "vivir",
+   "de": "wohnen, leben",
+   "lesson": 7,
+   "irregular": false,
+   "forms": {
+    "presente": [
+     "vivo",
+     "vives",
+     "vive",
+     "vivimos",
+     "viven"
+    ],
+    "indefinido": [
+     "viví",
+     "viviste",
+     "vivió",
+     "vivimos",
+     "vivieron"
+    ],
+    "imperfecto": [
+     "vivía",
+     "vivías",
+     "vivía",
+     "vivíamos",
+     "vivían"
+    ],
+    "subjuntivo": [
+     "viva",
+     "vivas",
+     "viva",
+     "vivamos",
+     "vivan"
+    ],
+    "futuro": [
+     "viviré",
+     "vivirás",
+     "vivirá",
+     "viviremos",
+     "vivirán"
+    ],
+    "condicional": [
+     "viviría",
+     "vivirías",
+     "viviría",
+     "viviríamos",
+     "vivirían"
+    ],
+    "imperativo_tu": [
+     "vive"
+    ],
+    "imperativo_usted": [
+     "viva"
+    ]
+   }
+  }
+ ]
+}

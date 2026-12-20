@@ -106,7 +106,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 |---|---|---|---|---|
 | 21 | Hey, Kumpel! (Venezuela) | **¡Epa, pana!** |  |  |
 
-> **🇻🇪 Typisch Venezuela** Und statt ¿qué tal? fragt Andrés gern: **¿Qué más?** Wörtlich: Was noch? Gemeint ist: Was geht? Und wenn etwas super ist? Dann ist es **chévere.**
+> **🇻🇪 Typisch Venezuela** Und statt. **¿qué tal?** fragt Andrés gern. **¿Qué más?** Wörtlich: Was noch? Gemeint ist: Was geht? Und wenn etwas super ist? Dann ist es **chévere.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
@@ -224,7 +224,7 @@ Beispiel: **¡Hola! Me llamo Lukas. Mucho gusto. ¿Cómo te llamas? ¿Qué tal?*
 **Frage:** Was antwortet Lukas auf „Mucho gusto“?  
 ✔ Igualmente. · Gracias. · Buenas noches.
 
-> ¡Muy bien! Lektion 1 ist geschafft! Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor. Die neuen Wörter warten im Wiederholungsstapel. Und in Lektion 2? Erzählt Andrés, woher er kommt.
+> **¡Muy bien!** Lektion 1 ist geschafft! Du kannst jetzt grüßen. Du fragst, wie's geht. Und du stellst dich vor. Die neuen Wörter warten im Wiederholungsstapel. Und in Lektion 2? Erzählt Andrés, woher er kommt.
 
 ## Zusatzaufgaben für den Übungsmix
 

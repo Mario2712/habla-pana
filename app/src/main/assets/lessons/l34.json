@@ -3,7 +3,7 @@
  "number": 34,
  "title": "El próximo año",
  "subtitle": "Pläne, Träume, Zukunft",
- "minutes": 20,
+ "minutes": 28,
  "cover": "🔭",
  "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
  "goals": [
@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -108,9 +109,14 @@
    "es": "¡Feliz cumpleaños!"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Hoffentlich sehen wir uns bald!",
-   "es": "¡Ojalá nos veamos pronto!"
+   "es": "¡Ojalá nos veamos pronto!",
+   "extra": [
+    "quiero",
+    "tenga"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -118,9 +124,14 @@
    "es": "Mañana voy a trabajar."
   },
   {
-   "type": "practice",
-   "de": "Ich würde gern wiederkommen.",
-   "es": "Me gustaría volver."
+   "type": "listen",
+   "es": "Me gustaría volver.",
+   "options": [
+    "Was wirst du machen?",
+    "Morgen reise ich, so Gott will.",
+    "Ich würde gern wiederkommen."
+   ],
+   "answer": 2
   },
   {
    "type": "section",
@@ -257,7 +268,10 @@
   {
    "type": "practice",
    "de": "Was wirst du machen?",
-   "es": "¿Qué harás?"
+   "es": "¿Qué harás?",
+   "alt": [
+    "¿Qué vas a hacer?"
+   ]
   },
   {
    "type": "practice",
@@ -460,8 +474,8 @@
    "es": "El próximo año tendré más tiempo y aprenderé a bailar.",
    "options": [
     "Nächstes Jahr werde ich mehr Zeit haben und tanzen lernen.",
-    "Letztes Jahr hatte ich Zeit zum Tanzen.",
-    "Ich tanze jedes Jahr."
+    "Letztes Jahr hatte ich mehr Zeit und habe tanzen gelernt.",
+    "Nächstes Jahr habe ich keine Zeit, ich lerne nicht tanzen."
    ],
    "answer": 0
   },
@@ -561,8 +575,8 @@
    "es": "El próximo año viajaré a Venezuela y conoceré a toda la familia.",
    "options": [
     "Nächstes Jahr reise ich nach Venezuela und lerne die ganze Familie kennen.",
-    "Letztes Jahr war ich in Venezuela.",
-    "Die Familie kommt nächstes Jahr nach Wien."
+    "Letztes Jahr reiste ich nach Venezuela und lernte die Familie kennen.",
+    "Nächstes Jahr kommt die ganze Familie aus Venezuela zu uns."
    ],
    "answer": 0
   },
@@ -571,8 +585,8 @@
    "es": "Mañana lloverá en Caracas, pero en Mérida hará sol.",
    "options": [
     "Morgen regnet es in Caracas, aber in Mérida scheint die Sonne.",
-    "Heute regnet es in Mérida.",
-    "Morgen ist es überall sonnig."
+    "Morgen scheint in Caracas die Sonne, aber in Mérida regnet es.",
+    "Heute regnet es in Caracas, und morgen auch in Mérida."
    ],
    "answer": 0
   },
@@ -871,7 +885,7 @@
    "options": [
     "Eine eigene Werkstatt",
     "In Europa leben",
-    "Arzt werden"
+    "Arzt in Caracas werden"
    ],
    "answer": 0,
    "explanation": "„Voy a abrir mi propio taller.“"
@@ -891,7 +905,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 34 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 34 ist geschafft."
     },
     {
      "de": "Du sprichst über Pläne, Träume und Vermutungen."

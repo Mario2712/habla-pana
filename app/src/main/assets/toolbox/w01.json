@@ -4,7 +4,7 @@
  "after": 9,
  "title": "Los meses",
  "subtitle": "Monate, Datum, Geburtstag",
- "minutes": 20,
+ "minutes": 26,
  "cover": "📅",
  "chapter": "🧰 Werkzeugkasten",
  "goals": [
@@ -108,7 +108,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Die ersten drei:"
+     "de": "Die ersten drei"
     },
     {
      "es": "enero, febrero, marzo."
@@ -127,7 +127,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Weiter geht's:"
+     "de": "Weiter geht's"
     },
     {
      "es": "abril, mayo, junio."
@@ -151,7 +151,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Der Herbst:"
+     "de": "Der Herbst"
     },
     {
      "es": "septiembre, octubre, noviembre, diciembre."
@@ -175,7 +175,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Im Mai heißt einfach:"
+     "de": "Im Mai heißt einfach"
     },
     {
      "es": "en mayo."
@@ -260,13 +260,13 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Nach dem Datum fragt man:"
+     "de": "Nach dem Datum fragt man"
     },
     {
      "es": "¿Qué fecha es hoy?"
     },
     {
-     "de": "Antwort:"
+     "de": "Antwort"
     },
     {
      "es": "Hoy es el cinco de mayo."
@@ -303,7 +303,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Nur beim Ersten sagt man in Lateinamerika meistens:"
+     "de": "Nur beim Ersten sagt man in Lateinamerika meistens"
     },
     {
      "es": "el primero de enero."
@@ -395,7 +395,7 @@
      "es": "¿Cuándo es tu cumpleaños?"
     },
     {
-     "de": "Antwort:"
+     "de": "Antwort"
     },
     {
      "es": "Mi cumpleaños es el doce de marzo."

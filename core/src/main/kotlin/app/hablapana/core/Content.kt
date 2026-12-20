@@ -33,6 +33,9 @@ object Content {
         return p
     }
 
+    /** Prüft einen einzelnen Schritt (z. B. für Trainingsaufgaben außerhalb der Lektionen). */
+    fun checkStep(step: Step, at: String): List<String> = check(step, at)
+
     private fun check(step: Step, at: String): List<String> {
         val p = mutableListOf<String>()
             when (step) {

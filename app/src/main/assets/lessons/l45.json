@@ -1,0 +1,907 @@
+{
+ "id": "l45",
+ "number": 45,
+ "title": "Lo que más me gusta",
+ "subtitle": "Relativsätze: que, donde, lo que",
+ "minutes": 29,
+ "cover": "🖼️",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann Menschen und Dinge genauer beschreiben: die Frau, die …",
+  "Ich kann Orte beschreiben: das Dorf, wo …",
+  "Ich kann sagen, was mir am besten gefällt: Lo que más me gusta es …"
+ ],
+ "homework": "Such dir drei Fotos auf deinem Handy aus und beschreib sie deiner Frau auf Spanisch: Este es el lugar donde … La persona que … Lo que más me gusta es …",
+ "travel": [
+  {
+   "es": "la señora que vende arepas",
+   "de": "die Frau, die Arepas verkauft"
+  },
+  {
+   "es": "el pueblo donde nació",
+   "de": "das Dorf, wo er/sie geboren wurde"
+  },
+  {
+   "es": "Lo que más me gusta es …",
+   "de": "Was mir am besten gefällt, ist …"
+  },
+  {
+   "es": "No entiendo lo que dices.",
+   "de": "Ich verstehe nicht, was du sagst."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Der Mann, der dort arbeitet, ist mein Onkel.",
+   "es": "El señor ___ trabaja allí es mi tío.",
+   "options": [
+    "que",
+    "donde",
+    "lo que"
+   ],
+   "answer": 0,
+   "explanation": "Für Personen und Dinge: que"
+  },
+  {
+   "type": "gap",
+   "de": "Das ist das Haus, wo ich wohne.",
+   "es": "Esta es la casa ___ vivo.",
+   "options": [
+    "donde",
+    "que",
+    "lo que"
+   ],
+   "answer": 0,
+   "explanation": "Für Orte: donde"
+  },
+  {
+   "type": "gap",
+   "de": "Was mir am besten gefällt, ist das Essen.",
+   "es": "___ más me gusta es la comida.",
+   "options": [
+    "Lo que",
+    "Que",
+    "Donde"
+   ],
+   "answer": 0,
+   "explanation": "„Das, was“: lo que"
+  },
+  {
+   "type": "gap",
+   "de": "Ich verstehe nicht, was du sagst.",
+   "es": "No entiendo ___ dices.",
+   "options": [
+    "lo que",
+    "que",
+    "qué es"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen fragt dich nach Venezuela.",
+   "speaker": "Carmen",
+   "prompt": "¿Qué es lo que más te gusta de Venezuela?",
+   "accepted": [
+    "lo que mas me gusta",
+    "me gusta",
+    "me encanta"
+   ],
+   "tip": "Zum Beispiel: Lo que más me gusta es la gente. Son muy cariñosos.",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés zeigt dir ein Foto und fragt.",
+   "speaker": "Andrés",
+   "prompt": "¿Te acuerdas de este sitio?",
+   "accepted": [
+    "donde"
+   ],
+   "tip": "Zum Beispiel: ¡Claro! Es el lugar donde comimos cachapas."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Könnten Sie mir bitte helfen?",
+   "es": "¿Podría ayudarme, por favor?"
+  },
+  {
+   "type": "build",
+   "de": "Ich an deiner Stelle würde den Bus nehmen.",
+   "es": "Yo que tú, tomaría el autobús",
+   "extra": [
+    "tomo",
+    "tu"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Das ist ein Ort, wo man Brot kauft.",
+   "es": "Es un lugar donde se compra pan."
+  },
+  {
+   "type": "listen",
+   "es": "Me encantaría conocer a tu familia.",
+   "options": [
+    "Ich würde deine Familie wahnsinnig gern kennenlernen.",
+    "Ich habe deine Familie schon kennengelernt.",
+    "Deine Familie hat mich sehr gern."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Las fotos",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Carmen",
+     "es": "¡A ver las fotos! ¿Dónde es esto?",
+     "de": "Lass mal die Fotos sehen! Wo ist das?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es el pueblo donde nació Rosa. Es muy pequeño, pero bellísimo.",
+     "de": "Das ist das Dorf, wo Rosa geboren wurde. Sehr klein, aber wunderschön."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y el señor que está con ella?",
+     "de": "Und der Mann, der bei ihr ist?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es el tío Ramón, el que hace el mejor queso de la zona.",
+     "de": "Das ist Onkel Ramón, der den besten Käse der Gegend macht."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Qué bello! ¿Y qué es lo que más te gustó del viaje?",
+     "de": "Wie schön! Und was hat dir an der Reise am besten gefallen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Lo que más me gustó fue la gente. Todos me trataron como de la familia.",
+     "de": "Was mir am besten gefallen hat, waren die Menschen. Alle haben mich wie ein Familienmitglied behandelt."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y lo que menos te gustó?",
+     "de": "Und was hat dir am wenigsten gefallen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡El calor! En Acarigua a mediodía no se puede caminar.",
+     "de": "Die Hitze! In Acarigua kann man mittags nicht spazieren gehen."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wer? Was? que",
+   "text": "Das wichtigste Bindewort im Spanischen."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "La señora que vende arepas es muy amable.",
+     "de": "Die Frau, die Arepas verkauft, ist sehr nett."
+    },
+    {
+     "es": "El libro que me regalaste es muy bueno.",
+     "de": "Das Buch, das du mir geschenkt hast, ist sehr gut."
+    },
+    {
+     "es": "El chamo que está a la derecha es mi primo.",
+     "de": "Der Typ, der rechts steht, ist mein Cousin."
+    }
+   ],
+   "question": "Was entspricht dem deutschen „der, die, das“ in diesen Sätzen?",
+   "options": [
+    "que, für alles",
+    "quien, nur für Personen",
+    "cual, mit Artikel"
+   ],
+   "answer": 0,
+   "explanation": "Im Alltag reicht fast immer que, für Personen und Dinge, männlich und weiblich."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Im Deutschen ändert sich das Bindewort: der, die, das, den, dem. Im Spanischen nicht. Fast immer heißt es einfach"
+    },
+    {
+     "es": "que."
+    },
+    {
+     "de": "Und das Verb bleibt an seinem Platz, nicht am Ende wie im Deutschen."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Die Frau, die Arepas verkauft, ist sehr nett.",
+   "es": "La señora que vende arepas es muy amable."
+  },
+  {
+   "type": "practice",
+   "de": "Der Typ, der rechts steht, ist mein Cousin.",
+   "es": "El chamo que está a la derecha es mi primo."
+  },
+  {
+   "type": "practice",
+   "de": "Das Buch, das du mir geschenkt hast, ist sehr gut.",
+   "es": "El libro que me regalaste es muy bueno."
+  },
+  {
+   "type": "practice",
+   "de": "Die Freundin, die in Bogotá wohnt, heißt Valentina.",
+   "es": "La amiga que vive en Bogotá se llama Valentina."
+  },
+  {
+   "type": "practice",
+   "de": "Der Kaffee, den Rosa macht, ist der beste.",
+   "es": "El café que hace Rosa es el mejor.",
+   "hint": "Das Verb darf vor dem Subjekt stehen."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist der Mann, der mir geholfen hat.",
+   "es": "Ese es el señor que me ayudó."
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe ein Hemd, das mir nicht passt.",
+   "es": "Tengo una camisa que no me queda bien."
+  },
+  {
+   "type": "pattern",
+   "title": "Wer ist das?",
+   "formula": "La persona que …",
+   "es": "La persona que {accion} es {quien}.",
+   "de": "Die Person, die {accion}, ist {quien}.",
+   "slots": {
+    "accion": [
+     {
+      "es": "está a la derecha",
+      "de": "rechts steht"
+     },
+     {
+      "es": "vende empanadas",
+      "de": "Empanadas verkauft"
+     },
+     {
+      "es": "baila salsa",
+      "de": "Salsa tanzt"
+     },
+     {
+      "es": "lleva la gorra",
+      "de": "die Kappe trägt"
+     }
+    ],
+    "quien": [
+     {
+      "es": "mi prima",
+      "de": "meine Cousine"
+     },
+     {
+      "es": "mi vecino",
+      "de": "mein Nachbar"
+     },
+     {
+      "es": "la novia de Andrés",
+      "de": "die Freundin von Andrés"
+     },
+     {
+      "es": "el tío Ramón",
+      "de": "Onkel Ramón"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "que vende arepas",
+     "de": "die Arepas verkauft"
+    },
+    {
+     "es": "que vive en Bogotá",
+     "de": "die in Bogotá wohnt"
+    },
+    {
+     "es": "que me ayudó",
+     "de": "der mir geholfen hat"
+    },
+    {
+     "es": "que me regalaste",
+     "de": "das du mir geschenkt hast"
+    },
+    {
+     "es": "que está a la derecha",
+     "de": "der rechts steht"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Wo? donde",
+   "text": "Für Orte."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Bei Orten nimmst du"
+    },
+    {
+     "es": "donde."
+    },
+    {
+     "es": "El pueblo donde nació mi suegra."
+    },
+    {
+     "de": "Das Dorf, wo meine Schwiegermutter geboren wurde."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das ist das Haus, wo ich wohne.",
+   "es": "Esta es la casa donde vivo."
+  },
+  {
+   "type": "practice",
+   "de": "Das Dorf, wo meine Schwiegermutter geboren wurde, ist sehr klein.",
+   "es": "El pueblo donde nació mi suegra es muy pequeño."
+  },
+  {
+   "type": "practice",
+   "de": "Das Restaurant, wo wir gegessen haben, war toll.",
+   "es": "El restaurante donde comimos era buenísimo."
+  },
+  {
+   "type": "practice",
+   "de": "Kennst du einen Ort, wo man gut tanzen kann?",
+   "es": "¿Conoces un lugar donde se pueda bailar?",
+   "alt": [
+    "¿Conoces un lugar donde se puede bailar?"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Das ist der Strand, wo wir uns kennengelernt haben.",
+   "es": "Esta es la playa donde nos conocimos."
+  },
+  {
+   "type": "build",
+   "de": "Das ist das Haus, wo ich wohne.",
+   "es": "Esta es la casa donde vivo",
+   "extra": [
+    "que",
+    "lo"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Das, was: lo que",
+   "text": "Wenn kein Hauptwort davor steht."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "es": "Lo que"
+    },
+    {
+     "de": "heißt: das, was."
+    },
+    {
+     "es": "Lo que más me gusta es la gente."
+    },
+    {
+     "de": "Was mir am besten gefällt, sind die Menschen. Und"
+    },
+    {
+     "es": "No entiendo lo que dices."
+    },
+    {
+     "de": "Ich verstehe nicht, was du sagst."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was mir am besten gefällt, ist das Essen.",
+   "es": "Lo que más me gusta es la comida."
+  },
+  {
+   "type": "practice",
+   "de": "Was mir am wenigsten gefällt, ist die Hitze.",
+   "es": "Lo que menos me gusta es el calor."
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe nicht, was du sagst.",
+   "es": "No entiendo lo que dices."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist genau, was ich brauche.",
+   "es": "Es justo lo que necesito.",
+   "alt": [
+    "Es exactamente lo que necesito."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mach, was du willst.",
+   "es": "Haz lo que quieras.",
+   "hint": "Wunschform: Es ist noch offen, was du willst."
+  },
+  {
+   "type": "practice",
+   "de": "Alles, was du brauchst, ist hier.",
+   "es": "Todo lo que necesitas está aquí."
+  },
+  {
+   "type": "pattern",
+   "title": "Was mir am besten gefällt",
+   "formula": "Lo que más me gusta de … es …",
+   "es": "Lo que más me gusta de {lugar} es {cosa}.",
+   "de": "Was mir an {lugar} am besten gefällt, ist {cosa}.",
+   "slots": {
+    "lugar": [
+     {
+      "es": "Venezuela",
+      "de": "Venezuela"
+     },
+     {
+      "es": "Viena",
+      "de": "Wien"
+     },
+     {
+      "es": "Acarigua",
+      "de": "Acarigua"
+     },
+     {
+      "es": "mi trabajo",
+      "de": "meiner Arbeit"
+     }
+    ],
+    "cosa": [
+     {
+      "es": "la gente",
+      "de": "die Menschen"
+     },
+     {
+      "es": "la comida",
+      "de": "das Essen"
+     },
+     {
+      "es": "la música",
+      "de": "die Musik"
+     },
+     {
+      "es": "el clima",
+      "de": "das Klima"
+     },
+     {
+      "es": "la tranquilidad",
+      "de": "die Ruhe"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "grammar",
+   "title": "que, donde, lo que",
+   "header": [
+    "Wort",
+    "Wofür",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "que",
+     "Personen und Dinge",
+     "la señora que vende arepas"
+    ],
+    [
+     "donde",
+     "Orte",
+     "el pueblo donde nació"
+    ],
+    [
+     "lo que",
+     "das, was",
+     "lo que más me gusta"
+    ]
+   ],
+   "note": "Mit diesen drei Wörtern baust du fast jeden Relativsatz.",
+   "speak": [
+    2
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Lo que más me gusta de Acarigua es la gente.",
+   "options": [
+    "Was mir an Acarigua am besten gefällt, sind die Menschen.",
+    "Was mir an Acarigua am wenigsten gefällt, ist die Hitze.",
+    "Was mir an Acarigua am besten gefällt, ist das Essen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Acarigua liegt im Bundesstaat Portuguesa, im flachen Land der Llanos. Portuguesa nennt man"
+    },
+    {
+     "es": "el granero de Venezuela,"
+    },
+    {
+     "de": "die Kornkammer: Hier wachsen viel Mais, Reis und Zuckerrohr. Aus dem Mais wird auch das Mehl für die Arepas."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "quiz",
+   "question": "Warum nennt man Portuguesa „el granero de Venezuela“?",
+   "options": [
+    "Dort wächst viel Mais, Reis und Zuckerrohr",
+    "Dort gibt es viele Getreidespeicher aus der Kolonialzeit",
+    "Dort liegt die größte Bäckerei"
+   ],
+   "answer": 0,
+   "explanation": "Granero heißt Kornkammer. Portuguesa ist einer der wichtigsten Agrarstaaten des Landes."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "La muchacha que baila con Andrés es su novia.",
+   "options": [
+    "Das Mädchen, das mit Andrés tanzt, ist seine Freundin.",
+    "Andrés tanzt mit dem Mädchen, das er nicht kennt.",
+    "Das Mädchen tanzt gern, aber nicht mit Andrés."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Este es el río donde mi abuelo pescaba.",
+   "options": [
+    "Das ist der Fluss, wo mein Opa fischte.",
+    "Das ist der Fluss, den mein Opa liebte.",
+    "Mein Opa hat in diesem Fluss gebadet."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Das ist der Strand, wo wir uns kennengelernt haben.",
+   "es": "Esta es la playa ___ nos conocimos.",
+   "options": [
+    "donde",
+    "que",
+    "lo que"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Deine Schwiegermutter fragt, was du brauchst.",
+   "speaker": "Rosa",
+   "prompt": "¿Necesitas algo, mijo?",
+   "accepted": [
+    "lo que necesito",
+    "todo lo que",
+    "lo que me hace falta"
+   ],
+   "tip": "Zum Beispiel: No, gracias, Rosa. Tengo todo lo que necesito.",
+   "female": true
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Das ist die Küche, wo Rosa Arepas macht.",
+   "es": "Esta es la cocina donde Rosa hace arepas.",
+   "note": "🔁 Lektion 37 + 45"
+  },
+  {
+   "type": "practice",
+   "de": "Der Freund, der in Caracas wohnte, ist nach Spanien gezogen.",
+   "es": "El amigo que vivía en Caracas se mudó a España.",
+   "note": "🔁 Lektion 39 + 45"
+  },
+  {
+   "type": "practice",
+   "de": "Was mir am besten gefallen hat, waren die Berge.",
+   "es": "Lo que más me gustó fueron las montañas.",
+   "note": "🔁 Lektion 38 + 45"
+  },
+  {
+   "type": "practice",
+   "de": "Wenn du kommst, zeige ich dir den Ort, wo ich geboren bin.",
+   "es": "Cuando vengas, te enseño el lugar donde nací.",
+   "note": "🔁 Lektion 43 + 45"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "La señora vende arepas. La señora es amable.",
+   "task": "Mach einen Satz daraus, mit que.",
+   "es": "La señora que vende arepas es amable.",
+   "de": "Die Frau, die Arepas verkauft, ist nett."
+  },
+  {
+   "type": "transform",
+   "from": "Vivo en esta casa.",
+   "task": "Fang an mit „Das ist das Haus …“",
+   "es": "Esta es la casa donde vivo.",
+   "de": "Das ist das Haus, wo ich wohne."
+  },
+  {
+   "type": "transform",
+   "from": "Lo que más me gusta es la comida.",
+   "task": "Sag stattdessen, was dir am wenigsten gefällt.",
+   "es": "Lo que menos me gusta es la comida.",
+   "de": "Was mir am wenigsten gefällt, ist das Essen."
+  },
+  {
+   "type": "transform",
+   "from": "Me regalaste un libro. Es muy bueno.",
+   "task": "Mach einen Satz daraus: Das Buch, das …",
+   "es": "El libro que me regalaste es muy bueno.",
+   "de": "Das Buch, das du mir geschenkt hast, ist sehr gut."
+  },
+  {
+   "type": "transform",
+   "from": "No entiendo lo que dices.",
+   "task": "Sprich mit usted.",
+   "es": "No entiendo lo que dice.",
+   "de": "Ich verstehe nicht, was Sie sagen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Carmen sieht ein Foto auf deinem Handy.",
+   "speaker": "Carmen",
+   "prompt": "¿Y quién es la señora que está contigo?",
+   "accepted": [
+    "la persona que",
+    "la senora que",
+    "que mas quiero",
+    "que vive",
+    "que esta",
+    "que trabaja"
+   ],
+   "tip": "Zum Beispiel: Es mi mamá. Es la persona que más quiero.",
+   "female": true
+  },
+  {
+   "type": "speak",
+   "situation": "Zeig Carmen drei Fotos: eine Person, einen Ort und etwas, das dir gefällt. Benutze que, donde und lo que.",
+   "checks": [
+    {
+     "label": "Person mit que",
+     "keywords": [
+      "que esta",
+      "que vive",
+      "que trabaja",
+      "que es",
+      "la persona que",
+      "el senor que",
+      "la senora que"
+     ]
+    },
+    {
+     "label": "Ort mit donde",
+     "keywords": [
+      "donde"
+     ]
+    },
+    {
+     "label": "Was dir gefällt",
+     "keywords": [
+      "lo que mas me gusta",
+      "lo que me gusta",
+      "lo que menos"
+     ]
+    }
+   ],
+   "example": "Mira, la señora que está a la derecha es mi mamá. Esta es la casa donde vivíamos en Graz. Y esto es lo que más me gusta de Viena: los cafés."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "que",
+     "de": "der, die, das (Bindewort)"
+    },
+    {
+     "es": "donde",
+     "de": "wo"
+    },
+    {
+     "es": "lo que",
+     "de": "das, was"
+    },
+    {
+     "es": "lo que más me gusta",
+     "de": "was mir am besten gefällt"
+    },
+    {
+     "es": "lo que menos me gusta",
+     "de": "was mir am wenigsten gefällt"
+    },
+    {
+     "es": "la suegra",
+     "de": "die Schwiegermutter"
+    },
+    {
+     "es": "el suegro",
+     "de": "der Schwiegervater"
+    },
+    {
+     "es": "nacer",
+     "de": "geboren werden"
+    },
+    {
+     "es": "regalar",
+     "de": "schenken"
+    },
+    {
+     "es": "el libro",
+     "de": "das Buch"
+    },
+    {
+     "es": "el primo, la prima",
+     "de": "der Cousin, die Cousine"
+    },
+    {
+     "es": "la muchacha",
+     "de": "das Mädchen, die junge Frau"
+    },
+    {
+     "es": "la gorra",
+     "de": "die Kappe"
+    },
+    {
+     "es": "el río",
+     "de": "der Fluss"
+    },
+    {
+     "es": "pescar",
+     "de": "fischen"
+    },
+    {
+     "es": "justo",
+     "de": "genau"
+    },
+    {
+     "es": "el granero",
+     "de": "die Kornkammer"
+    },
+    {
+     "es": "la cachapa",
+     "de": "Maisfladen mit Käse",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Las fotos",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas zeigt Carmen auf dem Handy Fotos von der Reise.",
+   "voices": {
+    "Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Carmen",
+     "es": "¡A ver las fotos! ¿Dónde es esto?",
+     "de": "Lass mal die Fotos sehen! Wo ist das?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es el pueblo donde nació Rosa. Es muy pequeño, pero bellísimo.",
+     "de": "Das ist das Dorf, wo Rosa geboren wurde. Sehr klein, aber wunderschön."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y el señor que está con ella?",
+     "de": "Und der Mann, der bei ihr ist?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Es el tío Ramón, el que hace el mejor queso de la zona.",
+     "de": "Das ist Onkel Ramón, der den besten Käse der Gegend macht."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¡Qué bello! ¿Y qué es lo que más te gustó del viaje?",
+     "de": "Wie schön! Und was hat dir an der Reise am besten gefallen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Lo que más me gustó fue la gente. Todos me trataron como de la familia.",
+     "de": "Was mir am besten gefallen hat, waren die Menschen. Alle haben mich wie ein Familienmitglied behandelt."
+    },
+    {
+     "speaker": "Carmen",
+     "es": "¿Y lo que menos te gustó?",
+     "de": "Und was hat dir am wenigsten gefallen?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡El calor! En Acarigua a mediodía no se puede caminar.",
+     "de": "Die Hitze! In Acarigua kann man mittags nicht spazieren gehen."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Wer ist der Mann auf dem Foto mit Rosa?",
+   "options": [
+    "Onkel Ramón, der den besten Käse macht",
+    "Rosas Bruder aus Caracas",
+    "Der Nachbar, der Arepas verkauft"
+   ],
+   "answer": 0,
+   "explanation": "„Es el tío Ramón, el que hace el mejor queso de la zona.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas am wenigsten gefallen?",
+   "options": [
+    "Die Hitze",
+    "Das Essen",
+    "Die lange Busfahrt"
+   ],
+   "answer": 0,
+   "explanation": "„¡El calor!“"
+  }
+ ]
+}

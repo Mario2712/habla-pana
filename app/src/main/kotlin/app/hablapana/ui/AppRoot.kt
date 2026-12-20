@@ -34,6 +34,14 @@ sealed interface Screen {
     data object Dictation : Screen
     data object Speaking : Screen
     data object Stats : Screen
+    data object Grammar : Screen
+    data class Topic(val id: String) : Screen
+    data object Verbs : Screen
+    data class VerbPage(val infinitive: String) : Screen
+    data object Conjugation : Screen
+    data object Training : Screen
+    data class ChapterTest(val chapter: String) : Screen
+    data class TrainingRound(val kind: String) : Screen
     data class Story(val id: String) : Screen
     data class Scene(val id: String) : Screen
     data object Book : Screen
@@ -56,7 +64,7 @@ fun AppRoot(app: HablaApp) {
 
 @Composable
 private fun AppContent(app: HablaApp) {
-    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    val screenState = remember { mutableStateOf<Screen>(Screen.Home) }
     val progress by app.progress.state.collectAsState()
     LaunchedEffect(progress.settings) { app.speaker.apply(progress.settings) }
     val context = LocalContext.current
@@ -71,7 +79,17 @@ private fun AppContent(app: HablaApp) {
             }
         }
     }
-    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; else -> Screen.Home } }
+    val attempts: (String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit = remember {
+        { es, de, r -> app.progress.update { it.withAttempt(es, de, r.verdict, r.heard) } }
+    }
+    androidx.compose.runtime.CompositionLocalProvider(LocalAttempts provides attempts) { Screens(app, screenState) }
+}
+
+@Composable
+private fun Screens(app: HablaApp, screenState: androidx.compose.runtime.MutableState<Screen>) {
+    var screen by screenState
+    val progress by app.progress.state.collectAsState()
+    BackHandler(enabled = screen != Screen.Home) { screen = when (screen) { is Screen.Scene -> Screen.Scenes; is Screen.Story -> Screen.Stories; is Screen.Topic, Screen.Verbs, Screen.Conjugation -> Screen.Grammar; is Screen.VerbPage -> Screen.Verbs; is Screen.TrainingRound -> Screen.Training; else -> Screen.Home } }
     val home = { screen = Screen.Home }
 
     when (val s = screen) {
@@ -87,6 +105,9 @@ private fun AppContent(app: HablaApp) {
             openDictation = { screen = Screen.Dictation },
             openSpeaking = { screen = Screen.Speaking },
             openStats = { screen = Screen.Stats },
+            openGrammar = { screen = Screen.Grammar },
+            openTraining = { screen = Screen.Training },
+            openChapterTest = { screen = Screen.ChapterTest(it) },
             openReview = { screen = Screen.Review },
             openSettings = { screen = Screen.Settings },
             openBook = { screen = Screen.Book },
@@ -97,7 +118,8 @@ private fun AppContent(app: HablaApp) {
             val lesson = app.lessons.byId(s.id)
             if (lesson == null) LaunchedEffect(s) { screen = Screen.Home } else {
                 StudyTimer(app)
-                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) })
+                LessonTimer(app, lesson.id)
+                LessonScreen(app, lesson, onExit = home, onExercises = { screen = Screen.Exercises(s.id) }, navigate = { screen = it })
             }
         }
         is Screen.Exercises -> {
@@ -121,6 +143,41 @@ private fun AppContent(app: HablaApp) {
             SpeakingScreen(app, onBack = home)
         }
         Screen.Stats -> StatsScreen(app, onBack = home)
+        Screen.Grammar -> GrammarCornerScreen(
+            app,
+            openTopic = { screen = Screen.Topic(it) },
+            openVerbs = { screen = Screen.Verbs },
+            openTrainer = { screen = Screen.Conjugation },
+            openBook = { screen = Screen.Book },
+            onBack = home,
+        )
+        is Screen.Topic -> {
+            val topic = app.grammar.topic(s.id)
+            if (topic == null) LaunchedEffect(s) { screen = Screen.Grammar } else {
+                GrammarTopicScreen(app, topic, openLesson = { screen = Screen.Lesson(it) }, onBack = { screen = Screen.Grammar })
+            }
+        }
+        Screen.Verbs -> VerbsScreen(app, openVerb = { screen = Screen.VerbPage(it) }, onBack = { screen = Screen.Grammar })
+        is Screen.VerbPage -> {
+            val verb = app.grammar.verb(s.infinitive)
+            if (verb == null) LaunchedEffect(s) { screen = Screen.Verbs } else VerbScreen(app, verb, onBack = { screen = Screen.Verbs })
+        }
+        is Screen.ChapterTest -> {
+            StudyTimer(app)
+            val chapterLessons = app.lessons.all.filter { it.chapter == s.chapter }
+            ChapterTestScreen(app, s.chapter, chapterLessons, onExit = home)
+        }
+        Screen.Training -> TrainingScreen(app, openRound = { screen = Screen.TrainingRound(it) }, onBack = home)
+        is Screen.TrainingRound -> {
+            StudyTimer(app)
+            val kind = TRAINING_KINDS.firstOrNull { it.id == s.kind }
+            TrainingRoundScreen(app, s.kind, "${kind?.icon ?: "🎯"} ${kind?.title ?: "Training"}",
+                progress.reachedLesson(app.lessons.all).coerceAtLeast(1), onExit = { screen = Screen.Training })
+        }
+        Screen.Conjugation -> {
+            StudyTimer(app)
+            ConjugationScreen(app, progress.reachedLesson(app.lessons.all).coerceAtLeast(2), onExit = { screen = Screen.Grammar })
+        }
         Screen.Shadow -> {
             StudyTimer(app)
             val done = app.lessons.everything.filter { progress.isCompleted(it.id) }
@@ -158,6 +215,18 @@ private fun AppContent(app: HablaApp) {
 }
 
 /** Zählt die Zeit, solange eine Lektion oder Wiederholung offen ist. */
+/** Misst die Zeit in einer Lektion, damit die Zeitangaben zu deinem Tempo passen. */
+@Composable
+private fun LessonTimer(app: HablaApp, lessonId: String) {
+    DisposableEffect(lessonId) {
+        val start = System.currentTimeMillis()
+        onDispose {
+            val seconds = (System.currentTimeMillis() - start) / 1000
+            app.progress.update { it.withLessonTime(lessonId, seconds) }
+        }
+    }
+}
+
 @Composable
 private fun StudyTimer(app: HablaApp) {
     DisposableEffect(Unit) {

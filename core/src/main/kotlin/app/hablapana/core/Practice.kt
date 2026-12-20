@@ -47,6 +47,8 @@ object SpeakingTests {
             listOf("Deberías …", "Te recomiendo …", "¡Ojalá …!", "¡Que …!", "El próximo año …")),
         SpeakingPrompt(8, "Gefühle, Natur und Abschluss", 40, "Wie hat sich dein Spanisch verändert? Was fühlst du, und was planst du?",
             listOf("Hace un año …", "Ya no …", "Todavía …", "Estoy muy …", "Algún día …")),
+        SpeakingPrompt(9, "Gespräche meistern", 48, "Erzähl ein Gespräch nach: was jemand gesagt hat, wie du reagiert hast und was du tust, wenn es wieder passiert.",
+            listOf("Me dijo que …", "¡No me digas!", "¿Quieres decir que …?", "Cuando …", "Se me olvidó …")),
     )
 
     fun isUnlocked(prompt: SpeakingPrompt, progress: Progress, lessons: List<Lesson>): Boolean =

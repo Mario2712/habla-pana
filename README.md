@@ -38,3 +38,8 @@ Damit jede Version über die vorige installiert werden kann, wird immer mit dems
 signiert. Er liegt nicht im Repository, sondern in den GitHub-Secrets `SIGNING_KEYSTORE`
 (Schlüsseldatei als Base64) und `SIGNING_PASSWORD` (Settings → Secrets and variables → Actions).
 Bewahre eine Kopie davon sicher auf: Ohne ihn lassen sich keine Updates mehr installieren.
+
+## Konzept und neue Sprachen
+
+Wie die App aufgebaut ist und warum sie funktioniert, steht in [docs/KONZEPT.md](docs/KONZEPT.md).
+Wer auf dieser Basis eine App für eine andere Sprache bauen will, folgt [docs/NEUE-SPRACHE.md](docs/NEUE-SPRACHE.md).

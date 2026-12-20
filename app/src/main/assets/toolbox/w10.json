@@ -1,0 +1,234 @@
+{
+ "id": "w10",
+ "number": 110,
+ "after": 20,
+ "title": "Escuchar Venezuela",
+ "subtitle": "Hören: wie man in Venezuela wirklich spricht",
+ "minutes": 8,
+ "cover": "🇻🇪",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich erkenne das gehauchte s.",
+  "Ich verstehe verschluckte Silben wie pa' und 'tá bien.",
+  "Ich kann höflich um langsameres Sprechen bitten."
+ ],
+ "homework": "Hör deiner Frau zu, wenn sie mit ihrer Familie telefoniert. Zähl, wie oft du pa', 'tá oder ¿qué más? hörst.",
+ "travel": [],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Das gehauchte S",
+   "text": "Typisch Karibik"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „"
+    },
+    {
+     "es": "¿Cómo estás?"
+    },
+    {
+     "de": "“ klingt wie „"
+    },
+    {
+     "es": "¿cómo ehtá?"
+    },
+    {
+     "de": "“, „los dos“ wie „loh doh“."
+    },
+    {
+     "de": "Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "quiz",
+   "question": "Du hörst „¿cómo ehtá?“. Was ist gemeint?",
+   "options": [
+    "¿Cómo estás? mit gehauchtem s",
+    "Ein ganz anderes Wort aus der Karibik",
+    "Ein Fehler, so sagt man es nicht"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "quiz",
+   "question": "Du hörst „loh doh“. Was ist gemeint?",
+   "options": [
+    "los dos (die beiden)",
+    "lo do (ein Ausruf beim Tanzen)",
+    "los ojos (die Augen)"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "section",
+   "title": "Verschluckte Silben",
+   "text": "Schnell gesprochen"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Silben fallen weg"
+    },
+    {
+     "es": "para, pa'."
+    },
+    {
+     "es": "nada, na'."
+    },
+    {
+     "es": "está bien, 'tá bien."
+    },
+    {
+     "es": "¡Vamos pa' la playa!"
+    },
+    {
+     "es": "¡Na' guará!"
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Lass uns an den Strand fahren!",
+   "es": "¡Vamos pa' la playa!",
+   "alt": [
+    "¡Vamos para la playa!",
+    "Vamos a la playa."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ist gut.",
+   "es": "Está bien.",
+   "alt": [
+    "Tá bien."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wow!",
+   "es": "¡Na' guará!",
+   "alt": [
+    "¡Nada guará!"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Typische Wörter",
+   "text": "Was du ständig hören wirst"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Diese Wörter hörst du in Venezuela ständig"
+    },
+    {
+     "es": "¿Qué más? ¡Chévere! Pana, chamo, ahorita."
+    },
+    {
+     "de": "Ahorita heißt übrigens nicht sofort, sondern gleich, irgendwann bald."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Was gibt's?",
+   "es": "¿Qué más?"
+  },
+  {
+   "type": "practice",
+   "de": "Super!",
+   "es": "¡Chévere!"
+  },
+  {
+   "type": "practice",
+   "de": "Kumpel",
+   "es": "pana"
+  },
+  {
+   "type": "practice",
+   "de": "gleich",
+   "es": "ahorita"
+  },
+  {
+   "type": "practice",
+   "de": "Was für ein Mist!",
+   "es": "¡Qué vaina!"
+  },
+  {
+   "type": "quiz",
+   "question": "Was heißt „ahorita“ in Venezuela?",
+   "options": [
+    "gleich, irgendwann bald",
+    "sofort, genau jetzt",
+    "nie"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "section",
+   "title": "Nachfragen",
+   "text": "Wenn es zu schnell geht"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Man spricht schnell. Nachfragen ist völlig normal und freundlich"
+    },
+    {
+     "es": "¿Puedes hablar más despacio?"
+    },
+    {
+     "es": "¿Me lo puedes repetir?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du langsamer sprechen?",
+   "es": "¿Puedes hablar más despacio?"
+  },
+  {
+   "type": "practice",
+   "de": "Wie bitte?",
+   "es": "¿Cómo?"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du das wiederholen?",
+   "es": "¿Me lo puedes repetir?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich verstehe nicht gut.",
+   "es": "No entiendo bien."
+  },
+  {
+   "type": "practice",
+   "de": "Was heißt „vaina“?",
+   "es": "¿Qué significa vaina?"
+  },
+  {
+   "type": "listen",
+   "es": "Chamo, ¿qué más? ¿Vamos pa' la playa ahorita?",
+   "options": [
+    "Hey, was geht? Fahren wir gleich an den Strand?",
+    "Kumpel, wir fahren nie an den Strand.",
+    "Was kostet der Strand?"
+   ],
+   "answer": 0
+  }
+ ],
+ "exercises": []
+}

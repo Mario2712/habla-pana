@@ -3,7 +3,7 @@
  "number": 37,
  "title": "¡A cocinar!",
  "subtitle": "Arepas kochen mit Rosa",
- "minutes": 20,
+ "minutes": 31,
  "cover": "🫓",
  "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
  "goals": [
@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -118,9 +119,14 @@
    "es": "En Navidad se come hallaca."
   },
   {
-   "type": "practice",
-   "de": "Schick mir eine Sprachnachricht.",
-   "es": "Mándame un audio."
+   "type": "listen",
+   "es": "Mándame un audio.",
+   "options": [
+    "Schick mir eine Sprachnachricht.",
+    "Fertig!",
+    "Die Arepas deiner Mama sind die besten."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -573,8 +579,8 @@
    "es": "Primero se mezcla la harina con el agua y la sal. Luego se amasa bien.",
    "options": [
     "Zuerst mischt man Mehl mit Wasser und Salz. Dann knetet man gut.",
-    "Zuerst knetet man, dann gibt man Salz dazu.",
-    "Man braucht kein Wasser."
+    "Zuerst knetet man den Teig. Dann gibt man Mehl und Salz dazu.",
+    "Zuerst mischt man Mehl mit Öl. Dann gibt man kein Wasser dazu."
    ],
    "answer": 0
   },
@@ -674,8 +680,8 @@
    "es": "Mezcla dos tazas de harina con agua y un poco de sal.",
    "options": [
     "Misch zwei Tassen Mehl mit Wasser und etwas Salz.",
-    "Misch zwei Löffel Salz mit Öl.",
-    "Back zwei Arepas mit Käse."
+    "Misch zwei Löffel Salz mit Öl und etwas Mehl.",
+    "Misch zwei Tassen Wasser mit Käse und Salz."
    ],
    "answer": 0
   },
@@ -945,6 +951,15 @@
     {
      "es": "hueco / hueca",
      "de": "hohl"
+    },
+    {
+     "es": "la sartén",
+     "de": "die Pfanne"
+    },
+    {
+     "es": "estar listo / lista",
+     "de": "fertig sein",
+     "note": "La arepa está lista."
     }
    ]
   },
@@ -1030,7 +1045,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Buen provecho! Lektion 37 ist geschafft."
+     "es": "¡Buen provecho!"
+    },
+    {
+     "de": "Lektion 37 ist geschafft."
     },
     {
      "de": "Du verstehst Rezepte und erklärst selbst, wie man kocht."

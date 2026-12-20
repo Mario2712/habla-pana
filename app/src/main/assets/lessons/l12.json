@@ -3,7 +3,7 @@
  "number": 12,
  "title": "¿Puedes?",
  "subtitle": "Einladen, zusagen, absagen",
- "minutes": 20,
+ "minutes": 28,
  "cover": "🎬",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
  "goals": [
@@ -117,7 +117,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -125,9 +126,14 @@
    "es": "Me levanto a las siete."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Wann gehst du ins Bett?",
-   "es": "¿A qué hora te acuestas?"
+   "es": "¿A qué hora te acuestas?",
+   "extra": [
+    "media",
+    "otro"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -135,9 +141,14 @@
    "es": "Esta noche voy a bailar."
   },
   {
-   "type": "practice",
-   "de": "Gehen wir an den Strand?",
-   "es": "¿Vamos a la playa?"
+   "type": "listen",
+   "es": "¿Vamos a la playa?",
+   "options": [
+    "Gehen wir an den Strand?",
+    "Kannst du um halb acht?",
+    "Ich muss arbeiten."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -505,8 +516,8 @@
    "es": "No puedo, tengo que trabajar.",
    "options": [
     "Ich kann nicht, ich muss arbeiten.",
-    "Ich will nicht arbeiten.",
-    "Ich kann arbeiten."
+    "Ich will nicht, ich muss nicht arbeiten.",
+    "Ich kann, aber ich muss erst arbeiten."
    ],
    "answer": 0
   },
@@ -930,7 +941,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 12 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 12 ist geschafft!"
     },
     {
      "de": "Du lädst ein, sagst zu oder höflich ab."

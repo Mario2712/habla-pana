@@ -65,9 +65,8 @@ object Scenes {
         var best: Int? = null
         var bestScore = 0
         for (h in heard) {
-            val text = " " + AnswerMatcher.normalize(h) + " "
             node.options.forEachIndexed { i, o ->
-                val hits = o.keywords.count { k -> matches(text, k) }
+                val hits = o.keywords.count { k -> AnswerMatcher.hasKeyword(h, k) }
                 val close = AnswerMatcher.check(listOf(h), listOf(o.example)).verdict == AnswerMatcher.Verdict.CORRECT
                 val score = hits + if (close) 10 else 0
                 if (score > bestScore) { best = i; bestScore = score }
@@ -75,13 +74,6 @@ object Scenes {
             if (best != null) return best
         }
         return node.options.indexOfFirst { it.keywords.isEmpty() }.takeIf { it >= 0 }
-    }
-
-    private fun matches(text: String, keyword: String): Boolean {
-        val prefix = keyword.endsWith("*")
-        val k = AnswerMatcher.normalize(keyword.removeSuffix("*"))
-        if (k.isEmpty()) return false
-        return if (prefix) text.contains(" $k") else text.contains(" $k ")
     }
 
     /** Prüft eine Szene: alle Ziele vorhanden, alles erreichbar, jedes Beispiel wird richtig erkannt. */

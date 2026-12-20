@@ -3,7 +3,7 @@
  "number": 10,
  "title": "Voy a la playa",
  "subtitle": "Wohin? Und was hast du vor?",
- "minutes": 20,
+ "minutes": 29,
  "cover": "🏖️",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
  "goals": [
@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "¿Qué hora es?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Es ist halb vier.",
-   "es": "Son las tres y media."
+   "es": "Son las tres y media.",
+   "extra": [
+    "la",
+    "café"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "El sábado me gusta bailar."
   },
   {
-   "type": "practice",
-   "de": "Um wie viel Uhr arbeitest du?",
-   "es": "¿A qué hora trabajas?"
+   "type": "listen",
+   "es": "¿A qué hora trabajas?",
+   "options": [
+    "Ich gehe an den Strand.",
+    "Um wie viel Uhr arbeitest du?",
+    "Es ist halb vier."
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -434,7 +445,10 @@
   {
    "type": "practice",
    "de": "Was wirst du machen?",
-   "es": "¿Qué vas a hacer?"
+   "es": "¿Qué vas a hacer?",
+   "alt": [
+    "¿Qué harás?"
+   ]
   },
   {
    "type": "practice",
@@ -473,7 +487,13 @@
      "es": "esta noche."
     },
     {
-     "de": "Und Achtung: mañana heißt auch Vormittag."
+     "de": "Und Achtung:"
+    },
+    {
+     "es": "mañana"
+    },
+    {
+     "de": "heißt auch Vormittag."
     },
     {
      "es": "Mañana por la mañana:"
@@ -649,6 +669,31 @@
     }
    ],
    "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "el mercado",
+     "de": "der Markt"
+    },
+    {
+     "es": "la playa",
+     "de": "der Strand"
+    },
+    {
+     "es": "hoy",
+     "de": "heute"
+    },
+    {
+     "es": "mañana",
+     "de": "morgen"
+    },
+    {
+     "es": "esta noche",
+     "de": "heute Abend"
+    }
+   ]
   },
   {
    "type": "section",
@@ -926,7 +971,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 10 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 10 ist geschafft!"
     },
     {
      "de": "Du sagst, wohin du gehst. Und was du vorhast."

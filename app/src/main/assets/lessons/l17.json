@@ -3,7 +3,7 @@
  "number": 17,
  "title": "¿Me lleva?",
  "subtitle": "Taxi und Bus",
- "minutes": 20,
+ "minutes": 28,
  "cover": "🚕",
  "chapter": "Kapitel 4 · Unterwegs",
  "goals": [
@@ -110,7 +110,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -118,9 +119,14 @@
    "es": "¿Me puede ayudar?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Rechts. Links. Geradeaus.",
-   "es": "A la derecha. A la izquierda. Derecho."
+   "es": "A la derecha. A la izquierda. Derecho.",
+   "extra": [
+    "tengo",
+    "es"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -128,9 +134,14 @@
    "es": "¿A qué hora?"
   },
   {
-   "type": "practice",
-   "de": "Was kostet das?",
-   "es": "¿Cuánto cuesta?"
+   "type": "listen",
+   "es": "¿Cuánto cuesta?",
+   "options": [
+    "Was kostet das?",
+    "Halten Sie hier, bitte. Wie viel macht das?",
+    "Gestern bin ich mit dem Bus nach Mérida gefahren."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -500,8 +511,8 @@
    "es": "El bus para Mérida sale a las nueve y llega a las cinco.",
    "options": [
     "Der Bus nach Mérida fährt um neun ab und kommt um fünf an.",
-    "Der Bus nach Mérida kostet neun.",
-    "Der Bus kommt um neun an."
+    "Der Bus nach Mérida fährt um fünf ab und kommt um neun an.",
+    "Der Bus nach Mérida kostet neun Dollar und fährt um fünf."
    ],
    "answer": 0
   },
@@ -611,8 +622,8 @@
    "es": "Siga derecho y en la esquina gire a la derecha.",
    "options": [
     "Fahren Sie geradeaus und an der Ecke rechts ab.",
-    "Halten Sie an der Ecke rechts.",
-    "Fahren Sie links und warten Sie."
+    "Halten Sie an der Ecke und biegen Sie links ab.",
+    "Fahren Sie rechts und warten Sie an der Ecke."
    ],
    "answer": 0
   },
@@ -936,7 +947,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 17 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 17 ist geschafft."
     },
     {
      "de": "Du fährst Taxi, kaufst Bustickets und sagst, wo's langgeht."

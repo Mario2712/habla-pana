@@ -3,7 +3,7 @@
  "number": 11,
  "title": "Mi rutina",
  "subtitle": "Tagesablauf",
- "minutes": 20,
+ "minutes": 28,
  "cover": "🌅",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
  "goals": [
@@ -95,7 +95,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -103,9 +104,14 @@
    "es": "¿Adónde vas?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich gehe zum Markt.",
-   "es": "Voy al mercado."
+   "es": "Voy al mercado.",
+   "extra": [
+    "ducho",
+    "siete"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -113,9 +119,14 @@
    "es": "Mañana voy a trabajar."
   },
   {
-   "type": "practice",
-   "de": "Es ist halb neun.",
-   "es": "Son las ocho y media."
+   "type": "listen",
+   "es": "Son las ocho y media.",
+   "options": [
+    "Es ist halb neun.",
+    "Ich esse um eins zu Mittag.",
+    "Ich esse um eins zu Mittag, aber heute habe ich viel Arbeit."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -654,11 +665,11 @@
    "type": "quiz",
    "question": "Was bekommst du in Kolumbien, wenn du „un tinto“ bestellst?",
    "options": [
-    "Rotwein",
     "Einen kleinen schwarzen Kaffee",
-    "Tee"
+    "Ein Glas Rotwein zum Essen",
+    "Einen Tee mit etwas Zucker"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "In Kolumbien ist „tinto“ schwarzer Kaffee."
   },
   {
@@ -935,8 +946,8 @@
    "question": "Wann steht Andrés auf?",
    "options": [
     "Um halb sechs",
-    "Um acht",
-    "Um sieben"
+    "Um halb acht",
+    "Um sieben Uhr"
    ],
    "answer": 0,
    "explanation": "„A las cinco y media.“"
@@ -956,7 +967,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 11 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 11 ist geschafft!"
     },
     {
      "de": "Du erzählst von deinem ganzen Tag. Vom Aufstehen bis ins Bett."

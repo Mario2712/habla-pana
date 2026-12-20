@@ -1,5 +1,6 @@
 package app.hablapana.audio
 
+import app.hablapana.core.Language
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
@@ -51,7 +52,7 @@ class Listener(private val context: Context) {
         })
         val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
             putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "es-US")
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, Language.current.recognizerLocale)
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
             putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
             if (longForm) {

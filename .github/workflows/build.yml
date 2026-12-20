@@ -133,7 +133,11 @@ jobs:
   emulator-test:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [34, 36]
     steps:
       - uses: actions/checkout@v5
 
@@ -157,9 +161,9 @@ jobs:
       - name: Rauchtest im Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
-          script: bash tools/ci/smoke.sh release.apk debug.apk old.apk
+          script: API=${{ matrix.api }} bash tools/ci/smoke.sh release.apk debug.apk ${{ matrix.api == 34 && 'old.apk' || '' }}

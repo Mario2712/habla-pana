@@ -3,7 +3,7 @@
  "number": 16,
  "title": "La posada",
  "subtitle": "Unterkunft",
- "minutes": 20,
+ "minutes": 29,
  "cover": "🏨",
  "chapter": "Kapitel 4 · Unterwegs",
  "goals": [
@@ -109,7 +109,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -117,9 +118,14 @@
    "es": "Vengo de Viena."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich bleibe zwei Wochen.",
-   "es": "Me quedo dos semanas."
+   "es": "Me quedo dos semanas.",
+   "extra": [
+    "salida",
+    "wifi"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -127,9 +133,14 @@
    "es": "¿Dónde está la salida?"
   },
   {
-   "type": "practice",
-   "de": "Kannst du langsamer sprechen?",
-   "es": "¿Puedes hablar más despacio?"
+   "type": "listen",
+   "es": "¿Puedes hablar más despacio?",
+   "options": [
+    "Haben Sie WLAN?",
+    "Kannst du langsamer sprechen?",
+    "Es gibt kein warmes Wasser."
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -480,8 +491,8 @@
    "es": "El desayuno es de siete a diez.",
    "options": [
     "Das Frühstück ist von sieben bis zehn.",
-    "Das Frühstück kostet zehn.",
-    "Das Abendessen ist um sieben."
+    "Das Frühstück kostet sieben bis zehn.",
+    "Das Abendessen ist von sieben bis zehn."
    ],
    "answer": 0
   },
@@ -561,7 +572,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Steckdosen! In Venezuela, Kolumbien und Mexiko gibt es 110 bis 120 Volt."
+     "de": "Steckdosen! In Venezuela, Kolumbien und Mexiko gibt es etwa 110 bis 127 Volt."
     },
     {
      "de": "Und flache Stecker wie in den USA."
@@ -593,7 +604,13 @@
      "de": "Bei Älteren, im Amt, im Hotel."
     },
     {
-     "de": "Und wenn jemand sagt: ¡Tutéame!, heißt das: Sag du zu mir!"
+     "de": "Und wenn jemand sagt."
+    },
+    {
+     "es": "¡Tutéame!"
+    },
+    {
+     "de": "heißt das: Sag du zu mir!"
     }
    ],
    "badge": "🌎 Gut zu wissen"
@@ -608,8 +625,8 @@
    "es": "La habitación doble cuesta cuarenta dólares la noche, con desayuno.",
    "options": [
     "Das Doppelzimmer kostet 40 Dollar pro Nacht, mit Frühstück.",
-    "Das Einzelzimmer kostet 14 Dollar.",
-    "Das Frühstück kostet 40 Dollar."
+    "Das Einzelzimmer kostet 14 Dollar pro Nacht, ohne Frühstück.",
+    "Das Frühstück kostet 40 Dollar, das Zimmer ist inklusive."
    ],
    "answer": 0
   },
@@ -868,6 +885,11 @@
      "es": "la posada",
      "de": "kleines Gästehaus",
      "note": "Venezuela"
+    },
+    {
+     "es": "¿cuál?",
+     "de": "welcher, welche, welches",
+     "note": "¿Cuál es la clave del wifi?"
     }
    ]
   },
@@ -943,7 +965,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 16 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 16 ist geschafft."
     },
     {
      "de": "Du checkst ein, fragst höflich nach und meldest Probleme."

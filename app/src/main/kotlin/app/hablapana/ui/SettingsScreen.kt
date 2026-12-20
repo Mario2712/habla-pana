@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.app.TimePickerDialog
 import android.os.Build
@@ -108,7 +109,7 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                 } else null,
             )
             VoiceCard(
-                title = "Spanische Stimme",
+                title = Language.current.voiceTitle,
                 options = voices[Lang.ES].orEmpty(),
                 selected = settings.spanishVoice,
                 onSelect = { name ->
@@ -121,7 +122,7 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
                 rate = rateEs,
                 onRate = { rateEs = it; app.speaker.rate = it },
                 onRateDone = { app.progress.update { p -> p.copy(settings = p.settings.copy(speechRate = rateEs)) } },
-                warning = if (voice == null) "Keine spanische Stimme gefunden. Installiere unter „Weitere Stimmen“ Spanisch (USA oder Mexiko)." else null,
+                warning = if (voice == null) Language.current.voiceMissing else null,
             )
             SmallButton("Weitere Stimmen installieren", {
                 runCatching {
@@ -134,6 +135,9 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
             }
             SwitchRow("Übersetzung in Dialogen sofort zeigen", "Sonst erst auf Knopfdruck.", settings.showTranslations) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(showTranslations = v)) }
+            }
+            SwitchRow("Lösung zuerst nur hören", "Bei Sprechübungen kommt die Lösung erst als Ton, den Text zeigt ein Antippen. Trainiert das Hörverstehen.", settings.listenFirst) { v ->
+                app.progress.update { it.copy(settings = it.settings.copy(listenFirst = v)) }
             }
             SwitchRow("Alle Lektionen freischalten", "Zum Vorausschauen oder Testen.", settings.unlockAll) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(unlockAll = v)) }
@@ -150,8 +154,8 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
     }
 }
 
-private const val SAMPLE_DE = "Hallo! Schön, dass du da bist. Heute gehen wir mit Andrés in die Arepera und bestellen Frühstück."
-private const val SAMPLE_ES = "¡Epa, pana! ¿Qué más? Quiero una arepa de queso y un marrón, por favor."
+private val SAMPLE_DE = Language.current.sampleGerman
+private val SAMPLE_ES = Language.current.sampleTarget
 
 /**
  * Kompakte Stimmenauswahl: mit ‹ › durch die Stimmen blättern (jede wird sofort vorgelesen),

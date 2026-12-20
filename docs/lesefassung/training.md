@@ -1,0 +1,171 @@
+# Training
+
+Zusatzaufgaben. Bitte prüfen: Stimmen Fragen, Formen und Korrekturen?
+
+## Fragen stellen
+
+- ab L1: *Me llamo Lukas.* → Stell die passende Frage → **¿Cómo te llamas?** = Wie heißt du?
+- ab L2: *Soy de Austria.* → Stell die passende Frage → **¿De dónde eres?** = Woher bist du?
+- ab L3: *Quiero un café.* → Stell die passende Frage → **¿Qué quieres?** = Was möchtest du?
+- ab L4: *Mi mamá se llama Rosa.* → Stell die passende Frage → **¿Cómo se llama tu mamá?** = Wie heißt deine Mama?
+- ab L4: *Sí, tengo dos hermanos.* → Stell die passende Frage → **¿Tienes hermanos?** (auch: ¿Cuántos hermanos tienes?) = Hast du Geschwister?
+- ab L5: *Tengo treinta años.* → Stell die passende Frage → **¿Cuántos años tienes?** = Wie alt bist du?
+- ab L5: *Cuesta diez pesos.* → Stell die passende Frage → **¿Cuánto cuesta?** = Was kostet das?
+- ab L6: *El baño está a la derecha.* → Stell die passende Frage → **¿Dónde está el baño?** = Wo ist das Bad?
+- ab L7: *Vivo en Viena.* → Stell die passende Frage → **¿Dónde vives?** = Wo wohnst du?
+- ab L7: *Trabajo en un banco.* → Stell die passende Frage → **¿Dónde trabajas?** = Wo arbeitest du?
+- ab L7: *Soy ingeniero.* → Stell die passende Frage → **¿Qué haces?** (auch: ¿En qué trabajas?) = Was machst du (beruflich)?
+- ab L8: *Me gusta bailar.* → Stell die passende Frage → **¿Qué te gusta?** (auch: ¿Te gusta bailar?) = Was gefällt dir?
+- ab L9: *Son las tres.* → Stell die passende Frage → **¿Qué hora es?** = Wie spät ist es?
+- ab L9: *Trabajo a las ocho.* → Stell die passende Frage → **¿A qué hora trabajas?** = Um wie viel Uhr arbeitest du?
+- ab L10: *Voy al mercado.* → Stell die passende Frage → **¿Adónde vas?** = Wohin gehst du?
+- ab L10: *El sábado voy a bailar.* → Stell die passende Frage → **¿Qué vas a hacer el sábado?** = Was machst du am Samstag?
+- ab L11: *Me levanto a las seis.* → Stell die passende Frage → **¿A qué hora te levantas?** = Um wie viel Uhr stehst du auf?
+- ab L12: *Sí, quiero ir al cine.* → Stell die passende Frage → **¿Quieres ir al cine?** = Willst du ins Kino gehen?
+- ab L13: *Ayer fui a la playa.* → Stell die passende Frage → **¿Adónde fuiste ayer?** (auch: ¿Qué hiciste ayer?) = Wo warst du gestern?
+- ab L13: *Hablé con mi mamá.* → Stell die passende Frage → **¿Con quién hablaste?** = Mit wem hast du gesprochen?
+- ab L15: *Me quedo dos semanas.* → Stell die passende Frage → **¿Cuánto tiempo te quedas?** = Wie lange bleibst du?
+- ab L15: *Vengo de Viena.* → Stell die passende Frage → **¿De dónde vienes?** = Woher kommst du?
+- ab L16: *El desayuno es a las siete.* → Stell die passende Frage → **¿A qué hora es el desayuno?** = Um wie viel Uhr ist das Frühstück?
+- ab L16: *La clave es solysol.* → Stell die passende Frage → **¿Cuál es la clave del wifi?** = Wie ist das WLAN-Passwort?
+- ab L17: *El bus sale a las ocho.* → Stell die passende Frage → **¿A qué hora sale el bus?** = Um wie viel Uhr fährt der Bus?
+- ab L17: *La parada está en la esquina.* → Stell die passende Frage → **¿Dónde está la parada?** = Wo ist die Haltestelle?
+- ab L18: *Le recomiendo el pescado.* → Stell die passende Frage → **¿Qué me recomienda?** = Was empfehlen Sie mir?
+- ab L19: *La camisa cuesta treinta dólares.* → Stell die passende Frage → **¿Cuánto cuesta la camisa?** = Was kostet das Hemd?
+- ab L21: *Hace mucho calor.* → Stell die passende Frage → **¿Qué tiempo hace?** = Wie ist das Wetter?
+- ab L21: *Estoy estudiando.* → Stell die passende Frage → **¿Qué estás haciendo?** = Was machst du gerade?
+- ab L22: *Me duele la cabeza.* → Stell die passende Frage → **¿Qué te duele?** = Was tut dir weh?
+- ab L22: *Desde ayer.* → Stell die passende Frage → **¿Desde cuándo?** = Seit wann?
+- ab L23: *Me robaron el celular.* → Stell die passende Frage → **¿Qué pasó?** (auch: ¿Qué te pasó?) = Was ist passiert?
+- ab L24: *Habla Valentina.* → Stell die passende Frage → **¿Quién habla?** = Wer spricht da?
+- ab L24: *Mi número es cero cuatro catorce …* → Stell die passende Frage → **¿Cuál es tu número?** = Wie ist deine Nummer?
+- ab L25: *Ayer estuve en Mérida.* → Stell die passende Frage → **¿Dónde estuviste ayer?** = Wo warst du gestern?
+- ab L26: *De niño vivía en Linz.* → Stell die passende Frage → **¿Dónde vivías de niño?** = Wo hast du als Kind gewohnt?
+- ab L27: *Andrés es alto y simpático.* → Stell die passende Frage → **¿Cómo es Andrés?** = Wie ist Andrés?
+- ab L28: *Me parece muy bonita.* → Stell die passende Frage → **¿Qué te parece?** = Wie findest du sie?
+- ab L28: *Porque es barato.* → Stell die passende Frage → **¿Por qué?** = Warum?
+- ab L29: *Porque estaba lloviendo.* → Stell die passende Frage → **¿Por qué llegaste tarde?** = Warum bist du zu spät gekommen?
+- ab L31: *Te recomiendo Mérida.* → Stell die passende Frage → **¿Qué me recomiendas?** = Was empfiehlst du mir?
+- ab L33: *Cumplo cuarenta años.* → Stell die passende Frage → **¿Cuántos años cumples?** = Wie alt wirst du?
+- ab L34: *El próximo año viajaré a Venezuela.* → Stell die passende Frage → **¿Qué harás el próximo año?** (auch: ¿Qué vas a hacer el próximo año?) = Was machst du nächstes Jahr?
+- ab L36: *Estoy un poco triste.* → Stell die passende Frage → **¿Cómo te sientes?** (auch: ¿Qué te pasa?) = Wie fühlst du dich?
+- ab L39: *Estudio español desde hace un año.* → Stell die passende Frage → **¿Desde cuándo estudias español?** = Seit wann lernst du Spanisch?
+- ab L41: *Se dice „colador“.* → Stell die passende Frage → **¿Cómo se dice en español?** (auch: ¿Cómo se dice?) = Wie sagt man das auf Spanisch?
+- ab L42: *„Conuco“ significa un campo pequeño.* → Stell die passende Frage → **¿Qué significa „conuco“?** = Was bedeutet „conuco“?
+- ab L43: *Te llamo cuando llegue a casa.* → Stell die passende Frage → **¿Cuándo me llamas?** = Wann rufst du mich an?
+- ab L44: *Sí, claro, le ayudo con mucho gusto.* → Stell die passende Frage → **¿Podría ayudarme?** (auch: ¿Podría ayudarme, por favor?) = Könnten Sie mir helfen?
+- ab L45: *Lo que más me gusta es la gente.* → Stell die passende Frage → **¿Qué es lo que más te gusta?** (auch: ¿Qué es lo que más te gusta de Venezuela? / ¿Qué te gusta más?) = Was gefällt dir am besten?
+- ab L46: *Sí, acabo de llegar.* → Stell die passende Frage → **¿Acabas de llegar?** = Bist du gerade angekommen?
+- ab L46: *Sí, sigo trabajando en Viena.* → Stell die passende Frage → **¿Sigues trabajando en Viena?** = Arbeitest du immer noch in Wien?
+- ab L47: *Se me olvidaron las llaves.* → Stell die passende Frage → **¿Qué se te olvidó?** = Was hast du vergessen?
+- ab L48: *Me dijo que venía el sábado.* → Stell die passende Frage → **¿Qué te dijo?** = Was hat er/sie dir gesagt?
+
+## Andere Personen
+
+- ab L2: *Soy de Austria.* → Sag es für „wir“ → **Somos de Austria.** = Wir sind aus Österreich.
+- ab L2: *Es de Venezuela.* → Sag es für „sie“ (mehrere) → **Son de Venezuela.** = Sie sind aus Venezuela.
+- ab L3: *Quiero un café.* → Sag es für „wir“ → **Queremos un café.** = Wir möchten einen Kaffee.
+- ab L4: *Tengo un hijo.* → Sag es für „wir“ → **Tenemos un hijo.** = Wir haben einen Sohn.
+- ab L4: *¿Tienes hijos?* → Sag es für „ihr“ (ustedes) → **¿Ustedes tienen hijos?** (auch: ¿Tienen hijos?) = Habt ihr Kinder?
+- ab L6: *Estoy aquí.* → Sag es für „wir“ → **Estamos aquí.** = Wir sind hier.
+- ab L7: *Vivo en Viena.* → Sag es für „wir“ → **Vivimos en Viena.** = Wir wohnen in Wien.
+- ab L7: *Trabajas mucho.* → Sag es für „ihr“ (ustedes) → **Ustedes trabajan mucho.** (auch: Trabajan mucho.) = Ihr arbeitet viel.
+- ab L7: *Habla español.* → Sag es für „sie“ (mehrere) → **Hablan español.** = Sie sprechen Spanisch.
+- ab L8: *Me gusta bailar.* → Sag: Wir tanzen gern → **Nos gusta bailar.** = Wir tanzen gern.
+- ab L8: *¿Te gusta el café?* → Sag es für „ihr“ (ustedes) → **¿Les gusta el café?** (auch: ¿A ustedes les gusta el café?) = Mögt ihr Kaffee?
+- ab L9: *Trabajo a las ocho.* → Sag es für „wir“ → **Trabajamos a las ocho.** = Wir arbeiten um acht.
+- ab L10: *Voy a la playa.* → Sag es für „sie“ (mehrere) → **Van a la playa.** = Sie fahren an den Strand.
+- ab L10: *¿Vas al cine?* → Sag es für „ihr“ (ustedes) → **¿Ustedes van al cine?** (auch: ¿Van al cine?) = Geht ihr ins Kino?
+- ab L11: *Me levanto temprano.* → Sag es für „wir“ → **Nos levantamos temprano.** = Wir stehen früh auf.
+- ab L12: *Puedo mañana.* → Sag es für „wir“ → **Podemos mañana.** = Wir können morgen.
+- ab L12: *Tengo que trabajar.* → Sag es für „sie“ (mehrere) → **Tienen que trabajar.** = Sie müssen arbeiten.
+- ab L13: *Ayer trabajé.* → Sag es für „wir“ → **Ayer trabajamos.** = Gestern haben wir gearbeitet.
+- ab L13: *Fui a la playa.* → Sag es für „wir“ → **Fuimos a la playa.** = Wir waren am Strand.
+- ab L13: *¿Bailaste?* → Sag es für „ihr“ (ustedes) → **¿Ustedes bailaron?** (auch: ¿Bailaron?) = Habt ihr getanzt?
+- ab L15: *Vengo de Viena.* → Sag es für „wir“ → **Venimos de Viena.** = Wir kommen aus Wien.
+- ab L15: *Me quedo dos semanas.* → Sag es für „wir“ → **Nos quedamos dos semanas.** = Wir bleiben zwei Wochen.
+- ab L17: *¿Me lleva al centro?* → Frag für euch beide: Bringen Sie uns …? → **¿Nos lleva al centro?** = Bringen Sie uns ins Zentrum?
+- ab L18: *No como carne.* → Sag es für „wir“ → **No comemos carne.** = Wir essen kein Fleisch.
+- ab L21: *Estoy comiendo.* → Sag es für „wir“ → **Estamos comiendo.** = Wir essen gerade.
+- ab L22: *Me duele la cabeza.* → Sag es für „ihnen“ (mehrere) → **Les duele la cabeza.** = Ihnen tut der Kopf weh.
+- ab L23: *Perdí el pasaporte.* → Sag es für „sie“ (mehrere) → **Perdieron el pasaporte.** = Sie haben den Pass verloren.
+- ab L23: *Comí pabellón.* → Sag es für „wir“ → **Comimos pabellón.** = Wir haben Pabellón gegessen.
+- ab L25: *Estuve en Mérida.* → Sag es für „wir“ → **Estuvimos en Mérida.** = Wir waren in Mérida.
+- ab L25: *Tuve un viaje largo.* → Sag es für „sie“ (mehrere) → **Tuvieron un viaje largo.** = Sie hatten eine lange Reise.
+- ab L26: *De niño vivía en el campo.* → Sag es für „wir“: als Kinder … → **De niños vivíamos en el campo.** = Als Kinder lebten wir auf dem Land.
+- ab L26: *Iba a la playa.* → Sag es für „wir“ → **Íbamos a la playa.** = Wir gingen an den Strand.
+- ab L29: *Estaba en casa.* → Sag es für „wir“ → **Estábamos en casa.** = Wir waren zu Hause.
+- ab L31: *Deberías descansar.* → Sag es für „ihr“ (ustedes) → **Ustedes deberían descansar.** (auch: Deberían descansar.) = Ihr solltet euch ausruhen.
+- ab L32: *Ojalá puedas venir.* → Sag es für „ihr“ (ustedes) → **Ojalá puedan venir.** = Hoffentlich könnt ihr kommen.
+- ab L34: *Viajaré a Venezuela.* → Sag es für „wir“ → **Viajaremos a Venezuela.** = Wir werden nach Venezuela reisen.
+- ab L34: *Tendrás tiempo.* → Sag es für „ihr“ (ustedes) → **Ustedes tendrán tiempo.** (auch: Tendrán tiempo.) = Ihr werdet Zeit haben.
+- ab L36: *Estoy contento.* → Sag es für „wir“ → **Estamos contentos.** = Wir sind froh.
+- ab L43: *Cuando llegue, te llamo.* → Mach daraus „wir“. → **Cuando lleguemos, te llamamos.** = Wenn wir ankommen, rufen wir dich an.
+- ab L43: *¡Avísame cuando llegues!* → Sprich Rosa mit usted an. → **¡Avíseme cuando llegue!** = Sagen Sie mir Bescheid, wenn Sie ankommen!
+- ab L44: *Me gustaría viajar.* → Mach daraus „wir“. → **Nos gustaría viajar.** = Wir würden gern reisen.
+- ab L44: *¿Podrías ayudarme?* → Sprich mit usted. → **¿Podría ayudarme?** = Könnten Sie mir helfen?
+- ab L44: *Yo viviría en la playa.* → Mach daraus „sie“ (Mehrzahl). → **Ellos vivirían en la playa.** (auch: Vivirían en la playa.) = Sie würden am Strand wohnen.
+- ab L46: *Acabo de comer.* → Mach daraus „wir“. → **Acabamos de comer.** = Wir haben gerade gegessen.
+- ab L46: *Sigo estudiando español.* → Erzähl es von Andrés. → **Andrés sigue estudiando español.** (auch: Sigue estudiando español.) = Andrés lernt immer noch Spanisch.
+- ab L46: *Volví a llamar.* → Mach daraus „sie“ (Mehrzahl). → **Volvieron a llamar.** (auch: Ellos volvieron a llamar.) = Sie haben nochmal angerufen.
+- ab L47: *Se me olvidó.* → Mach daraus „uns“. → **Se nos olvidó.** = Wir haben es vergessen.
+- ab L47: *Se me cayeron las llaves.* → Erzähl es von Rosa. → **A Rosa se le cayeron las llaves.** (auch: Se le cayeron las llaves.) = Rosa sind die Schlüssel runtergefallen.
+- ab L47: *Se me perdió la cartera.* → Frag dein Gegenüber (tú). → **¿Se te perdió la cartera?** = Hast du die Geldbörse verloren?
+- ab L48: *Me dijo que estaba cansado.* → Erzähl es von „uns“: Er hat uns gesagt … → **Nos dijo que estaba cansado.** = Er hat uns gesagt, dass er müde war.
+
+## Fehlerjagd
+
+- ab L2: Fehler gesucht: „Estoy de Austria.“ Wie ist es richtig? → **Soy de Austria.** (Herkunft: ser.)
+- ab L3: Fehler gesucht: „Quiero una café.“ Wie ist es richtig? → **Quiero un café.** (el café ist männlich.)
+- ab L4: Fehler gesucht: „Mi hermanos son de Viena.“ Wie ist es richtig? → **Mis hermanos son de Viena.** (Mehrere: mis.)
+- ab L5: Fehler gesucht: „Soy treinta años.“ Wie ist es richtig? → **Tengo treinta años.** (Alter mit tener.)
+- ab L6: Fehler gesucht: „¿Dónde es el baño?“ Wie ist es richtig? → **¿Dónde está el baño?** (Ort: estar.)
+- ab L6: Fehler gesucht: „El problema es la baño.“ Wie ist es richtig? → **El problema es el baño.** (el problema und el baño sind beide männlich.)
+- ab L8: Fehler gesucht: „Yo gusto el café.“ Wie ist es richtig? → **Me gusta el café.** (gustar: Das Ding gefällt mir.)
+- ab L8: Fehler gesucht: „Me gusta las arepas.“ Wie ist es richtig? → **Me gustan las arepas.** (Mehrere Dinge: gustan.)
+- ab L9: Fehler gesucht: „Es las tres.“ Wie ist es richtig? → **Son las tres.** (Ab zwei Uhr: son las …)
+- ab L10: Fehler gesucht: „Voy a el mercado.“ Wie ist es richtig? → **Voy al mercado.** (a + el = al.)
+- ab L12: Fehler gesucht: „Tengo trabajar.“ Wie ist es richtig? → **Tengo que trabajar.** (müssen: tener que + Infinitiv.)
+- ab L12: Fehler gesucht: „Podo ir mañana.“ Wie ist es richtig? → **Puedo ir mañana.** (poder: o → ue.)
+- ab L13: Fehler gesucht: „Ayer yo trabajo mucho.“ Wie ist es richtig? → **Ayer trabajé mucho.** (Abgeschlossen, gestern: Indefinido.)
+- ab L13: Fehler gesucht: „Cuesta un mil dólares.“ Wie ist es richtig? → **Cuesta mil dólares.** (Tausend ohne un: mil.)
+- ab L13: Fehler gesucht: „Cuesta cien veinte pesos.“ Wie ist es richtig? → **Cuesta ciento veinte pesos.** (Über 100: ciento.)
+- ab L15: Fehler gesucht: „Visito mi familia.“ Wie ist es richtig? → **Visito a mi familia.** (Persönliches a vor Personen.)
+- ab L19: Fehler gesucht: „Una camisa blanco.“ Wie ist es richtig? → **Una camisa blanca.** (la camisa → blanca.)
+- ab L19: Fehler gesucht: „Los zapatos negro.“ Wie ist es richtig? → **Los zapatos negros.** (Mehrzahl, männlich: negros.)
+- ab L19: Fehler gesucht: „Lo escribo a Andrés.“ Wie ist es richtig? → **Le escribo a Andrés.** (Wem? → le.)
+- ab L21: Fehler gesucht: „Estoy trabajo.“ Wie ist es richtig? → **Estoy trabajando.** (estar + -ando.)
+- ab L21: Fehler gesucht: „Es calor.“ Wie ist es richtig? → **Hace calor.** (Wetter mit hacer.)
+- ab L22: Fehler gesucht: „Me duele mi cabeza.“ Wie ist es richtig? → **Me duele la cabeza.** (Körperteile mit Artikel, nicht mi.)
+- ab L22: Fehler gesucht: „Me duele los pies.“ Wie ist es richtig? → **Me duelen los pies.** (Mehrere: duelen.)
+- ab L24: Fehler gesucht: „Gracias para todo.“ Wie ist es richtig? → **Gracias por todo.** (Danke für: gracias por.)
+- ab L24: Fehler gesucht: „Un regalo por ti.“ Wie ist es richtig? → **Un regalo para ti.** (Empfänger: para.)
+- ab L25: Fehler gesucht: „Me gustaría a bailar.“ Wie ist es richtig? → **Me gustaría bailar.** (Kein a nach gustaría.)
+- ab L26: Fehler gesucht: „De niño viví en Linz.“ Wie ist es richtig? → **De niño vivía en Linz.** (Wie es früher war: Imperfekt.)
+- ab L27: Fehler gesucht: „Es más grande como Acarigua.“ Wie ist es richtig? → **Es más grande que Acarigua.** (Vergleich: más … que.)
+- ab L27: Fehler gesucht: „Soy cansado.“ Wie ist es richtig? → **Estoy cansado.** (Zustand: estar.)
+- ab L32: Fehler gesucht: „Ojalá no llueve.“ Wie ist es richtig? → **Ojalá no llueva.** (Nach ojalá: Wunschform.)
+- ab L34: Fehler gesucht: „Mañana teneré tiempo.“ Wie ist es richtig? → **Mañana tendré tiempo.** (Futur von tener: tendré.)
+- ab L5: Falscher Freund: Was heißt „embarazada“? → **schwanger** (Verlegen sein heißt: tener vergüenza.)
+- ab L5: Falscher Freund: Was heißt „el éxito“? → **der Erfolg** (Der Ausgang heißt la salida.)
+- ab L5: Falscher Freund: Was heißt „largo“? → **lang** (Groß heißt grande.)
+- ab L7: Falscher Freund: Was heißt „el vaso“? → **das Trinkglas** (Die Vase heißt el florero.)
+- ab L7: Falscher Freund: Was heißt „sensible“? → **empfindlich, sensibel** (Vernünftig heißt sensato.)
+- ab L17: Falscher Freund: Was heißt „la carpeta“? → **die Mappe** (Der Teppich heißt la alfombra.)
+- ab L18: Falscher Freund: Was heißt „la carta“? → **die Speisekarte (oder der Brief)** (Die Kreditkarte heißt la tarjeta, die Landkarte el mapa.)
+- ab L19: Falscher Freund: Was heißt „la tarjeta“? → **die Karte (Bank, Visitenkarte)** (Die Torte heißt la torta.)
+- ab L41: Fehler gesucht: „Es una cosa que sirve por abrir botellas.“ Wie ist es richtig? → **Es una cosa que sirve para abrir botellas.** (servir para + Infinitiv.)
+- ab L42: Fehler gesucht: „¡No me dices!“ Wie ist es richtig? → **¡No me digas!** (Feste Wendung mit der Wunschform: ¡No me digas!)
+- ab L43: Fehler gesucht: „Cuando llegas mañana, llámame.“ Wie ist es richtig? → **Cuando llegues mañana, llámame.** (Zukunft nach cuando: Wunschform.)
+- ab L43: Fehler gesucht: „Cuando tendré tiempo, te escribo.“ Wie ist es richtig? → **Cuando tenga tiempo, te escribo.** (Nach cuando kein Futur, sondern Wunschform.)
+- ab L44: Fehler gesucht: „¿Poderías ayudarme?“ Wie ist es richtig? → **¿Podrías ayudarme?** (poder → podr- + ías.)
+- ab L44: Fehler gesucht: „Nos gustaríamos venir.“ Wie ist es richtig? → **Nos gustaría venir.** (gustar richtet sich nach dem, was gefällt: venir → gustaría.)
+- ab L45: Fehler gesucht: „La señora quien vende arepas es amable.“ Wie ist es richtig? → **La señora que vende arepas es amable.** (Im Alltag: que, auch für Personen.)
+- ab L45: Fehler gesucht: „Que más me gusta es la gente.“ Wie ist es richtig? → **Lo que más me gusta es la gente.** („Das, was“: lo que.)
+- ab L46: Fehler gesucht: „Acabo llegar.“ Wie ist es richtig? → **Acabo de llegar.** (acabar de + Infinitiv.)
+- ab L46: Fehler gesucht: „Sigo a trabajar.“ Wie ist es richtig? → **Sigo trabajando.** (seguir + -ando.)
+- ab L46: Fehler gesucht: „Dejé fumar.“ Wie ist es richtig? → **Dejé de fumar.** (dejar de + Infinitiv.)
+- ab L47: Fehler gesucht: „Me se olvidó.“ Wie ist es richtig? → **Se me olvidó.** (Immer zuerst se, dann me.)
+- ab L47: Fehler gesucht: „Se me cayó las llaves.“ Wie ist es richtig? → **Se me cayeron las llaves.** (Mehrere Schlüssel: cayeron.)
+- ab L48: Fehler gesucht: „Me preguntó que si quería café.“ Wie ist es richtig? → **Me preguntó si quería café.** (Ja/Nein-Frage: einfach si (ohne Akzent).)
+- ab L48: Fehler gesucht: „Me dijo que está cansado ayer.“ Wie ist es richtig? → **Ayer me dijo que estaba cansado.** (Nach dijo que rückt die Gegenwart ins Imperfekt.)

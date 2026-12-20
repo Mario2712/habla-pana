@@ -133,3 +133,40 @@ if stories:
         md += [""]
     (out / "geschichten.md").write_text("\n".join(md), encoding="utf-8")
     print("geschrieben:", out / "geschichten.md")
+
+# Grammatikecke
+gfile = root / "app/src/main/assets/grammar/topics.json"
+if gfile.exists():
+    md = ["# Grammatikecke", "", "Themen zum Nachschlagen. Bitte prüfen: Stimmen Regeln und Beispiele für Lateinamerika?", ""]
+    for t in json.loads(gfile.read_text(encoding="utf-8")):
+        md += [f"## {t['cover']} {t['title']} (ab Lektion {t['after']})", "", f"*{t['intro']}*", ""]
+        for b in t["blocks"]:
+            if b["type"] == "text":
+                md += [b["de"], ""]
+            elif b["type"] == "examples":
+                md += [f"- **{e['es']}** – {e['de']}" for e in b["items"]] + [""]
+            elif b["type"] == "table":
+                md += ["| " + " | ".join(b["header"]) + " |", "|" + "---|" * len(b["header"])]
+                md += ["| " + " | ".join(cell(c) for c in r) + " |" for r in b["rows"]] + [""]
+        md += ["**Kurztest:**", ""] + [f"- {q['question']} → **{q['options'][q['answer']]}**" for q in t["quiz"]] + [""]
+    (out / "grammatik.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / "grammatik.md")
+
+# Training
+tfile = root / "app/src/main/assets/training/drills.json"
+if tfile.exists():
+    drills = json.loads(tfile.read_text(encoding="utf-8"))
+    names = {"fragen": "Fragen stellen", "personen": "Andere Personen", "fehler": "Fehlerjagd"}
+    md = ["# Training", "", "Zusatzaufgaben. Bitte prüfen: Stimmen Fragen, Formen und Korrekturen?", ""]
+    for cat, title in names.items():
+        md += [f"## {title}", ""]
+        for d in [d for d in drills if d["category"] == cat]:
+            st = d["step"]
+            if st["type"] == "transform":
+                alt = f" (auch: {' / '.join(st['alt'])})" if st.get("alt") else ""
+                md += [f"- ab L{d['after']}: *{st['from']}* → {st['task']} → **{st['es']}**{alt} = {st.get('de','')}"]
+            else:
+                md += [f"- ab L{d['after']}: {st['question']} → **{st['options'][st['answer']]}** ({st.get('explanation','')})"]
+        md += [""]
+    (out / "training.md").write_text("\n".join(md), encoding="utf-8")
+    print("geschrieben:", out / "training.md")

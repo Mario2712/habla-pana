@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich stehe um sieben auf. | **Me levanto a las siete.** |  |  |
-| 2 | Wann gehst du ins Bett? | **¿A qué hora te acuestas?** |  |  |
-| 3 | Heute Abend werde ich tanzen. | **Esta noche voy a bailar.** |  |  |
-| 4 | Gehen wir an den Strand? | **¿Vamos a la playa?** |  |  |
+
+🧩 **Satzbau:** Wann gehst du ins Bett? → **¿A qué hora te acuestas?** (Ablenkwörter: media, otro)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Heute Abend werde ich tanzen. | **Esta noche voy a bailar.** |  |  |
+
+👂 **Hören:** **¿Vamos a la playa?** → Gehen wir an den Strand?  (Auswahl: Gehen wir an den Strand? / Kannst du um halb acht? / Ich muss arbeiten.)
 
 ## Erst mal zuhören
 
@@ -43,25 +48,25 @@ Frage: Was kommt nach quiero und puedo? → Ein Verb in der Grundform. Wie im De
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich kann tanzen. | **Puedo bailar.** |  |  |
-| 6 | Kannst du morgen? | **¿Puedes mañana?** |  |  |
-| 7 | Ich kann heute nicht. | **Hoy no puedo.** |  |  |
-| 8 | Andrés kann um acht. | **Andrés puede a las ocho.** |  |  |
+| 3 | Ich kann tanzen. | **Puedo bailar.** |  |  |
+| 4 | Kannst du morgen? | **¿Puedes mañana?** |  |  |
+| 5 | Ich kann heute nicht. | **Hoy no puedo.** |  |  |
+| 6 | Andrés kann um acht. | **Andrés puede a las ocho.** |  |  |
 
 > Der Lebensretter für jedes Gespräch: **¿Puedes hablar más despacio?** Kannst du langsamer sprechen?
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Kannst du langsamer sprechen? | **¿Puedes hablar más despacio?** |  |  |
+| 7 | Kannst du langsamer sprechen? | **¿Puedes hablar más despacio?** |  |  |
 
 > Und wollen kennst du schon: **quiero.** Jetzt mit Verb: **Quiero bailar.** Und trinken heißt in Lateinamerika oft: **tomar.** **¿Quieres tomar un café?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich will Spanisch lernen. | **Quiero estudiar español.** |  |  |
-| 11 | Willst du tanzen? | **¿Quieres bailar?** |  |  |
-| 12 | Sie will an den Strand gehen. | **Quiere ir a la playa.** |  |  |
-| 13 | Willst du einen Kaffee trinken? | **¿Quieres tomar un café?** |  |  |
+| 8 | Ich will Spanisch lernen. | **Quiero estudiar español.** |  |  |
+| 9 | Willst du tanzen? | **¿Quieres bailar?** |  |  |
+| 10 | Sie will an den Strand gehen. | **Quiere ir a la playa.** |  |  |
+| 11 | Willst du einen Kaffee trinken? | **¿Quieres tomar un café?** |  |  |
 
 📐 **Grammatik kompakt: Wollen, können, haben**
 
@@ -79,11 +84,11 @@ Frage: Was kommt nach quiero und puedo? → Ein Verb in der Grundform. Wie im De
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 14 | Ich muss arbeiten. | **Tengo que trabajar.** |  |  |
-| 15 | Ich muss zur Bank gehen. | **Tengo que ir al banco.** |  |  |
-| 16 | Musst du arbeiten? | **¿Tienes que trabajar?** |  |  |
-| 17 | Andrés muss am Samstag arbeiten. | **Andrés tiene que trabajar el sábado.** |  |  |
-| 18 | Ich kann nicht, ich muss arbeiten. | **No puedo, tengo que trabajar.** |  |  |
+| 12 | Ich muss arbeiten. | **Tengo que trabajar.** |  |  |
+| 13 | Ich muss zur Bank gehen. | **Tengo que ir al banco.** |  |  |
+| 14 | Musst du arbeiten? | **¿Tienes que trabajar?** |  |  |
+| 15 | Andrés muss am Samstag arbeiten. | **Andrés tiene que trabajar el sábado.** |  |  |
+| 16 | Ich kann nicht, ich muss arbeiten. | **No puedo, tengo que trabajar.** |  |  |
 
 ✏️ **Lücke:** Ich muss arbeiten. → **Tengo ___ trabajar.**  (Auswahl: que / de / a; richtig: que)
 
@@ -93,15 +98,15 @@ Frage: Was kommt nach quiero und puedo? → Ein Verb in der Grundform. Wie im De
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 19 | Willst du ins Kino gehen? | **¿Quieres ir al cine?** |  |  |
-| 20 | Klar! | **¡Claro!** |  |  |
-| 21 | Tut mir leid, ich kann nicht. | **Lo siento, no puedo.** |  |  |
-| 22 | Tut mir leid, ich muss arbeiten. | **Lo siento, tengo que trabajar.** |  |  |
-| 23 | Ein andermal? | **¿Otro día?** |  |  |
+| 17 | Willst du ins Kino gehen? | **¿Quieres ir al cine?** |  |  |
+| 18 | Klar! | **¡Claro!** |  |  |
+| 19 | Tut mir leid, ich kann nicht. | **Lo siento, no puedo.** |  |  |
+| 20 | Tut mir leid, ich muss arbeiten. | **Lo siento, tengo que trabajar.** |  |  |
+| 21 | Ein andermal? | **¿Otro día?** |  |  |
 
 🧩 **Satzbau:** Tut mir leid, ich kann heute nicht. → **Lo siento, hoy no puedo.** (Ablenkwörter: puedes)
 
-👂 **Hören:** **No puedo, tengo que trabajar.** → Ich kann nicht, ich muss arbeiten.  (Auswahl: Ich kann nicht, ich muss arbeiten. / Ich will nicht arbeiten. / Ich kann arbeiten.)
+👂 **Hören:** **No puedo, tengo que trabajar.** → Ich kann nicht, ich muss arbeiten.  (Auswahl: Ich kann nicht, ich muss arbeiten. / Ich will nicht, ich muss nicht arbeiten. / Ich kann, aber ich muss erst arbeiten.)
 
 🔗 **Paare finden:** **puedo** = ich kann · **quiero** = ich will · **tengo que** = ich muss · **lo siento** = es tut mir leid · **¡claro!** = klar!
 
@@ -117,7 +122,7 @@ Bausteine: {act}: **trabajar** = arbeiten / **estudiar** = lernen / **ir al banc
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Okay, abgemacht! (Venezuela) | **¡Dale!** |  |  |
+| 22 | Okay, abgemacht! (Venezuela) | **¡Dale!** |  |  |
 
 > **🌎 Gut zu wissen** Achtung, Falle! Wer sagt **te invito,** lädt wirklich ein. Und zahlt! Sagst du also zum Kaffee te invito, geht die Rechnung auf dich.
 
@@ -128,11 +133,11 @@ Bausteine: {act}: **trabajar** = arbeiten / **estudiar** = lernen / **ir al banc
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 25 | Möchtest du am Samstag an den Strand fahren? | **¿Quieres ir a la playa el sábado?** | ¿El sábado quieres ir a la playa? | 🔁 Lektion 9 + 10 + 12 |
-| 26 | Ich kann nicht, ich muss um acht aufstehen. | **No puedo, me tengo que levantar a las ocho.** | No puedo, tengo que levantarme a las ocho. | 🔁 Lektion 11 + 12 |
-| 27 | Ich lade dich ein: Gehen wir einen Kaffee trinken? | **Te invito: ¿vamos a tomar un café?** |  | 🔁 Lektion 10 + 12 |
-| 28 | Kannst du um halb acht? | **¿Puedes a las siete y media?** |  | 🔁 Lektion 9 + 12 |
-| 29 | Meine Schwester will Spanisch lernen. | **Mi hermana quiere estudiar español.** |  | 🔁 Lektion 4 + 7 + 12 |
+| 23 | Möchtest du am Samstag an den Strand fahren? | **¿Quieres ir a la playa el sábado?** | ¿El sábado quieres ir a la playa? | 🔁 Lektion 9 + 10 + 12 |
+| 24 | Ich kann nicht, ich muss um acht aufstehen. | **No puedo, me tengo que levantar a las ocho.** | No puedo, tengo que levantarme a las ocho. | 🔁 Lektion 11 + 12 |
+| 25 | Ich lade dich ein: Gehen wir einen Kaffee trinken? | **Te invito: ¿vamos a tomar un café?** |  | 🔁 Lektion 10 + 12 |
+| 26 | Kannst du um halb acht? | **¿Puedes a las siete y media?** |  | 🔁 Lektion 9 + 12 |
+| 27 | Meine Schwester will Spanisch lernen. | **Mi hermana quiere estudiar español.** |  | 🔁 Lektion 4 + 7 + 12 |
 
 ## 🔄 Umbauen
 
@@ -190,7 +195,7 @@ Sie muss arbeiten · ✔ Sie muss lernen · Sie ist krank
 **Frage:** Wer zahlt im Kino?  
 Valentina · ✔ Andrés · Jeder selbst
 
-> ¡Muy bien! Lektion 12 ist geschafft! Du lädst ein, sagst zu oder höflich ab. In Lektion 13 erzählst du, was du gestern gemacht hast!
+> **¡Muy bien!** Lektion 12 ist geschafft! Du lädst ein, sagst zu oder höflich ab. In Lektion 13 erzählst du, was du gestern gemacht hast!
 
 ## Zusatzaufgaben für den Übungsmix
 

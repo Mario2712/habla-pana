@@ -3,7 +3,7 @@
  "number": 27,
  "title": "¿Cómo es?",
  "subtitle": "Beschreiben und vergleichen",
- "minutes": 20,
+ "minutes": 32,
  "cover": "🔍",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -100,7 +100,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -108,9 +109,14 @@
    "es": "Antes vivía en Linz."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Als Kind spielte ich Fußball.",
-   "es": "De niño jugaba fútbol."
+   "es": "De niño jugaba fútbol.",
+   "extra": [
+    "mi",
+    "marrones"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -121,9 +127,14 @@
    ]
   },
   {
-   "type": "practice",
-   "de": "Ich würde gern wiederkommen.",
-   "es": "Me gustaría volver."
+   "type": "listen",
+   "es": "Me gustaría volver.",
+   "options": [
+    "Ich würde gern wiederkommen.",
+    "Er ist groß und sympathisch.",
+    "Sie ist müde."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -572,8 +583,8 @@
    "es": "Mi hermano es más alto que yo, pero yo soy más simpático.",
    "options": [
     "Mein Bruder ist größer als ich, aber ich bin sympathischer.",
-    "Ich bin größer als mein Bruder.",
-    "Mein Bruder ist sympathischer."
+    "Ich bin größer als mein Bruder, aber er ist sympathischer.",
+    "Mein Bruder ist kleiner als ich, aber sympathischer."
    ],
    "answer": 0
   },
@@ -651,8 +662,8 @@
    "question": "Woher kommt das Wort „chocolate“?",
    "options": [
     "Aus einer indigenen Sprache Mexikos",
-    "Aus dem Arabischen",
-    "Aus dem Englischen"
+    "Aus dem Arabischen, über Spanien",
+    "Aus dem Englischen, über die USA"
    ],
    "answer": 0,
    "explanation": "Aus dem Nahuatl, der Sprache der Azteken."
@@ -677,8 +688,8 @@
    "es": "Hoy Andrés está cansado, pero normalmente es muy alegre.",
    "options": [
     "Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.",
-    "Andrés ist immer müde.",
-    "Heute ist Andrés sehr fröhlich."
+    "Andrés ist immer müde, aber heute ist er sehr fröhlich.",
+    "Heute ist Andrés sehr fröhlich, normalerweise ist er müde."
    ],
    "answer": 0
   },
@@ -946,6 +957,18 @@
      "es": "catire / catira",
      "de": "blond",
      "note": "Venezuela"
+    },
+    {
+     "es": "difícil",
+     "de": "schwierig"
+    },
+    {
+     "es": "el mundo",
+     "de": "die Welt"
+    },
+    {
+     "es": "el ruso",
+     "de": "Russisch (die Sprache)"
     }
    ]
   },
@@ -1026,7 +1049,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 27 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 27 ist geschafft."
     },
     {
      "de": "Du beschreibst Menschen und Orte und vergleichst sie."

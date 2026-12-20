@@ -1,0 +1,960 @@
+{
+ "id": "l42",
+ "number": 42,
+ "title": "¡No me digas!",
+ "subtitle": "Interesse zeigen, nachhaken, Missverständnisse klären",
+ "minutes": 30,
+ "cover": "😮",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann beim Zuhören zeigen, dass ich mitgehe.",
+  "Ich kann nachhaken, damit jemand weitererzählt.",
+  "Ich kann ein Missverständnis freundlich klären."
+ ],
+ "homework": "Lass dir heute von deiner Frau etwas aus ihrer Kindheit erzählen. Reagiere nur auf Spanisch: ¿En serio? ¡No me digas! ¿Y qué pasó después?",
+ "travel": [
+  {
+   "es": "¡No me digas!",
+   "de": "Was du nicht sagst!"
+  },
+  {
+   "es": "¿Y qué pasó después?",
+   "de": "Und was ist dann passiert?"
+  },
+  {
+   "es": "¿Cómo así?",
+   "de": "Wie meinst du das?"
+  },
+  {
+   "es": "Perdón, me expresé mal.",
+   "de": "Entschuldige, ich habe mich falsch ausgedrückt."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Was du nicht sagst!",
+   "es": "¡No me ___!",
+   "options": [
+    "digas",
+    "dices",
+    "dice"
+   ],
+   "answer": 0,
+   "explanation": "Feste Wendung mit der Wunschform: ¡No me digas!"
+  },
+  {
+   "type": "gap",
+   "de": "Und was ist dann passiert?",
+   "es": "¿Y qué ___ después?",
+   "options": [
+    "pasó",
+    "pasa",
+    "pasaba"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Meinst du, dass er nicht kommt?",
+   "es": "¿Quieres ___ que no viene?",
+   "options": [
+    "decir",
+    "dices",
+    "dicho"
+   ],
+   "answer": 0,
+   "explanation": "querer decir = meinen, bedeuten"
+  },
+  {
+   "type": "gap",
+   "de": "Ich meine Andrés, nicht Luis.",
+   "es": "Me ___ a Andrés, no a Luis.",
+   "options": [
+    "refiero",
+    "digo",
+    "pienso"
+   ],
+   "answer": 0,
+   "explanation": "referirse a = jemanden oder etwas meinen"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés erzählt dir eine Neuigkeit.",
+   "speaker": "Andrés",
+   "prompt": "¡Mi hermana se va a casar!",
+   "accepted": [
+    "no me digas",
+    "en serio",
+    "que bueno",
+    "que chevere",
+    "felicidades"
+   ],
+   "tip": "Zum Beispiel: ¡No me digas! ¡Qué chévere! ¿Y con quién?"
+  },
+  {
+   "type": "respond",
+   "situation": "Rosa sagt etwas, das du nicht verstehst.",
+   "speaker": "Rosa",
+   "prompt": "Mañana vamos al conuco temprano.",
+   "accepted": [
+    "que significa",
+    "como asi",
+    "no entendi",
+    "quieres decir"
+   ],
+   "tip": "Zum Beispiel: Perdón, no entendí. ¿Qué significa conuco?",
+   "female": true
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Wie sagt man das auf Spanisch?",
+   "es": "¿Cómo se dice eso en español?"
+  },
+  {
+   "type": "build",
+   "de": "Das ist ein Ort, wo man Brot kauft.",
+   "es": "Es un lugar donde se compra pan",
+   "extra": [
+    "que",
+    "para"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Moment, lass mich nachdenken.",
+   "es": "A ver, déjame pensar."
+  },
+  {
+   "type": "listen",
+   "es": "Este… no me acuerdo de la palabra.",
+   "options": [
+    "Ähm … mir fällt das Wort nicht ein.",
+    "Ähm … ich verstehe das Wort nicht.",
+    "Also … ich mag dieses Wort nicht."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: ¡Se casa Mariana!",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas! ¡No te imaginas lo que pasó!",
+     "de": "Lukas! Du ahnst nicht, was passiert ist!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Cuéntame! ¿Qué pasó?",
+     "de": "Erzähl! Was ist passiert?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Mariana se va a casar!",
+     "de": "Mariana heiratet!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No me digas! ¡Qué bueno! ¿Y con quién?",
+     "de": "Was du nicht sagst! Wie schön! Und mit wem?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Con un chamo de Maracaibo. Se conocieron en un matrimonio.",
+     "de": "Mit einem Typen aus Maracaibo. Sie haben sich auf einer Hochzeit kennengelernt."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo así? ¿Quieres decir que se casa con el novio de otra?",
+     "de": "Wie meinst du das? Willst du sagen, sie heiratet den Bräutigam einer anderen?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡No, chamo! Me expresé mal. Él era un invitado, como ella.",
+     "de": "Nein, Mann! Ich habe mich falsch ausgedrückt. Er war ein Gast, wie sie."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Ah, ya entiendo! ¿Y entonces?",
+     "de": "Ah, jetzt verstehe ich! Und dann?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bailaron toda la noche, y ahora… ¡boda en diciembre!",
+     "de": "Sie haben die ganze Nacht getanzt, und jetzt … Hochzeit im Dezember!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Naguará! ¡Qué chévere!",
+     "de": "Wow! Wie toll!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Zeigen, dass du zuhörst",
+   "text": "Wer nur stumm nickt, wirkt in Lateinamerika schnell desinteressiert."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Kleine Reaktionen halten das Gespräch am Laufen. Überraschung"
+    },
+    {
+     "es": "¿En serio?"
+    },
+    {
+     "es": "¡No me digas!"
+    },
+    {
+     "de": "Freude"
+    },
+    {
+     "es": "¡Qué bueno!"
+    },
+    {
+     "de": "Mitgefühl"
+    },
+    {
+     "es": "¡Qué pena!"
+    },
+    {
+     "es": "¡Qué horror!"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Im Ernst?",
+   "es": "¿En serio?"
+  },
+  {
+   "type": "practice",
+   "de": "Was du nicht sagst!",
+   "es": "¡No me digas!"
+  },
+  {
+   "type": "practice",
+   "de": "Wie schön! / Wie gut!",
+   "es": "¡Qué bueno!"
+  },
+  {
+   "type": "practice",
+   "de": "Wie schade!",
+   "es": "¡Qué pena!",
+   "alt": [
+    "¡Qué lástima!"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Wie schrecklich!",
+   "es": "¡Qué horror!"
+  },
+  {
+   "type": "practice",
+   "de": "Das glaube ich nicht!",
+   "es": "¡No lo puedo creer!",
+   "alt": [
+    "¡No te creo!"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Echt jetzt? Wie toll!",
+   "es": "¿En serio? ¡Qué chévere!"
+  },
+  {
+   "type": "practice",
+   "de": "Klar, natürlich.",
+   "es": "Claro, claro."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "es": "¡Naguará!"
+    },
+    {
+     "de": "ist der typische Ausruf aus Lara und Portuguesa, also auch aus Acarigua. Er drückt Staunen aus, positiv wie negativ"
+    },
+    {
+     "es": "¡Naguará, qué calor!"
+    },
+    {
+     "de": "Wer ihn als Ausländer im richtigen Moment sagt, bringt garantiert alle zum Lachen."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Wow, ist das heiß! (Acarigua)",
+   "es": "¡Naguará, qué calor!"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "¿En serio?",
+     "de": "Im Ernst?"
+    },
+    {
+     "es": "¡Qué pena!",
+     "de": "Wie schade!"
+    },
+    {
+     "es": "¡Qué bueno!",
+     "de": "Wie schön!"
+    },
+    {
+     "es": "¡No me digas!",
+     "de": "Was du nicht sagst!"
+    },
+    {
+     "es": "¡Qué horror!",
+     "de": "Wie schrecklich!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Nachhaken",
+   "text": "Mit einer Frage bringst du dein Gegenüber zum Weitererzählen."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "¿Y qué pasó después?",
+     "de": "Und was ist dann passiert?"
+    },
+    {
+     "es": "¿Y qué hiciste?",
+     "de": "Und was hast du gemacht?"
+    },
+    {
+     "es": "¿Y qué te dijo?",
+     "de": "Und was hat er/sie dir gesagt?"
+    }
+   ],
+   "question": "Womit beginnen alle drei Fragen?",
+   "options": [
+    "Mit „Y“, also „und“",
+    "Mit „Pero“",
+    "Mit „Porque“"
+   ],
+   "answer": 0,
+   "explanation": "Das kleine „¿Y …?“ zeigt: Ich will mehr hören! Es ist die einfachste Art, nachzuhaken."
+  },
+  {
+   "type": "practice",
+   "de": "Und was ist dann passiert?",
+   "es": "¿Y qué pasó después?"
+  },
+  {
+   "type": "practice",
+   "de": "Und was hast du gemacht?",
+   "es": "¿Y qué hiciste?"
+  },
+  {
+   "type": "practice",
+   "de": "Und was hat sie dir gesagt?",
+   "es": "¿Y qué te dijo?"
+  },
+  {
+   "type": "practice",
+   "de": "Und dann?",
+   "es": "¿Y entonces?"
+  },
+  {
+   "type": "practice",
+   "de": "Erzähl mal!",
+   "es": "¡Cuéntame!"
+  },
+  {
+   "type": "practice",
+   "de": "Erzähl mir mehr!",
+   "es": "¡Cuéntame más!"
+  },
+  {
+   "type": "practice",
+   "de": "Wie ist es ausgegangen?",
+   "es": "¿Cómo terminó?"
+  },
+  {
+   "type": "pattern",
+   "title": "Reagieren und nachhaken",
+   "formula": "¡…! ¿Y …?",
+   "es": "¡{reaccion}! ¿Y {pregunta}?",
+   "de": "{reaccion} Und {pregunta}?",
+   "slots": {
+    "reaccion": [
+     {
+      "es": "No me digas",
+      "de": "Was du nicht sagst!"
+     },
+     {
+      "es": "Qué bueno",
+      "de": "Wie schön!"
+     },
+     {
+      "es": "Qué pena",
+      "de": "Wie schade!"
+     },
+     {
+      "es": "Naguará",
+      "de": "Wow!"
+     }
+    ],
+    "pregunta": [
+     {
+      "es": "qué pasó después",
+      "de": "was ist dann passiert"
+     },
+     {
+      "es": "qué hiciste",
+      "de": "was hast du gemacht"
+     },
+     {
+      "es": "qué te dijo",
+      "de": "was hat er dir gesagt"
+     },
+     {
+      "es": "cómo terminó",
+      "de": "wie ist es ausgegangen"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "build",
+   "de": "Und was ist dann passiert?",
+   "es": "¿Y qué pasó después?",
+   "extra": [
+    "pasa",
+    "antes"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Missverständnisse klären",
+   "text": "Passiert jedem. Wichtig ist, freundlich nachzufragen."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wenn du nicht sicher bist, ob du richtig verstanden hast, fragst du"
+    },
+    {
+     "es": "¿Quieres decir que…?"
+    },
+    {
+     "de": "Meinst du, dass …? Und in Venezuela und Kolumbien hörst du oft"
+    },
+    {
+     "es": "¿Cómo así?"
+    },
+    {
+     "de": "Das heißt: Wie meinst du das? Wenn du selbst falsch verstanden wurdest"
+    },
+    {
+     "es": "Perdón, me expresé mal. Lo que quiero decir es…"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Meinst du, dass du morgen nicht kommst?",
+   "es": "¿Quieres decir que mañana no vienes?"
+  },
+  {
+   "type": "practice",
+   "de": "Wie meinst du das?",
+   "es": "¿Cómo así?",
+   "alt": [
+    "¿Qué quieres decir?"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich habe dich nicht gut verstanden.",
+   "es": "No te entendí bien."
+  },
+  {
+   "type": "practice",
+   "de": "Entschuldige, ich habe mich falsch ausgedrückt.",
+   "es": "Perdón, me expresé mal."
+  },
+  {
+   "type": "practice",
+   "de": "Was ich sagen will, ist …",
+   "es": "Lo que quiero decir es…"
+  },
+  {
+   "type": "practice",
+   "de": "Nein, nein, ich meine Andrés.",
+   "es": "No, no, me refiero a Andrés."
+  },
+  {
+   "type": "practice",
+   "de": "Ah, jetzt verstehe ich!",
+   "es": "¡Ah, ya entiendo!"
+  },
+  {
+   "type": "grammar",
+   "title": "Klären",
+   "header": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "¿Quieres decir que…?",
+     "Meinst du, dass …?"
+    ],
+    [
+     "¿Cómo así?",
+     "Wie meinst du das?"
+    ],
+    [
+     "No te entendí bien.",
+     "Ich habe dich nicht gut verstanden."
+    ],
+    [
+     "Me expresé mal.",
+     "Ich habe mich falsch ausgedrückt."
+    ],
+    [
+     "Me refiero a…",
+     "Ich meine …"
+    ],
+    [
+     "¡Ah, ya entiendo!",
+     "Ah, jetzt verstehe ich!"
+    ]
+   ],
+   "note": "querer decir heißt wörtlich „sagen wollen“, also: meinen, bedeuten.",
+   "speak": [
+    0
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "¿Cómo así? ¿Quieres decir que no te gustó?",
+   "options": [
+    "Wie meinst du das? Willst du sagen, es hat dir nicht gefallen?",
+    "Wie war das? Willst du sagen, es hat dir sehr gut gefallen?",
+    "Wie bitte? Willst du sagen, dass du nicht mehr kommen willst?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Ich habe dich nicht gut verstanden.",
+   "es": "No te ___ bien.",
+   "options": [
+    "entendí",
+    "entiendo",
+    "entiende"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Venezuela redet man gern gleichzeitig. Wer dazwischenruft"
+    },
+    {
+     "es": "¡No me digas!"
+    },
+    {
+     "de": "oder"
+    },
+    {
+     "es": "¿Y entonces?"
+    },
+    {
+     "de": "ist nicht unhöflich, sondern zeigt, dass er mitgeht. Lange Pausen wirken dagegen eher kühl. Geschichten erzählen heißt dort übrigens"
+    },
+    {
+     "es": "echar cuentos."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Sprachforscher nennen die kleinen Reaktionen Rückmeldesignale. Sie sind in allen Sprachen wichtig, aber die Menge unterscheidet sich stark. Im Spanischen Lateinamerikas gibt es deutlich mehr davon als im Deutschen."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was zeigt ein Venezolaner, wenn er beim Erzählen dazwischenruft?",
+   "options": [
+    "Dass er mitgeht und interessiert ist",
+    "Dass er sich langweilt",
+    "Dass er widersprechen will"
+   ],
+   "answer": 0,
+   "explanation": "Dazwischenrufen ist dort ein Zeichen von Interesse, nicht von Unhöflichkeit."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "¡Naguará! ¿Y qué hiciste después?",
+   "options": [
+    "Wow! Und was hast du danach gemacht?",
+    "Wie schade! Und wohin bist du danach gegangen?",
+    "Wie schön! Und wer hat es dir danach gesagt?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Perdón, me expresé mal. Me refiero a tu hermano.",
+   "options": [
+    "Entschuldige, ich habe mich falsch ausgedrückt. Ich meine deinen Bruder.",
+    "Entschuldige, ich habe deinen Bruder falsch verstanden.",
+    "Entschuldige, ich habe mit deinem Bruder schlecht geredet."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Erzähl mir mehr!",
+   "es": "¡___ más!",
+   "options": [
+    "Cuéntame",
+    "Dime",
+    "Cuenta"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "respond",
+   "situation": "Valentina erzählt, dass ihr Flug verschoben wurde.",
+   "speaker": "Valentina",
+   "prompt": "¡Me cambiaron el vuelo para el lunes!",
+   "accepted": [
+    "en serio",
+    "no me digas",
+    "que pena",
+    "que horror",
+    "y que"
+   ],
+   "tip": "Zum Beispiel: ¿En serio? ¡Qué pena! ¿Y qué vas a hacer?",
+   "female": true
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Im Ernst? Du warst nie in Mérida?",
+   "es": "¿En serio? ¿Nunca fuiste a Mérida?",
+   "note": "🔁 Lektion 25 + 42"
+  },
+  {
+   "type": "practice",
+   "de": "Wie schade! Hoffentlich geht es dir bald besser.",
+   "es": "¡Qué pena! Ojalá te mejores pronto.",
+   "note": "🔁 Lektion 33 + 42"
+  },
+  {
+   "type": "practice",
+   "de": "Und was hast du gemacht, als es zu regnen begann?",
+   "es": "¿Y qué hiciste cuando empezó a llover?",
+   "note": "🔁 Lektion 29 + 42"
+  },
+  {
+   "type": "practice",
+   "de": "Meinst du, dass es teurer ist als letztes Jahr?",
+   "es": "¿Quieres decir que es más caro que el año pasado?",
+   "note": "🔁 Lektion 27 + 42"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "¿Y qué hiciste?",
+   "task": "Frag stattdessen, was er dir gesagt hat.",
+   "es": "¿Y qué te dijo?",
+   "de": "Und was hat er dir gesagt?"
+  },
+  {
+   "type": "transform",
+   "from": "¡Qué bueno!",
+   "task": "Reagiere mit Mitgefühl statt Freude.",
+   "es": "¡Qué pena!",
+   "de": "Wie schade!",
+   "alt": [
+    "¡Qué lástima!"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "No te entendí bien.",
+   "task": "Sprich eine ältere Person mit usted an.",
+   "es": "No le entendí bien.",
+   "de": "Ich habe Sie nicht gut verstanden."
+  },
+  {
+   "type": "transform",
+   "from": "Me refiero a Andrés.",
+   "task": "Meine stattdessen seine Schwester.",
+   "es": "Me refiero a su hermana.",
+   "de": "Ich meine seine Schwester."
+  },
+  {
+   "type": "transform",
+   "from": "¿Quieres decir que no vienes?",
+   "task": "Frag mit usted.",
+   "es": "¿Quiere decir que no viene?",
+   "de": "Meinen Sie, dass Sie nicht kommen?"
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés erzählt dir eine aufregende Geschichte.",
+   "speaker": "Andrés",
+   "prompt": "Ayer en la autopista había una vaca en medio de la calle…",
+   "accepted": [
+    "y que paso",
+    "y entonces",
+    "no me digas",
+    "en serio",
+    "naguara",
+    "que horror"
+   ],
+   "tip": "Zum Beispiel: ¡Naguará! ¿Y qué pasó después?"
+  },
+  {
+   "type": "speak",
+   "situation": "Spiel ein Gespräch nach: Jemand erzählt dir eine überraschende Neuigkeit. Reagiere, hak zweimal nach, und klär am Ende ein kleines Missverständnis.",
+   "checks": [
+    {
+     "label": "Reagieren",
+     "keywords": [
+      "en serio",
+      "no me digas",
+      "que bueno",
+      "que pena",
+      "naguara",
+      "que chevere"
+     ]
+    },
+    {
+     "label": "Nachhaken",
+     "keywords": [
+      "y que",
+      "y entonces",
+      "cuentame",
+      "como termino"
+     ]
+    },
+    {
+     "label": "Klären",
+     "keywords": [
+      "quieres decir",
+      "como asi",
+      "me refiero",
+      "me exprese mal",
+      "no te entendi"
+     ]
+    }
+   ],
+   "example": "¿En serio? ¡No me digas! ¿Y qué pasó después? ¿Y qué te dijo tu jefe? ¿Cómo así? ¿Quieres decir que ya no trabajas allí?"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "¡No me digas!",
+     "de": "Was du nicht sagst!"
+    },
+    {
+     "es": "¿En serio?",
+     "de": "Im Ernst?"
+    },
+    {
+     "es": "¡Qué pena!",
+     "de": "Wie schade!"
+    },
+    {
+     "es": "¡Qué horror!",
+     "de": "Wie schrecklich!"
+    },
+    {
+     "es": "¡Naguará!",
+     "de": "Wow! / Meine Güte!",
+     "note": "Lara und Portuguesa"
+    },
+    {
+     "es": "¡Cuéntame!",
+     "de": "Erzähl mal!"
+    },
+    {
+     "es": "después",
+     "de": "danach"
+    },
+    {
+     "es": "terminar",
+     "de": "enden, ausgehen"
+    },
+    {
+     "es": "querer decir",
+     "de": "meinen, bedeuten"
+    },
+    {
+     "es": "¿Cómo así?",
+     "de": "Wie meinst du das?"
+    },
+    {
+     "es": "referirse a",
+     "de": "meinen, sich beziehen auf"
+    },
+    {
+     "es": "expresarse",
+     "de": "sich ausdrücken"
+    },
+    {
+     "es": "lo que",
+     "de": "was (das, was)"
+    },
+    {
+     "es": "echar cuentos",
+     "de": "Geschichten erzählen",
+     "note": "Venezuela"
+    },
+    {
+     "es": "el conuco",
+     "de": "das kleine Feld",
+     "note": "Venezuela"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "¡Se casa Mariana!",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Andrés kommt aufgeregt nach Hause und erzählt Lukas eine Neuigkeit.",
+   "voices": {
+    "Andrés": "m",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Andrés",
+     "es": "¡Lukas! ¡No te imaginas lo que pasó!",
+     "de": "Lukas! Du ahnst nicht, was passiert ist!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Cuéntame! ¿Qué pasó?",
+     "de": "Erzähl! Was ist passiert?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡Mariana se va a casar!",
+     "de": "Mariana heiratet!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡No me digas! ¡Qué bueno! ¿Y con quién?",
+     "de": "Was du nicht sagst! Wie schön! Und mit wem?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Con un chamo de Maracaibo. Se conocieron en un matrimonio.",
+     "de": "Mit einem Typen aus Maracaibo. Sie haben sich auf einer Hochzeit kennengelernt."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Cómo así? ¿Quieres decir que se casa con el novio de otra?",
+     "de": "Wie meinst du das? Willst du sagen, sie heiratet den Bräutigam einer anderen?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "¡No, chamo! Me expresé mal. Él era un invitado, como ella.",
+     "de": "Nein, Mann! Ich habe mich falsch ausgedrückt. Er war ein Gast, wie sie."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Ah, ya entiendo! ¿Y entonces?",
+     "de": "Ah, jetzt verstehe ich! Und dann?"
+    },
+    {
+     "speaker": "Andrés",
+     "es": "Bailaron toda la noche, y ahora… ¡boda en diciembre!",
+     "de": "Sie haben die ganze Nacht getanzt, und jetzt … Hochzeit im Dezember!"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Naguará! ¡Qué chévere!",
+     "de": "Wow! Wie toll!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was hat Lukas zuerst falsch verstanden?",
+   "options": [
+    "Dass Mariana den Bräutigam einer anderen heiratet",
+    "Dass Mariana nach Maracaibo zieht",
+    "Dass Andrés heiratet"
+   ],
+   "answer": 0,
+   "explanation": "Er dachte, der Mann war der Bräutigam auf der Hochzeit, aber er war ein Gast."
+  },
+  {
+   "type": "quiz",
+   "question": "Wann ist die Hochzeit?",
+   "options": [
+    "Im Dezember",
+    "Im März",
+    "Nächstes Jahr im Mai"
+   ],
+   "answer": 0,
+   "explanation": "„¡Boda en diciembre!“"
+  }
+ ]
+}

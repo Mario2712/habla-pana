@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Mir tut der Kopf weh. | **Me duele la cabeza.** |  |  |
-| 2 | Ich habe seit gestern Fieber. | **Tengo fiebre desde ayer.** |  |  |
-| 3 | Ich brauche einen Arzt. | **Necesito un médico.** |  |  |
-| 4 | Halten Sie hier! | **¡Pare aquí!** |  |  |
+
+🧩 **Satzbau:** Ich habe seit gestern Fieber. → **Tengo fiebre desde ayer.** (Ablenkwörter: la, puede)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich brauche einen Arzt. | **Necesito un médico.** |  |  |
+
+👂 **Hören:** **¡Pare aquí!** → Halten Sie hier!  (Auswahl: Halten Sie hier! / Können Sie das bitte wiederholen? / Hast du dein Handy verloren?)
 
 ## Erst mal zuhören
 
@@ -43,11 +48,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Hilfe! | **¡Ayuda!** |  |  |
-| 6 | Rufen Sie die Polizei! | **¡Llame a la policía!** |  |  |
-| 7 | Rufen Sie einen Krankenwagen! | **¡Llame a una ambulancia!** |  |  |
-| 8 | Es ist ein Notfall. | **Es una emergencia.** |  |  |
-| 9 | Ich brauche Hilfe. | **Necesito ayuda.** |  |  |
+| 3 | Hilfe! | **¡Ayuda!** |  |  |
+| 4 | Rufen Sie die Polizei! | **¡Llame a la policía!** |  |  |
+| 5 | Rufen Sie einen Krankenwagen! | **¡Llame a una ambulancia!** |  |  |
+| 6 | Es ist ein Notfall. | **Es una emergencia.** |  |  |
+| 7 | Ich brauche Hilfe. | **Necesito ayuda.** |  |  |
 
 ## Was ist passiert?
 
@@ -58,11 +63,11 @@ Frage: Wie endet die Vergangenheit bei Verben auf -er und -ir (ich)? → Auf -í
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich habe meinen Pass verloren. | **Perdí mi pasaporte.** |  |  |
-| 11 | Ich habe meine Brieftasche verloren. | **Perdí mi cartera.** |  |  |
-| 12 | Hast du dein Handy verloren? | **¿Perdiste tu celular?** |  |  |
-| 13 | Andrés hat seinen Schlüssel verloren. | **Andrés perdió su llave.** |  | su heißt sein oder ihr. |
-| 14 | Gestern habe ich Pabellón gegessen. | **Ayer comí pabellón.** |  |  |
+| 8 | Ich habe meinen Pass verloren. | **Perdí mi pasaporte.** |  |  |
+| 9 | Ich habe meine Brieftasche verloren. | **Perdí mi cartera.** |  |  |
+| 10 | Hast du dein Handy verloren? | **¿Perdiste tu celular?** |  |  |
+| 11 | Andrés hat seinen Schlüssel verloren. | **Andrés perdió su llave.** |  | su heißt sein oder ihr. |
+| 12 | Gestern habe ich Pabellón gegessen. | **Ayer comí pabellón.** |  |  |
 
 📐 **Grammatik kompakt: Vergangenheit auf -er und -ir**
 
@@ -80,9 +85,9 @@ Frage: Wie endet die Vergangenheit bei Verben auf -er und -ir (ich)? → Auf -í
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Man hat mir das Handy gestohlen. | **Me robaron el celular.** |  |  |
-| 16 | Man hat mir die Tasche gestohlen. | **Me robaron la bolsa.** |  |  |
-| 17 | Wo ist die Polizei? | **¿Dónde está la policía?** |  |  |
+| 13 | Man hat mir das Handy gestohlen. | **Me robaron el celular.** |  |  |
+| 14 | Man hat mir die Tasche gestohlen. | **Me robaron la bolsa.** |  |  |
+| 15 | Wo ist die Polizei? | **¿Dónde está la policía?** |  |  |
 
 🧱 **Satzbaukasten „Was ist verloren?“:** perdí / perdiste / perdió + Ding  
 Muster: **{who} {thing}.** = {who} {thing} verloren.  
@@ -94,10 +99,10 @@ Bausteine: {who}: **perdí** = ich habe / **perdiste** = du hast / **mi esposa p
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Ich verstehe nicht. | **No entiendo.** |  |  |
-| 19 | Sprechen Sie Englisch? | **¿Habla inglés?** |  |  |
-| 20 | Können Sie das bitte wiederholen? | **¿Me puede repetir, por favor?** |  |  |
-| 21 | Wo ist die Botschaft? | **¿Dónde está la embajada?** |  |  |
+| 16 | Ich verstehe nicht. | **No entiendo.** |  |  |
+| 17 | Sprechen Sie Englisch? | **¿Habla inglés?** |  |  |
+| 18 | Können Sie das bitte wiederholen? | **¿Me puede repetir, por favor?** |  |  |
+| 19 | Wo ist die Botschaft? | **¿Dónde está la embajada?** |  |  |
 
 🧩 **Satzbau:** Ich habe meinen Pass verloren. → **Perdí mi pasaporte.** (Ablenkwörter: perdió)
 
@@ -109,7 +114,7 @@ Bausteine: {who}: **perdí** = ich habe / **perdiste** = du hast / **mi esposa p
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Pass auf! (Venezuela) | **¡Pilas!** |  |  |
+| 20 | Pass auf! (Venezuela) | **¡Pilas!** |  |  |
 
 > **🌎 Gut zu wissen** Notrufnummern: In Mexiko, Venezuela und vielen anderen Ländern wählst du **911.** In Kolumbien die 123. Speichere die Nummer deines Reiselandes vor der Reise.
 
@@ -135,10 +140,10 @@ Gilt als richtig, wenn die Antwort enthält: me robaron / perdi. Zum Beispiel: M
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Gestern habe ich Pabellón gegessen. Sehr lecker! | **Ayer comí pabellón. ¡Muy rico!** | Ayer comí pabellón. ¡Qué rico! | 🔁 Lektion 18 + 23 |
-| 24 | Mir wurde das Handy gestohlen, ich muss die Polizei anrufen. | **Me robaron el celular, tengo que llamar a la policía.** |  | 🔁 Lektion 12 + 23 |
-| 25 | Können Sie langsamer sprechen? Ich verstehe nicht. | **¿Puede hablar más despacio? No entiendo.** |  | 🔁 Lektion 12 + 16 + 23 |
-| 26 | Andrés hat seinen Schlüssel in der Posada verloren. | **Andrés perdió su llave en la posada.** |  | 🔁 Lektion 16 + 23 |
+| 21 | Gestern habe ich Pabellón gegessen. Sehr lecker! | **Ayer comí pabellón. ¡Muy rico!** | Ayer comí pabellón. ¡Qué rico! | 🔁 Lektion 18 + 23 |
+| 22 | Mir wurde das Handy gestohlen, ich muss die Polizei anrufen. | **Me robaron el celular, tengo que llamar a la policía.** |  | 🔁 Lektion 12 + 23 |
+| 23 | Können Sie langsamer sprechen? Ich verstehe nicht. | **¿Puede hablar más despacio? No entiendo.** |  | 🔁 Lektion 12 + 16 + 23 |
+| 24 | Andrés hat seinen Schlüssel in der Posada verloren. | **Andrés perdió su llave en la posada.** |  | 🔁 Lektion 16 + 23 |
 
 ## 🔄 Umbauen
 
@@ -200,12 +205,12 @@ Beispiel: **Perdí mi bolsa en el bus esta mañana. Tenía mi celular y mi carte
 | Policía | **Gracias. ¡Y pilas en el bus!** | Danke. Und passen Sie im Bus auf! |
 
 **Frage:** Was hat Lukas verloren?  
-Seinen Pass · ✔ Seine Brieftasche · Sein Handy
+✔ Seine Brieftasche · Seinen Reisepass · Sein Handy im Bus
 
 **Frage:** Wo ist sein Pass?  
 ✔ In der Posada · In der Brieftasche · Bei der Polizei
 
-> ¡Muy bien! Lektion 23 ist geschafft. Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet! In Lektion 24 telefonierst du und schreibst Nachrichten.
+> **¡Muy bien!** Lektion 23 ist geschafft. Hoffentlich brauchst du sie nie. Aber jetzt bist du vorbereitet! In Lektion 24 telefonierst du und schreibst Nachrichten.
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -3,7 +3,7 @@
  "number": 30,
  "title": "Rückblick: Erzählen",
  "subtitle": "Alle Zeiten zusammen",
- "minutes": 20,
+ "minutes": 26,
  "cover": "🔁",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -90,7 +90,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du kannst jetzt richtig erzählen."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du kannst jetzt richtig erzählen."
     },
     {
      "de": "Früher, gestern, heute, morgen. Lass uns alles zusammenbringen."
@@ -198,8 +201,8 @@
    "es": "Cuando era niño, vivía en el campo. Ahora vivo en la ciudad, pero el año que viene voy a volver al campo.",
    "options": [
     "Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land.",
-    "Ich habe immer in der Stadt gelebt.",
-    "Nächstes Jahr ziehe ich in die Stadt."
+    "Als Kind lebte ich in der Stadt, jetzt auf dem Land, und nächstes Jahr ziehe ich in die Stadt.",
+    "Ich habe immer auf dem Land gelebt, und nächstes Jahr ziehe ich zum ersten Mal in die Stadt."
    ],
    "answer": 0
   },
@@ -492,11 +495,11 @@
    "type": "quiz",
    "question": "Wie tanzte ihr späterer Mann?",
    "options": [
-    "Sehr gut",
     "Sehr schlecht, aber er war sympathisch",
-    "Gar nicht"
+    "Sehr gut, er war ein richtiger Profi",
+    "Gar nicht, er saß die ganze Zeit da"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„¡Muy mal! Pero era muy simpático.“"
   },
   {
@@ -509,8 +512,8 @@
    "es": "Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.",
    "options": [
     "Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.",
-    "Ich will einmal in Acarigua wohnen.",
-    "Als Kind war ich in Wien."
+    "Als Kind wohnte ich in Wien. Jetzt wohne ich in Acarigua.",
+    "Als Kind war ich in Acarigua. Jetzt möchte ich nach Wien."
    ],
    "answer": 0
   },
@@ -519,8 +522,8 @@
    "es": "Me parece que el bus es mejor, porque es más barato.",
    "options": [
     "Ich finde den Bus besser, weil er billiger ist.",
-    "Der Bus ist teurer, aber schneller.",
-    "Ich nehme lieber das Taxi."
+    "Ich finde den Bus teurer, aber er ist schneller.",
+    "Ich finde das Taxi besser, weil es billiger ist."
    ],
    "answer": 0
   },
@@ -716,7 +719,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Kapitel 6 ist rund."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Kapitel 6 ist rund."
     },
     {
      "de": "Du erzählst von früher, von gestern, von jetzt und von morgen."

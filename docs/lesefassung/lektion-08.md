@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Wo wohnst du? | **¿Dónde vives?** |  |  |
-| 2 | Ich wohne in Wien. | **Vivo en Viena.** |  |  |
-| 3 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
-| 4 | Ich arbeite viel. | **Trabajo mucho.** |  |  |
+
+🧩 **Satzbau:** Ich wohne in Wien. → **Vivo en Viena.** (Ablenkwörter: mucho, salsa)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
+
+👂 **Hören:** **Trabajo mucho.** → Ich arbeite viel.  (Auswahl: Ich arbeite viel. / Magst du Kaffee mit Milch? / Ich liebe Arepas!)
 
 ## Erst mal zuhören
 
@@ -37,37 +42,37 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Was gefällt dir?
 
-> Heute wird's gemütlich! Auf Spanisch dreht man's um. Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir. **Me gusta el café.** Und hier mit Artikel: el café.
+> Heute wird's gemütlich! Auf Spanisch dreht man's um. Nicht: Ich mag Kaffee. Sondern: Kaffee gefällt mir. **Me gusta el café.** Und hier mit Artikel: **el café.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich mag Kaffee. | **Me gusta el café.** |  |  |
-| 6 | Ich mag Musik. | **Me gusta la música.** |  |  |
-| 7 | Ich mag Spanisch. | **Me gusta el español.** |  |  |
+| 3 | Ich mag Kaffee. | **Me gusta el café.** |  |  |
+| 4 | Ich mag Musik. | **Me gusta la música.** |  |  |
+| 5 | Ich mag Spanisch. | **Me gusta el español.** |  |  |
 
 > Etwas gern tun? Einfach das Verb dazu: **Me gusta bailar.** Ich tanze gern.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Ich tanze gern. | **Me gusta bailar.** |  |  |
-| 9 | Ich lerne gern Spanisch. | **Me gusta estudiar español.** |  |  |
+| 6 | Ich tanze gern. | **Me gusta bailar.** |  |  |
+| 7 | Ich lerne gern Spanisch. | **Me gusta estudiar español.** |  |  |
 
 > Mag ich nicht? No davor: **No me gusta el té.** Und aber heißt: **pero.**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Ich mag keinen Tee. | **No me gusta el té.** |  |  |
-| 11 | Ich arbeite nicht gern. | **No me gusta trabajar.** |  |  |
-| 12 | Ich mag Kaffee, aber keinen Tee. | **Me gusta el café, pero no el té.** |  |  |
+| 8 | Ich mag keinen Tee. | **No me gusta el té.** |  |  |
+| 9 | Ich arbeite nicht gern. | **No me gusta trabajar.** |  |  |
+| 10 | Ich mag Kaffee, aber keinen Tee. | **Me gusta el café, pero no el té.** |  |  |
 
 > Und du? Magst du …? **¿Te gusta …?** **¿Te gusta bailar?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Magst du Kaffee? | **¿Te gusta el café?** |  |  |
-| 14 | Tanzt du gern? | **¿Te gusta bailar?** |  |  |
-| 15 | Ja, sehr gern. | **Sí, me gusta mucho.** |  |  |
-| 16 | Was magst du? | **¿Qué te gusta?** |  |  |
+| 11 | Magst du Kaffee? | **¿Te gusta el café?** |  |  |
+| 12 | Tanzt du gern? | **¿Te gusta bailar?** |  |  |
+| 13 | Ja, sehr gern. | **Sí, me gusta mucho.** |  |  |
+| 14 | Was magst du? | **¿Qué te gusta?** |  |  |
 
 ✏️ **Lücke:** Ich mag Musik. → **Me ___ la música.**  (Auswahl: gusta / gustan; richtig: gusta)
 
@@ -80,10 +85,10 @@ Frage: Wann sagt man gustan? → Wenn das, was man mag, Mehrzahl ist.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Ich mag Empanadas. | **Me gustan las empanadas.** |  |  |
-| 18 | Ich mag Hunde. | **Me gustan los perros.** |  |  |
-| 19 | Magst du Arepas? | **¿Te gustan las arepas?** |  |  |
-| 20 | Ich mag keine Katzen. | **No me gustan los gatos.** |  |  |
+| 15 | Ich mag Empanadas. | **Me gustan las empanadas.** |  |  |
+| 16 | Ich mag Hunde. | **Me gustan los perros.** |  |  |
+| 17 | Magst du Arepas? | **¿Te gustan las arepas?** |  |  |
+| 18 | Ich mag keine Katzen. | **No me gustan los gatos.** |  |  |
 
 🧩 **Satzbau:** Magst du Musik? → **¿Te gusta la música?** (Ablenkwörter: gustan)
 
@@ -93,9 +98,9 @@ Frage: Wann sagt man gustan? → Wenn das, was man mag, Mehrzahl ist.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Andrés mag Baseball. | **A Andrés le gusta el béisbol.** |  |  |
-| 22 | Sie tanzt gern. | **Le gusta bailar.** | A ella le gusta bailar. |  |
-| 23 | Mein Bruder mag Fußball. | **A mi hermano le gusta el fútbol.** |  |  |
+| 19 | Andrés mag Baseball. | **A Andrés le gusta el béisbol.** |  |  |
+| 20 | Sie tanzt gern. | **Le gusta bailar.** | A ella le gusta bailar. |  |
+| 21 | Mein Bruder mag Fußball. | **A mi hermano le gusta el fútbol.** |  |  |
 
 🧱 **Satzbaukasten „Wer mag was?“:** me / le + gusta(n) + Ding  
 Muster: **{who} {thing}.** = {who} {thing}.  
@@ -105,8 +110,8 @@ Bausteine: {who}: **Me** = Ich mag / **A Andrés le** = Andrés mag / **A mi her
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Ich liebe Salsa! | **¡Me encanta la salsa!** |  |  |
-| 25 | Ich liebe Arepas! | **¡Me encantan las arepas!** |  |  |
+| 22 | Ich liebe Salsa! | **¡Me encanta la salsa!** |  |  |
+| 23 | Ich liebe Arepas! | **¡Me encantan las arepas!** |  |  |
 
 📐 **Grammatik kompakt: Das Verb gustar**
 
@@ -124,7 +129,7 @@ Bausteine: {who}: **Me** = Ich mag / **A Andrés le** = Andrés mag / **A mi her
 Muster: **Me gusta {act} con {fam}.** = Ich {act} gern mit {fam}.  
 Bausteine: {act}: **bailar** = tanze / **hablar español** = spreche Spanisch / **estudiar** = lerne / **jugar fútbol** = spiele Fußball; {fam}: **mi hermano** = meinem Bruder / **mi esposa** = meiner Frau / **mis amigos** = meinen Freunden / **mi hija** = meiner Tochter / **mis padres** = meinen Eltern
 
-👂 **Hören:** **No me gusta el té, pero me encanta el café.** → Ich mag keinen Tee, aber ich liebe Kaffee.  (Auswahl: Ich mag Tee, aber keinen Kaffee. / Ich mag keinen Tee, aber ich liebe Kaffee. / Ich mag weder Tee noch Kaffee.)
+👂 **Hören:** **No me gusta el té, pero me encanta el café.** → Ich mag keinen Tee, aber ich liebe Kaffee.  (Auswahl: Ich mag keinen Tee, aber ich liebe Kaffee. / Ich mag Tee, aber ich hasse Kaffee. / Ich mag weder Tee noch Kaffee sehr.)
 
 🔗 **Paare finden:** **me gusta** = ich mag · **no me gusta** = ich mag nicht · **me encanta** = ich liebe · **te gusta** = du magst · **le gusta** = er/sie mag
 
@@ -136,13 +141,13 @@ Eishockey · ✔ Baseball · Rugby
 > **🌎 Gut zu wissen** Lateinamerika tanzt! Der Merengue kommt aus der Dominikanischen Republik. Die Cumbia aus Kolumbien. Und der Reggaetón vor allem aus Puerto Rico.
 
 **Frage:** Woher kommt der Merengue?  
-Aus Mexiko · ✔ Aus der Dominikanischen Republik · Aus Chile
+✔ Aus der Dominikanischen Republik · Aus Mexiko, genauer aus Veracruz · Aus Kolumbien, von der Karibikküste
 
 > **🇻🇪 Typisch Venezuela** Und in den Llanos, der Heimat von Andrés? Da tanzt man **el joropo.** Mit Harfe, Maracas und **el cuatro.** Eine kleine Gitarre mit vier Saiten.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 26 | Ich mag Joropo. (Venezuela) | **Me gusta el joropo.** |  |  |
+| 24 | Ich mag Joropo. (Venezuela) | **Me gusta el joropo.** |  |  |
 
 > **🌎 Gut zu wissen** Abends läuft in vielen Familien eine Telenovela. Venezuela, Mexiko und Kolumbien produzieren seit Jahrzehnten erfolgreiche Serien. Ideal zum Spanischlernen übrigens!
 
@@ -150,11 +155,11 @@ Aus Mexiko · ✔ Aus der Dominikanischen Republik · Aus Chile
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 27 | Ich wohne in Wien und mag Fußball. | **Vivo en Viena y me gusta el fútbol.** |  | 🔁 Lektion 7 + 8 |
-| 28 | Meine Schwester tanzt gern Salsa. | **A mi hermana le gusta bailar salsa.** |  | 🔁 Lektion 4 + 8 |
-| 29 | Ich mag Käse-Arepas. | **Me gustan las arepas de queso.** |  | 🔁 Lektion 3 + 8: mehrere → gustan |
-| 30 | Ich arbeite viel, aber ich tanze total gern. | **Trabajo mucho, pero me encanta bailar.** |  | 🔁 Lektion 7 + 8 |
-| 31 | Magst du Kaffee mit Milch? | **¿Te gusta el café con leche?** |  | 🔁 Lektion 3 + 8 |
+| 25 | Ich wohne in Wien und mag Fußball. | **Vivo en Viena y me gusta el fútbol.** |  | 🔁 Lektion 7 + 8 |
+| 26 | Meine Schwester tanzt gern Salsa. | **A mi hermana le gusta bailar salsa.** |  | 🔁 Lektion 4 + 8 |
+| 27 | Ich mag Käse-Arepas. | **Me gustan las arepas de queso.** |  | 🔁 Lektion 3 + 8: mehrere → gustan |
+| 28 | Ich arbeite viel, aber ich tanze total gern. | **Trabajo mucho, pero me encanta bailar.** |  | 🔁 Lektion 7 + 8 |
+| 29 | Magst du Kaffee mit Milch? | **¿Te gusta el café con leche?** |  | 🔁 Lektion 3 + 8 |
 
 ## 🔄 Umbauen
 
@@ -214,12 +219,12 @@ Beispiel: **¡Hola! Me llamo Lukas. Soy de Austria y vivo en Viena. Estoy casado
 | Lukas | **¡Claro que sí!** | Na klar! |
 
 **Frage:** Was macht Andrés gern am Wochenende?  
-Fußball spielen · ✔ Baseball mit Freunden spielen · Tanzen gehen
+✔ Baseball mit Freunden spielen · Fußball mit seinem Bruder spielen · Mit Carmen Salsa tanzen gehen
 
 **Frage:** Was liebt Lukas?  
 ✔ Salsa · Joropo · Baseball
 
-> ¡Muy bien! Lektion 8 ist geschafft! Du sagst, was dir gefällt. Und was nicht. Damit hast du schon richtig viel Spanisch im Gepäck. ¡Felicidades!
+> **¡Muy bien!** Lektion 8 ist geschafft! Du sagst, was dir gefällt. Und was nicht. Damit hast du schon richtig viel Spanisch im Gepäck. **¡Felicidades!**
 
 ## Zusatzaufgaben für den Übungsmix
 

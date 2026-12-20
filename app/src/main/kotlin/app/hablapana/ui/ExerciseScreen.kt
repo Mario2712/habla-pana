@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -35,7 +36,11 @@ import androidx.compose.ui.unit.dp
 import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
+import app.hablapana.core.ChapterTests
+import app.hablapana.core.ConjugationTrainer
 import app.hablapana.core.DailyMix
+import app.hablapana.core.NumberDrills
+import app.hablapana.core.Training
 import app.hablapana.core.Dictation
 import app.hablapana.core.DailyTask
 import app.hablapana.core.Exercises
@@ -68,6 +73,73 @@ fun PatternMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
     )
 }
 
+/** Training: eine Runde aus einer Kategorie (Fragen, Personen, Zahlen, Fehlerjagd). */
+@Composable
+fun TrainingRoundScreen(app: HablaApp, category: String, title: String, reached: Int, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = title,
+        names = emptySet(),
+        makeTasks = {
+            if (category == "zahlen") NumberDrills.round(reached)
+            else Training.round(app.training.drills, category, reached)
+        },
+        onExit = onExit,
+    )
+}
+
+/** Kapiteltest: 15 gemischte Aufgaben aus dem ganzen Kapitel, Auswertung je Lektion. */
+@Composable
+fun ChapterTestScreen(app: HablaApp, chapter: String, lessons: List<Lesson>, onExit: () -> Unit) {
+    val today = remember { ProgressRepository.today() }
+    val current = remember { mutableListOf<DailyTask>() }
+    TaskScreen(
+        app = app,
+        title = "📝 Kapiteltest",
+        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        makeTasks = {
+            val test = ChapterTests.build(lessons)
+            current.clear()
+            current.addAll(test)
+            test.map { it.step }
+        },
+        onTaskResult = { i, ok -> current.getOrNull(i)?.let { t -> app.progress.update { it.withItemResult(t.key, ok, today) } } },
+        onFinishedResults = { results ->
+            val pct = ChapterTests.percent(results)
+            app.progress.update { p -> p.copy(chapterTests = p.chapterTests + (chapter to maxOf(pct, p.chapterTests[chapter] ?: 0))) }
+        },
+        summary = { results ->
+            val by = ChapterTests.byLesson(current, results)
+            Text("$chapter · ${ChapterTests.percent(results)} %", fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+            by.forEach { (n, r) ->
+                val (right, total) = r
+                val title = lessons.firstOrNull { it.number == n }?.title.orEmpty()
+                Text(
+                    (if (right == total) "✅" else if (right * 2 >= total) "🟡" else "🔁") + " Lektion $n · $title: $right von $total",
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+            if (by.values.any { it.first < it.second }) {
+                Text("Was nicht geklappt hat, kommt ab morgen verstärkt im täglichen Mix.", style = MaterialTheme.typography.bodySmall,
+                    textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+            }
+        },
+        onExit = onExit,
+    )
+}
+
+/** Konjugationstrainer: Verbformen der Zeiten, die schon dran waren. */
+@Composable
+fun ConjugationScreen(app: HablaApp, upTo: Int, onExit: () -> Unit) {
+    TaskScreen(
+        app = app,
+        title = "🏋️ Konjugationstrainer",
+        names = emptySet(),
+        makeTasks = { ConjugationTrainer.round(app.grammar.verbs, upTo) },
+        onExit = onExit,
+    )
+}
+
 /** Diktat: zehn Sätze aus den abgeschlossenen Lektionen hören und zusammensetzen. */
 @Composable
 fun DictationScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
@@ -93,7 +165,8 @@ fun DailyMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         title = "☀️ Täglicher Mix",
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = {
-            val mix = DailyMix.build(lessons, app.progress.state.value.items, today)
+            val reached = app.progress.state.value.reachedLesson(app.lessons.all)
+            val mix = DailyMix.build(lessons + Training.asLesson(app.training.drills, reached), app.progress.state.value.items, today)
             current.clear()
             current.addAll(mix)
             mix.map { it.step }
@@ -116,6 +189,8 @@ private fun TaskScreen(
     onExit: () -> Unit,
     onTaskResult: (Int, Boolean) -> Unit = { _, _ -> },
     onFinished: () -> Unit = {},
+    onFinishedResults: (Map<Int, Boolean>) -> Unit = {},
+    summary: (@Composable (Map<Int, Boolean>) -> Unit)? = null,
 ) {
     val progress by app.progress.state.collectAsState()
     val context = LocalContext.current
@@ -125,7 +200,7 @@ private fun TaskScreen(
     var index by remember(round) { mutableIntStateOf(0) }
     val results = remember(round) { mutableStateMapOf<Int, Boolean>() }
     var finished by remember(round) { mutableStateOf(false) }
-    LaunchedEffect(round, finished) { if (finished) onFinished() }
+    LaunchedEffect(round, finished) { if (finished) { onFinished(); onFinishedResults(results.toMap()) } }
 
     Scaffold(
         topBar = {
@@ -159,9 +234,9 @@ private fun TaskScreen(
                     Spacer(Modifier.height(60.dp))
                     Text(
                         when {
-                            right == results.size -> "¡Perfecto!"
-                            right >= results.size * 0.7 -> "¡Chévere!"
-                            else -> "¡Vamos!"
+                            right == results.size -> Language.current.phrases.perfect
+                            right >= results.size * 0.7 -> Language.current.phrases.great
+                            else -> Language.current.phrases.letsGo
                         },
                         style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),
@@ -173,6 +248,7 @@ private fun TaskScreen(
                         else "Jeder Mix ist anders. Noch eine Runde?",
                         textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth(),
                     )
+                    summary?.invoke(results.toMap())
                 }
             } else {
                 key(round, index) {

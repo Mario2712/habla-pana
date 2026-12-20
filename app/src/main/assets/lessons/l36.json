@@ -3,7 +3,7 @@
  "number": 36,
  "title": "¿Cómo te sientes?",
  "subtitle": "Gefühle zeigen, trösten",
- "minutes": 20,
+ "minutes": 30,
  "cover": "😊",
  "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
  "goals": [
@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -120,12 +121,14 @@
    "es": "Algún día viajaré a Venezuela."
   },
   {
-   "type": "practice",
-   "de": "Ich bin heute müde.",
+   "type": "listen",
    "es": "Hoy estoy cansado.",
-   "alt": [
-    "Hoy estoy cansada."
-   ]
+   "options": [
+    "Ich bin heute müde.",
+    "Hoffentlich sehen wir uns bald!",
+    "Ich bin froh, weil ich nächstes Jahr nach Venezuela reise."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -524,8 +527,8 @@
    "es": "Estoy un poco nervioso porque mañana conozco a la familia de mi esposa.",
    "options": [
     "Ich bin etwas nervös, weil ich morgen die Familie meiner Frau kennenlerne.",
-    "Ich bin froh, weil meine Frau kommt.",
-    "Die Familie meiner Frau ist nervös."
+    "Ich bin froh, weil morgen die Familie meiner Frau zu uns kommt.",
+    "Die Familie meiner Frau ist nervös, weil sie mich morgen kennenlernt."
    ],
    "answer": 0
   },
@@ -573,7 +576,13 @@
      "es": "¡Mi mamá está brava!"
     },
     {
-     "de": "Nicht verwechseln mit ¡Bravo! im Theater."
+     "de": "Nicht verwechseln mit."
+    },
+    {
+     "es": "¡Bravo!"
+    },
+    {
+     "de": "im Theater."
     }
    ],
    "badge": "🇻🇪 Typisch Venezuela"
@@ -618,8 +627,8 @@
    "question": "Was spielt laut Umfragen eine große Rolle fürs Glück in Lateinamerika?",
    "options": [
     "Familie und Gemeinschaft",
-    "Das Wetter",
-    "Der Fußball"
+    "Das gute Wetter das ganze Jahr",
+    "Der Fußball und die Musik"
    ],
    "answer": 0,
    "explanation": "Enge Beziehungen zu Familie und Freunden."
@@ -634,8 +643,8 @@
    "es": "Estoy un poco nervioso porque mañana tengo un examen.",
    "options": [
     "Ich bin etwas nervös, weil ich morgen eine Prüfung habe.",
-    "Die Prüfung war gestern, ich bin froh.",
-    "Ich bin nie nervös."
+    "Die Prüfung war gestern, jetzt bin ich nicht mehr nervös.",
+    "Ich bin nie nervös, auch nicht vor einer Prüfung."
    ],
    "answer": 0
   },
@@ -644,8 +653,8 @@
    "es": "Me alegra mucho verte. ¡Te extrañaba!",
    "options": [
     "Ich freue mich sehr, dich zu sehen. Ich habe dich vermisst!",
-    "Ich bin traurig, dass du gehst.",
-    "Wir sehen uns morgen."
+    "Ich bin traurig, dass du gehst. Ich werde dich vermissen!",
+    "Ich freue mich, dich morgen zu sehen. Bis dann!"
    ],
    "answer": 0
   },
@@ -808,7 +817,7 @@
      ]
     }
    ],
-   "example": "Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!"
+   "example": "Andrés, ¿qué te pasa? ¿Cómo te sientes? Yo estoy un poco preocupado por ti, porque estás muy callado. ¡No te preocupes, todo va a salir bien! ¡Ánimo, pana!"
   },
   {
    "type": "vocab",
@@ -947,7 +956,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 36 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 36 ist geschafft."
     },
     {
      "de": "Du sprichst über Gefühle und kannst trösten."

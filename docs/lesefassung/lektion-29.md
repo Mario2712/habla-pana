@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Ich glaube, das ist eine gute Idee. | **Creo que es una buena idea.** |  |  |
-| 2 | Ich finde es zu teuer. | **Me parece muy caro.** |  |  |
-| 3 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
-| 4 | Gestern war ich am Strand. | **Ayer fui a la playa.** |  |  |
+
+🧩 **Satzbau:** Ich finde es zu teuer. → **Me parece muy caro.** (Ablenkwörter: había, sonó)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Früher wohnte ich auf dem Land. | **Antes vivía en el campo.** |  |  |
+
+👂 **Hören:** **Ayer fui a la playa.** → Gestern war ich am Strand.  (Auswahl: Gestern war ich am Strand. / Wir aßen gerade, als das Telefon klingelte. / Ich ging durchs Zentrum und sah Carmen.)
 
 ## Erst mal zuhören
 
@@ -47,13 +52,13 @@ Frage: Was beschreibt das Imperfekt (estaba, hacía, caminaba)? → Den Hintergr
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich war am Strand, als es anfing zu regnen. | **Estaba en la playa cuando empezó a llover.** |  |  |
-| 6 | Die Sonne schien. | **Hacía sol.** |  |  |
-| 7 | Es gab viele Leute. | **Había mucha gente.** |  |  |
-| 8 | Plötzlich kam Andrés. | **De repente, llegó Andrés.** |  |  |
-| 9 | Ich ging durchs Zentrum und sah Carmen. | **Caminaba por el centro y vi a Carmen.** |  |  |
-| 10 | Es war spät und ich war müde. | **Era tarde y estaba cansado.** | Era tarde y estaba cansada. |  |
-| 11 | Wir aßen gerade, als das Telefon klingelte. | **Comíamos cuando sonó el teléfono.** |  |  |
+| 3 | Ich war am Strand, als es anfing zu regnen. | **Estaba en la playa cuando empezó a llover.** |  |  |
+| 4 | Die Sonne schien. | **Hacía sol.** |  |  |
+| 5 | Es gab viele Leute. | **Había mucha gente.** |  |  |
+| 6 | Plötzlich kam Andrés. | **De repente, llegó Andrés.** |  |  |
+| 7 | Ich ging durchs Zentrum und sah Carmen. | **Caminaba por el centro y vi a Carmen.** |  |  |
+| 8 | Es war spät und ich war müde. | **Era tarde y estaba cansado.** | Era tarde y estaba cansada. |  |
+| 9 | Wir aßen gerade, als das Telefon klingelte. | **Comíamos cuando sonó el teléfono.** |  |  |
 
 📐 **Grammatik kompakt: Bühne und Handlung**
 
@@ -76,11 +81,11 @@ Bausteine: {bg}: **estaba en la playa** = ich war am Strand / **comíamos** = wi
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Zuerst gingen wir zum Markt. | **Primero fuimos al mercado.** |  |  |
-| 13 | Dann aßen wir Arepas. | **Luego comimos arepas.** |  |  |
-| 14 | Plötzlich fing es an zu regnen. | **De repente, empezó a llover.** |  |  |
-| 15 | Deshalb kam ich spät. | **Por eso llegué tarde.** |  |  |
-| 16 | Am Ende tanzten wir. | **Al final, bailamos.** |  |  |
+| 10 | Zuerst gingen wir zum Markt. | **Primero fuimos al mercado.** |  |  |
+| 11 | Dann aßen wir Arepas. | **Luego comimos arepas.** |  |  |
+| 12 | Plötzlich fing es an zu regnen. | **De repente, empezó a llover.** |  |  |
+| 13 | Deshalb kam ich spät. | **Por eso llegué tarde.** |  |  |
+| 14 | Am Ende tanzten wir. | **Al final, bailamos.** |  |  |
 
 🧱 **Satzbaukasten „Erzählfluss“:** primero …, luego … y al final …  
 Muster: **{a}, luego {b} y al final {c}.** = {a}, dann {b} und am Ende {c}.  
@@ -88,7 +93,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 🧩 **Satzbau:** Plötzlich fing es an zu regnen. → **De repente, empezó a llover.** (Ablenkwörter: llovía)
 
-👂 **Hören:** **Hacía mucho calor cuando llegamos a la playa.** → Es war sehr heiß, als wir am Strand ankamen.  (Auswahl: Es war sehr heiß, als wir am Strand ankamen. / Am Strand regnete es. / Es wurde heiß, als wir gingen.)
+👂 **Hören:** **Hacía mucho calor cuando llegamos a la playa.** → Es war sehr heiß, als wir am Strand ankamen.  (Auswahl: Es war sehr heiß, als wir am Strand ankamen. / Es regnete sehr, als wir am Strand ankamen. / Es wurde sehr heiß, als wir vom Strand gingen.)
 
 🔗 **Paare finden:** **había** = es gab · **de repente** = plötzlich · **luego** = dann · **al final** = am Ende · **cuando** = als
 
@@ -96,7 +101,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | So ein Mist! (Venezuela) | **¡Qué vaina!** |  |  |
+| 15 | So ein Mist! (Venezuela) | **¡Qué vaina!** |  |  |
 
 > **🇻🇪 Typisch Venezuela** In den Llanos erzählt man sich gruselige Legenden. Zum Beispiel von **La Sayona,** einer Geisterfrau, die nachts untreuen Männern erscheint. Eine Geschichte, die jedes Kind in Venezuela kennt!
 
@@ -109,7 +114,7 @@ Bausteine: {a}: **primero fuimos al mercado** = zuerst gingen wir zum Markt / **
 
 👂 **Hören:** **Hacía calor y había mucha gente en la playa.** → Es war heiß, und am Strand waren viele Leute.  (Auswahl: Es war heiß, und am Strand waren viele Leute. / Es war kalt, und der Strand war leer. / Morgen wird es am Strand heiß.)
 
-👂 **Hören:** **Caminaba por el centro cuando de repente vi a Andrés.** → Ich ging durchs Zentrum, als ich plötzlich Andrés sah.  (Auswahl: Ich ging durchs Zentrum, als ich plötzlich Andrés sah. / Andrés ging mit mir ins Zentrum. / Ich habe Andrés im Zentrum gesucht.)
+👂 **Hören:** **Caminaba por el centro cuando de repente vi a Andrés.** → Ich ging durchs Zentrum, als ich plötzlich Andrés sah.  (Auswahl: Ich ging durchs Zentrum, als ich plötzlich Andrés sah. / Andrés ging mit mir durchs Zentrum, als ich ihn sah. / Ich suchte Andrés im Zentrum, aber ich sah ihn nicht.)
 
 ✏️ **Lücke:** Ich war am Strand, als es zu regnen begann. → **___ en la playa cuando empezó a llover.**  (Auswahl: Estaba / Estuve / Estoy; richtig: Estaba)
 
@@ -122,10 +127,10 @@ Gilt als richtig, wenn die Antwort enthält: porque / estaba / perdi / empezo. Z
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Gestern war ich müde, deshalb bin ich früh schlafen gegangen. | **Ayer estaba cansado, por eso me acosté temprano.** |  | 🔁 Lektion 11 + 29 |
-| 19 | Als ich in Mérida war, war es sehr kalt. | **Cuando estuve en Mérida, hacía mucho frío.** |  | 🔁 Lektion 21 + 25 + 29 |
-| 20 | Zuerst haben wir Arepas gegessen, danach haben wir getanzt. | **Primero comimos arepas, luego bailamos.** |  | 🔁 Lektion 23 + 29 |
-| 21 | Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde. | **Iba al banco cuando me robaron el celular.** |  | 🔁 Lektion 23 + 29 |
+| 16 | Gestern war ich müde, deshalb bin ich früh schlafen gegangen. | **Ayer estaba cansado, por eso me acosté temprano.** |  | 🔁 Lektion 11 + 29 |
+| 17 | Als ich in Mérida war, war es sehr kalt. | **Cuando estuve en Mérida, hacía mucho frío.** |  | 🔁 Lektion 21 + 25 + 29 |
+| 18 | Zuerst haben wir Arepas gegessen, danach haben wir getanzt. | **Primero comimos arepas, luego bailamos.** |  | 🔁 Lektion 23 + 29 |
+| 19 | Ich war auf dem Weg zur Bank, als mir das Handy gestohlen wurde. | **Iba al banco cuando me robaron el celular.** |  | 🔁 Lektion 23 + 29 |
 
 ## 🔄 Umbauen
 
@@ -142,7 +147,7 @@ Gilt als richtig, wenn die Antwort enthält: porque / estaba / perdi / empezo. Z
 ## 💬 Jetzt du
 
 💬 **Antworten:** Lukas erzählt dir etwas Unglaubliches. Lukas: **¡No me vas a creer lo que pasó!**  
-Gilt als richtig, wenn die Antwort enthält: que paso / de verdad / cuentame / y. Zum Beispiel: ¿Qué pasó? ¡Cuéntame!
+Gilt als richtig, wenn die Antwort enthält: que paso / de verdad / cuentame / en serio / y que / que te paso. Zum Beispiel: ¿Qué pasó? ¡Cuéntame!
 
 🗣️ **Erzähl mal:** Erzähl eine kleine Geschichte von deiner letzten Reise: Wo warst du, wie war das Wetter, was passierte plötzlich, und wie ging es aus?  
 Checkliste: Die Bühne (estaba, hacia, habia, era); Was passierte (llego, empezo, vi, fuimos, comimos, fui); Verbindung (primero, luego, de repente, por eso, cuando); Das Ende (al final)  
@@ -190,9 +195,9 @@ Beispiel: **El año pasado estaba en Mérida. Hacía frío y había mucha gente.
 ✔ Sonnig · Regnerisch · Kalt
 
 **Frage:** Wie kamen sie nach Hause?  
-✔ Ein Mann nahm sie mit · Mit dem Bus · Mit ihrem Auto
+✔ Ein Mann nahm sie mit · Mit dem letzten Bus · Mit ihrem eigenen Auto
 
-> ¡Muy bien! Lektion 29 ist geschafft. Du erzählst echte Geschichten: mit Bühne, Handlung und Ende. In Lektion 30 bringen wir alle Zeiten zusammen.
+> **¡Muy bien!** Lektion 29 ist geschafft. Du erzählst echte Geschichten: mit Bühne, Handlung und Ende. In Lektion 30 bringen wir alle Zeiten zusammen.
 
 ## Zusatzaufgaben für den Übungsmix
 

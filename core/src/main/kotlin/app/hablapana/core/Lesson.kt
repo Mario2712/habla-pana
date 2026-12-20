@@ -32,6 +32,34 @@ data class Lesson(
     /** „Lektion 7“ oder „Werkzeugkasten 2“ */
     val label: String get() = if (isToolbox) "Werkzeugkasten ${number - TOOLBOX_OFFSET}" else "Lektion $number"
 
+    /**
+     * Geschätzte Dauer aus dem Inhalt: jede Übungsart mit ihrem typischen Zeitbedarf,
+     * Erklärungen und Dialoge nach Textlänge (Vorlesen etwa 12 Zeichen pro Sekunde).
+     */
+    val estimatedSeconds: Int get() = steps.sumOf { s ->
+        when (s) {
+            is Step.Section -> 4
+            is Step.Explain -> 6 + s.segments.sumOf { it.text.length } / 12
+            is Step.Vocab -> 8 + s.words.size * 7
+            is Step.Practice -> 22
+            is Step.Transform -> 26
+            is Step.Build -> 30
+            is Step.Gap -> 18
+            is Step.Listen -> 20
+            is Step.Match -> 35
+            is Step.Quiz -> 18
+            is Step.Discover -> 40
+            is Step.Grammar -> 30
+            is Step.Pattern -> 15 + s.count * 22
+            is Step.Dialog -> 15 + s.lines.sumOf { 3 + it.es.length / 12 }
+            is Step.Speak -> 90
+            is Step.Respond -> 35
+            is Step.Goals -> 20
+        }
+    }
+
+    val estimatedMinutes: Int get() = ((estimatedSeconds + 30) / 60).coerceAtLeast(1)
+
     /** Kurz für Listen: „7“ oder „W2“ */
     val shortLabel: String get() = if (isToolbox) "W${number - TOOLBOX_OFFSET}" else "$number"
 
@@ -206,6 +234,8 @@ sealed class Step {
         val de: String = "",
         val alt: List<String> = emptyList(),
         val hint: String? = null,
+        /** Überschrift statt „🔄 Umbauen“, z. B. „❓ Frag danach“ */
+        val label: String? = null,
     ) : Step() {
         val accepted: List<String> get() = listOf(es) + alt
     }
@@ -231,6 +261,9 @@ data class Segment(val de: String? = null, val es: String? = null) {
 const val GAP = "___"
 
 const val TOOLBOX_OFFSET = 100
+
+/** Höchste Lektionsnummer der Hauptlektionen (für Prüfungen von Querverweisen) */
+const val LAST_LESSON = 48
 
 /** Abzeichen für Wissenswertes (Gesellschaft, Geschichte, Gepflogenheiten); zählt nicht als Lernstoff. */
 const val CULTURE_BADGE = "🌎 Gut zu wissen"

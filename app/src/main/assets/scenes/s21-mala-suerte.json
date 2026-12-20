@@ -1,0 +1,126 @@
+{
+ "id": "s21-mala-suerte",
+ "title": "Ein Tag mit Pech",
+ "subtitle": "Von Missgeschicken erzählen",
+ "cover": "🙈",
+ "after": 47,
+ "setting": "Du kommst eine Stunde zu spät zum Treffen mit Andrés. Er wartet schon an der Plaza Bolívar.",
+ "voices": {
+  "Andrés": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Andrés",
+   "es": "¡Chamo, por fin! ¿Qué te pasó?",
+   "de": "Mann, endlich! Was ist dir passiert?",
+   "task": "Entschuldige dich und erzähl das erste Missgeschick.",
+   "options": [
+    {
+     "label": "Vergessen",
+     "keywords": [
+      "se me olvido",
+      "se me olvidaron",
+      "se me quedo",
+      "se me quedaron"
+     ],
+     "example": "¡Perdón! Se me olvidaron las llaves y tuve que volver.",
+     "exampleDe": "Entschuldige! Ich habe die Schlüssel vergessen und musste zurück.",
+     "next": "otro"
+    },
+    {
+     "label": "Runtergefallen",
+     "keywords": [
+      "se me cayo",
+      "se me rompio"
+     ],
+     "example": "¡Perdón! Se me cayó el teléfono y se rompió la pantalla.",
+     "exampleDe": "Entschuldige! Mir ist das Handy runtergefallen und der Bildschirm ist kaputt.",
+     "next": "otro"
+    }
+   ]
+  },
+  "otro": {
+   "speaker": "Andrés",
+   "es": "¡No me digas! ¿Y por qué no me escribiste?",
+   "de": "Was du nicht sagst! Und warum hast du mir nicht geschrieben?",
+   "task": "Erklär es: Der Akku war leer oder der Strom war weg.",
+   "options": [
+    {
+     "label": "Akku oder Strom",
+     "keywords": [
+      "se me descargo",
+      "se fue la luz",
+      "no tenia bateria",
+      "se me acabo"
+     ],
+     "example": "Se me descargó el teléfono, y en la casa se fue la luz.",
+     "exampleDe": "Mein Akku war leer, und zu Hause war der Strom weg.",
+     "next": "risa"
+    }
+   ]
+  },
+  "risa": {
+   "speaker": "Andrés",
+   "es": "Jajaja, ¡qué vaina! ¿Y ahora qué hacemos?",
+   "de": "Haha, so ein Mist! Und was machen wir jetzt?",
+   "task": "Schlag etwas vor, höflich mit der Möglichkeitsform.",
+   "options": [
+    {
+     "label": "Vorschlag",
+     "keywords": [
+      "podriamos",
+      "me gustaria",
+      "que tal si",
+      "vamos",
+      "te invito"
+     ],
+     "example": "Podríamos ir a comer algo. Te invito, por la espera.",
+     "exampleDe": "Wir könnten etwas essen gehen. Ich lade dich ein, fürs Warten.",
+     "next": "cartera"
+    }
+   ]
+  },
+  "cartera": {
+   "speaker": "Andrés",
+   "es": "¡Eso sí! Pero… ¿trajiste la cartera, o también se te quedó?",
+   "de": "Das passt! Aber … hast du die Geldbörse dabei, oder hast du die auch liegen lassen?",
+   "task": "Sag, dass du sie dabei hast, oder gesteh, dass du sie vergessen hast.",
+   "options": [
+    {
+     "label": "Dabei",
+     "keywords": [
+      "la traje",
+      "aqui esta",
+      "aqui la tengo",
+      "si"
+     ],
+     "example": "¡Sí, aquí la tengo! Por lo menos eso no se me olvidó.",
+     "exampleDe": "Ja, hier ist sie! Wenigstens die habe ich nicht vergessen.",
+     "next": "fin"
+    },
+    {
+     "label": "Vergessen",
+     "keywords": [
+      "se me olvido",
+      "se me quedo",
+      "no la traje"
+     ],
+     "example": "Ay… creo que se me quedó en la casa.",
+     "exampleDe": "Oh … ich glaube, die liegt noch zu Hause.",
+     "next": "fin2"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Andrés",
+   "es": "¡Menos mal! Vamos, que tengo un hambre…",
+   "de": "Gott sei Dank! Komm, ich habe solchen Hunger …"
+  },
+  "fin2": {
+   "speaker": "Andrés",
+   "es": "¡No puede ser! Tranquilo, hoy invito yo. Pero la próxima, pagas tú.",
+   "de": "Das gibt's doch nicht! Keine Sorge, heute lade ich ein. Aber nächstes Mal zahlst du."
+  }
+ }
+}

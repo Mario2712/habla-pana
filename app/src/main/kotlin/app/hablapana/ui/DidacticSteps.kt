@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -109,7 +110,7 @@ fun PatternStep(step: Step.Pattern, speaker: Speaker, listener: Listener, autoPl
                 speaker = speaker,
                 listener = listener,
                 autoPlay = autoPlay,
-                label = "🧱 Neuer Satz ${index + 1} von ${sentences.size} · sag auf Spanisch:",
+                label = "🧱 Neuer Satz ${index + 1} von ${sentences.size} · sag auf ${Language.current.name}:",
                 onNext = { if (index < sentences.lastIndex) index++ else onNext() },
             )
         }
@@ -167,7 +168,7 @@ fun SpeakStep(step: Step.Speak, speaker: Speaker, listener: Listener, onNext: ()
             said.forEach { Text("„$it“", fontStyle = FontStyle.Italic) }
         }
         if (all) {
-            ResultLine(true, good = "🎉 ¡Excelente! Alles drin. Du sprichst frei Spanisch!")
+            ResultLine(true, good = "🎉 ${Language.current.phrases.excellent} Alles drin. Du sprichst frei ${Language.current.name}!")
         } else if (said.isNotEmpty()) {
             Text("${done.size} von ${step.checks.size} geschafft. Erzähl einfach weiter!", color = MaterialTheme.colorScheme.secondary)
         }

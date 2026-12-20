@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Wo ist die Toilette? | **¿Dónde está el baño?** |  |  |
-| 2 | Sie ist rechts. | **Está a la derecha.** |  |  |
-| 3 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
-| 4 | Ich habe zwei Brüder. | **Tengo dos hermanos.** |  |  |
+
+🧩 **Satzbau:** Sie ist rechts. → **Está a la derecha.** (Ablenkwörter: de, tengo)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Gibt es hier eine Apotheke? | **¿Hay una farmacia por aquí?** |  |  |
+
+👂 **Hören:** **Tengo dos hermanos.** → Ich habe zwei Brüder.  (Auswahl: Wo wohnst du? / Gibt es hier eine Apotheke? / Ich habe zwei Brüder.)
 
 ## Erst mal zuhören
 
@@ -42,18 +47,18 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich arbeite. | **Trabajo.** |  |  |
-| 6 | Ich arbeite viel. | **Trabajo mucho.** |  |  |
-| 7 | Arbeitest du? | **¿Trabajas?** |  |  |
+| 3 | Ich arbeite. | **Trabajo.** |  |  |
+| 4 | Ich arbeite viel. | **Trabajo mucho.** |  |  |
+| 5 | Arbeitest du? | **¿Trabajas?** |  |  |
 
 > In heißt: **en.** **Trabajo en Viena.** Ich arbeite in Wien.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 8 | Ich arbeite in Wien. | **Trabajo en Viena.** |  |  |
-| 9 | Wo arbeitest du? | **¿Dónde trabajas?** |  |  |
-| 10 | Andrés arbeitet in Acarigua. | **Andrés trabaja en Acarigua.** |  |  |
-| 11 | Ich arbeite in einer Bank. | **Trabajo en un banco.** |  |  |
+| 6 | Ich arbeite in Wien. | **Trabajo en Viena.** |  |  |
+| 7 | Wo arbeitest du? | **¿Dónde trabajas?** |  |  |
+| 8 | Andrés arbeitet in Acarigua. | **Andrés trabaja en Acarigua.** |  |  |
+| 9 | Ich arbeite in einer Bank. | **Trabajo en un banco.** |  |  |
 
 ## Sprachen
 
@@ -64,16 +69,16 @@ Frage: Wie sagt man dann wohl: du sprichst? → hablas. Gleiches Muster: -o für
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 12 | Ich spreche Deutsch. | **Hablo alemán.** |  |  |
-| 13 | Sprichst du Spanisch? | **¿Hablas español?** |  |  |
-| 14 | Sie spricht Englisch. | **Habla inglés.** | Ella habla inglés. |  |
+| 10 | Ich spreche Deutsch. | **Hablo alemán.** |  |  |
+| 11 | Sprichst du Spanisch? | **¿Hablas español?** |  |  |
+| 12 | Sie spricht Englisch. | **Habla inglés.** | Ella habla inglés. |  |
 
 > Ein bisschen: **un poco.** **Hablo un poco de español.** Ich spreche ein bisschen Spanisch. Bald mehr!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
-| 16 | Sprichst du Deutsch? Ein bisschen. | **¿Hablas alemán? Un poco.** |  |  |
+| 13 | Ich spreche ein bisschen Spanisch. | **Hablo un poco de español.** |  |  |
+| 14 | Sprichst du Deutsch? Ein bisschen. | **¿Hablas alemán? Un poco.** |  |  |
 
 ✏️ **Lücke:** Sprichst du Englisch? → **¿___ inglés?**  (Auswahl: Hablo / Hablas / Habla; richtig: Hablas)
 
@@ -81,9 +86,9 @@ Frage: Wie sagt man dann wohl: du sprichst? → hablas. Gleiches Muster: -o für
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Ich lerne Spanisch. | **Estudio español.** |  |  |
-| 18 | Was lernst du? | **¿Qué estudias?** |  |  |
-| 19 | Daniela studiert in Caracas. | **Daniela estudia en Caracas.** |  |  |
+| 15 | Ich lerne Spanisch. | **Estudio español.** |  |  |
+| 16 | Was lernst du? | **¿Qué estudias?** |  |  |
+| 17 | Daniela studiert in Caracas. | **Daniela estudia en Caracas.** |  |  |
 
 🧱 **Satzbaukasten „Sprachen“:** Person + hablo/estudio … + Sprache  
 Muster: **{sv} {lang}.** = {sv} {lang}.  
@@ -100,10 +105,10 @@ Frage: Was ist bei vivir anders als bei trabajar? → Bei du und er steht e stat
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Ich wohne in Wien. | **Vivo en Viena.** |  |  |
-| 21 | Wo wohnst du? | **¿Dónde vives?** |  |  |
-| 22 | Andrés wohnt in Acarigua. | **Andrés vive en Acarigua.** |  |  |
-| 23 | Wohnst du hier? | **¿Vives aquí?** |  |  |
+| 18 | Ich wohne in Wien. | **Vivo en Viena.** |  |  |
+| 19 | Wo wohnst du? | **¿Dónde vives?** |  |  |
+| 20 | Andrés wohnt in Acarigua. | **Andrés vive en Acarigua.** |  |  |
+| 21 | Wohnst du hier? | **¿Vives aquí?** |  |  |
 
 📐 **Grammatik kompakt: Verben auf -ar und -ir**
 
@@ -129,11 +134,11 @@ Bausteine: {sv}: **Vivo** = Ich wohne / **Trabajo** = Ich arbeite / **Mi hermana
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 24 | Was machst du? | **¿Qué haces?** |  |  |
-| 25 | Ich bin Lehrer. | **Soy profesor.** |  |  |
-| 26 | Ich bin Ärztin. | **Soy médica.** |  |  |
-| 27 | Ich bin Ingenieur. | **Soy ingeniero.** |  |  |
-| 28 | Andrés ist Mechaniker. | **Andrés es mecánico.** |  |  |
+| 22 | Was machst du? | **¿Qué haces?** |  |  |
+| 23 | Ich bin Lehrer. | **Soy profesor.** |  |  |
+| 24 | Ich bin Ärztin. | **Soy médica.** |  |  |
+| 25 | Ich bin Ingenieur. | **Soy ingeniero.** |  |  |
+| 26 | Andrés ist Mechaniker. | **Andrés es mecánico.** |  |  |
 
 🔗 **Paare finden:** **profesor** = Lehrer · **médica** = Ärztin · **ingeniero** = Ingenieur · **mecánico** = Mechaniker · **estudiante** = Student
 
@@ -141,13 +146,13 @@ Bausteine: {sv}: **Vivo** = Ich wohne / **Trabajo** = Ich arbeite / **Mi hermana
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 29 | Ich hab viel zu tun. (locker) | **Tengo mucha chamba.** |  |  |
+| 27 | Ich hab viel zu tun. (locker) | **Tengo mucha chamba.** |  |  |
 
 > **🇻🇪 Typisch Venezuela** Und wenn dich etwas nervt? In Venezuela sagt man: **¡Qué ladilla!** Wie lästig! Ziemlich umgangssprachlich. Unter Freunden passt's.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 30 | Wie lästig! (Venezuela, locker) | **¡Qué ladilla!** |  |  |
+| 28 | Wie lästig! (Venezuela, locker) | **¡Qué ladilla!** |  |  |
 
 > **🌎 Gut zu wissen** Arbeit ohne Vertrag ist in Lateinamerika häufig. Etwa die Hälfte der Menschen arbeitet informell. Ohne Vertrag, oft ohne Versicherung. Zum Beispiel als Straßenverkäufer. In Venezuela heißen die: **buhoneros.**
 
@@ -160,11 +165,11 @@ Jeder Zehnte · ✔ Etwa die Hälfte · Fast niemand
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 31 | Ich heiße Lukas, ich bin aus Österreich und wohne in Wien. | **Me llamo Lukas, soy de Austria y vivo en Viena.** |  | 🔁 Lektion 1 + 2 + 7 |
-| 32 | Meine Frau spricht Spanisch und Deutsch. | **Mi esposa habla español y alemán.** |  | 🔁 Lektion 4 + 7 |
-| 33 | Mein Bruder ist Arzt, er arbeitet in Wien. | **Mi hermano es médico, trabaja en Viena.** |  | 🔁 Lektion 4 + 7 |
-| 34 | Wo wohnst du? Ist es weit? | **¿Dónde vives? ¿Está lejos?** |  | 🔁 Lektion 6 + 7 |
-| 35 | Ich arbeite viel, aber ich lerne Spanisch. | **Trabajo mucho, pero estudio español.** |  | 🔁 Lektion 7 |
+| 29 | Ich heiße Lukas, ich bin aus Österreich und wohne in Wien. | **Me llamo Lukas, soy de Austria y vivo en Viena.** |  | 🔁 Lektion 1 + 2 + 7 |
+| 30 | Meine Frau spricht Spanisch und Deutsch. | **Mi esposa habla español y alemán.** |  | 🔁 Lektion 4 + 7 |
+| 31 | Mein Bruder ist Arzt, er arbeitet in Wien. | **Mi hermano es médico, trabaja en Viena.** |  | 🔁 Lektion 4 + 7 |
+| 32 | Wo wohnst du? Ist es weit? | **¿Dónde vives? ¿Está lejos?** |  | 🔁 Lektion 6 + 7 |
+| 33 | Ich arbeite viel, aber ich lerne Spanisch. | **Trabajo mucho, pero estudio español.** |  | 🔁 Lektion 7 |
 
 ## 🔄 Umbauen
 
@@ -230,12 +235,12 @@ Beispiel: **Soy ingeniero y trabajo en Viena. Vivo en Viena con mi esposa. Hablo
 | Andrés | **¿Yo? ¡Nada!** | Ich? Gar nicht! |
 
 **Frage:** Was ist Andrés von Beruf?  
-Lehrer · ✔ Mechaniker · Arzt
+✔ Mechaniker · Lehrer · Ingenieur
 
 **Frage:** Was studiert Valentina?  
 ✔ Medizin · Englisch · Musik
 
-> ¡Muy bien! Lektion 7 ist geschafft! Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst. In Lektion 8 wird's gemütlich. Was magst du?
+> **¡Muy bien!** Lektion 7 ist geschafft! Du erzählst, was du machst, wo du wohnst und welche Sprachen du sprichst. In Lektion 8 wird's gemütlich. Was magst du?
 
 ## Zusatzaufgaben für den Übungsmix
 

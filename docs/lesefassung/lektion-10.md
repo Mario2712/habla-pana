@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Wie spät ist es? | **¿Qué hora es?** |  |  |
-| 2 | Es ist halb vier. | **Son las tres y media.** |  |  |
-| 3 | Am Samstag tanze ich gern. | **El sábado me gusta bailar.** |  |  |
-| 4 | Um wie viel Uhr arbeitest du? | **¿A qué hora trabajas?** |  |  |
+
+🧩 **Satzbau:** Es ist halb vier. → **Son las tres y media.** (Ablenkwörter: la, café)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Am Samstag tanze ich gern. | **El sábado me gusta bailar.** |  |  |
+
+👂 **Hören:** **¿A qué hora trabajas?** → Um wie viel Uhr arbeitest du?  (Auswahl: Ich gehe an den Strand. / Um wie viel Uhr arbeitest du? / Es ist halb vier.)
 
 ## Erst mal zuhören
 
@@ -43,19 +48,19 @@ Frage: Was passiert, wenn a und el zusammentreffen? → Sie werden zu al. a + el
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Ich gehe zum Markt. | **Voy al mercado.** |  |  |
-| 6 | Ich gehe an den Strand. | **Voy a la playa.** |  |  |
-| 7 | Wohin gehst du? | **¿Adónde vas?** |  |  |
-| 8 | Andrés geht zur Bank. | **Andrés va al banco.** |  |  |
-| 9 | Gehst du zur Apotheke? | **¿Vas a la farmacia?** |  |  |
+| 3 | Ich gehe zum Markt. | **Voy al mercado.** |  |  |
+| 4 | Ich gehe an den Strand. | **Voy a la playa.** |  |  |
+| 5 | Wohin gehst du? | **¿Adónde vas?** |  |  |
+| 6 | Andrés geht zur Bank. | **Andrés va al banco.** |  |  |
+| 7 | Gehst du zur Apotheke? | **¿Vas a la farmacia?** |  |  |
 
 > Und wir gehen? **vamos.** Ganz praktisch: **¡Vamos!** heißt auch: Los geht's!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Wir gehen an den Strand. | **Vamos a la playa.** |  |  |
-| 11 | Los geht's! | **¡Vamos!** |  |  |
-| 12 | Gehen wir ins Café? | **¿Vamos al café?** |  |  |
+| 8 | Wir gehen an den Strand. | **Vamos a la playa.** |  |  |
+| 9 | Los geht's! | **¡Vamos!** |  |  |
+| 10 | Gehen wir ins Café? | **¿Vamos al café?** |  |  |
 
 📐 **Grammatik kompakt: Das Verb ir (gehen, fahren)**
 
@@ -82,19 +87,19 @@ Frage: Wie sagst du, was du vorhast? → voy a + Verb in der Grundform. Die Zuku
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Ich werde arbeiten. | **Voy a trabajar.** |  |  |
-| 14 | Was wirst du machen? | **¿Qué vas a hacer?** |  |  |
-| 15 | Am Samstag werde ich tanzen. | **El sábado voy a bailar.** |  |  |
-| 16 | Wir werden an den Strand gehen. | **Vamos a ir a la playa.** |  |  |
-| 17 | Andrés wird mit Carmen sprechen. | **Andrés va a hablar con Carmen.** |  |  |
+| 11 | Ich werde arbeiten. | **Voy a trabajar.** |  |  |
+| 12 | Was wirst du machen? | **¿Qué vas a hacer?** | ¿Qué harás? |  |
+| 13 | Am Samstag werde ich tanzen. | **El sábado voy a bailar.** |  |  |
+| 14 | Wir werden an den Strand gehen. | **Vamos a ir a la playa.** |  |  |
+| 15 | Andrés wird mit Carmen sprechen. | **Andrés va a hablar con Carmen.** |  |  |
 
-> Heute: **hoy.** Morgen: **mañana.** Heute Abend: **esta noche.** Und Achtung: mañana heißt auch Vormittag. **Mañana por la mañana:** morgen früh!
+> Heute: **hoy.** Morgen: **mañana.** Heute Abend: **esta noche.** Und Achtung: **mañana** heißt auch Vormittag. **Mañana por la mañana:** morgen früh!
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 18 | Heute Abend werde ich tanzen. | **Esta noche voy a bailar.** |  |  |
-| 19 | Morgen werde ich Spanisch lernen. | **Mañana voy a estudiar español.** |  |  |
-| 20 | Morgen früh gehe ich zum Markt. | **Mañana por la mañana voy al mercado.** |  |  |
+| 16 | Heute Abend werde ich tanzen. | **Esta noche voy a bailar.** |  |  |
+| 17 | Morgen werde ich Spanisch lernen. | **Mañana voy a estudiar español.** |  |  |
+| 18 | Morgen früh gehe ich zum Markt. | **Mañana por la mañana voy al mercado.** |  |  |
 
 🧩 **Satzbau:** Am Samstag werde ich tanzen. → **El sábado voy a bailar.** (Ablenkwörter: vas)
 
@@ -108,7 +113,7 @@ Bausteine: {when}: **mañana** = morgen / **hoy** = heute / **esta noche** = heu
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Gehen wir an den Strand! (locker) | **¡Vamos pa' la playa!** | ¡Vamos para la playa! / ¡Vamos a la playa! |  |
+| 19 | Gehen wir an den Strand! (locker) | **¡Vamos pa' la playa!** | ¡Vamos para la playa! / ¡Vamos a la playa! |  |
 
 > **🌎 Gut zu wissen** Der höchste Wasserfall der Welt steht in Venezuela: **el Salto Ángel.** Fast tausend Meter fällt das Wasser in die Tiefe. Er liegt im Nationalpark Canaima.
 
@@ -117,15 +122,17 @@ In Brasilien · ✔ In Venezuela · In Peru
 
 > **🌎 Gut zu wissen** Und zum Baden? Vor der Küste liegt **Los Roques.** Hunderte kleine Inseln, weißer Sand, türkises Wasser. Das ganze Gebiet ist ein Nationalpark.
 
+🔗 **Paare finden:** **el mercado** = der Markt · **la playa** = der Strand · **hoy** = heute · **mañana** = morgen · **esta noche** = heute Abend
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Am Samstag fahre ich an den Strand, ich liebe den Strand. | **El sábado voy a la playa, me encanta la playa.** |  | 🔁 Lektion 8 + 9 + 10 |
-| 23 | Um acht gehe ich auf den Markt. | **A las ocho voy al mercado.** |  | 🔁 Lektion 9 + 10 |
-| 24 | Ich gehe zur Bank, ich habe kein Geld. | **Voy al banco, no tengo real.** |  | 🔁 Lektion 5 + 10 |
-| 25 | Heute Abend werde ich mit meiner Schwester sprechen. | **Esta noche voy a hablar con mi hermana.** |  | 🔁 Lektion 4 + 7 + 10 |
-| 26 | Gehen wir ins Café? Ich möchte einen Saft. | **¿Vamos al café? Quiero un jugo.** |  | 🔁 Lektion 3 + 10 |
+| 20 | Am Samstag fahre ich an den Strand, ich liebe den Strand. | **El sábado voy a la playa, me encanta la playa.** |  | 🔁 Lektion 8 + 9 + 10 |
+| 21 | Um acht gehe ich auf den Markt. | **A las ocho voy al mercado.** |  | 🔁 Lektion 9 + 10 |
+| 22 | Ich gehe zur Bank, ich habe kein Geld. | **Voy al banco, no tengo real.** |  | 🔁 Lektion 5 + 10 |
+| 23 | Heute Abend werde ich mit meiner Schwester sprechen. | **Esta noche voy a hablar con mi hermana.** |  | 🔁 Lektion 4 + 7 + 10 |
+| 24 | Gehen wir ins Café? Ich möchte einen Saft. | **¿Vamos al café? Quiero un jugo.** |  | 🔁 Lektion 3 + 10 |
 
 ## 🔄 Umbauen
 
@@ -189,7 +196,7 @@ Beispiel: **El sábado voy a ir a la playa con mi esposa. Vamos a las ocho de la
 **Frage:** Warum fahren sie so früh?  
 ✔ Der Strand ist weit weg · Es wird heiß · Der Bus fährt nur um acht
 
-> ¡Muy bien! Lektion 10 ist geschafft! Du sagst, wohin du gehst. Und was du vorhast. In Lektion 11 erzählst du von deinem ganzen Tag.
+> **¡Muy bien!** Lektion 10 ist geschafft! Du sagst, wohin du gehst. Und was du vorhast. In Lektion 11 erzählst du von deinem ganzen Tag.
 
 ## Zusatzaufgaben für den Übungsmix
 

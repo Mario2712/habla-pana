@@ -1,0 +1,975 @@
+{
+ "id": "l44",
+ "number": 44,
+ "title": "¿Podría…?",
+ "subtitle": "Höflich bitten, vorschlagen, träumen",
+ "minutes": 31,
+ "cover": "🎩",
+ "chapter": "Kapitel 9 · Gespräche meistern",
+ "goals": [
+  "Ich kann besonders höflich um etwas bitten.",
+  "Ich kann sagen, was ich gern tun würde.",
+  "Ich kann Ratschläge geben: Ich an deiner Stelle …"
+ ],
+ "homework": "Bitte deine Frau heute dreimal besonders höflich um etwas, auf Spanisch: ¿Podrías …? ¿Te importaría …? ¿Será que me …?",
+ "travel": [
+  {
+   "es": "¿Podría ayudarme, por favor?",
+   "de": "Könnten Sie mir bitte helfen?"
+  },
+  {
+   "es": "Me gustaría reservar una habitación.",
+   "de": "Ich würde gern ein Zimmer reservieren."
+  },
+  {
+   "es": "¿Sería posible llegar más tarde?",
+   "de": "Wäre es möglich, später anzukommen?"
+  },
+  {
+   "es": "Yo que tú, …",
+   "de": "Ich an deiner Stelle …"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "de": "Könnten Sie mir helfen?",
+   "es": "¿___ ayudarme?",
+   "options": [
+    "Podría",
+    "Puede",
+    "Pudo"
+   ],
+   "answer": 0,
+   "explanation": "Konditional: noch höflicher als puede."
+  },
+  {
+   "type": "gap",
+   "de": "Ich würde gern nach Mérida fahren.",
+   "es": "Me ___ ir a Mérida.",
+   "options": [
+    "gustaría",
+    "gusta",
+    "gustó"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Wäre es möglich, früher zu kommen?",
+   "es": "¿___ posible llegar antes?",
+   "options": [
+    "Sería",
+    "Es",
+    "Fue"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "gap",
+   "de": "Ich an deiner Stelle würde nicht fahren.",
+   "es": "Yo que tú, no ___.",
+   "options": [
+    "iría",
+    "voy",
+    "fui"
+   ],
+   "answer": 0,
+   "explanation": "ir → iría"
+  },
+  {
+   "type": "respond",
+   "situation": "Im Hotel brauchst du ein zweites Handtuch.",
+   "speaker": "Recepcionista",
+   "prompt": "Buenas tardes, ¿en qué le puedo servir?",
+   "accepted": [
+    "podria",
+    "seria posible",
+    "me gustaria",
+    "quisiera"
+   ],
+   "tip": "Zum Beispiel: Buenas tardes. ¿Podría darme otra toalla, por favor?",
+   "female": true
+  },
+  {
+   "type": "respond",
+   "situation": "Andrés fragt dich um Rat.",
+   "speaker": "Andrés",
+   "prompt": "No sé si comprar un carro nuevo o uno usado.",
+   "accepted": [
+    "yo que tu",
+    "yo compraria",
+    "deberias",
+    "yo en tu lugar"
+   ],
+   "tip": "Zum Beispiel: Yo que tú, compraría uno usado. Es más barato."
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurze Wiederholung"
+  },
+  {
+   "type": "practice",
+   "de": "Sag Bescheid, wenn du ankommst!",
+   "es": "¡Avísame cuando llegues!"
+  },
+  {
+   "type": "build",
+   "de": "Sobald ich kann, rufe ich dich an.",
+   "es": "En cuanto pueda, te llamo",
+   "extra": [
+    "puedo",
+    "si"
+   ],
+   "listen": true
+  },
+  {
+   "type": "practice",
+   "de": "Du solltest dich ausruhen.",
+   "es": "Deberías descansar."
+  },
+  {
+   "type": "listen",
+   "es": "Me gustaría probar las hallacas.",
+   "options": [
+    "Ich würde gern die Hallacas probieren.",
+    "Mir haben die Hallacas geschmeckt.",
+    "Ich werde die Hallacas probieren."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "section",
+   "title": "Erst mal zuhören",
+   "text": "Worum geht's in dieser Lektion?"
+  },
+  {
+   "type": "dialog",
+   "title": "Vorschau: Una llamada a Mérida",
+   "intro": "Hör erst mal nur zu. Was verstehst du schon? Achte auf Wörter, die du kennst. Keine Sorge: Am Ende der Lektion verstehst du alles!",
+   "voices": {
+    "Señora Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Señora Carmen",
+     "es": "Posada Los Andes, buenas tardes.",
+     "de": "Posada Los Andes, guten Tag."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas tardes, señora. Me gustaría reservar una habitación para dos personas.",
+     "de": "Guten Tag. Ich würde gern ein Zimmer für zwei Personen reservieren."
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "¡Con mucho gusto! ¿Para qué fecha?",
+     "de": "Sehr gern! Für welches Datum?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Del viernes al domingo. ¿Sería posible llegar tarde, como a las once de la noche?",
+     "de": "Von Freitag bis Sonntag. Wäre es möglich, spät anzukommen, so um elf Uhr nachts?"
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "Sí, no hay problema. Le dejo la llave con el vigilante.",
+     "de": "Ja, kein Problem. Ich lasse den Schlüssel beim Wächter."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perfecto. ¿Y podría recomendarnos una excursión?",
+     "de": "Perfekt. Und könnten Sie uns einen Ausflug empfehlen?"
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "Yo que usted, subiría al teleférico temprano. A las nueve ya hay nubes.",
+     "de": "Ich an Ihrer Stelle würde früh mit der Seilbahn hochfahren. Um neun gibt es schon Wolken."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Sería genial! Muchas gracias, señora.",
+     "de": "Das wäre toll! Vielen Dank."
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "A la orden. ¡Que tengan buen viaje!",
+     "de": "Gern geschehen. Gute Reise!"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Die Möglichkeitsform",
+   "text": "Du kennst sie schon: me gustaría und deberías."
+  },
+  {
+   "type": "discover",
+   "examples": [
+    {
+     "es": "Me gustaría un café.",
+     "de": "Ich hätte gern einen Kaffee."
+    },
+    {
+     "es": "¿Podrías ayudarme?",
+     "de": "Könntest du mir helfen?"
+    },
+    {
+     "es": "Sería genial.",
+     "de": "Das wäre toll."
+    },
+    {
+     "es": "Viviríamos en la playa.",
+     "de": "Wir würden am Strand wohnen."
+    }
+   ],
+   "question": "Wie bildet man diese Form?",
+   "options": [
+    "Infinitiv + -ía, -ías, -ía, -íamos, -ían",
+    "Stamm + -aba",
+    "Wie die Vergangenheit"
+   ],
+   "answer": 0,
+   "explanation": "Ganz einfach: an den ganzen Infinitiv -ía hängen. hablar → hablaría, ser → sería, vivir → viviría."
+  },
+  {
+   "type": "grammar",
+   "title": "Möglichkeitsform (Konditional)",
+   "header": [
+    "Person",
+    "hablar",
+    "ser"
+   ],
+   "rows": [
+    [
+     "yo",
+     "hablaría",
+     "sería"
+    ],
+    [
+     "tú",
+     "hablarías",
+     "serías"
+    ],
+    [
+     "él, ella, usted",
+     "hablaría",
+     "sería"
+    ],
+    [
+     "nosotros",
+     "hablaríamos",
+     "seríamos"
+    ],
+    [
+     "ellos, ustedes",
+     "hablarían",
+     "serían"
+    ]
+   ],
+   "note": "Die Endungen sind für alle Verben gleich. Unregelmäßig sind dieselben Stämme wie im Futur: podr-, tendr-, har-, dir-, querr-, saldr-, vendr-.",
+   "speak": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern reisen.",
+   "es": "Me gustaría viajar."
+  },
+  {
+   "type": "practice",
+   "de": "Das wäre toll!",
+   "es": "¡Sería genial!",
+   "alt": [
+    "¡Sería chévere!"
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde mehr Spanisch sprechen.",
+   "es": "Hablaría más español."
+  },
+  {
+   "type": "practice",
+   "de": "Wir würden am Strand wohnen.",
+   "es": "Viviríamos en la playa."
+  },
+  {
+   "type": "practice",
+   "de": "Was würdest du tun?",
+   "es": "¿Qué harías?",
+   "hint": "hacer → har-"
+  },
+  {
+   "type": "practice",
+   "de": "Ich hätte mehr Zeit.",
+   "es": "Tendría más tiempo.",
+   "hint": "tener → tendr-"
+  },
+  {
+   "type": "practice",
+   "de": "Was würdest du sagen?",
+   "es": "¿Qué dirías?",
+   "hint": "decir → dir-"
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern im Meer schwimmen.",
+   "es": "Me encantaría nadar en el mar.",
+   "hint": "me encantaría = ich würde wahnsinnig gern"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die unregelmäßigen Stämme kennst du schon aus dem Futur"
+    },
+    {
+     "es": "podré, tendré, haré, diré"
+    },
+    {
+     "de": "Im Konditional sind es genau dieselben"
+    },
+    {
+     "es": "podría, tendría, haría, diría."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "podría",
+     "de": "ich könnte"
+    },
+    {
+     "es": "tendría",
+     "de": "ich hätte"
+    },
+    {
+     "es": "haría",
+     "de": "ich würde machen"
+    },
+    {
+     "es": "diría",
+     "de": "ich würde sagen"
+    },
+    {
+     "es": "querría",
+     "de": "ich würde wollen"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Höflich bitten",
+   "text": "Je höflicher die Situation, desto mehr Konditional."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Von direkt bis sehr höflich"
+    },
+    {
+     "es": "¿Puede ayudarme?"
+    },
+    {
+     "es": "¿Podría ayudarme?"
+    },
+    {
+     "es": "¿Sería posible…?"
+    },
+    {
+     "de": "Und zwischen Freunden"
+    },
+    {
+     "es": "¿Te importaría…?"
+    },
+    {
+     "de": "Würde es dir etwas ausmachen …?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Könnten Sie mir bitte helfen?",
+   "es": "¿Podría ayudarme, por favor?"
+  },
+  {
+   "type": "practice",
+   "de": "Könntest du mir das Salz reichen?",
+   "es": "¿Podrías pasarme la sal?"
+  },
+  {
+   "type": "practice",
+   "de": "Wäre es möglich, später anzukommen?",
+   "es": "¿Sería posible llegar más tarde?"
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern ein Zimmer reservieren.",
+   "es": "Me gustaría reservar una habitación.",
+   "alt": [
+    "Quisiera reservar una habitación."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Würde es dir etwas ausmachen, das Fenster zu schließen?",
+   "es": "¿Te importaría cerrar la ventana?"
+  },
+  {
+   "type": "practice",
+   "de": "Könnten Sie etwas langsamer sprechen?",
+   "es": "¿Podría hablar un poco más despacio?"
+  },
+  {
+   "type": "pattern",
+   "title": "Höflich bitten",
+   "formula": "¿Podría …, por favor?",
+   "es": "¿Podría {accion}, por favor?",
+   "de": "Könnten Sie bitte {accion}?",
+   "slots": {
+    "accion": [
+     {
+      "es": "ayudarme",
+      "de": "mir helfen"
+     },
+     {
+      "es": "repetirlo",
+      "de": "es wiederholen"
+     },
+     {
+      "es": "llamar un taxi",
+      "de": "ein Taxi rufen"
+     },
+     {
+      "es": "traerme la cuenta",
+      "de": "mir die Rechnung bringen"
+     },
+     {
+      "es": "hablar más despacio",
+      "de": "langsamer sprechen"
+     },
+     {
+      "es": "cambiarme la habitación",
+      "de": "mir das Zimmer wechseln"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Statt „"
+    },
+    {
+     "es": "¿Puedes…?"
+    },
+    {
+     "de": "“ sagen Venezolaner gern"
+    },
+    {
+     "es": "¿Será que me puedes ayudar?"
+    },
+    {
+     "de": "Wörtlich: Ob es wohl sein kann, dass du mir hilfst? Das klingt besonders freundlich und bescheiden."
+    }
+   ],
+   "badge": "🇻🇪 Typisch Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du mir vielleicht helfen? (Venezuela)",
+   "es": "¿Será que me puedes ayudar?"
+  },
+  {
+   "type": "practice",
+   "de": "Kannst du mir vielleicht die Tasse leihen? (Venezuela)",
+   "es": "¿Será que me prestas la taza?"
+  },
+  {
+   "type": "build",
+   "de": "Könnten Sie mir bitte helfen?",
+   "es": "¿Podría ayudarme, por favor?",
+   "extra": [
+    "puede",
+    "ayuda"
+   ]
+  },
+  {
+   "type": "section",
+   "title": "Ratschläge und Träume",
+   "text": "Ich an deiner Stelle … Wenn ich könnte …"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Für einen Rat"
+    },
+    {
+     "es": "Yo que tú, iría al médico."
+    },
+    {
+     "de": "Ich an deiner Stelle würde zum Arzt gehen. Oder"
+    },
+    {
+     "es": "Yo en tu lugar…"
+    },
+    {
+     "de": "Und zum Träumen"
+    },
+    {
+     "es": "Me encantaría vivir en la playa."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich an deiner Stelle würde zum Arzt gehen.",
+   "es": "Yo que tú, iría al médico.",
+   "alt": [
+    "Yo en tu lugar, iría al médico."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich an deiner Stelle würde nichts sagen.",
+   "es": "Yo que tú, no diría nada.",
+   "alt": [
+    "Yo en tu lugar, no diría nada."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Ich an deiner Stelle würde den Bus nehmen.",
+   "es": "Yo que tú, tomaría el autobús.",
+   "alt": [
+    "Yo en tu lugar, tomaría el autobús."
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Mit mehr Geld würde ich um die Welt reisen.",
+   "es": "Con más dinero, viajaría por el mundo."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde wahnsinnig gern Los Roques kennenlernen.",
+   "es": "Me encantaría conocer Los Roques."
+  },
+  {
+   "type": "pattern",
+   "title": "Ich an deiner Stelle …",
+   "formula": "Yo que tú, …",
+   "es": "Yo que tú, {consejo}.",
+   "de": "Ich an deiner Stelle {consejo}.",
+   "slots": {
+    "consejo": [
+     {
+      "es": "iría al médico",
+      "de": "würde zum Arzt gehen"
+     },
+     {
+      "es": "descansaría un poco",
+      "de": "würde mich ein bisschen ausruhen"
+     },
+     {
+      "es": "hablaría con ella",
+      "de": "würde mit ihr reden"
+     },
+     {
+      "es": "no compraría eso",
+      "de": "würde das nicht kaufen"
+     },
+     {
+      "es": "tomaría un taxi",
+      "de": "würde ein Taxi nehmen"
+     },
+     {
+      "es": "lo pensaría",
+      "de": "würde es mir überlegen"
+     }
+    ]
+   },
+   "count": 5
+  },
+  {
+   "type": "listen",
+   "es": "Yo que tú, no saldría de noche.",
+   "options": [
+    "Ich an deiner Stelle würde nachts nicht rausgehen.",
+    "Ich bin gestern Nacht nicht ausgegangen.",
+    "Du solltest heute Nacht ausgehen."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Spanisch hat viele Höflichkeitsstufen. Mit Konditional und Wunschform klingen Bitten weicher. In Lateinamerika ist man dabei im Schnitt etwas förmlicher als in Spanien."
+    },
+    {
+     "es": "Usted"
+    },
+    {
+     "de": "ist häufiger, und Bitten werden öfter abgefedert."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "quiz",
+   "question": "Was sagt man in Venezuela besonders freundlich statt „¿Puedes ayudarme?“",
+   "options": [
+    "¿Será que me puedes ayudar?",
+    "¡Ayúdame ya!",
+    "¿Ayudas o no?"
+   ],
+   "answer": 0,
+   "explanation": "„¿Será que…?“ macht jede Bitte weicher."
+  },
+  {
+   "type": "section",
+   "title": "🎯 Noch mehr Übung"
+  },
+  {
+   "type": "listen",
+   "es": "¿Sería posible cambiar la reserva para el sábado?",
+   "options": [
+    "Wäre es möglich, die Reservierung auf Samstag zu verschieben?",
+    "Ist die Reservierung für Samstag schon bestätigt?",
+    "Können wir am Samstag reservieren?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me encantaría, pero no tengo tiempo.",
+   "options": [
+    "Sehr gern, aber ich habe keine Zeit.",
+    "Das hat mir gefallen, aber ich hatte keine Zeit.",
+    "Ich will nicht, ich habe keine Zeit."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "gap",
+   "de": "Wir würden gern kommen.",
+   "es": "Nos ___ venir.",
+   "options": [
+    "gustaría",
+    "gustaríamos",
+    "gusta"
+   ],
+   "answer": 0,
+   "explanation": "gustar richtet sich nach dem, was gefällt: nos gustaría."
+  },
+  {
+   "type": "respond",
+   "situation": "Ein Freund lädt dich zum Grillen ein, aber du hast schon etwas vor.",
+   "speaker": "Andrés",
+   "prompt": "¿Vienes el domingo a la parrilla?",
+   "accepted": [
+    "me encantaria",
+    "me gustaria"
+   ],
+   "tip": "Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!"
+  },
+  {
+   "type": "section",
+   "title": "🔁 Von früher",
+   "text": "Altes und Neues in einem Satz: So bleibt beides hängen."
+  },
+  {
+   "type": "practice",
+   "de": "Ich würde gern Arepas mit Käse probieren.",
+   "es": "Me gustaría probar arepas con queso.",
+   "note": "🔁 Lektion 6 + 44"
+  },
+  {
+   "type": "practice",
+   "de": "Könnten Sie mir sagen, wo die Apotheke ist?",
+   "es": "¿Podría decirme dónde está la farmacia?",
+   "note": "🔁 Lektion 16 + 44"
+  },
+  {
+   "type": "practice",
+   "de": "Wenn ich nach Mérida komme, würde ich gern die Seilbahn nehmen.",
+   "es": "Cuando llegue a Mérida, me gustaría tomar el teleférico.",
+   "note": "🔁 Lektion 43 + 44"
+  },
+  {
+   "type": "practice",
+   "de": "Ich an deiner Stelle würde mehr Wasser trinken.",
+   "es": "Yo que tú, tomaría más agua.",
+   "alt": [
+    "Yo que tú, bebería más agua."
+   ],
+   "note": "🔁 Lektion 22 + 44"
+  },
+  {
+   "type": "section",
+   "title": "🔄 Umbauen"
+  },
+  {
+   "type": "transform",
+   "from": "¿Puede ayudarme?",
+   "task": "Mach die Bitte höflicher.",
+   "es": "¿Podría ayudarme?",
+   "de": "Könnten Sie mir helfen?"
+  },
+  {
+   "type": "transform",
+   "from": "Quiero un café.",
+   "task": "Sag es höflicher mit gustar.",
+   "es": "Me gustaría un café.",
+   "de": "Ich hätte gern einen Kaffee.",
+   "alt": [
+    "Quisiera un café."
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Podrías ayudarme?",
+   "task": "Frag auf venezolanische Art mit „¿Será que…?“",
+   "es": "¿Será que me puedes ayudar?",
+   "de": "Kannst du mir vielleicht helfen?",
+   "alt": [
+    "¿Será que me ayudas?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "Yo que tú, iría al médico.",
+   "task": "Rat stattdessen, sich auszuruhen.",
+   "es": "Yo que tú, descansaría.",
+   "de": "Ich an deiner Stelle würde mich ausruhen."
+  },
+  {
+   "type": "transform",
+   "from": "Me gustaría viajar.",
+   "task": "Sag es für „wir“.",
+   "es": "Nos gustaría viajar.",
+   "de": "Wir würden gern reisen."
+  },
+  {
+   "type": "section",
+   "title": "💬 Jetzt du"
+  },
+  {
+   "type": "respond",
+   "situation": "Du rufst bei einer Posada in Mérida an.",
+   "speaker": "Señora Carmen",
+   "prompt": "Posada Los Andes, buenas tardes.",
+   "accepted": [
+    "me gustaria",
+    "quisiera",
+    "podria",
+    "seria posible"
+   ],
+   "tip": "Zum Beispiel: Buenas tardes. Me gustaría reservar una habitación para el viernes. ¿Sería posible?",
+   "female": true
+  },
+  {
+   "type": "speak",
+   "situation": "Ruf in einem Hotel an: Bitte höflich um ein Zimmer, frag, ob du später ankommen kannst, und frag nach etwas Zusätzlichem. Am Ende erzählst du einem Freund, was du an deiner Traumreise machen würdest.",
+   "checks": [
+    {
+     "label": "Wunsch",
+     "keywords": [
+      "me gustaria",
+      "quisiera"
+     ]
+    },
+    {
+     "label": "Höfliche Frage",
+     "keywords": [
+      "podria",
+      "seria posible",
+      "le importaria"
+     ]
+    },
+    {
+     "label": "Traum",
+     "keywords": [
+      "me encantaria",
+      "viajaria",
+      "iria",
+      "viviria"
+     ]
+    }
+   ],
+   "example": "Buenas tardes. Me gustaría reservar una habitación doble. ¿Sería posible llegar después de las diez? ¿Y podría tener una habitación con vista al mar? Y mi viaje de sueño: me encantaría ir a Los Roques, y viviría en la playa una semana."
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "podría",
+     "de": "ich könnte, Sie könnten"
+    },
+    {
+     "es": "sería",
+     "de": "es wäre"
+    },
+    {
+     "es": "me gustaría",
+     "de": "ich würde gern, ich hätte gern"
+    },
+    {
+     "es": "me encantaría",
+     "de": "ich würde wahnsinnig gern"
+    },
+    {
+     "es": "tendría",
+     "de": "ich hätte"
+    },
+    {
+     "es": "haría",
+     "de": "ich würde machen"
+    },
+    {
+     "es": "diría",
+     "de": "ich würde sagen"
+    },
+    {
+     "es": "¿Te importaría…?",
+     "de": "Würde es dir etwas ausmachen …?"
+    },
+    {
+     "es": "Yo que tú",
+     "de": "ich an deiner Stelle"
+    },
+    {
+     "es": "en tu lugar",
+     "de": "an deiner Stelle"
+    },
+    {
+     "es": "¿Será que…?",
+     "de": "ob wohl …? (freundliche Bitte)",
+     "note": "Venezuela"
+    },
+    {
+     "es": "prestar",
+     "de": "leihen"
+    },
+    {
+     "es": "la ventana",
+     "de": "das Fenster"
+    },
+    {
+     "es": "posible",
+     "de": "möglich"
+    },
+    {
+     "es": "la reserva",
+     "de": "die Reservierung"
+    },
+    {
+     "es": "la habitación",
+     "de": "das Zimmer"
+    },
+    {
+     "es": "la posada",
+     "de": "die Pension",
+     "note": "in den Anden sehr typisch"
+    },
+    {
+     "es": "el sueño",
+     "de": "der Traum"
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Una llamada a Mérida",
+   "intro": "Jetzt nochmal, mit allem, was du gelernt hast. Lukas will mit Ana nach Mérida und ruft bei einer kleinen Posada an.",
+   "voices": {
+    "Señora Carmen": "f",
+    "Lukas": "m"
+   },
+   "lines": [
+    {
+     "speaker": "Señora Carmen",
+     "es": "Posada Los Andes, buenas tardes.",
+     "de": "Posada Los Andes, guten Tag."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Buenas tardes, señora. Me gustaría reservar una habitación para dos personas.",
+     "de": "Guten Tag. Ich würde gern ein Zimmer für zwei Personen reservieren."
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "¡Con mucho gusto! ¿Para qué fecha?",
+     "de": "Sehr gern! Für welches Datum?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Del viernes al domingo. ¿Sería posible llegar tarde, como a las once de la noche?",
+     "de": "Von Freitag bis Sonntag. Wäre es möglich, spät anzukommen, so um elf Uhr nachts?"
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "Sí, no hay problema. Le dejo la llave con el vigilante.",
+     "de": "Ja, kein Problem. Ich lasse den Schlüssel beim Wächter."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "Perfecto. ¿Y podría recomendarnos una excursión?",
+     "de": "Perfekt. Und könnten Sie uns einen Ausflug empfehlen?"
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "Yo que usted, subiría al teleférico temprano. A las nueve ya hay nubes.",
+     "de": "Ich an Ihrer Stelle würde früh mit der Seilbahn hochfahren. Um neun gibt es schon Wolken."
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Sería genial! Muchas gracias, señora.",
+     "de": "Das wäre toll! Vielen Dank."
+    },
+    {
+     "speaker": "Señora Carmen",
+     "es": "A la orden. ¡Que tengan buen viaje!",
+     "de": "Gern geschehen. Gute Reise!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Warum sollen Lukas und Ana früh mit der Seilbahn fahren?",
+   "options": [
+    "Später kommen Wolken",
+    "Später ist sie geschlossen",
+    "Früh ist es billiger"
+   ],
+   "answer": 0,
+   "explanation": "„A las nueve ya hay nubes.“"
+  },
+  {
+   "type": "quiz",
+   "question": "Wo bekommt Lukas den Schlüssel, wenn er spät ankommt?",
+   "options": [
+    "Beim Wächter",
+    "Im Briefkasten",
+    "Bei der Nachbarin"
+   ],
+   "answer": 0,
+   "explanation": "„Le dejo la llave con el vigilante.“"
+  }
+ ]
+}

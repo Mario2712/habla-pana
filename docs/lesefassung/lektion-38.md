@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Misch das Mehl mit Wasser. | **Mezcla la harina con agua.** |  |  |
-| 2 | Ungefähr zehn Minuten. | **Más o menos diez minutos.** |  |  |
-| 3 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
-| 4 | Ich war am Strand, als es anfing zu regnen. | **Estaba en la playa cuando empezó a llover.** |  |  |
+
+🧩 **Satzbau:** Ungefähr zehn Minuten. → **Más o menos diez minutos.** (Ablenkwörter: el, muchos)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
+
+👂 **Hören:** **Estaba en la playa cuando empezó a llover.** → Ich war am Strand, als es anfing zu regnen.  (Auswahl: Ich war am Strand, als es anfing zu regnen. / Ich war am Strand, als es aufhörte zu regnen. / Es regnete am Strand, als ich ankam.)
 
 ## Erst mal zuhören
 
@@ -41,11 +46,11 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Was für eine schöne Landschaft! | **¡Qué paisaje tan bonito!** |  |  |
-| 6 | Der Orinoco ist ein sehr langer Fluss. | **El Orinoco es un río muy largo.** |  |  |
-| 7 | Kann man hier schwimmen? | **¿Se puede nadar aquí?** |  |  |
-| 8 | Wir sind auf einen Berg gestiegen. | **Subimos una montaña.** |  |  |
-| 9 | Ich habe viele Vögel gesehen. | **Vi muchos pájaros.** |  |  |
+| 3 | Was für eine schöne Landschaft! | **¡Qué paisaje tan bonito!** |  |  |
+| 4 | Der Orinoco ist ein sehr langer Fluss. | **El Orinoco es un río muy largo.** |  |  |
+| 5 | Kann man hier schwimmen? | **¿Se puede nadar aquí?** |  |  |
+| 6 | Wir sind auf einen Berg gestiegen. | **Subimos una montaña.** |  |  |
+| 7 | Ich habe viele Vögel gesehen. | **Vi muchos pájaros.** |  |  |
 
 ## Steigern
 
@@ -56,12 +61,12 @@ Frage: Was bedeutet die Endung -ísimo? → Extrem, total, super. -ísimo macht 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 10 | Der Wasserfall ist extrem hoch. | **La cascada es altísima.** |  |  |
-| 11 | Das ist der höchste Wasserfall der Welt. | **Es la cascada más alta del mundo.** |  |  |
-| 12 | Der Strand war wunderschön. | **La playa era bonitísima.** |  |  |
-| 13 | Das Essen war superlecker. | **La comida estuvo buenísima.** |  |  |
-| 14 | Was ist der schönste Ort, den du kennst? | **¿Cuál es el lugar más bonito que conoces?** |  |  |
-| 15 | Am liebsten mag ich das Meer. | **Lo que más me gusta es el mar.** |  |  |
+| 8 | Der Wasserfall ist extrem hoch. | **La cascada es altísima.** |  |  |
+| 9 | Das ist der höchste Wasserfall der Welt. | **Es la cascada más alta del mundo.** |  |  |
+| 10 | Der Strand war wunderschön. | **La playa era bonitísima.** |  |  |
+| 11 | Das Essen war superlecker. | **La comida estuvo buenísima.** |  |  |
+| 12 | Was ist der schönste Ort, den du kennst? | **¿Cuál es el lugar más bonito que conoces?** |  |  |
+| 13 | Am liebsten mag ich das Meer. | **Lo que más me gusta es el mar.** |  |  |
 
 📐 **Grammatik kompakt: Steigern**
 
@@ -85,7 +90,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Los Roques** = Los Roques / **Cana
 
 🧩 **Satzbau:** Das ist der höchste Wasserfall der Welt. → **Es la cascada más alta del mundo.** (Ablenkwörter: muy)
 
-👂 **Hören:** **El paisaje era bonitísimo y había muchísimos pájaros.** → Die Landschaft war wunderschön und es gab sehr viele Vögel.  (Auswahl: Die Landschaft war wunderschön und es gab sehr viele Vögel. / Es gab keine Vögel. / Die Landschaft war hässlich.)
+👂 **Hören:** **El paisaje era bonitísimo y había muchísimos pájaros.** → Die Landschaft war wunderschön und es gab sehr viele Vögel.  (Auswahl: Die Landschaft war wunderschön und es gab sehr viele Vögel. / Die Landschaft war hässlich und es gab keine Vögel. / Die Landschaft war schön, aber es gab kaum Vögel.)
 
 🔗 **Paare finden:** **la montaña** = der Berg · **el río** = der Fluss · **la cascada** = der Wasserfall · **altísimo** = extrem hoch · **el más alto** = der höchste
 
@@ -95,7 +100,7 @@ Bausteine: {place}: **Mérida** = Mérida / **Los Roques** = Los Roques / **Cana
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Ein Wasserschwein! (Venezuela) | **¡Un chigüire!** |  |  |
+| 14 | Ein Wasserschwein! (Venezuela) | **¡Un chigüire!** |  |  |
 
 > **🌎 Gut zu wissen** Der Amazonas-Regenwald erstreckt sich über neun Länder Südamerikas. Er ist der größte tropische Regenwald der Erde.
 
@@ -108,7 +113,7 @@ Drei · ✔ Neun · Zwanzig
 
 👂 **Hören:** **El Salto Ángel es la cascada más alta del mundo.** → Der Salto Ángel ist der höchste Wasserfall der Welt.  (Auswahl: Der Salto Ángel ist der höchste Wasserfall der Welt. / Der Salto Ángel ist ein sehr langer Fluss. / Der Salto Ángel ist der größte See.)
 
-👂 **Hören:** **Ayer subimos la montaña y vimos muchos pájaros.** → Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.  (Auswahl: Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen. / Morgen gehen wir in die Berge. / Auf dem Berg gab es keine Vögel.)
+👂 **Hören:** **Ayer subimos la montaña y vimos muchos pájaros.** → Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen.  (Auswahl: Gestern sind wir auf den Berg gestiegen und haben viele Vögel gesehen. / Morgen steigen wir auf den Berg und sehen viele Vögel. / Gestern sind wir auf den Berg gestiegen, aber Vögel gab es keine.)
 
 ✏️ **Lücke:** Der Wasserfall ist superhoch. → **La cascada es ___.**  (Auswahl: altísima / altísimo / más alto; richtig: altísima)
 
@@ -121,10 +126,10 @@ Gilt als richtig, wenn die Antwort enthält: mas bonito / el lugar / la playa / 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 17 | Als Kind bin ich jeden Sommer im See geschwommen. | **De niño nadaba en el lago todos los veranos.** |  | 🔁 Lektion 26 + 38 |
-| 18 | Ich finde, Mérida ist der schönste Ort Venezuelas. | **Creo que Mérida es el lugar más bonito de Venezuela.** |  | 🔁 Lektion 28 + 38 |
-| 19 | Nächstes Jahr werden wir eine Insel besuchen. | **El próximo año visitaremos una isla.** |  | 🔁 Lektion 34 + 38 |
-| 20 | Es war heiß, deshalb sind wir im Meer geschwommen. | **Hacía calor, por eso nadamos en el mar.** |  | 🔁 Lektion 29 + 38 |
+| 15 | Als Kind bin ich jeden Sommer im See geschwommen. | **De niño nadaba en el lago todos los veranos.** |  | 🔁 Lektion 26 + 38 |
+| 16 | Ich finde, Mérida ist der schönste Ort Venezuelas. | **Creo que Mérida es el lugar más bonito de Venezuela.** |  | 🔁 Lektion 28 + 38 |
+| 17 | Nächstes Jahr werden wir eine Insel besuchen. | **El próximo año visitaremos una isla.** |  | 🔁 Lektion 34 + 38 |
+| 18 | Es war heiß, deshalb sind wir im Meer geschwommen. | **Hacía calor, por eso nadamos en el mar.** |  | 🔁 Lektion 29 + 38 |
 
 ## 🔄 Umbauen
 
@@ -144,7 +149,7 @@ Gilt als richtig, wenn die Antwort enthält: mas bonito / el lugar / la playa / 
 Gilt als richtig, wenn die Antwort enthält: me gusta / me encanta / bonitisimo / precioso / que paisaje. Zum Beispiel: ¡Me encanta! ¡Qué paisaje tan bonito!
 
 🗣️ **Erzähl mal:** Erzähl Valentina von deinem schönsten Ausflug in die Natur: wo du warst, wie es aussah, was du gesehen und gemacht hast.  
-Checkliste: Wo (fui, estuve, en); Wie es aussah (era, habia, bonito, bonita, bonitisimo, bonitisima, altisimo, grandisimo); Was du gemacht hast (vi, subi, nade, comi, caminamos); Steigerung (el mas, la mas, el mejor, la mejor)  
+Checkliste: Wo (fui, estuve, en); Wie es aussah (era, habia, bonito, bonita, bonitisimo, bonitisima, altisimo, grandisimo); Was du gemacht hast (vi, subi, nade, comi, caminamos); Steigerung (el mas, la mas, el mejor, la mejor, mas bonito, mas bonita, mas alto, mas alta, mas grande, mas lindo, mas linda)  
 Beispiel: **El año pasado fui a los Alpes. El paisaje era bonitísimo y había un lago tranquilísimo. Subí una montaña y vi muchos pájaros. Es el lugar más bonito que conozco.**
 
 ### Vokabeln
@@ -186,12 +191,12 @@ Beispiel: **El año pasado fui a los Alpes. El paisaje era bonitísimo y había 
 | Andrés | **¡Te lo dije!** | Hab ich dir doch gesagt! |
 
 **Frage:** Was hat Lukas in Canaima gesehen?  
-✔ Den Salto Ángel · Den Roraima · Das Meer
+✔ Den Salto Ángel · Den Tepuy Roraima · Den Orinoco-Fluss
 
 **Frage:** Wie kam Lukas zum Wasserfall?  
-✔ Mit dem Einbaum auf dem Fluss · Mit dem Bus · Zu Fuß
+✔ Mit dem Einbaum auf dem Fluss · Mit dem Bus und dann zu Fuß · Mit dem Hubschrauber über den Fluss
 
-> ¡Muy bien! Lektion 38 ist geschafft. Du beschreibst Landschaften und erzählst von Ausflügen. In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!
+> **¡Muy bien!** Lektion 38 ist geschafft. Du beschreibst Landschaften und erzählst von Ausflügen. In Lektion 39 blickst du zurück: früher und heute. Auch auf deinen eigenen Weg!
 
 ## Zusatzaufgaben für den Übungsmix
 

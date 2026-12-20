@@ -3,7 +3,7 @@
  "number": 2,
  "title": "¿De dónde eres?",
  "subtitle": "Herkunft, ja und nein",
- "minutes": 15,
+ "minutes": 36,
  "cover": "🌎",
  "chapter": "Kapitel 1 · Ankommen",
  "goals": [
@@ -84,7 +84,7 @@
     "es venezolano"
    ],
    "female": true,
-   "tip": "Er ist aus Acarigua: Es de Acarigua."
+   "tip": "Er ist aus Acarigua. Zum Beispiel: Es de Acarigua, en Venezuela."
   },
   {
    "type": "respond",
@@ -106,7 +106,7 @@
   {
    "type": "section",
    "title": "Kurze Wiederholung",
-   "text": "Erst ein paar Sätze aus Lektion 1."
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -114,9 +114,14 @@
    "es": "¡Hola! ¿Qué tal?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Sehr gut, danke. Und du?",
-   "es": "Muy bien, gracias, ¿y tú?"
+   "es": "Muy bien, gracias, ¿y tú?",
+   "extra": [
+    "de",
+    "venezuela"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -124,9 +129,14 @@
    "es": "Me llamo Ana, mucho gusto."
   },
   {
-   "type": "practice",
-   "de": "Wie heißt du?",
-   "es": "¿Cómo te llamas?"
+   "type": "listen",
+   "es": "¿Cómo te llamas?",
+   "options": [
+    "Wie heißt du?",
+    "Du bist aus Kolumbien.",
+    "Hallo, ich heiße Lukas, ich bin aus Österreich."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -332,11 +342,11 @@
    "type": "quiz",
    "question": "Welche Sprache spricht man in Brasilien?",
    "options": [
-    "Spanisch",
     "Portugiesisch",
-    "Englisch"
+    "Spanisch, wie fast überall",
+    "Brasilianisch-Englisch"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "In Brasilien spricht man Portugiesisch. Viele Brasilianer verstehen aber recht gut Spanisch."
   },
   {
@@ -665,11 +675,11 @@
    "type": "listen",
    "es": "No, no soy de México.",
    "options": [
-    "Ja, ich bin aus Mexiko.",
     "Nein, ich bin nicht aus Mexiko.",
-    "Bist du aus Mexiko?"
+    "Ja, ich bin aus Mexiko, aus der Stadt.",
+    "Bist du nicht aus Mexiko, oder doch?"
    ],
-   "answer": 1
+   "answer": 0
   },
   {
    "type": "gap",
@@ -887,6 +897,31 @@
     }
    ],
    "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "soy",
+     "de": "ich bin"
+    },
+    {
+     "es": "eres",
+     "de": "du bist"
+    },
+    {
+     "es": "Austria",
+     "de": "Österreich"
+    },
+    {
+     "es": "Alemania",
+     "de": "Deutschland"
+    },
+    {
+     "es": "musiú",
+     "de": "Ausländer (liebevoll)"
+    }
+   ]
   },
   {
    "type": "section",
@@ -1164,7 +1199,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 2 sitzt!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 2 sitzt!"
     },
     {
      "de": "Du sagst, woher du kommst. Du fragst nach. Und du kannst nein sagen."

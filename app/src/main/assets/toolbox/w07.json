@@ -1,0 +1,185 @@
+{
+ "id": "w07",
+ "number": 107,
+ "after": 7,
+ "title": "B, V, LL, Y",
+ "subtitle": "Aussprache: gleich klingende Buchstaben",
+ "minutes": 8,
+ "cover": "🔤",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich weiß, dass b und v gleich klingen.",
+  "Ich spreche ll und y wie in Lateinamerika.",
+  "Ich kenne das weiche b zwischen Vokalen."
+ ],
+ "homework": "Sag deiner Frau: „Me llamo …, vivo en Viena y voy a la playa.“ Achte auf das weiche b und das ll.",
+ "travel": [],
+ "steps": [
+  {
+   "type": "section",
+   "title": "B und V",
+   "text": "Kein Unterschied."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Lateinamerika klingen b und v gleich, wie ein b. Ein deutsches w gibt es nicht."
+    },
+    {
+     "es": "vivo, bien, vamos, Venezuela."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "ich wohne",
+   "es": "vivo"
+  },
+  {
+   "type": "practice",
+   "de": "gut",
+   "es": "bien"
+  },
+  {
+   "type": "practice",
+   "de": "wir gehen",
+   "es": "vamos"
+  },
+  {
+   "type": "practice",
+   "de": "Venezuela",
+   "es": "Venezuela"
+  },
+  {
+   "type": "practice",
+   "de": "Ich wohne in Viena.",
+   "es": "Vivo en Viena."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Zwischen zwei Vokalen wird es ganz weich, die Lippen berühren sich kaum"
+    },
+    {
+     "es": "la bebida, el sábado, la uva."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "das Getränk",
+   "es": "la bebida"
+  },
+  {
+   "type": "practice",
+   "de": "der Samstag",
+   "es": "el sábado"
+  },
+  {
+   "type": "practice",
+   "de": "Am Samstag gehen wir.",
+   "es": "El sábado vamos."
+  },
+  {
+   "type": "quiz",
+   "question": "Wie hört man, ob ein Wort mit b oder v geschrieben wird?",
+   "options": [
+    "Gar nicht, man lernt die Schreibung mit",
+    "v klingt wie ein deutsches w, b wie ein b",
+    "b wird stärker betont als v, man hört es"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "type": "section",
+   "title": "LL und Y",
+   "text": "Auch gleich."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "ll und y klingen in Lateinamerika meist gleich, wie das j in „ja“, in Venezuela manchmal etwas stärker, fast wie dsch."
+    },
+    {
+     "es": "me llamo, yo, la llave, la playa."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "ich heiße",
+   "es": "me llamo"
+  },
+  {
+   "type": "practice",
+   "de": "ich",
+   "es": "yo"
+  },
+  {
+   "type": "practice",
+   "de": "der Schlüssel",
+   "es": "la llave"
+  },
+  {
+   "type": "practice",
+   "de": "der Strand",
+   "es": "la playa"
+  },
+  {
+   "type": "practice",
+   "de": "Es regnet.",
+   "es": "Llueve."
+  },
+  {
+   "type": "practice",
+   "de": "Wie heißt du?",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Allein stehendes y (und) klingt aber wie i"
+    },
+    {
+     "es": "café y leche."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Kaffee und Milch",
+   "es": "café y leche"
+  },
+  {
+   "type": "practice",
+   "de": "du und ich",
+   "es": "tú y yo"
+  },
+  {
+   "type": "listen",
+   "es": "Vamos a la playa el sábado.",
+   "options": [
+    "Wir fahren am Samstag an den Strand.",
+    "Wir waren am Samstag am Strand.",
+    "Am Samstag regnet es am Strand."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "Me llamo Valentina y vivo en Valencia.",
+   "options": [
+    "Ich heiße Valentina und wohne in Valencia.",
+    "Ich rufe Valentina in Valencia an.",
+    "Valentina wohnt nicht in Valencia."
+   ],
+   "answer": 0
+  }
+ ],
+ "exercises": []
+}

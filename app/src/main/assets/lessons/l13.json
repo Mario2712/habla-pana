@@ -3,7 +3,7 @@
  "number": 13,
  "title": "¿Qué hiciste ayer?",
  "subtitle": "Von gestern erzählen",
- "minutes": 20,
+ "minutes": 29,
  "cover": "📖",
  "chapter": "Kapitel 3 · Pläne und Geschichten",
  "goals": [
@@ -96,7 +96,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -104,9 +105,14 @@
    "es": "¿Quieres ir al cine?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Tut mir leid, ich kann nicht.",
-   "es": "Lo siento, no puedo."
+   "es": "Lo siento, no puedo.",
+   "extra": [
+    "mi",
+    "playa"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -114,9 +120,14 @@
    "es": "Tengo que trabajar."
   },
   {
-   "type": "practice",
-   "de": "Morgen werde ich tanzen.",
-   "es": "Mañana voy a bailar."
+   "type": "listen",
+   "es": "Mañana voy a bailar.",
+   "options": [
+    "Letzte Woche war ich in Caracas.",
+    "Mit wem hast du gesprochen?",
+    "Morgen werde ich tanzen."
+   ],
+   "answer": 2
   },
   {
    "type": "section",
@@ -928,13 +939,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 13 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 13 ist geschafft!"
     },
     {
      "de": "Du erzählst von gestern, von heute und von morgen."
     },
     {
-     "de": "Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen. ¡Qué fino!"
+     "de": "Drei Zeiten! Damit kannst du schon richtig Geschichten erzählen."
+    },
+    {
+     "es": "¡Qué fino!"
     }
    ]
   }

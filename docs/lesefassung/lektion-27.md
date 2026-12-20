@@ -15,9 +15,14 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
 | 1 | Früher wohnte ich in Linz. | **Antes vivía en Linz.** |  |  |
-| 2 | Als Kind spielte ich Fußball. | **De niño jugaba fútbol.** |  |  |
-| 3 | Ich bin heute müde. | **Hoy estoy cansado.** | Hoy estoy cansada. |  |
-| 4 | Ich würde gern wiederkommen. | **Me gustaría volver.** |  |  |
+
+🧩 **Satzbau:** Als Kind spielte ich Fußball. → **De niño jugaba fútbol.** (Ablenkwörter: mi, marrones)
+
+| Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
+|---|---|---|---|---|
+| 2 | Ich bin heute müde. | **Hoy estoy cansado.** | Hoy estoy cansada. |  |
+
+👂 **Hören:** **Me gustaría volver.** → Ich würde gern wiederkommen.  (Auswahl: Ich würde gern wiederkommen. / Er ist groß und sympathisch. / Sie ist müde.)
 
 ## Erst mal zuhören
 
@@ -42,17 +47,17 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | Wie ist Andrés? | **¿Cómo es Andrés?** |  |  |
-| 6 | Er ist groß und sympathisch. | **Es alto y simpático.** |  |  |
-| 7 | Sie ist sehr nett. | **Es muy amable.** |  |  |
-| 8 | Meine Frau ist lustig. | **Mi esposa es divertida.** |  |  |
+| 3 | Wie ist Andrés? | **¿Cómo es Andrés?** |  |  |
+| 4 | Er ist groß und sympathisch. | **Es alto y simpático.** |  |  |
+| 5 | Sie ist sehr nett. | **Es muy amable.** |  |  |
+| 6 | Meine Frau ist lustig. | **Mi esposa es divertida.** |  |  |
 
 > Und das Aussehen? **Tiene el pelo negro.** Er hat schwarze Haare. **Tiene los ojos marrones.** Sie hat braune Augen.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 9 | Er hat schwarze Haare. | **Tiene el pelo negro.** |  |  |
-| 10 | Sie hat braune Augen. | **Tiene los ojos marrones.** | Tiene los ojos café. |  |
+| 7 | Er hat schwarze Haare. | **Tiene el pelo negro.** |  |  |
+| 8 | Sie hat braune Augen. | **Tiene los ojos marrones.** | Tiene los ojos café. |  |
 
 🧱 **Satzbaukasten „Menschen beschreiben“:** Person + es + Eigenschaft  
 Muster: **{who} es {adj}.** = {who} ist {adj}.  
@@ -65,10 +70,10 @@ Frage: Warum einmal es, einmal está? → es: wie jemand ist. está: wie es ihm 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Er ist ein fröhlicher Mensch. | **Es alegre.** |  |  |
-| 12 | Heute ist er traurig. | **Hoy está triste.** |  |  |
-| 13 | Sie ist müde. | **Está cansada.** |  |  |
-| 14 | Andrés ist sehr ruhig. | **Andrés es muy tranquilo.** |  |  |
+| 9 | Er ist ein fröhlicher Mensch. | **Es alegre.** |  |  |
+| 10 | Heute ist er traurig. | **Hoy está triste.** |  |  |
+| 11 | Sie ist müde. | **Está cansada.** |  |  |
+| 12 | Andrés ist sehr ruhig. | **Andrés es muy tranquilo.** |  |  |
 
 ## Vergleichen
 
@@ -79,12 +84,12 @@ Frage: Wie vergleicht man auf Spanisch? → más oder menos + Eigenschaft + que.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 15 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
-| 16 | Mein Bruder ist größer als ich. | **Mi hermano es más alto que yo.** |  |  |
-| 17 | Wien ist kälter als Caracas. | **Viena es más fría que Caracas.** |  |  |
-| 18 | Der Kaffee hier ist besser. | **El café aquí es mejor.** |  |  |
-| 19 | Das ist die beste Arepa der Welt! | **¡Es la mejor arepa del mundo!** |  |  |
-| 20 | Spanisch ist nicht so schwer wie Russisch. | **El español no es tan difícil como el ruso.** |  |  |
+| 13 | Caracas ist größer als Acarigua. | **Caracas es más grande que Acarigua.** |  |  |
+| 14 | Mein Bruder ist größer als ich. | **Mi hermano es más alto que yo.** |  |  |
+| 15 | Wien ist kälter als Caracas. | **Viena es más fría que Caracas.** |  |  |
+| 16 | Der Kaffee hier ist besser. | **El café aquí es mejor.** |  |  |
+| 17 | Das ist die beste Arepa der Welt! | **¡Es la mejor arepa del mundo!** |  |  |
+| 18 | Spanisch ist nicht so schwer wie Russisch. | **El español no es tan difícil como el ruso.** |  |  |
 
 📐 **Grammatik kompakt: Vergleichen**
 
@@ -105,7 +110,7 @@ Bausteine: {a}: **Caracas** = Caracas / **Bogotá** = Bogotá / **Mérida** = M�
 
 🧩 **Satzbau:** Caracas ist größer als Acarigua. → **Caracas es más grande que Acarigua.** (Ablenkwörter: menos)
 
-👂 **Hören:** **Mi hermano es más alto que yo, pero yo soy más simpático.** → Mein Bruder ist größer als ich, aber ich bin sympathischer.  (Auswahl: Mein Bruder ist größer als ich, aber ich bin sympathischer. / Ich bin größer als mein Bruder. / Mein Bruder ist sympathischer.)
+👂 **Hören:** **Mi hermano es más alto que yo, pero yo soy más simpático.** → Mein Bruder ist größer als ich, aber ich bin sympathischer.  (Auswahl: Mein Bruder ist größer als ich, aber ich bin sympathischer. / Ich bin größer als mein Bruder, aber er ist sympathischer. / Mein Bruder ist kleiner als ich, aber sympathischer.)
 
 🔗 **Paare finden:** **alto** = groß · **simpático** = sympathisch · **más … que** = …er als · **mejor** = besser · **tan … como** = so … wie
 
@@ -113,18 +118,18 @@ Bausteine: {a}: **Caracas** = Caracas / **Bogotá** = Bogotá / **Mérida** = M�
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 21 | Er ist blond. (Venezuela) | **Es catire.** |  |  |
+| 19 | Er ist blond. (Venezuela) | **Es catire.** |  |  |
 
 > **🌎 Gut zu wissen** Lateinamerika ist kulturell sehr vielfältig. Indigene, europäische, afrikanische und asiatische Wurzeln prägen Musik, Essen und Sprache. Viele Wörter kommen aus indigenen Sprachen: **chocolate, tomate, aguacate.**
 
 **Frage:** Woher kommt das Wort „chocolate“?  
-✔ Aus einer indigenen Sprache Mexikos · Aus dem Arabischen · Aus dem Englischen
+✔ Aus einer indigenen Sprache Mexikos · Aus dem Arabischen, über Spanien · Aus dem Englischen, über die USA
 
 ## 🎯 Noch mehr Übung
 
 👂 **Hören:** **Mi hermana es más alta que yo y muy divertida.** → Meine Schwester ist größer als ich und sehr lustig.  (Auswahl: Meine Schwester ist größer als ich und sehr lustig. / Meine Schwester ist kleiner als ich und ruhig. / Ich bin größer als meine Schwester.)
 
-👂 **Hören:** **Hoy Andrés está cansado, pero normalmente es muy alegre.** → Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.  (Auswahl: Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich. / Andrés ist immer müde. / Heute ist Andrés sehr fröhlich.)
+👂 **Hören:** **Hoy Andrés está cansado, pero normalmente es muy alegre.** → Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich.  (Auswahl: Heute ist Andrés müde, aber normalerweise ist er sehr fröhlich. / Andrés ist immer müde, aber heute ist er sehr fröhlich. / Heute ist Andrés sehr fröhlich, normalerweise ist er müde.)
 
 ✏️ **Lücke:** Er ist sehr nett. → **___ muy simpático.**  (Auswahl: Es / Está / Tiene; richtig: Es)
 
@@ -139,10 +144,10 @@ Gilt als richtig, wenn die Antwort enthält: alto / bajo / simpatico / amable / 
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 22 | Als Kind war ich klein, jetzt bin ich groß. | **De niño era bajo, ahora soy alto.** |  | 🔁 Lektion 26 + 27 |
-| 23 | Meine Frau ist lustig und spricht sehr gut Deutsch. | **Mi esposa es divertida y habla muy bien alemán.** |  | 🔁 Lektion 4 + 7 + 27 |
-| 24 | Der Kaffee aus Venezuela ist besser als der aus Wien. | **El café de Venezuela es mejor que el de Viena.** |  | 🔁 Lektion 3 + 27 |
-| 25 | Heute bin ich müde, gestern habe ich viel gearbeitet. | **Hoy estoy cansado, ayer trabajé mucho.** |  | 🔁 Lektion 13 + 27 |
+| 20 | Als Kind war ich klein, jetzt bin ich groß. | **De niño era bajo, ahora soy alto.** |  | 🔁 Lektion 26 + 27 |
+| 21 | Meine Frau ist lustig und spricht sehr gut Deutsch. | **Mi esposa es divertida y habla muy bien alemán.** |  | 🔁 Lektion 4 + 7 + 27 |
+| 22 | Der Kaffee aus Venezuela ist besser als der aus Wien. | **El café de Venezuela es mejor que el de Viena.** |  | 🔁 Lektion 3 + 27 |
+| 23 | Heute bin ich müde, gestern habe ich viel gearbeitet. | **Hoy estoy cansado, ayer trabajé mucho.** |  | 🔁 Lektion 13 + 27 |
 
 ## 🔄 Umbauen
 
@@ -187,6 +192,9 @@ Beispiel: **Mi esposa es muy divertida y tiene el pelo negro. Viena es más frí
 | **mejor / peor** | besser / schlechter |  |
 | **el mejor / la mejor** | der / die beste |  |
 | **catire / catira** | blond | Venezuela |
+| **difícil** | schwierig |  |
+| **el mundo** | die Welt |  |
+| **el ruso** | Russisch (die Sprache) |  |
 
 ### Dialog: Wie ist deine Frau?
 
@@ -209,7 +217,7 @@ Beispiel: **Mi esposa es muy divertida y tiene el pelo negro. Viena es más frí
 **Frage:** Welcher Kaffee ist für Lukas der beste?  
 Der aus Wien · ✔ Der aus Mérida · Der aus Bogotá
 
-> ¡Muy bien! Lektion 27 ist geschafft. Du beschreibst Menschen und Orte und vergleichst sie. In Lektion 28 sagst du deine Meinung!
+> **¡Muy bien!** Lektion 27 ist geschafft. Du beschreibst Menschen und Orte und vergleichst sie. In Lektion 28 sagst du deine Meinung!
 
 ## Zusatzaufgaben für den Übungsmix
 

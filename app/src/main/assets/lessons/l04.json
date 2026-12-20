@@ -3,7 +3,7 @@
  "number": 4,
  "title": "Mi familia",
  "subtitle": "Familie und „ich habe“",
- "minutes": 18,
+ "minutes": 36,
  "cover": "👨‍👩‍👧",
  "chapter": "Kapitel 1 · Ankommen",
  "goals": [
@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "¿Qué quieres?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich möchte einen Kaffee mit Milch, bitte.",
-   "es": "Quiero un café con leche, por favor."
+   "es": "Quiero un café con leche, por favor.",
+   "extra": [
+    "son",
+    "hermana"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "¿De dónde eres?"
   },
   {
-   "type": "practice",
-   "de": "Ich bin aus Österreich.",
-   "es": "Soy de Austria."
+   "type": "listen",
+   "es": "Soy de Austria.",
+   "options": [
+    "Ich bin aus Österreich.",
+    "Dein Bruder.",
+    "Meine Eltern. (liebevoll)"
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -315,7 +326,19 @@
      "es": "Mi hermana. Tu hermano."
     },
     {
-     "de": "Kleiner Trick: tu ohne Akzent heißt dein. Tú mit Akzent heißt du."
+     "de": "Kleiner Trick:"
+    },
+    {
+     "es": "tu"
+    },
+    {
+     "de": "ohne Akzent heißt dein."
+    },
+    {
+     "es": "tú"
+    },
+    {
+     "de": "mit Akzent heißt du."
     }
    ]
   },
@@ -1204,7 +1227,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 4 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 4 ist geschafft!"
     },
     {
      "de": "Du erzählst von deiner Familie. Und du fragst nach."

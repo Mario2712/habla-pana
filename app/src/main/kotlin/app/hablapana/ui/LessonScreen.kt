@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import android.Manifest
 import android.os.Build
 import android.view.HapticFeedbackConstants
@@ -95,6 +96,12 @@ import app.hablapana.core.Lang
 import app.hablapana.core.Lesson
 import app.hablapana.core.Settings
 import app.hablapana.core.Step
+import app.hablapana.core.Shadowing
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.AnnotatedString
 import app.hablapana.core.Reports
 import app.hablapana.data.ProgressRepository
 import app.hablapana.ui.theme.Feedback
@@ -104,7 +111,7 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
+fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit, navigate: (Screen) -> Unit = {}) {
     val progress by app.progress.state.collectAsState()
     val settings = progress.settings
     val last = lesson.steps.lastIndex
@@ -121,17 +128,37 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
         app.progress.update { it.withPosition(lesson.id, i) }
     }
 
+    // Schritte, die beim ersten Versuch nicht geklappt haben; am Ende kommen sie nochmal
+    val failed = remember(lesson.id) { mutableStateListOf<Int>() }
+    var review by remember(lesson.id) { mutableStateOf<List<Int>?>(null) }
+    var reviewPos by remember(lesson.id) { mutableIntStateOf(-1) }
+
+    fun complete() {
+        val today = ProgressRepository.today()
+        app.progress.update { it.withWords(lesson.words, today, lesson).withCompleted(lesson.id, today) }
+        finished = true
+    }
+
     fun next() {
         val today = ProgressRepository.today()
         val step = lesson.steps[index]
         if (step is Step.Vocab) app.progress.update { it.withWords(step.words, today, lesson) }
         if (index < last) {
             goTo(index + 1)
+        } else if (review == null && failed.isNotEmpty()) {
+            review = failed.distinct().sorted()
+            reviewPos = -1
         } else {
-            app.progress.update { it.withWords(lesson.words, today, lesson).withCompleted(lesson.id, today) }
-            finished = true
+            complete()
         }
     }
+
+    fun nextReview() {
+        val r = review ?: return
+        if (reviewPos < r.lastIndex) reviewPos++ else complete()
+    }
+
+    val reviewStep = review?.getOrNull(reviewPos)?.let { lesson.steps[it] }
 
     Scaffold(
         topBar = {
@@ -143,29 +170,44 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                     Column {
                         Text("${lesson.label} · ${lesson.title}", style = MaterialTheme.typography.titleMedium)
                         LinearProgressIndicator(
-                            progress = { if (finished) 1f else (index + 1f) / lesson.steps.size },
+                            progress = { if (finished || review != null) 1f else (index + 1f) / lesson.steps.size },
                             modifier = Modifier.fillMaxWidth().padding(top = 6.dp, end = 16.dp),
                         )
                     }
                 },
                 actions = {
                     if (!finished) {
-                        val (es, de) = Reports.describe(lesson.steps[index])
+                        val (es, de) = Reports.describe(reviewStep ?: lesson.steps[index])
                         ReportButton(app, "${lesson.label} (${lesson.title}), Schritt ${index + 1}", es, de)
                     }
-                    if (!finished && index > 0) TextButton(onClick = { goTo(index - 1) }) { Text("Zurück") }
+                    if (!finished && review == null && index > 0) TextButton(onClick = { goTo(index - 1) }) { Text("Zurück") }
                 },
             )
         },
     ) { padding ->
         Box(Modifier.fillMaxSize().padding(padding)) {
+            val r = review
             if (finished) {
-                Finished(lesson, onExit, onExercises)
+                Finished(lesson, onExit, onExercises, nextSteps(app, lesson), navigate)
+            } else if (r != null && reviewPos < 0) {
+                StepLayout(buttons = {
+                    BigButton("Los geht's", { reviewPos = 0 })
+                    SmallButton("Überspringen", ::complete, Modifier.fillMaxWidth())
+                }) {
+                    Spacer(Modifier.height(40.dp))
+                    Text("🔁 Deine schwierigen Sätze", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+                    Text("${r.size} ${if (r.size == 1) "Aufgabe hat" else "Aufgaben haben"} beim ersten Mal nicht geklappt. Gleich nochmal, solange es frisch ist. Danach ist die Lektion geschafft.")
+                }
+            } else if (r != null && reviewStep != null) {
+                key("review", reviewPos) {
+                    StepView(reviewStep, app.speaker, listener, settings, names, onResult = {}, onNext = ::nextReview)
+                }
             } else {
                 key(index) {
                     StepView(
                         lesson.steps[index], app.speaker, listener, settings, names,
-                        onResult = {}, onNext = ::next,
+                        onResult = { ok -> if (!ok && lesson.steps[index].isRetryable) failed += index },
+                        onNext = ::next,
                         goals = if (index == 0) lesson.goals else emptyList(),
                     )
                 }
@@ -194,14 +236,14 @@ internal fun StepView(
         is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
         is Step.Section -> SectionStep(step, onNext, goals)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
-        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult)
+        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult, listenFirst = settings.listenFirst)
         is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
         is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext)
         is Step.Speak -> SpeakStep(step, speaker, listener, onNext)
         is Step.Grammar -> GrammarStep(step, speaker, onNext)
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
-        is Step.Quiz -> QuizStep(step, onNext)
+        is Step.Quiz -> QuizStep(step, onResult, onNext)
         is Step.Transform -> PracticeStep(
             step = remember(step) {
                 Step.Practice(de = step.task, es = step.es, alt = step.alt, hint = step.hint,
@@ -211,8 +253,9 @@ internal fun StepView(
             listener = listener,
             autoPlay = settings.autoPlay,
             onNext = onNext,
-            label = "🔄 Umbauen",
+            label = step.label ?: "🔄 Umbauen",
             from = step.from,
+            listenFirst = settings.listenFirst,
             onResult = onResult,
         )
     }
@@ -282,7 +325,7 @@ private fun GoalsStep(step: Step.Goals, onNext: () -> Unit) {
         }
         Text(
             when {
-                done.size == step.items.size -> "¡Excelente! Alles sitzt."
+                done.size == step.items.size -> "${Language.current.phrases.excellent} Alles sitzt."
                 done.size >= step.items.size / 2 -> "${done.size} von ${step.items.size}. Den Rest holt der Rückblick nach!"
                 else -> "${done.size} von ${step.items.size}. Kein Problem: Wiederhole die Lektionen, bei denen du unsicher bist."
             },
@@ -347,10 +390,12 @@ internal fun PracticeStep(
     listener: Listener,
     autoPlay: Boolean,
     onNext: () -> Unit,
-    label: String = "Sag auf Spanisch",
+    label: String = "Sag auf ${Language.current.name}",
     onResult: (Boolean) -> Unit = {},
     /** Beim Umbauen: der spanische Ausgangssatz, der abgewandelt wird */
     from: String? = null,
+    /** Lösung zuerst nur hören, Text erst auf Antippen */
+    listenFirst: Boolean = false,
 ) {
     val context = LocalContext.current
     val view = LocalView.current
@@ -365,6 +410,7 @@ internal fun PracticeStep(
     var listenJob by remember { mutableStateOf<Job?>(null) }
     val canListen = remember { listener.isAvailable() }
     var reported by remember { mutableStateOf(false) }
+    val recordAttempt = LocalAttempts.current
 
     fun report(ok: Boolean) {
         if (!reported) {
@@ -400,6 +446,7 @@ internal fun PracticeStep(
                 is Heard.Text -> {
                     val r = AnswerMatcher.check(heard.alternatives, step.accepted)
                     result = r
+                    recordAttempt(step.es, step.de, r)
                     report(r.verdict == AnswerMatcher.Verdict.CORRECT)
                     buzz(r.verdict != AnswerMatcher.Verdict.WRONG)
                     reveal()
@@ -504,6 +551,7 @@ internal fun PracticeStep(
             ResultSheet(
                 result = result,
                 es = step.es,
+                hideText = listenFirst,
                 note = step.note,
                 onReplay = { player.play { speaker.speak(step.es, Lang.ES) } },
                 onSlow = { player.play { speaker.speak(step.es, Lang.ES, slow = true) } },
@@ -544,6 +592,7 @@ private fun MicButton(listening: Boolean, level: Float, enabled: Boolean, onClic
 private fun ResultSheet(
     result: AnswerMatcher.Result?,
     es: String,
+    hideText: Boolean = false,
     note: String?,
     onReplay: () -> Unit,
     onSlow: () -> Unit,
@@ -551,8 +600,8 @@ private fun ResultSheet(
     onNext: () -> Unit,
 ) {
     val (bg, title) = when (result?.verdict) {
-        AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ¡Muy bien!"
-        AnswerMatcher.Verdict.ALMOST -> Feedback.almost to "🟡 ¡Casi! Fast richtig."
+        AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ${Language.current.phrases.veryGood}"
+        AnswerMatcher.Verdict.ALMOST -> Feedback.almost to "🟡 ${Language.current.phrases.almost} Fast richtig."
         AnswerMatcher.Verdict.WRONG -> Feedback.wrong to "❌ Noch nicht ganz."
         null -> Brand.navyLight to "Die Lösung"
     }
@@ -567,11 +616,29 @@ private fun ResultSheet(
         result?.let {
             Text("Gehört: „${it.heard}“", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
         }
+        val marked = result?.takeIf { it.verdict != AnswerMatcher.Verdict.CORRECT && it.heard.isNotBlank() }
+            ?.let { Shadowing.compare(es, listOf(it.heard)) }
+            ?.takeIf { words -> words.any { !it.heard } && words.any { it.heard } }
+        var shown by remember(es) { mutableStateOf(!hideText) }
         Box(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White.copy(alpha = 0.14f))
-                .clickable(onClick = onReplay).padding(12.dp),
+                .clickable { if (shown) onReplay() else shown = true }.padding(12.dp),
         ) {
-            Text(es, color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+            if (!shown) {
+                Text("👂 Hör hin … Antippen zeigt die Lösung", color = Color.White, style = MaterialTheme.typography.titleMedium)
+            } else Text(
+                if (marked == null) AnnotatedString(es) else buildAnnotatedString {
+                    marked.forEachIndexed { i, w ->
+                        if (i > 0) append(" ")
+                        if (w.heard) append(w.text)
+                        else withStyle(SpanStyle(color = Brand.sun, textDecoration = TextDecoration.Underline)) { append(w.text) }
+                    }
+                },
+                color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold,
+            )
+        }
+        if (marked != null && shown) {
+            Text("Gelb unterstrichen: hat gefehlt oder klang anders.", color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall)
         }
         note?.let { Text(it, color = Color.White, style = MaterialTheme.typography.bodyMedium) }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 4.dp)) {
@@ -636,7 +703,7 @@ private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, 
     var showDe by remember { mutableStateOf(settings.showTranslations) }
     var slow by remember { mutableStateOf(false) }
     var current by remember { mutableIntStateOf(-1) }
-    val me = if (step.lines.any { it.speaker == "Andrés" }) "Andrés" else step.lines.first().speaker
+    val me = if (step.lines.any { it.speaker == Language.current.mentor }) Language.current.mentor else step.lines.first().speaker
     val listState = rememberLazyListState()
 
     fun play(from: Int, single: Boolean) {
@@ -750,12 +817,15 @@ internal fun ToggleChip(text: String, on: Boolean, onClick: () -> Unit) {
 }
 
 @Composable
-private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
+private fun QuizStep(step: Step.Quiz, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
     var chosen by remember { mutableStateOf<Int?>(null) }
+    // Antworten gemischt anzeigen, sonst stünde die richtige meist oben
+    val order = remember(step) { step.options.indices.shuffled() }
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = chosen != null) }) {
         Label("Verständnisfrage")
         Text(step.question, style = MaterialTheme.typography.headlineSmall)
-        step.options.forEachIndexed { i, option ->
+        order.forEach { i ->
+            val option = step.options[i]
             val color = when {
                 chosen == null -> null
                 i == step.answer -> Feedback.good
@@ -763,7 +833,7 @@ private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
                 else -> null
             }
             OutlinedButton(
-                onClick = { if (chosen == null) chosen = i },
+                onClick = { if (chosen == null) { chosen = i; onResult(i == step.answer) } },
                 modifier = Modifier.fillMaxWidth(),
                 colors = if (color != null) {
                     androidx.compose.material3.ButtonDefaults.outlinedButtonColors(containerColor = color.copy(alpha = 0.15f))
@@ -788,13 +858,15 @@ private fun QuizStep(step: Step.Quiz, onNext: () -> Unit) {
 }
 
 @Composable
-private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit) {
+private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit, next: List<Pair<String, Screen>>, navigate: (Screen) -> Unit) {
     StepLayout(buttons = {
-        BigButton("🎯 Übungsmix starten", onExercises)
+        next.firstOrNull()?.let { (label, target) -> BigButton(label, { navigate(target) }) }
+        next.drop(1).forEach { (label, target) -> SmallButton(label, { navigate(target) }, Modifier.fillMaxWidth()) }
+        SmallButton("🎯 Übungsmix", onExercises, Modifier.fillMaxWidth())
         SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
     }) {
         Spacer(Modifier.height(24.dp))
-        Text("¡Muy bien!", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
+        Text(Language.current.phrases.veryGood, style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         Text("${lesson.label} geschafft.", style = MaterialTheme.typography.titleLarge,
             textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
@@ -823,3 +895,27 @@ private fun Finished(lesson: Lesson, onExit: () -> Unit, onExercises: () -> Unit
         }
     }
 }
+
+/** Was nach dieser Lektion neu dazukommt: Kapiteltest, Szene, Geschichte, Werkzeugkasten, Grammatik, nächste Lektion. */
+private fun nextSteps(app: HablaApp, lesson: Lesson): List<Pair<String, Screen>> {
+    val p = app.progress.state.value
+    val all = app.lessons.all
+    val out = mutableListOf<Pair<String, Screen>>()
+    if (!lesson.isToolbox) {
+        val chapter = all.filter { it.chapter == lesson.chapter }
+        if (chapter.lastOrNull()?.id == lesson.id && chapter.all { p.isCompleted(it.id) }) out += "📝 Kapiteltest: ${lesson.chapter}" to Screen.ChapterTest(lesson.chapter)
+        app.scenes.all.filter { it.after == lesson.number }.forEach { out += "🎭 Neue Szene: ${it.title}" to Screen.Scene(it.id) }
+        app.stories.all.filter { it.after == lesson.number }.forEach { out += "🎧 Neue Geschichte: ${it.title}" to Screen.Story(it.id) }
+        app.lessons.toolbox.filter { it.after == lesson.number }.forEach { out += "🧰 ${it.label}: ${it.title}" to Screen.Lesson(it.id) }
+        app.grammar.topics.filter { it.after == lesson.number }.forEach { out += "📐 Grammatik: ${it.title}" to Screen.Topic(it.id) }
+        all.getOrNull(lesson.number)?.let { out += "▶ Weiter mit Lektion ${it.number}: ${it.title}" to Screen.Lesson(it.id) }
+    } else {
+        all.firstOrNull { !p.isCompleted(it.id) }?.let { out += "▶ Weiter mit Lektion ${it.number}: ${it.title}" to Screen.Lesson(it.id) }
+    }
+    return out.take(4)
+}
+
+/** Aufgaben, die am Lektionsende wiederholt werden, wenn sie nicht geklappt haben. */
+private val Step.isRetryable: Boolean
+    get() = this is Step.Practice || this is Step.Transform || this is Step.Build || this is Step.Gap ||
+        this is Step.Listen || this is Step.Respond

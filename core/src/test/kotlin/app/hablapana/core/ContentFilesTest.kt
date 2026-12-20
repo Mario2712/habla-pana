@@ -28,4 +28,26 @@ class ContentFilesTest {
         val problems = lessons.flatMap { Content.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
     }
+
+    @Test fun `Beispiele bestehen die eigene Bewertung der App`() {
+        val all = lessons + dir.parentFile.resolve("toolbox").listFiles { f -> f.extension == "json" }!!.map { Content.parseLesson(it.readText()) }
+        val problems = all.flatMap { l ->
+            (l.steps + l.exercises).flatMap { s ->
+                when (s) {
+                    is Step.Respond -> {
+                        val ex = s.tip.substringAfter("Zum Beispiel:", "").trim()
+                        if (ex.isNotEmpty() && !AnswerMatcher.acceptsResponse(listOf(ex), s.accepted)) listOf("${l.label}: Antworten-Beispiel „$ex“ wird nicht akzeptiert") else emptyList()
+                    }
+                    is Step.Speak -> {
+                        val hit = Patterns.checked(s, listOf(s.example))
+                        s.checks.indices.filter { it !in hit }.map { "${l.label}: Erzähl-mal-Beispiel erfüllt „${s.checks[it].label}“ nicht" }
+                    }
+                    is Step.Practice -> if (AnswerMatcher.check(listOf(s.es), s.accepted).verdict != AnswerMatcher.Verdict.CORRECT) listOf("${l.label}: Lösung „${s.es}“ wird nicht erkannt") else emptyList()
+                    is Step.Transform -> if (AnswerMatcher.check(listOf(s.es), s.accepted).verdict != AnswerMatcher.Verdict.CORRECT) listOf("${l.label}: Umbau-Lösung „${s.es}“ wird nicht erkannt") else emptyList()
+                    else -> emptyList()
+                }
+            }
+        }
+        assertTrue(problems.joinToString("\n"), problems.isEmpty())
+    }
 }

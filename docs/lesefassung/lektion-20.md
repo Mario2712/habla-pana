@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Du hast fünf Reise-Lektionen geschafft. Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden. Erst ein ehrlicher Blick:
+> **¡Felicidades!** Du hast fünf Reise-Lektionen geschafft. Jetzt machen wir eine ganze Reise, vom Flughafen bis zum Laden. Erst ein ehrlicher Blick:
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -61,7 +61,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 💡 Mit diesen sieben Fragen kommst du durch fast jede Reise.
 
-👂 **Hören:** **Vengo de Viena, me quedo diez días y visito a mi familia.** → Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie.  (Auswahl: Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie. / Ich fahre nach Wien und bleibe zehn Tage. / Meine Familie kommt aus Wien.)
+👂 **Hören:** **Vengo de Viena, me quedo diez días y visito a mi familia.** → Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie.  (Auswahl: Ich komme aus Wien, bleibe zehn Tage und besuche meine Familie. / Ich fahre nach Wien, bleibe zehn Tage und besuche meine Familie. / Meine Familie kommt aus Wien und bleibt zehn Tage bei mir.)
 
 🧩 **Satzbau:** Bringen Sie mich zum Flughafen? → **¿Me lleva al aeropuerto?** (Ablenkwörter: llevas)
 
@@ -103,11 +103,11 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 Mit dem Bus · ✔ Mit dem Taxi · Zu Fuß
 
 **Frage:** Warum hat Lukas eine Jacke gekauft?  
-Es regnet · ✔ Es ist kalt in Mérida · Sie war billig
+✔ Es ist kalt in Mérida · Es regnet seit Tagen · Sie war im Angebot
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Buenas noches, tengo una reserva a nombre de Lukas para dos noches.** → Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.  (Auswahl: Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte. / Guten Abend, ich möchte zwei Zimmer. / Ich habe keine Reservierung.)
+👂 **Hören:** **Buenas noches, tengo una reserva a nombre de Lukas para dos noches.** → Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte.  (Auswahl: Guten Abend, ich habe eine Reservierung auf Lukas für zwei Nächte. / Guten Abend, ich möchte zwei Zimmer für Lukas und seine Frau. / Guten Abend, ich habe leider keine Reservierung für heute.)
 
 👂 **Hören:** **¿Me lleva al terminal? El bus sale a las seis.** → Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs.  (Auswahl: Bringen Sie mich zum Busbahnhof? Der Bus fährt um sechs. / Bringen Sie mich zum Flughafen? Der Flug geht um sechs. / Wo ist die Haltestelle?)
 
@@ -150,7 +150,7 @@ Gilt als richtig, wenn die Antwort enthält: noche / me quedo. Zum Beispiel: Me 
 Checkliste: Ankunft (vengo de, me quedo, llegue); Unterkunft (posada, hotel, habitacion); Fahren (taxi, bus); Essen (comi, pollo, pescado, arepa, sopa, rico, delicioso); Einkaufen (compre, camisa, vestido, chaqueta, talla)  
 Beispiel: **Vengo de Viena y me quedo dos semanas. Estoy en una posada muy bonita. Ayer fui en taxi al centro y comí una arepa muy rica. Compré una chaqueta azul.**
 
-> ¡Felicidades! Du kannst eine ganze Reise auf Spanisch erleben. In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie.
+> **¡Felicidades!** Du kannst eine ganze Reise auf Spanisch erleben. In Kapitel 5 wird's noch praktischer: Wetter, Arzt, Notfälle, Telefon und zu Gast bei der Familie.
 
 ## Zusatzaufgaben für den Übungsmix
 

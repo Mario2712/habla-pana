@@ -1,0 +1,170 @@
+{
+ "id": "w08",
+ "number": 108,
+ "after": 8,
+ "title": "La erre",
+ "subtitle": "Aussprache: r und rr",
+ "minutes": 7,
+ "cover": "🌀",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich höre den Unterschied zwischen pero und perro.",
+  "Ich kann ein kurzes r und ein gerolltes rr sprechen.",
+  "Ich kenne einen Trick zum Rollen."
+ ],
+ "homework": "Sag deiner Frau dreimal schnell: „El perro de Rosa es rico, pero caro.“ Und frag, wie es klang.",
+ "travel": [],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Kurz oder gerollt?",
+   "text": "Zwei verschiedene Laute."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein einzelnes r zwischen Vokalen ist ein ganz kurzer Zungenschlag, fast wie ein schnelles d"
+    },
+    {
+     "es": "pero, caro, para."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "aber",
+   "es": "pero"
+  },
+  {
+   "type": "practice",
+   "de": "teuer",
+   "es": "caro"
+  },
+  {
+   "type": "practice",
+   "de": "für",
+   "es": "para"
+  },
+  {
+   "type": "practice",
+   "de": "Ich möchte eine Arepa.",
+   "es": "Quiero una arepa."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das rr und ein r am Wortanfang werden gerollt"
+    },
+    {
+     "es": "perro, carro, Rosa, rico."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "der Hund",
+   "es": "el perro"
+  },
+  {
+   "type": "practice",
+   "de": "das Auto",
+   "es": "el carro"
+  },
+  {
+   "type": "practice",
+   "de": "Rosa",
+   "es": "Rosa"
+  },
+  {
+   "type": "practice",
+   "de": "lecker",
+   "es": "rico"
+  },
+  {
+   "type": "listen",
+   "es": "pero",
+   "options": [
+    "pero (aber)",
+    "perro (Hund)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "perro",
+   "options": [
+    "perro (Hund)",
+    "pero (aber)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "caro",
+   "options": [
+    "caro (teuer)",
+    "carro (Auto)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "es": "carro",
+   "options": [
+    "carro (Auto)",
+    "caro (teuer)"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Trick zum Rollen: Sag schnell „Teddy, Teddy, Teddy“ und lass die Zunge locker flattern. Oder starte mit tr"
+    },
+    {
+     "es": "tres, tren, otro."
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "drei",
+   "es": "tres"
+  },
+  {
+   "type": "practice",
+   "de": "noch einer",
+   "es": "otro"
+  },
+  {
+   "type": "practice",
+   "de": "Ich mag Hunde, aber keine Katzen.",
+   "es": "Me gustan los perros, pero no los gatos."
+  },
+  {
+   "type": "practice",
+   "de": "Das Auto ist teuer.",
+   "es": "El carro es caro."
+  },
+  {
+   "type": "practice",
+   "de": "Die Arepa ist sehr lecker.",
+   "es": "La arepa está muy rica."
+  },
+  {
+   "type": "quiz",
+   "question": "Was sagst du, wenn du „Mein Hund ist teuer“ meinst?",
+   "options": [
+    "Mi perro es caro.",
+    "Mi pero es carro.",
+    "Mi perro es carro."
+   ],
+   "answer": 0,
+   "explanation": ""
+  }
+ ],
+ "exercises": []
+}

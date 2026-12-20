@@ -3,7 +3,7 @@
  "number": 32,
  "title": "¡Ojalá!",
  "subtitle": "Wünsche und Hoffnungen",
- "minutes": 20,
+ "minutes": 27,
  "cover": "🌠",
  "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
  "goals": [
@@ -102,7 +102,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -110,9 +111,14 @@
    "es": "Deberías descansar."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Was empfiehlst du mir?",
-   "es": "¿Qué me recomiendas?"
+   "es": "¿Qué me recomiendas?",
+   "extra": [
+    "un",
+    "la"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -120,9 +126,14 @@
    "es": "Hay que tener cuidado."
   },
   {
-   "type": "practice",
-   "de": "Ich würde gern wiederkommen.",
-   "es": "Me gustaría volver."
+   "type": "listen",
+   "es": "Me gustaría volver.",
+   "options": [
+    "Du solltest dich ausruhen.",
+    "Ich würde gern wiederkommen.",
+    "Gute Besserung!"
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -499,8 +510,8 @@
    "es": "Espero que te guste Venezuela. ¡Que tengas un buen viaje!",
    "options": [
     "Ich hoffe, dir gefällt Venezuela. Gute Reise!",
-    "Dir gefällt Venezuela nicht.",
-    "Ich mag Venezuela. Gute Nacht!"
+    "Ich hoffe, Venezuela gefällt dir nicht. Gute Nacht!",
+    "Mir gefällt Venezuela sehr. Gute Reise nach Hause!"
    ],
    "answer": 0
   },
@@ -559,7 +570,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Ojalá kommt aus dem Arabischen."
+     "es": "Ojalá"
+    },
+    {
+     "de": "kommt aus dem Arabischen."
     },
     {
      "de": "Es bedeutet ursprünglich: So Gott will."
@@ -603,8 +617,8 @@
    "es": "¡Que te vaya bien en el examen! Ojalá todo salga bien.",
    "options": [
     "Viel Erfolg bei der Prüfung! Hoffentlich klappt alles.",
-    "Die Prüfung war gut, gratuliere!",
-    "Morgen ist keine Prüfung."
+    "Die Prüfung war gut, herzlichen Glückwunsch!",
+    "Morgen ist keine Prüfung, alles ist gut."
    ],
    "answer": 0
   },
@@ -883,8 +897,8 @@
    "question": "Warum ist Valentina nervös?",
    "options": [
     "Sie hat eine Prüfung",
-    "Sie fliegt weg",
-    "Sie ist krank"
+    "Sie fliegt morgen weg",
+    "Sie ist seit gestern krank"
    ],
    "answer": 0,
    "explanation": "„Mañana tengo mi examen de medicina.“"
@@ -904,13 +918,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 32 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 32 ist geschafft."
     },
     {
      "de": "Du wünschst, hoffst und schickst gute Wünsche."
     },
     {
-     "de": "In Lektion 33 wird gefeiert! ¡Felicidades!"
+     "de": "In Lektion 33 wird gefeiert!"
+    },
+    {
+     "es": "¡Felicidades!"
     }
    ]
   }

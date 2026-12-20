@@ -17,7 +17,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 1 | Was kostet das? | **¿Cuánto cuesta?** |  |  |
 | 2 | Wie teuer! | **¡Qué caro!** |  |  |
 | 3 | Haben Sie WLAN? | **¿Tiene wifi?** |  |  |
-| 4 | Können Sie mir helfen? | **¿Me puede ayudar?** |  |  |
+
+👂 **Hören:** **¿Me puede ayudar?** → Können Sie mir helfen?  (Auswahl: Haben Sie WLAN? / Können Sie mir helfen? / Dieses Hemd, bitte.)
 
 ## Erst mal zuhören
 
@@ -42,8 +43,8 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 5 | rot, blau, grün | **rojo, azul, verde** |  |  |
-| 6 | gelb, schwarz, weiß | **amarillo, negro, blanco** |  |  |
+| 4 | rot, blau, grün | **rojo, azul, verde** |  |  |
+| 5 | gelb, schwarz, weiß | **amarillo, negro, blanco** |  |  |
 
 🔍 **Entdecke das Muster:** **un sombrero rojo** (ein roter Hut) · **una camisa roja** (ein rotes Hemd) · **un pantalón azul** (eine blaue Hose) · **una falda azul** (ein blauer Rock)  
 Frage: Was passiert mit der Farbe? → Farben auf -o passen sich an: rojo, roja. Andere wie azul bleiben gleich. Wie bei venezolano und venezolana. Und anders als im Deutschen steht die Farbe hinter dem Ding.
@@ -52,10 +53,10 @@ Frage: Was passiert mit der Farbe? → Farben auf -o passen sich an: rojo, roja.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 7 | Ein rotes Hemd. | **Una camisa roja.** |  |  |
-| 8 | Eine schwarze Hose. | **Un pantalón negro.** |  |  |
-| 9 | Ein weißes Kleid. | **Un vestido blanco.** |  |  |
-| 10 | Eine grüne Tasche. | **Una bolsa verde.** |  |  |
+| 6 | Ein rotes Hemd. | **Una camisa roja.** |  |  |
+| 7 | Eine schwarze Hose. | **Un pantalón negro.** |  |  |
+| 8 | Ein weißes Kleid. | **Un vestido blanco.** |  |  |
+| 9 | Eine grüne Tasche. | **Una bolsa verde.** |  |  |
 
 📐 **Grammatik kompakt: Farben passen sich an**
 
@@ -79,25 +80,25 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 11 | Ich suche ein Hemd. | **Busco una camisa.** |  |  |
-| 12 | Ich schaue nur, danke. | **Solo estoy mirando, gracias.** |  |  |
+| 10 | Ich suche ein Hemd. | **Busco una camisa.** |  |  |
+| 11 | Ich schaue nur, danke. | **Solo estoy mirando, gracias.** |  |  |
 
 > Dieses hier: **este** oder **esta.** **Esta camisa. Este pantalón.** Haben Sie das in Blau? **¿Tiene esto en azul?**
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 13 | Dieses Hemd, bitte. | **Esta camisa, por favor.** |  |  |
-| 14 | Haben Sie das in Blau? | **¿Tiene esto en azul?** |  |  |
-| 15 | Haben Sie das in Größe M? | **¿Tiene esto en talla M?** |  |  |
+| 12 | Dieses Hemd, bitte. | **Esta camisa, por favor.** |  |  |
+| 13 | Haben Sie das in Blau? | **¿Tiene esto en azul?** |  |  |
+| 14 | Haben Sie das in Größe M? | **¿Tiene esto en talla M?** |  |  |
 
 > Anprobieren? **¿Me lo puedo probar?** Und passt es? **Me queda bien.** Es passt mir gut. **Me queda grande.** Es ist mir zu groß. **Me queda pequeño.** Zu klein.
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 16 | Kann ich das anprobieren? | **¿Me lo puedo probar?** |  |  |
-| 17 | Es passt mir gut. | **Me queda bien.** |  |  |
-| 18 | Es ist mir zu groß. | **Me queda grande.** |  |  |
-| 19 | Die Hose ist mir zu klein. | **El pantalón me queda pequeño.** |  |  |
+| 15 | Kann ich das anprobieren? | **¿Me lo puedo probar?** |  |  |
+| 16 | Es passt mir gut. | **Me queda bien.** |  |  |
+| 17 | Es ist mir zu groß. | **Me queda grande.** |  |  |
+| 18 | Die Hose ist mir zu klein. | **El pantalón me queda pequeño.** |  |  |
 
 🧩 **Satzbau:** Haben Sie das in Blau? → **¿Tiene esto en azul?** (Ablenkwörter: verde)
 
@@ -107,11 +108,11 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 20 | Kann ich mit Karte zahlen? | **¿Puedo pagar con tarjeta?** |  |  |
-| 21 | Ich zahle bar. | **Pago en efectivo.** |  |  |
-| 22 | Ich nehme es. | **Me lo llevo.** |  |  |
+| 19 | Kann ich mit Karte zahlen? | **¿Puedo pagar con tarjeta?** |  |  |
+| 20 | Ich zahle bar. | **Pago en efectivo.** |  |  |
+| 21 | Ich nehme es. | **Me lo llevo.** |  |  |
 
-👂 **Hören:** **Me queda pequeño. ¿Tiene una talla más grande?** → Es ist mir zu klein. Haben Sie eine größere Größe?  (Auswahl: Es ist mir zu klein. Haben Sie eine größere Größe? / Es ist mir zu groß. / Das ist zu teuer.)
+👂 **Hören:** **Me queda pequeño. ¿Tiene una talla más grande?** → Es ist mir zu klein. Haben Sie eine größere Größe?  (Auswahl: Es ist mir zu klein. Haben Sie eine größere Größe? / Es ist mir zu groß. Haben Sie eine kleinere Größe? / Das ist zu teuer. Haben Sie etwas Günstigeres?)
 
 🔗 **Paare finden:** **rojo** = rot · **azul** = blau · **la talla** = die Größe · **me queda bien** = es passt mir · **en efectivo** = bar
 
@@ -122,7 +123,7 @@ Bausteine: {thing}: **una camisa** = ein Hemd / **un pantalón** = eine Hose / *
 > **🌎 Gut zu wissen** Ein typisches Mitbringsel aus Venezuela: **un chinchorro.** Eine geknüpfte Hängematte, oft von den Wayuu im Westen des Landes. In den Llanos schläft man gern darin.
 
 **Frage:** Was ist ein „chinchorro“?  
-Ein Hut · ✔ Eine geknüpfte Hängematte · Ein Getränk
+✔ Eine geknüpfte Hängematte · Ein geflochtener Strohhut · Ein süßes Maisgetränk
 
 ## 🎯 Noch mehr Übung
 
@@ -141,10 +142,10 @@ Gilt als richtig, wenn die Antwort enthält: busco / solo estoy mirando / gracia
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |
 |---|---|---|---|---|
-| 23 | Ich suche ein weißes Hemd für meinen Bruder. | **Busco una camisa blanca para mi hermano.** |  | 🔁 Lektion 4 + 19 |
-| 24 | Kann ich mit Karte zahlen? Ich habe kein Bargeld. | **¿Puedo pagar con tarjeta? No tengo efectivo.** | ¿Puedo pagar con tarjeta? No tengo real. | 🔁 Lektion 12 + 19 |
-| 25 | Mir gefallen die roten Schuhe, aber sie sind mir zu klein. | **Me gustan los zapatos rojos, pero me quedan pequeños.** |  | 🔁 Lektion 8 + 19: mehrere → gustan, quedan |
-| 26 | Morgen gehe ich mit meiner Frau einkaufen. | **Mañana voy de compras con mi esposa.** |  | 🔁 Lektion 10 + 19 |
+| 22 | Ich suche ein weißes Hemd für meinen Bruder. | **Busco una camisa blanca para mi hermano.** |  | 🔁 Lektion 4 + 19 |
+| 23 | Kann ich mit Karte zahlen? Ich habe kein Bargeld. | **¿Puedo pagar con tarjeta? No tengo efectivo.** | ¿Puedo pagar con tarjeta? No tengo real. | 🔁 Lektion 12 + 19 |
+| 24 | Mir gefallen die roten Schuhe, aber sie sind mir zu klein. | **Me gustan los zapatos rojos, pero me quedan pequeños.** |  | 🔁 Lektion 8 + 19: mehrere → gustan, quedan |
+| 25 | Morgen gehe ich mit meiner Frau einkaufen. | **Mañana voy de compras con mi esposa.** |  | 🔁 Lektion 10 + 19 |
 
 ## 🔄 Umbauen
 
@@ -215,7 +216,7 @@ Rot · ✔ Blau · Schwarz
 **Frage:** Was kostet das Kleid?  
 Dreizehn Dollar · ✔ Dreißig Dollar · Dreihundert Dollar
 
-> ¡Muy bien! Lektion 19 ist geschafft. Du findest Farben, Größen, probierst an und bezahlst. In Lektion 20 schauen wir zurück, bevor es mit Wetter, Arzt und Notfällen weitergeht.
+> **¡Muy bien!** Lektion 19 ist geschafft. Du findest Farben, Größen, probierst an und bezahlst. In Lektion 20 schauen wir zurück, bevor es mit Wetter, Arzt und Notfällen weitergeht.
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -188,8 +189,8 @@ fun StoryScreen(app: HablaApp, story: Story, onExit: () -> Unit) {
             if (allAnswered) {
                 Text(
                     "$right von ${story.questions.size} richtig. " + when {
-                        right == story.questions.size -> "¡Excelente! Du verstehst normales Tempo."
-                        right >= story.questions.size / 2 -> "¡Bien! Hör nochmal rein und lies mit."
+                        right == story.questions.size -> "${Language.current.phrases.excellent} Du verstehst normales Tempo."
+                        right >= story.questions.size / 2 -> "${Language.current.phrases.good} Hör nochmal rein und lies mit."
                         else -> "Kein Problem: Lies mit und hör dann nochmal."
                     },
                     fontWeight = FontWeight.Bold,

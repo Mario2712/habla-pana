@@ -3,7 +3,7 @@
  "number": 19,
  "title": "De compras",
  "subtitle": "Einkaufen: Farben, Größen, bezahlen",
- "minutes": 20,
+ "minutes": 29,
  "cover": "🛍️",
  "chapter": "Kapitel 4 · Unterwegs",
  "goals": [
@@ -108,7 +108,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -126,9 +127,14 @@
    "es": "¿Tiene wifi?"
   },
   {
-   "type": "practice",
-   "de": "Können Sie mir helfen?",
-   "es": "¿Me puede ayudar?"
+   "type": "listen",
+   "es": "¿Me puede ayudar?",
+   "options": [
+    "Haben Sie WLAN?",
+    "Können Sie mir helfen?",
+    "Dieses Hemd, bitte."
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -560,8 +566,8 @@
    "es": "Me queda pequeño. ¿Tiene una talla más grande?",
    "options": [
     "Es ist mir zu klein. Haben Sie eine größere Größe?",
-    "Es ist mir zu groß.",
-    "Das ist zu teuer."
+    "Es ist mir zu groß. Haben Sie eine kleinere Größe?",
+    "Das ist zu teuer. Haben Sie etwas Günstigeres?"
    ],
    "answer": 0
   },
@@ -642,11 +648,11 @@
    "type": "quiz",
    "question": "Was ist ein „chinchorro“?",
    "options": [
-    "Ein Hut",
     "Eine geknüpfte Hängematte",
-    "Ein Getränk"
+    "Ein geflochtener Strohhut",
+    "Ein süßes Maisgetränk"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Eine geknüpfte Hängematte, oft von den Wayuu."
   },
   {
@@ -1029,7 +1035,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 19 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 19 ist geschafft."
     },
     {
      "de": "Du findest Farben, Größen, probierst an und bezahlst."

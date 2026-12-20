@@ -3,7 +3,7 @@
  "number": 40,
  "title": "¡Lo lograste!",
  "subtitle": "Der große Abschluss",
- "minutes": 20,
+ "minutes": 27,
  "cover": "🏆",
  "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
  "goals": [
@@ -94,7 +94,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Felicidades! Du hast alle vierzig Lektionen geschafft."
+     "es": "¡Felicidades!"
+    },
+    {
+     "de": "Du hast alle vierzig Lektionen geschafft."
     },
     {
      "de": "Du kannst grüßen, bestellen, Wege finden, erzählen, planen, trösten, kochen und feiern. Auf Spanisch!"
@@ -244,8 +247,8 @@
    "es": "Hace un año no hablaba español. Hoy hablo con la familia de mi esposa y el próximo año viajaremos a Venezuela.",
    "options": [
     "Vor einem Jahr sprach ich kein Spanisch. Heute spreche ich mit der Familie meiner Frau, und nächstes Jahr reisen wir nach Venezuela.",
-    "Ich spreche seit einem Jahr mit meiner Familie.",
-    "Meine Frau reist nächstes Jahr allein nach Venezuela."
+    "Seit einem Jahr spreche ich Spanisch mit der Familie meiner Frau, und letztes Jahr waren wir schon in Venezuela.",
+    "Vor einem Jahr sprach ich schon gut Spanisch. Heute spreche ich mit meiner Frau, und nächstes Jahr reist sie allein nach Venezuela."
    ],
    "answer": 0
   },
@@ -489,7 +492,8 @@
     "Lukas": "m",
     "Andrés": "m",
     "Valentina": "f",
-    "Carmen": "f"
+    "Carmen": "f",
+    "Todos": "m"
    },
    "lines": [
     {
@@ -571,8 +575,8 @@
    "es": "Cuando llegué a Venezuela, no entendía nada. Ahora hablo con todos.",
    "options": [
     "Als ich nach Venezuela kam, verstand ich nichts. Jetzt rede ich mit allen.",
-    "Ich war noch nie in Venezuela.",
-    "Ich verstehe immer noch nichts."
+    "Als ich nach Venezuela kam, verstand ich alles. Jetzt rede ich mit niemandem.",
+    "Ich war noch nie in Venezuela, aber ich verstehe schon fast alles."
    ],
    "answer": 0
   },
@@ -581,8 +585,8 @@
    "es": "Gracias por todo, ojalá vuelvas pronto.",
    "options": [
     "Danke für alles, hoffentlich kommst du bald wieder.",
-    "Danke, ich komme nie wieder.",
-    "Wann kommst du zurück?"
+    "Danke für alles, ich komme leider nie wieder.",
+    "Danke, wann kommst du uns in Wien besuchen?"
    ],
    "answer": 0
   },
@@ -811,7 +815,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Lo lograste! Du hast den ganzen Kurs geschafft."
+     "es": "¡Lo lograste!"
+    },
+    {
+     "de": "Du hast den ganzen Kurs geschafft."
     },
     {
      "de": "Und jetzt? Bleib dran: Wiederholen, Satzbaukasten, Lauf-Modus."
@@ -820,7 +827,10 @@
      "de": "Und vor allem: Sprich mit deiner Frau, mit ihrer Familie, mit allen. Jeden Tag ein bisschen."
     },
     {
-     "de": "¡Buen viaje, pana! Y mucho éxito."
+     "es": "¡Buen viaje, pana!"
+    },
+    {
+     "es": "Y mucho éxito."
     }
    ]
   }

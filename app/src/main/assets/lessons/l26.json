@@ -3,7 +3,7 @@
  "number": 26,
  "title": "Cuando era niño",
  "subtitle": "Wie es früher war",
- "minutes": 20,
+ "minutes": 29,
  "cover": "🧸",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -95,7 +95,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -103,9 +104,14 @@
    "es": "Me gustaría volver."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Gestern war ich in Mérida.",
-   "es": "Ayer estuve en Mérida."
+   "es": "Ayer estuve en Mérida.",
+   "extra": [
+    "domingos",
+    "jugaba"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -113,9 +119,14 @@
    "es": "¿Qué hiciste hoy?"
   },
   {
-   "type": "practice",
-   "de": "Es regnet gerade.",
-   "es": "Está lloviendo."
+   "type": "listen",
+   "es": "Está lloviendo.",
+   "options": [
+    "Jeden Sommer fuhren wir ans Meer.",
+    "Ich war sehr schüchtern.",
+    "Es regnet gerade."
+   ],
+   "answer": 2
   },
   {
    "type": "section",
@@ -498,8 +509,8 @@
    "es": "Cuando era niña, vivía con mis abuelos en el campo.",
    "options": [
     "Als Kind wohnte ich mit meinen Großeltern auf dem Land.",
-    "Meine Großeltern wohnen auf dem Land.",
-    "Ich war gestern bei meinen Großeltern."
+    "Meine Großeltern wohnen jetzt bei uns auf dem Land.",
+    "Als Kind besuchte ich meine Großeltern in der Stadt."
    ],
    "answer": 0
   },
@@ -627,8 +638,8 @@
    "es": "Antes trabajaba mucho, pero ahora tengo más tiempo.",
    "options": [
     "Früher habe ich viel gearbeitet, aber jetzt habe ich mehr Zeit.",
-    "Jetzt arbeite ich mehr als früher.",
-    "Früher hatte ich viel Zeit."
+    "Jetzt arbeite ich mehr als früher und habe wenig Zeit.",
+    "Früher hatte ich viel Zeit, aber jetzt arbeite ich viel."
    ],
    "answer": 0
   },
@@ -878,6 +889,10 @@
      "es": "el papagayo",
      "de": "der Drachen (Spielzeug)",
      "note": "Venezuela"
+    },
+    {
+     "es": "el mar",
+     "de": "das Meer"
     }
    ]
   },
@@ -933,8 +948,8 @@
    "question": "Wie war Andrés als Kind?",
    "options": [
     "Frech und verspielt",
-    "Schüchtern",
-    "Sehr ernst"
+    "Schüchtern und still",
+    "Sehr ernst und fleißig"
    ],
    "answer": 0,
    "explanation": "„Era muy travieso.“"
@@ -944,8 +959,8 @@
    "question": "Wo wohnte die Familie früher?",
    "options": [
     "Auf dem Land bei Guanare",
-    "In Caracas",
-    "In Mérida"
+    "In Caracas, im Zentrum",
+    "In Mérida, in den Bergen"
    ],
    "answer": 0,
    "explanation": "„Antes vivíamos en el campo, cerca de Guanare.“"
@@ -954,7 +969,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 26 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 26 ist geschafft."
     },
     {
      "de": "Du erzählst, wie es früher war, und vergleichst mit heute."

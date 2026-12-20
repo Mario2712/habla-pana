@@ -3,7 +3,7 @@
  "number": 8,
  "title": "Me gusta",
  "subtitle": "Vorlieben und Freizeit",
- "minutes": 18,
+ "minutes": 32,
  "cover": "💃",
  "chapter": "Kapitel 2 · Alltag in Acarigua",
  "goals": [
@@ -113,7 +113,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -121,9 +122,14 @@
    "es": "¿Dónde vives?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich wohne in Wien.",
-   "es": "Vivo en Viena."
+   "es": "Vivo en Viena.",
+   "extra": [
+    "mucho",
+    "salsa"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -131,9 +137,14 @@
    "es": "Hablo un poco de español."
   },
   {
-   "type": "practice",
-   "de": "Ich arbeite viel.",
-   "es": "Trabajo mucho."
+   "type": "listen",
+   "es": "Trabajo mucho.",
+   "options": [
+    "Ich arbeite viel.",
+    "Magst du Kaffee mit Milch?",
+    "Ich liebe Arepas!"
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -206,7 +217,10 @@
      "es": "Me gusta el café."
     },
     {
-     "de": "Und hier mit Artikel: el café."
+     "de": "Und hier mit Artikel:"
+    },
+    {
+     "es": "el café."
     }
    ]
   },
@@ -604,11 +618,11 @@
    "type": "listen",
    "es": "No me gusta el té, pero me encanta el café.",
    "options": [
-    "Ich mag Tee, aber keinen Kaffee.",
     "Ich mag keinen Tee, aber ich liebe Kaffee.",
-    "Ich mag weder Tee noch Kaffee."
+    "Ich mag Tee, aber ich hasse Kaffee.",
+    "Ich mag weder Tee noch Kaffee sehr."
    ],
-   "answer": 1
+   "answer": 0
   },
   {
    "type": "match",
@@ -686,11 +700,11 @@
    "type": "quiz",
    "question": "Woher kommt der Merengue?",
    "options": [
-    "Aus Mexiko",
     "Aus der Dominikanischen Republik",
-    "Aus Chile"
+    "Aus Mexiko, genauer aus Veracruz",
+    "Aus Kolumbien, von der Karibikküste"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Der Merengue ist der Nationaltanz der Dominikanischen Republik."
   },
   {
@@ -1021,11 +1035,11 @@
    "type": "quiz",
    "question": "Was macht Andrés gern am Wochenende?",
    "options": [
-    "Fußball spielen",
     "Baseball mit Freunden spielen",
-    "Tanzen gehen"
+    "Fußball mit seinem Bruder spielen",
+    "Mit Carmen Salsa tanzen gehen"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Me gusta jugar béisbol con mis amigos.“"
   },
   {
@@ -1043,13 +1057,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 8 ist geschafft!"
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 8 ist geschafft!"
     },
     {
      "de": "Du sagst, was dir gefällt. Und was nicht."
     },
     {
-     "de": "Damit hast du schon richtig viel Spanisch im Gepäck. ¡Felicidades!"
+     "de": "Damit hast du schon richtig viel Spanisch im Gepäck."
+    },
+    {
+     "es": "¡Felicidades!"
     }
    ]
   }

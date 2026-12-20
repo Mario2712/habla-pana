@@ -8,8 +8,25 @@ CHAPTER = "🧰 Werkzeugkasten"
 MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 def S(title, text=""): return {"type": "section", "title": title, "text": text}
+import re as _re
+_SP = _re.compile(r"([¡¿][^!?]*[!?])")
+
+def _split_de(t):
+    """Spanische Ausrufe und Fragen (¡…! ¿…?) aus deutschem Text lösen, damit sie die spanische Stimme spricht."""
+    out = []
+    for part in [p.strip() for p in _SP.split(t) if p.strip()]:
+        if _SP.fullmatch(part):
+            out.append({"es": part})
+        else:
+            part = part.strip(" :,")
+            if part: out.append({"de": part})
+    return out
+
 def E(*segs, badge=None):
-    d = {"type": "explain", "segments": [{"es": t[3:]} if t.startswith("es:") else {"de": t} for t in segs]}
+    segments = []
+    for t in segs:
+        segments += [{"es": t[3:]}] if t.startswith("es:") else _split_de(t)
+    d = {"type": "explain", "segments": segments}
     if badge: d["badge"] = badge
     return d
 def P(de, es, alt=(), hint=None, note=None):
@@ -382,7 +399,7 @@ LESSONS.append(lesson(4, 24, "Por y para", "Wofür, wodurch, warum", "🔀",
     T("Estudio español.", "Sag wozu: um mit meiner Familie zu reden", "Estudio español para hablar con mi familia.", "Ich lerne Spanisch, um mit meiner Familie zu reden."),
     S("💬 Jetzt du", "Jetzt sprichst du frei."),
     R("Valentina will es wissen.", "Valentina", "¿Para qué estudias español?", ["para"], female=True, tip="Zum Beispiel: Para hablar con la familia de mi esposa."),
-    R("Andrés wartet schon.", "Andrés", "¿Por qué llegaste tarde?", ["porque", "por "], tip="Zum Beispiel: Porque había mucho tráfico."),
+    R("Andrés wartet schon.", "Andrés", "¿Por qué llegaste tarde?", ["porque", "por el", "por la", "por eso"], tip="Zum Beispiel: Porque había mucho tráfico."),
     SP("Erzähl: Wofür lernst du Spanisch, und wann übst du?",
        [("para …", ["para"]), ("por … (Tageszeit, Mittel)", ["por la manana", "por la tarde", "por la noche", "por whatsapp", "por eso", "por telefono"])],
        "Estudio español para hablar con mi familia. Practico por la mañana, cuando corro. Por eso hablo cada vez mejor."),
@@ -461,7 +478,7 @@ LESSONS.append(lesson(5, 25, "En casa", "Wohnung, Zimmer, mithelfen", "🏠",
     R("Andrés ist neugierig.", "Andrés", "¿Y cómo es tu casa en Viena?", ["vivo en", "tiene", "apartamento", "casa", "cuarto"], tip="Zum Beispiel: Vivo en un apartamento. Tiene dos cuartos y un balcón."),
     SP("Beschreib deine Wohnung in Wien.",
        [("Wohnung oder Haus", ["apartamento", "casa"]), ("Zimmer", ["cuarto", "cocina", "sala", "bano", "balcon", "comedor"]),
-        ("Wo oder wie", ["arriba", "abajo", "al lado", "grande", "pequen", "bonit"])],
+        ("Wo oder wie", ["arriba", "abajo", "al lado", "grande", "pequen*", "bonit*"])],
        "Vivo en un apartamento en Viena. Tiene dos cuartos, una cocina pequeña y un balcón. El baño está al lado de la cocina."),
     V(("la sala", "das Wohnzimmer"), ("la cocina", "die Küche"), ("el cuarto", "das Zimmer, Schlafzimmer"), ("el comedor", "das Esszimmer"),
       ("el patio", "der Innenhof"), ("el balcón", "der Balkon"), ("el apartamento", "die Wohnung"), ("arriba / abajo", "oben / unten"),
@@ -472,6 +489,120 @@ LESSONS.append(lesson(5, 25, "En casa", "Wohnung, Zimmer, mithelfen", "🏠",
     Q("Was heißt „¿Me regalas un vaso de agua?“ in Venezuela?", ["Gibst du mir bitte ein Glas Wasser?", "Schenkst du mir ein Glas?", "Kaufst du mir Wasser?"], 0, "Eine höfliche Bitte, kein Geschenk."),
     Q("Wie heißt der Kühlschrank in Venezuela?", ["la nevera", "la lavadora", "la cocina"], 0),
     ], [G("Kann ich die Waschmaschine benutzen?", "¿Puedo ___ la lavadora?", ["usar", "uso", "usa"], 0), G("Mein Zimmer ist oben.", "Mi cuarto está ___.", ["arriba", "abajo", "al lado"], 0)]))
+
+
+# ================================================================== Aussprache (W6–W10)
+def aussprache(n, after, title, subtitle, cover, goals, homework, steps):
+    L_ = lesson(n, after, title, subtitle, cover, goals, homework, [], steps)
+    LESSONS.append(L_)
+
+aussprache(6, 2, "Así suena", "Aussprache: C, Z, J, H, Ñ", "👄",
+    ["Ich spreche c und z wie in Lateinamerika: wie ein s.", "Ich kenne das j und das stumme h.", "Ich spreche das ñ richtig."],
+    "Lies deiner Frau fünf Wörter mit c, z, j und ñ vor und frag sie, ob es lateinamerikanisch klingt.",
+    [
+    S("Das C und das Z", "In Lateinamerika klingen sie wie ein scharfes S."),
+    E("In Spanien lispelt man beim c vor e oder i und beim z. In Lateinamerika nicht: Es klingt wie ein scharfes s.", "es:gracias, cerveza, zapato."),
+    P("danke", "gracias"), P("das Bier", "la cerveza"), P("der Schuh", "el zapato"), P("zehn", "diez"), P("die Stadt", "la ciudad"),
+    Q("Klingen „casa“ (Haus) und „caza“ (Jagd) in Lateinamerika verschieden?", ["Nein, beide wie „kasa“", "Ja, caza wird gelispelt", "Ja, casa hat ein langes a"], 0,
+      "Den Unterschied hört man nur in Spanien. In Lateinamerika entscheidet der Zusammenhang."),
+    S("Das J", "Ein Hauchlaut"),
+    E("Das j, und das g vor e oder i, klingen wie ein kräftiges h. In Venezuela eher weich, fast wie ein deutsches h.", "es:jugo, gente, joropo.",
+      "Auch das x in México klingt so."),
+    P("der Saft", "el jugo"), P("die Leute", "la gente"), P("jung", "joven"), P("Mexiko", "México"), P("Ich arbeite viel.", "Trabajo mucho."),
+    S("H und Ñ", "Eins hört man nie, das andere immer."),
+    E("Das h ist immer stumm:", "es:hola, hermano, hoy."),
+    P("hallo", "hola"), P("heute", "hoy"), P("der Bruder", "el hermano"),
+    E("Das ñ klingt wie nj in Champagner:", "es:mañana, año, señora."),
+    P("morgen", "mañana"), P("das Jahr", "el año"), P("die Dame", "la señora"), P("Ich bin dreißig.", "Tengo treinta años."),
+    Q("Warum ist das ñ in „Tengo treinta años“ so wichtig?", ["Ohne ñ wird daraus ein ganz anderes, peinliches Wort", "Es ist egal, man versteht es", "Damit es venezolanisch klingt"], 0,
+      "Ohne Tilde heißt „ano“ After. Also lieber deutlich: a-ño."),
+    S("QU und GU", "Das u bleibt stumm."),
+    E("Bei que, qui, gue und gui hört man das u nicht:", "es:queso, quiero, guitarra."),
+    P("der Käse", "el queso"), P("ich will", "quiero"), P("Wer?", "¿Quién?"), P("die Gitarre", "la guitarra"),
+    L("Gracias, señora. Hasta mañana.", ["Danke, meine Dame. Bis morgen.", "Grüße, Herr. Bis morgen.", "Danke, Schwester. Bis heute."]),
+    L("Quiero un jugo, por favor.", ["Ich möchte einen Saft, bitte.", "Ich möchte Käse, bitte.", "Wer möchte einen Saft?"]),
+    ])
+
+aussprache(7, 7, "B, V, LL, Y", "Aussprache: gleich klingende Buchstaben", "🔤",
+    ["Ich weiß, dass b und v gleich klingen.", "Ich spreche ll und y wie in Lateinamerika.", "Ich kenne das weiche b zwischen Vokalen."],
+    "Sag deiner Frau: „Me llamo …, vivo en Viena y voy a la playa.“ Achte auf das weiche b und das ll.",
+    [
+    S("B und V", "Kein Unterschied."),
+    E("In Lateinamerika klingen b und v gleich, wie ein b. Ein deutsches w gibt es nicht.", "es:vivo, bien, vamos, Venezuela."),
+    P("ich wohne", "vivo"), P("gut", "bien"), P("wir gehen", "vamos"), P("Venezuela", "Venezuela"), P("Ich wohne in Viena.", "Vivo en Viena."),
+    E("Zwischen zwei Vokalen wird es ganz weich, die Lippen berühren sich kaum:", "es:la bebida, el sábado, la uva."),
+    P("das Getränk", "la bebida"), P("der Samstag", "el sábado"), P("Am Samstag gehen wir.", "El sábado vamos."),
+    Q("Wie hört man, ob ein Wort mit b oder v geschrieben wird?", ["Gar nicht, man lernt die Schreibung mit", "v klingt wie ein deutsches w", "b wird stärker betont"], 0),
+    S("LL und Y", "Auch gleich."),
+    E("ll und y klingen in Lateinamerika meist gleich, wie das j in „ja“, in Venezuela manchmal etwas stärker, fast wie dsch.", "es:me llamo, yo, la llave, la playa."),
+    P("ich heiße", "me llamo"), P("ich", "yo"), P("der Schlüssel", "la llave"), P("der Strand", "la playa"), P("Es regnet.", "Llueve."), P("Wie heißt du?", "¿Cómo te llamas?"),
+    E("Allein stehendes y (und) klingt aber wie i:", "es:café y leche."),
+    P("Kaffee und Milch", "café y leche"), P("du und ich", "tú y yo"),
+    L("Vamos a la playa el sábado.", ["Wir fahren am Samstag an den Strand.", "Wir waren am Samstag am Strand.", "Am Samstag regnet es am Strand."]),
+    L("Me llamo Valentina y vivo en Valencia.", ["Ich heiße Valentina und wohne in Valencia.", "Ich rufe Valentina in Valencia an.", "Valentina wohnt nicht in Valencia."]),
+    ])
+
+aussprache(8, 8, "La erre", "Aussprache: r und rr", "🌀",
+    ["Ich höre den Unterschied zwischen pero und perro.", "Ich kann ein kurzes r und ein gerolltes rr sprechen.", "Ich kenne einen Trick zum Rollen."],
+    "Sag deiner Frau dreimal schnell: „El perro de Rosa es rico, pero caro.“ Und frag, wie es klang.",
+    [
+    S("Kurz oder gerollt?", "Zwei verschiedene Laute."),
+    E("Ein einzelnes r zwischen Vokalen ist ein ganz kurzer Zungenschlag, fast wie ein schnelles d:", "es:pero, caro, para."),
+    P("aber", "pero"), P("teuer", "caro"), P("für", "para"), P("Ich möchte eine Arepa.", "Quiero una arepa."),
+    E("Das rr und ein r am Wortanfang werden gerollt:", "es:perro, carro, Rosa, rico."),
+    P("der Hund", "el perro"), P("das Auto", "el carro"), P("Rosa", "Rosa"), P("lecker", "rico"),
+    L("pero", ["pero (aber)", "perro (Hund)"]), L("perro", ["perro (Hund)", "pero (aber)"]),
+    L("caro", ["caro (teuer)", "carro (Auto)"]), L("carro", ["carro (Auto)", "caro (teuer)"]),
+    E("Trick zum Rollen: Sag schnell „Teddy, Teddy, Teddy“ und lass die Zunge locker flattern. Oder starte mit tr:", "es:tres, tren, otro."),
+    P("drei", "tres"), P("noch einer", "otro"), P("Ich mag Hunde, aber keine Katzen.", "Me gustan los perros, pero no los gatos."),
+    P("Das Auto ist teuer.", "El carro es caro."), P("Die Arepa ist sehr lecker.", "La arepa está muy rica."),
+    Q("Was sagst du, wenn du „Mein Hund ist teuer“ meinst?", ["Mi perro es caro.", "Mi pero es carro.", "Mi perro es carro."], 0),
+    ])
+
+aussprache(9, 13, "La d suave", "Aussprache: weiches D, Vokale, Betonung", "🎵",
+    ["Ich spreche die Vokale kurz und klar.", "Ich spreche das d zwischen Vokalen weich.", "Ich weiß, welche Silbe betont wird."],
+    "Lies deiner Frau „¿Verdad? Todo está cansado en la ciudad.“ vor und achte auf das weiche d.",
+    [
+    S("Kurze, klare Vokale", "a, e, i, o, u"),
+    E("Spanische Vokale sind immer kurz und klar, nie gezogen wie in Bahn oder Boot. Und ein e am Ende wird deutlich gesprochen:", "es:noche, leche, tarde."),
+    P("die Nacht", "la noche"), P("die Milch", "la leche"), P("spät", "tarde"),
+    S("Das weiche D", "Zwischen Vokalen und am Ende"),
+    E("Zwischen Vokalen und am Wortende ist das d ganz weich, fast wie das englische th in „this“:", "es:nada, todo, cansado, usted, ciudad."),
+    P("nichts", "nada"), P("alles", "todo"), P("müde", "cansado"), P("Sie", "usted"), P("die Stadt", "la ciudad"), P("Stimmt's?", "¿Verdad?"),
+    E("In der Umgangssprache fällt es oft fast ganz weg: cansado klingt wie „cansao“. Das musst du nicht nachmachen, aber erkennen."),
+    S("Die Betonung", "Wo liegt der Ton?"),
+    E("Wörter auf Vokal, n oder s werden auf der vorletzten Silbe betont:", "es:casa, hablan.", "Alle anderen auf der letzten:", "es:hablar, ciudad.",
+      "Ein Akzent zeigt Ausnahmen:", "es:café, música."),
+    P("das Haus", "la casa"), P("sprechen", "hablar"), P("der Kaffee", "el café"), P("die Musik", "la música"),
+    L("hablo", ["hablo (ich spreche)", "habló (er sprach)"]), L("habló", ["habló (er sprach)", "hablo (ich spreche)"]),
+    L("papá", ["papá (Papa)", "papa (Kartoffel)"]), L("papa", ["papa (Kartoffel)", "papá (Papa)"]),
+    Q("Wo liegt die Betonung bei „trabajan“?", ["tra-BA-jan", "TRA-ba-jan", "tra-ba-JAN"], 0, "Endet auf n: vorletzte Silbe."),
+    P("Ich spreche mit Ihnen.", "Hablo con usted."), P("Gestern hat er mit mir gesprochen.", "Ayer habló conmigo."),
+    ])
+
+aussprache(10, 20, "Escuchar Venezuela", "Hören: wie man in Venezuela wirklich spricht", "🇻🇪",
+    ["Ich erkenne das gehauchte s.", "Ich verstehe verschluckte Silben wie pa' und 'tá bien.", "Ich kann höflich um langsameres Sprechen bitten."],
+    "Hör deiner Frau zu, wenn sie mit ihrer Familie telefoniert. Zähl, wie oft du pa', 'tá oder ¿qué más? hörst.",
+    [
+    S("Das gehauchte S", "Typisch Karibik"),
+    E("In Venezuela wird das s am Silbenende oft nur gehaucht oder verschluckt. „¿Cómo estás?“ klingt wie „¿cómo ehtá?“, „los dos“ wie „loh doh“.",
+      "Die Sprachausgabe dieser App spricht Standard-Lateinamerikanisch und kann das nicht vormachen. Hör bei deiner Frau und ihrer Familie genau hin.", badge=VE),
+    Q("Du hörst „¿cómo ehtá?“. Was ist gemeint?", ["¿Cómo estás? mit gehauchtem s", "Ein ganz anderes Wort", "Ein Fehler"], 0),
+    Q("Du hörst „loh doh“. Was ist gemeint?", ["los dos (die beiden)", "lo do", "los ojos"], 0),
+    S("Verschluckte Silben", "Schnell gesprochen"),
+    E("Silben fallen weg:", "es:para, pa'.", "es:nada, na'.", "es:está bien, 'tá bien.", "es:¡Vamos pa' la playa!", "es:¡Na' guará!", badge=VE),
+    P("Lass uns an den Strand fahren!", "¡Vamos pa' la playa!", alt=["¡Vamos para la playa!", "Vamos a la playa."]),
+    P("Ist gut.", "Está bien.", alt=["Tá bien."]), P("Wow!", "¡Na' guará!", alt=["¡Nada guará!"]),
+    S("Typische Wörter", "Was du ständig hören wirst"),
+    E("Diese Wörter hörst du in Venezuela ständig:", "es:¿Qué más? ¡Chévere! Pana, chamo, ahorita.", "Ahorita heißt übrigens nicht sofort, sondern gleich, irgendwann bald."),
+    P("Was gibt's?", "¿Qué más?"), P("Super!", "¡Chévere!"), P("Kumpel", "pana"), P("gleich", "ahorita"), P("Was für ein Mist!", "¡Qué vaina!"),
+    Q("Was heißt „ahorita“ in Venezuela?", ["gleich, irgendwann bald", "sofort, genau jetzt", "nie"], 0),
+    S("Nachfragen", "Wenn es zu schnell geht"),
+    E("Man spricht schnell. Nachfragen ist völlig normal und freundlich:", "es:¿Puedes hablar más despacio?", "es:¿Me lo puedes repetir?"),
+    P("Kannst du langsamer sprechen?", "¿Puedes hablar más despacio?"), P("Wie bitte?", "¿Cómo?"), P("Kannst du das wiederholen?", "¿Me lo puedes repetir?"),
+    P("Ich verstehe nicht gut.", "No entiendo bien."), P("Was heißt „vaina“?", "¿Qué significa vaina?"),
+    L("Chamo, ¿qué más? ¿Vamos pa' la playa ahorita?", ["Hey, was geht? Fahren wir gleich an den Strand?", "Kumpel, wir fahren nie an den Strand.", "Was kostet der Strand?"]),
+    ])
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)

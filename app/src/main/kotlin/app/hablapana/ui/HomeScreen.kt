@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.Language
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -49,6 +50,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
+import app.hablapana.core.ChapterTests
 import app.hablapana.core.DailyMix
 import app.hablapana.core.Lesson
 import app.hablapana.core.Progress
@@ -73,6 +75,9 @@ fun HomeScreen(
     openDictation: () -> Unit,
     openSpeaking: () -> Unit,
     openStats: () -> Unit,
+    openGrammar: () -> Unit,
+    openTraining: () -> Unit,
+    openChapterTest: (String) -> Unit,
     openReview: () -> Unit,
     openSettings: () -> Unit,
     openBook: () -> Unit,
@@ -102,7 +107,7 @@ fun HomeScreen(
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            item { Hero(current, progress, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
+            item { Hero(current, progress, current?.let { progress.minutesFor(it, lessons) } ?: 0, onStart = { current?.let { openLesson(it.id) } ?: openPatterns() }) }
             item { WeekStrip(progress, today) }
             item { DailyCard(progress, today, openDaily) }
             if (progress.backupDue(today)) {
@@ -135,13 +140,15 @@ fun HomeScreen(
                         Tile("🧱", "Satzbaukasten", Modifier.weight(1f), enabled = progress.completed.isNotEmpty(), onClick = openPatterns)
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Tile("📐", "Musterbuch", Modifier.weight(1f), onClick = openBook)
+                        Tile("📐", "Grammatik", Modifier.weight(1f), onClick = openGrammar)
                         Tile("🧳", "Spickzettel", Modifier.weight(1f), onClick = openPhrasebook)
                     }
                     val sceneInfo = remember(progress) {
                         val all = app.scenes.all
                         all.count { progress.isSceneUnlocked(it, lessons) } to all.count { it.id in progress.scenes }
                     }
+                    Tile("🎯", "Training · Fragen stellen, andere Personen, Zahlen hören, Fehlerjagd", Modifier.fillMaxWidth(),
+                        enabled = progress.completed.isNotEmpty(), onClick = openTraining)
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Tile("🗣️", "Nachsprechen", Modifier.weight(1f), onClick = openShadow)
                         Tile("✍️", "Diktat", Modifier.weight(1f), onClick = openDictation)
@@ -178,8 +185,16 @@ fun HomeScreen(
             app.lessons.byChapter.forEach { (chapter, list) ->
                 if (chapter.isNotBlank()) {
                     item {
-                        Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp, start = 4.dp))
+                        Row(Modifier.fillMaxWidth().padding(top = 6.dp, start = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(chapter.uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
+                            if (ChapterTests.isUnlocked(list, progress)) {
+                                val best = progress.chapterTests[chapter]
+                                TextButton(onClick = { openChapterTest(chapter) }) {
+                                    Text(if (best == null) "📝 Kapiteltest" else "📝 Test · $best %", style = MaterialTheme.typography.labelLarge)
+                                }
+                            }
+                        }
                     }
                 }
                 items(list, key = { it.id }) { lesson ->
@@ -188,6 +203,7 @@ fun HomeScreen(
                         lesson = lesson,
                         index = index,
                         progress = progress,
+                        minutes = progress.minutesFor(lesson, lessons),
                         unlocked = progress.isUnlocked(lessons, index),
                         onClick = { openLesson(lesson.id) },
                         onExercises = { openExercises(lesson.id) },
@@ -199,7 +215,7 @@ fun HomeScreen(
                     Column(Modifier.padding(top = 6.dp, start = 4.dp)) {
                         Text("🧰 WERKZEUGKASTEN", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold,
                             color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Text("Zusatzlektionen für den Alltag: Datum, große Zahlen, lo/la/le, por/para, Wohnen.",
+                        Text("Zusatzlektionen: Datum, große Zahlen, lo/la/le, por/para, Wohnen und eine Aussprache-Reihe.",
                             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
@@ -208,6 +224,7 @@ fun HomeScreen(
                         lesson = lesson,
                         index = lesson.number,
                         progress = progress,
+                        minutes = progress.minutesFor(lesson, lessons),
                         unlocked = progress.isToolboxUnlocked(lesson, lessons),
                         onClick = { openLesson(lesson.id) },
                         onExercises = { openExercises(lesson.id) },
@@ -219,9 +236,9 @@ fun HomeScreen(
 }
 
 private fun greeting(): String = when (LocalTime.now().hour) {
-    in 5..11 -> "¡Buenos días!"
-    in 12..18 -> "¡Buenas tardes!"
-    else -> "¡Buenas noches!"
+    in 5..11 -> Language.current.phrases.morning
+    in 12..18 -> Language.current.phrases.afternoon
+    else -> Language.current.phrases.evening
 }
 
 private fun fraction(lesson: Lesson, progress: Progress): Float = when {
@@ -230,7 +247,7 @@ private fun fraction(lesson: Lesson, progress: Progress): Float = when {
 }
 
 @Composable
-private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
+private fun Hero(current: Lesson?, progress: Progress, minutes: Int, onStart: () -> Unit) {
     val shape = RoundedCornerShape(24.dp)
     Box(
         Modifier.fillMaxWidth().clip(shape)
@@ -241,11 +258,11 @@ private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
             modifier = Modifier.align(Alignment.TopEnd))
         Column {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Avatar("Andrés", size = 42, color = Brand.gold, textColor = Brand.goldInk)
+                Avatar(Language.current.mentor, size = 42, color = Brand.gold, textColor = Brand.goldInk)
                 Spacer(Modifier.width(10.dp))
                 Column {
                     Text(greeting(), color = Color.White, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                    Text(if (current != null) "Andrés wartet schon auf dich" else "Du hast alle Lektionen geschafft!",
+                    Text(if (current != null) "${Language.current.mentor} wartet schon auf dich" else "Du hast alle Lektionen geschafft!",
                         color = Color.White.copy(alpha = 0.8f), style = MaterialTheme.typography.bodySmall)
                 }
             }
@@ -275,10 +292,10 @@ private fun Hero(current: Lesson?, progress: Progress, onStart: () -> Unit) {
             val label = when {
                 current == null -> "🧱 Neue Sätze bauen"
                 (progress.position[current.id] ?: 0) > 0 -> {
-                    val left = (current.minutes * (1 - fraction(current, progress))).roundToInt().coerceAtLeast(1)
+                    val left = (minutes * (1 - fraction(current, progress))).roundToInt().coerceAtLeast(1)
                     "▶ Weiterlernen · noch $left Min"
                 }
-                else -> "▶ Los geht's · ${current.minutes} Min"
+                else -> "▶ Los geht's · $minutes Min"
             }
             Button(
                 onClick = onStart,
@@ -343,7 +360,7 @@ private fun DailyCard(progress: Progress, today: Long, onClick: () -> Unit) {
                 Text(
                     when {
                         !ready -> "Nach deiner ersten Lektion geht's los."
-                        done -> "Heute geschafft. ¡Chévere! Noch eine Runde geht immer."
+                        done -> "Heute geschafft. ${Language.current.phrases.great} Noch eine Runde geht immer."
                         due > 0 -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · $due fällig"
                         else -> "${DailyMix.SIZE} Aufgaben aus allen Lektionen · etwa 10 Minuten"
                     },
@@ -378,6 +395,7 @@ private fun LessonRow(
     lesson: Lesson,
     index: Int,
     progress: Progress,
+    minutes: Int,
     unlocked: Boolean,
     onClick: () -> Unit,
     onExercises: () -> Unit,
@@ -400,7 +418,7 @@ private fun LessonRow(
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Text("${lesson.shortLabel} · ${lesson.title}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold)
-                Text(lesson.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("${lesson.subtitle} · ca. $minutes Min", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (unlocked) {
                     LinearProgressIndicator(
                         progress = { f },

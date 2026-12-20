@@ -1,6 +1,7 @@
 package app.hablapana.core
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class AnswerMatcherTest {
@@ -45,5 +46,35 @@ class AnswerMatcherTest {
         assertEquals("dieciseis", AnswerMatcher.normalize("16"))
         assertEquals(AnswerMatcher.Verdict.CORRECT, AnswerMatcher.check(listOf("tengo 35 años"), listOf("Tengo treinta y cinco años.")).verdict)
         assertEquals("cien", AnswerMatcher.numberWords(100))
+    }
+
+    @Test fun `Pronomen am Anfang, por favor und Füllwörter zählen nicht als Fehler`() {
+        val ok = AnswerMatcher.Verdict.CORRECT
+        assertEquals(ok, AnswerMatcher.check(listOf("yo trabajo en Viena"), listOf("Trabajo en Viena.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("un café"), listOf("Un café, por favor.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("bueno quiero una arepa por favor"), listOf("Quiero una arepa.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("sí me gusta"), listOf("Me gusta.")).verdict)
+        assertTrue(AnswerMatcher.check(listOf("trabajo en Viena"), listOf("No trabajo en Viena.")).verdict != ok)
+    }
+
+    @Test fun `Stichwörter nur als ganze Wörter`() {
+        assertTrue(AnswerMatcher.hasKeyword("No, no trabajé.", "no"))
+        assertTrue(!AnswerMatcher.hasKeyword("Bueno, buenas noches", "no"))
+        assertTrue(!AnswerMatcher.hasKeyword("casi nada", "sí"))
+        assertTrue(AnswerMatcher.hasKeyword("Tengo una reservación", "reserv*"))
+        assertTrue(AnswerMatcher.acceptsResponse(listOf("sí, trabajé mucho"), listOf("si", "no", "trabaje")))
+        assertTrue(!AnswerMatcher.acceptsResponse(listOf("bueno, buenas noches"), listOf("si", "no", "trabaje")))
+    }
+
+    @Test fun `große Zahlen und Uhrzeiten aus der Spracherkennung`() {
+        val ok = AnswerMatcher.Verdict.CORRECT
+        assertEquals(ok, AnswerMatcher.check(listOf("Cuesta 150 pesos"), listOf("Cuesta ciento cincuenta pesos.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("Nací en 1990"), listOf("Nací en mil novecientos noventa.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("cuesta 1.250 bolívares"), listOf("Cuesta mil doscientos cincuenta bolívares.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("son las 3:15"), listOf("Son las tres y cuarto.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("son las 2:45"), listOf("Son las tres menos cuarto.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("es la 1:30"), listOf("Es la una y media.")).verdict)
+        assertEquals(ok, AnswerMatcher.check(listOf("a las 20:00"), listOf("A las ocho.")).verdict)
+        assertEquals("dieciseis", AnswerMatcher.normalize("16"))
     }
 }

@@ -4,7 +4,7 @@
  "after": 24,
  "title": "Por y para",
  "subtitle": "Wofür, wodurch, warum",
- "minutes": 20,
+ "minutes": 26,
  "cover": "🔀",
  "chapter": "🧰 Werkzeugkasten",
  "goals": [
@@ -158,7 +158,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Auch eine Frist:"
+     "de": "Auch eine Frist"
     },
     {
      "es": "para el lunes"
@@ -275,7 +275,7 @@
    "type": "explain",
    "segments": [
     {
-     "de": "Und zwei ganz häufige:"
+     "de": "Und zwei ganz häufige"
     },
     {
      "es": "por eso"
@@ -287,7 +287,7 @@
      "es": "¿por qué?"
     },
     {
-     "de": "heißt „warum?“. Die Antwort:"
+     "de": "heißt „warum?“. Die Antwort"
     },
     {
      "es": "porque, zusammengeschrieben."
@@ -385,8 +385,8 @@
    "es": "Gracias por todo. Este regalo es para ti.",
    "options": [
     "Danke für alles. Dieses Geschenk ist für dich.",
-    "Danke, das Geschenk ist für mich.",
-    "Warum ist das Geschenk für dich?"
+    "Danke für alles. Dieses Geschenk ist für mich.",
+    "Danke für das Geschenk. Warum ist es für dich?"
    ],
    "answer": 0
   },
@@ -555,7 +555,9 @@
    "prompt": "¿Por qué llegaste tarde?",
    "accepted": [
     "porque",
-    "por "
+    "por el",
+    "por la",
+    "por eso"
    ],
    "tip": "Zum Beispiel: Porque había mucho tráfico."
   },

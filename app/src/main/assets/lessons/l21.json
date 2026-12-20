@@ -3,7 +3,7 @@
  "number": 21,
  "title": "¿Qué tiempo hace?",
  "subtitle": "Wetter, Kleidung, gerade jetzt",
- "minutes": 20,
+ "minutes": 31,
  "cover": "🌦️",
  "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
  "goals": [
@@ -105,7 +105,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -113,9 +114,14 @@
    "es": "¿Tiene esto en azul?"
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Es ist mir zu groß.",
-   "es": "Me queda grande."
+   "es": "Me queda grande.",
+   "extra": [
+    "acarigua",
+    "estoy"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -123,9 +129,14 @@
    "es": "¿Me trae la cuenta?"
   },
   {
-   "type": "practice",
-   "de": "Halten Sie hier, bitte.",
-   "es": "Pare aquí, por favor."
+   "type": "listen",
+   "es": "Pare aquí, por favor.",
+   "options": [
+    "Es ist heiß, ich fahre an den Strand.",
+    "Halten Sie hier, bitte.",
+    "Ich arbeite gerade."
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -590,8 +601,8 @@
    "es": "Hoy hace mucho calor, pero en Mérida está lloviendo.",
    "options": [
     "Heute ist es sehr heiß, aber in Mérida regnet es gerade.",
-    "Heute regnet es überall.",
-    "In Mérida ist es heiß."
+    "Heute regnet es überall, aber in Mérida ist es sehr heiß.",
+    "Heute ist es kalt, aber in Mérida scheint gerade die Sonne."
    ],
    "answer": 0
   },
@@ -698,8 +709,8 @@
    "es": "No puedo hablar ahora, estoy comiendo.",
    "options": [
     "Ich kann jetzt nicht reden, ich esse gerade.",
-    "Ich esse jetzt nicht, ich rede.",
-    "Ich habe keinen Hunger."
+    "Ich esse jetzt nicht, ich rede gerade mit dir.",
+    "Ich kann jetzt nicht essen, ich arbeite gerade."
    ],
    "answer": 0
   },
@@ -1005,7 +1016,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 21 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 21 ist geschafft."
     },
     {
      "de": "Du sprichst übers Wetter und erzählst, was du gerade machst."

@@ -3,7 +3,7 @@
  "number": 22,
  "title": "Me duele …",
  "subtitle": "Apotheke und Arzt",
- "minutes": 20,
+ "minutes": 30,
  "cover": "💊",
  "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
  "goals": [
@@ -104,7 +104,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -122,9 +123,14 @@
    "es": "¿Qué estás haciendo?"
   },
   {
-   "type": "practice",
-   "de": "Ich brauche einen Regenschirm.",
-   "es": "Necesito un paraguas."
+   "type": "listen",
+   "es": "Necesito un paraguas.",
+   "options": [
+    "Es regnet gerade.",
+    "Ich brauche einen Regenschirm.",
+    "Ich habe einen Kater. (Venezuela)"
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -524,8 +530,8 @@
    "es": "Tome una pastilla cada ocho horas y beba mucha agua.",
    "options": [
     "Nehmen Sie alle acht Stunden eine Tablette und trinken Sie viel Wasser.",
-    "Nehmen Sie acht Tabletten.",
-    "Trinken Sie kein Wasser."
+    "Nehmen Sie acht Tabletten am Tag und trinken Sie kein Wasser.",
+    "Nehmen Sie eine Tablette um acht Uhr und trinken Sie viel Tee."
    ],
    "answer": 0
   },
@@ -564,7 +570,10 @@
      "es": "Tengo un ratón."
     },
     {
-     "de": "Ratón heißt dort auch: Kater, nach einer langen Nacht."
+     "es": "Ratón"
+    },
+    {
+     "de": "heißt dort auch: Kater, nach einer langen Nacht."
     }
    ],
    "badge": "🇻🇪 Typisch Venezuela"
@@ -609,8 +618,8 @@
    "question": "Was hilft in den Tropen gegen Mückenstiche?",
    "options": [
     "Mückenschutz und lange Kleidung",
-    "Kaltes Wasser",
-    "Nichts"
+    "Kaltes Wasser und viel Sonne",
+    "Nichts, man gewöhnt sich daran"
    ],
    "answer": 0,
    "explanation": "„Repelente“ und lange Kleidung, vor allem abends."
@@ -877,6 +886,11 @@
      "es": "tener un ratón",
      "de": "einen Kater haben",
      "note": "Venezuela"
+    },
+    {
+     "es": "todo",
+     "de": "alles",
+     "note": "Me duele todo."
     }
    ]
   },
@@ -957,13 +971,19 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 22 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 22 ist geschafft."
     },
     {
      "de": "Du sagst, was dir fehlt, und bekommst Hilfe."
     },
     {
-     "de": "In Lektion 23 geht's um echte Notfälle. ¡Pilas!"
+     "de": "In Lektion 23 geht's um echte Notfälle."
+    },
+    {
+     "es": "¡Pilas!"
     }
    ]
   }

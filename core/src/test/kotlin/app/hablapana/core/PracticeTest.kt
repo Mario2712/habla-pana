@@ -21,7 +21,7 @@ class PracticeTest {
     }
 
     @Test fun `Sprechproben passen zu den Kapitelenden`() {
-        assertEquals(listOf(4, 9, 13, 20, 25, 30, 35, 40), SpeakingTests.prompts.map { it.after })
+        assertEquals(listOf(4, 9, 13, 20, 25, 30, 35, 40, 48), SpeakingTests.prompts.map { it.after })
         val chapterEnds = lessons.zipWithNext().filter { (a, b) -> a.chapter != b.chapter }.map { it.first.number } + lessons.last().number
         assertEquals(chapterEnds, SpeakingTests.prompts.map { it.after })
     }

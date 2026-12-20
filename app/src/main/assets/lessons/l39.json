@@ -3,7 +3,7 @@
  "number": 39,
  "title": "Antes y ahora",
  "subtitle": "Veränderungen und dein Weg",
- "minutes": 20,
+ "minutes": 27,
  "cover": "⏳",
  "chapter": "Kapitel 8 · Gefühle, Natur und Abschluss",
  "goals": [
@@ -95,7 +95,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -103,9 +104,14 @@
    "es": "Es la cascada más alta del mundo."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Früher wohnte ich in Linz.",
-   "es": "Antes vivía en Linz."
+   "es": "Antes vivía en Linz.",
+   "extra": [
+    "más",
+    "todo"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -113,9 +119,14 @@
    "es": "Estoy feliz."
   },
   {
-   "type": "practice",
-   "de": "Eines Tages werde ich nach Venezuela reisen.",
-   "es": "Algún día viajaré a Venezuela."
+   "type": "listen",
+   "es": "Algún día viajaré a Venezuela.",
+   "options": [
+    "Ich rauche nicht mehr.",
+    "Eines Tages werde ich nach Venezuela reisen.",
+    "Das ist der höchste Wasserfall der Welt."
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -461,8 +472,8 @@
    "es": "Hace un año no entendía nada. Ahora entiendo casi todo.",
    "options": [
     "Vor einem Jahr verstand ich nichts. Jetzt verstehe ich fast alles.",
-    "Ich verstehe seit einem Jahr alles.",
-    "Ich verstehe nichts mehr."
+    "Vor einem Jahr verstand ich alles. Jetzt verstehe ich fast nichts.",
+    "Seit einem Jahr verstehe ich alles, auch schnelles Spanisch."
    ],
    "answer": 0
   },
@@ -533,11 +544,11 @@
    "type": "quiz",
    "question": "Wie viele Menschen in Lateinamerika leben heute ungefähr in Städten?",
    "options": [
-    "Die Hälfte",
     "Rund 80 Prozent",
-    "Ein Fünftel"
+    "Ungefähr die Hälfte",
+    "Etwa ein Fünftel"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Rund 80 Prozent, Lateinamerika ist eine der am stärksten verstädterten Regionen der Welt."
   },
   {
@@ -560,8 +571,8 @@
    "es": "Hace un año no hablaba español; ahora entiendo casi todo.",
    "options": [
     "Vor einem Jahr sprach ich kein Spanisch, jetzt verstehe ich fast alles.",
-    "Ich spreche seit einem Jahr kein Spanisch mehr.",
-    "Ich verstehe noch fast nichts."
+    "Seit einem Jahr spreche ich kein Spanisch mehr, ich verstehe nichts.",
+    "Vor einem Jahr verstand ich fast alles, jetzt spreche ich gut."
    ],
    "answer": 0
   },
@@ -858,7 +869,7 @@
    "options": [
     "Seit ein paar Monaten",
     "Seit zehn Jahren",
-    "Seit gestern"
+    "Seit letzter Woche"
    ],
    "answer": 0,
    "explanation": "„Estudio desde hace unos meses.“"
@@ -878,7 +889,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 39 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 39 ist geschafft."
     },
     {
      "de": "Du beschreibst Veränderungen. Und siehst, wie weit du selbst gekommen bist."

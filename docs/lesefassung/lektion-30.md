@@ -10,7 +10,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 
 ## Rückblick
 
-> ¡Felicidades! Du kannst jetzt richtig erzählen. Früher, gestern, heute, morgen. Lass uns alles zusammenbringen. Erst ein ehrlicher Blick:
+> **¡Felicidades!** Du kannst jetzt richtig erzählen. Früher, gestern, heute, morgen. Lass uns alles zusammenbringen. Erst ein ehrlicher Blick:
 
 🎯 **Kannst du das? Tipp an, was du schon kannst.**
 
@@ -52,7 +52,7 @@ Bitte prüfen: Ist das Spanisch natürlich, so wie man es in Venezuela sagt? Kor
 | 7 | Es regnete, deshalb blieben wir im Café. | **Llovía, por eso nos quedamos en el café.** |  |  |
 | 8 | Ich glaube, nächstes Jahr fahre ich nach Venezuela. | **Creo que el próximo año voy a ir a Venezuela.** |  |  |
 
-👂 **Hören:** **Cuando era niño, vivía en el campo. Ahora vivo en la ciudad, pero el año que viene voy a volver al campo.** → Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land.  (Auswahl: Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land. / Ich habe immer in der Stadt gelebt. / Nächstes Jahr ziehe ich in die Stadt.)
+👂 **Hören:** **Cuando era niño, vivía en el campo. Ahora vivo en la ciudad, pero el año que viene voy a volver al campo.** → Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land.  (Auswahl: Als Kind lebte ich auf dem Land, jetzt in der Stadt, und nächstes Jahr ziehe ich zurück aufs Land. / Als Kind lebte ich in der Stadt, jetzt auf dem Land, und nächstes Jahr ziehe ich in die Stadt. / Ich habe immer auf dem Land gelebt, und nächstes Jahr ziehe ich zum ersten Mal in die Stadt.)
 
 🧩 **Satzbau:** Ich war am Strand, als es anfing zu regnen. → **Estaba en la playa cuando empezó a llover.** (Ablenkwörter: estuve)
 
@@ -95,13 +95,13 @@ Bausteine: {bg}: **estaba en la playa** = ich war am Strand / **comíamos** = wi
 ✔ Zwanzig · Fünfzehn · Dreißig
 
 **Frage:** Wie tanzte ihr späterer Mann?  
-Sehr gut · ✔ Sehr schlecht, aber er war sympathisch · Gar nicht
+✔ Sehr schlecht, aber er war sympathisch · Sehr gut, er war ein richtiger Profi · Gar nicht, er saß die ganze Zeit da
 
 ## 🎯 Noch mehr Übung
 
-👂 **Hören:** **Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.** → Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.  (Auswahl: Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien. / Ich will einmal in Acarigua wohnen. / Als Kind war ich in Wien.)
+👂 **Hören:** **Cuando era niña, vivía en Acarigua. Ahora vivo en Viena.** → Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien.  (Auswahl: Als Kind wohnte ich in Acarigua. Jetzt wohne ich in Wien. / Als Kind wohnte ich in Wien. Jetzt wohne ich in Acarigua. / Als Kind war ich in Acarigua. Jetzt möchte ich nach Wien.)
 
-👂 **Hören:** **Me parece que el bus es mejor, porque es más barato.** → Ich finde den Bus besser, weil er billiger ist.  (Auswahl: Ich finde den Bus besser, weil er billiger ist. / Der Bus ist teurer, aber schneller. / Ich nehme lieber das Taxi.)
+👂 **Hören:** **Me parece que el bus es mejor, porque es más barato.** → Ich finde den Bus besser, weil er billiger ist.  (Auswahl: Ich finde den Bus besser, weil er billiger ist. / Ich finde den Bus teurer, aber er ist schneller. / Ich finde das Taxi besser, weil es billiger ist.)
 
 ✏️ **Lücke:** Als Kind hatte ich einen Hund. → **De niño ___ un perro.**  (Auswahl: tenía / tuve / tengo; richtig: tenía)
 
@@ -142,7 +142,7 @@ Gilt als richtig, wenn die Antwort enthält: me parece / creo que / de acuerdo /
 Checkliste: Früher (era, vivia, tenia, jugaba, antes); Ein Erlebnis (fui, conoci, estuve, hice, llegue); Jetzt (ahora, vivo, trabajo, estoy); Meinung (creo que, me parece, para mi); Pläne (voy a, me gustaria)  
 Beispiel: **De niño vivía en un pueblo y era muy tímido. Hace diez años conocí a mi esposa en Viena. Ahora vivo en Viena y estoy estudiando español. Creo que es muy bonito. El próximo año voy a ir a Venezuela.**
 
-> ¡Felicidades! Kapitel 6 ist rund. Du erzählst von früher, von gestern, von jetzt und von morgen. Als Nächstes: Ratschläge, Wünsche, Feste und Gefühle.
+> **¡Felicidades!** Kapitel 6 ist rund. Du erzählst von früher, von gestern, von jetzt und von morgen. Als Nächstes: Ratschläge, Wünsche, Feste und Gefühle.
 
 ## Zusatzaufgaben für den Übungsmix
 

@@ -3,7 +3,7 @@
  "number": 28,
  "title": "Creo que …",
  "subtitle": "Meinung sagen, zustimmen, widersprechen",
- "minutes": 20,
+ "minutes": 29,
  "cover": "💭",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -107,7 +107,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -115,9 +116,14 @@
    "es": "Caracas es más grande que Acarigua."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Sie ist sehr sympathisch.",
-   "es": "Es muy simpática."
+   "es": "Es muy simpática.",
+   "extra": [
+    "la",
+    "un"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -125,9 +131,14 @@
    "es": "¡Es la mejor arepa del mundo!"
   },
   {
-   "type": "practice",
-   "de": "Früher wohnte ich auf dem Land.",
-   "es": "Antes vivía en el campo."
+   "type": "listen",
+   "es": "Antes vivía en el campo.",
+   "options": [
+    "Kommt drauf an.",
+    "Früher wohnte ich auf dem Land.",
+    "Was hältst du von Mérida?"
+   ],
+   "answer": 1
   },
   {
    "type": "section",
@@ -502,8 +513,8 @@
    "es": "Me parece que el español es fácil, pero mi esposa no está de acuerdo.",
    "options": [
     "Ich finde Spanisch leicht, aber meine Frau ist nicht einverstanden.",
-    "Meine Frau findet Spanisch leicht.",
-    "Ich finde Spanisch schwer."
+    "Meine Frau findet Spanisch leicht, aber ich bin nicht einverstanden.",
+    "Ich finde Spanisch schwer, und meine Frau ist einverstanden."
    ],
    "answer": 0
   },
@@ -590,8 +601,8 @@
    "question": "Wie widerspricht man höflich?",
    "options": [
     "Sí, pero …",
-    "¡No!",
-    "¡Nada!"
+    "¡No, nada!",
+    "¡Qué va, no!"
    ],
    "answer": 0,
    "explanation": "Erst zustimmen, dann einschränken: Sí, pero …"
@@ -606,8 +617,8 @@
    "es": "Creo que Mérida es más bonita, pero Caracas es más interesante.",
    "options": [
     "Ich finde Mérida schöner, aber Caracas interessanter.",
-    "Ich finde Caracas schöner als Mérida.",
-    "Mérida und Caracas sind gleich schön."
+    "Ich finde Caracas schöner, aber Mérida interessanter.",
+    "Ich finde Mérida und Caracas gleich schön und interessant."
    ],
    "answer": 0
   },
@@ -616,8 +627,8 @@
    "es": "No estoy de acuerdo, porque el bus es más barato.",
    "options": [
     "Ich bin nicht einverstanden, weil der Bus billiger ist.",
-    "Ich stimme zu, der Bus ist billiger.",
-    "Der Bus ist teurer als das Taxi."
+    "Ich bin einverstanden, weil der Bus billiger ist.",
+    "Ich bin nicht einverstanden, weil das Taxi billiger ist."
    ],
    "answer": 0
   },
@@ -909,18 +920,21 @@
    "type": "quiz",
    "question": "Was sagt Lukas?",
    "options": [
-    "Der Strand ist besser",
     "Kommt drauf an, beides ist toll",
-    "Die Berge sind besser"
+    "Der Strand ist besser, eindeutig",
+    "Die Berge sind besser, wegen der Kühle"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "„Depende. Creo que las dos son geniales.“"
   },
   {
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 28 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 28 ist geschafft."
     },
     {
      "de": "Du sagst deine Meinung, begründest sie und reagierst auf andere."

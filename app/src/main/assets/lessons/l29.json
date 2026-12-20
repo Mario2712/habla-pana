@@ -3,7 +3,7 @@
  "number": 29,
  "title": "Había una vez",
  "subtitle": "Geschichten erzählen",
- "minutes": 20,
+ "minutes": 29,
  "cover": "📜",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -97,7 +97,8 @@
  "steps": [
   {
    "type": "section",
-   "title": "Kurze Wiederholung"
+   "title": "Kurze Wiederholung",
+   "text": "Aus der letzten Lektion: sprechen, hören, zusammensetzen."
   },
   {
    "type": "practice",
@@ -105,9 +106,14 @@
    "es": "Creo que es una buena idea."
   },
   {
-   "type": "practice",
+   "type": "build",
    "de": "Ich finde es zu teuer.",
-   "es": "Me parece muy caro."
+   "es": "Me parece muy caro.",
+   "extra": [
+    "había",
+    "sonó"
+   ],
+   "listen": true
   },
   {
    "type": "practice",
@@ -115,9 +121,14 @@
    "es": "Antes vivía en el campo."
   },
   {
-   "type": "practice",
-   "de": "Gestern war ich am Strand.",
-   "es": "Ayer fui a la playa."
+   "type": "listen",
+   "es": "Ayer fui a la playa.",
+   "options": [
+    "Gestern war ich am Strand.",
+    "Wir aßen gerade, als das Telefon klingelte.",
+    "Ich ging durchs Zentrum und sah Carmen."
+   ],
+   "answer": 0
   },
   {
    "type": "section",
@@ -491,8 +502,8 @@
    "es": "Hacía mucho calor cuando llegamos a la playa.",
    "options": [
     "Es war sehr heiß, als wir am Strand ankamen.",
-    "Am Strand regnete es.",
-    "Es wurde heiß, als wir gingen."
+    "Es regnete sehr, als wir am Strand ankamen.",
+    "Es wurde sehr heiß, als wir vom Strand gingen."
    ],
    "answer": 0
   },
@@ -611,8 +622,8 @@
    "es": "Caminaba por el centro cuando de repente vi a Andrés.",
    "options": [
     "Ich ging durchs Zentrum, als ich plötzlich Andrés sah.",
-    "Andrés ging mit mir ins Zentrum.",
-    "Ich habe Andrés im Zentrum gesucht."
+    "Andrés ging mit mir durchs Zentrum, als ich ihn sah.",
+    "Ich suchte Andrés im Zentrum, aber ich sah ihn nicht."
    ],
    "answer": 0
   },
@@ -743,7 +754,9 @@
     "que paso",
     "de verdad",
     "cuentame",
-    "y"
+    "en serio",
+    "y que",
+    "que te paso"
    ],
    "tip": "Zum Beispiel: ¿Qué pasó? ¡Cuéntame!"
   },
@@ -936,8 +949,8 @@
    "question": "Wie kamen sie nach Hause?",
    "options": [
     "Ein Mann nahm sie mit",
-    "Mit dem Bus",
-    "Mit ihrem Auto"
+    "Mit dem letzten Bus",
+    "Mit ihrem eigenen Auto"
    ],
    "answer": 0,
    "explanation": "„Un señor nos dio la cola.“ Erinnerst du dich an Lektion 6?"
@@ -946,7 +959,10 @@
    "type": "explain",
    "segments": [
     {
-     "de": "¡Muy bien! Lektion 29 ist geschafft."
+     "es": "¡Muy bien!"
+    },
+    {
+     "de": "Lektion 29 ist geschafft."
     },
     {
      "de": "Du erzählst echte Geschichten: mit Bühne, Handlung und Ende."
