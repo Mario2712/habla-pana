@@ -21,6 +21,8 @@ data class Scene(
     val voices: Map<String, String> = emptyMap(),
     val start: String,
     val nodes: Map<String, SceneNode>,
+    /** Sprecher → Region ihrer Stimme, z. B. "Pablo" → "ES" */
+    val regions: Map<String, String> = emptyMap(),
 ) {
     fun isFemale(speaker: String) = voices[speaker] == "f"
 }

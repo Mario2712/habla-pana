@@ -343,7 +343,7 @@ private fun ExplainStep(step: Step.Explain, speaker: Speaker, autoPlay: Boolean,
             try {
                 step.segments.forEachIndexed { i, seg ->
                     current = i
-                    speaker.speak(seg.text, seg.lang)
+                    speaker.speak(seg.text, seg.lang, region = seg.region)
                 }
             } finally {
                 current = -1
@@ -713,7 +713,7 @@ private fun DialogStep(step: Step.Dialog, speaker: Speaker, settings: Settings, 
                 for (i in range) {
                     current = i
                     val line = step.lines[i]
-                    speaker.speak(line.es, Lang.ES, slow = slow, pitch = if (step.isFemale(line.speaker)) 1.25f else 0.85f)
+                    speaker.speak(line.es, Lang.ES, slow = slow, pitch = if (step.isFemale(line.speaker)) 1.25f else 0.85f, region = step.regions[line.speaker])
                     delay(350)
                 }
             } finally {

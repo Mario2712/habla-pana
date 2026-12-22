@@ -5,9 +5,25 @@ import kotlin.random.Random
 
 /** Verbtabellen der Grammatikecke. */
 @Serializable
-data class VerbBook(val persons: List<String>, val tenses: List<TenseInfo>, val verbs: List<Verb>) {
+data class VerbBook(
+    val persons: List<String>,
+    val tenses: List<TenseInfo>,
+    val verbs: List<Verb>,
+    /** Eine Person, die nur zum Verstehen gezeigt und nie abgefragt wird (Spanisch: vosotros) */
+    val extraPerson: ExtraPerson? = null,
+) {
     fun tense(id: String): TenseInfo? = tenses.firstOrNull { it.id == id }
 }
+
+@Serializable
+data class ExtraPerson(
+    /** z. B. "vosotros" */
+    val name: String,
+    /** Hinweis in der Tabelle, z. B. "Spanien, nur verstehen" */
+    val note: String,
+    /** Ab dieser Lektion sichtbar */
+    val lesson: Int,
+)
 
 @Serializable
 data class TenseInfo(val id: String, val de: String, val lesson: Int)
@@ -21,6 +37,8 @@ data class Verb(
     val irregular: Boolean,
     /** Zeit → Formen (5 Personen, beim Befehl eine Form) */
     val forms: Map<String, List<String>>,
+    /** Zeit → Form der [VerbBook.extraPerson] (beim Befehl: deren Befehlsform) */
+    val extra: Map<String, String> = emptyMap(),
 )
 
 /** Ein Thema der Grammatikecke: Text, Tabellen, Beispiele, Verweise auf Lektionen, Kurztest. */

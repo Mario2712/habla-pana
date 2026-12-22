@@ -78,6 +78,22 @@ V = [
     ("vivir", "wohnen, leben", 7, {}),
 ]
 
+def vosotros(inf, t):
+    """vosotros-Formen (Spanien, nur zum Verstehen), aus den vorhandenen Formen abgeleitet."""
+    stem, g = inf[:-2], inf[-2:]
+    pres = {"ser": "sois", "ir": "vais", "dar": "dais", "ver": "veis"}.get(inf) or stem + {"ar": "áis", "er": "éis", "ir": "ís"}[g]
+    subj = t["subjuntivo"][3]
+    subj = "deis" if inf == "dar" else subj[:-4] + ("éis" if subj.endswith("emos") else "áis")
+    return {
+        "presente": pres,
+        "indefinido": t["indefinido"][1] + "is",          # hablaste → hablasteis
+        "imperfecto": t["imperfecto"][0] + "is",          # hablaba → hablabais
+        "futuro": t["futuro"][0][:-1] + "éis",            # hablaré → hablaréis
+        "condicional": t["condicional"][0] + "is",        # hablaría → hablaríais
+        "subjuntivo": subj,                               # hablemos → habléis
+        "imperativo_tu": inf[:-1] + "d",                  # hablar → hablad, ir → id
+    }
+
 verbs = []
 for inf, de, lesson, ov in V:
     t = regular(inf)
@@ -92,9 +108,10 @@ for inf, de, lesson, ov in V:
     t["imperativo_usted"] = [t["subjuntivo"][2]]
     for k, forms in t.items():
         assert len(forms) == (1 if k.startswith("imperativo") else 5), (inf, k, forms)
-    verbs.append({"infinitive": inf, "de": de, "lesson": lesson, "irregular": irregular, "forms": t})
+    verbs.append({"infinitive": inf, "de": de, "lesson": lesson, "irregular": irregular, "forms": t, "extra": vosotros(inf, t)})
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(json.dumps({"persons": PERSONS, "tenses": [{"id": i, "de": d, "lesson": l} for i, d, l in TENSES], "verbs": verbs},
+OUT.write_text(json.dumps({"persons": PERSONS, "tenses": [{"id": i, "de": d, "lesson": l} for i, d, l in TENSES], "verbs": verbs,
+                          "extraPerson": {"name": "vosotros", "note": "🇪🇸 Spanien, nur verstehen", "lesson": 7}},
                           ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("geschrieben:", OUT, len(verbs), "Verben")

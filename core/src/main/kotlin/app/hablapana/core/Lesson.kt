@@ -120,6 +120,8 @@ sealed class Step {
         val intro: String = "",
         val voices: Map<String, String> = emptyMap(),
         val lines: List<Line>,
+        /** Sprecher → Region ihrer Stimme, z. B. "Pablo" → "ES" */
+        val regions: Map<String, String> = emptyMap(),
     ) : Step() {
         fun isFemale(speaker: String) = voices[speaker] == "f"
     }
@@ -143,7 +145,7 @@ sealed class Step {
     /** Hören und wählen: nur hören, dann die richtige Bedeutung antippen. */
     @Serializable
     @SerialName("listen")
-    data class Listen(val es: String, val options: List<String>, val answer: Int) : Step()
+    data class Listen(val es: String, val options: List<String>, val answer: Int, val region: String? = null) : Step()
 
     /** Lückentext: [es] enthält „___“ für die Lücke. */
     @Serializable
@@ -255,7 +257,8 @@ sealed class Step {
 
 /** Ein Abschnitt einer Erklärung: genau eines von [de] oder [es] ist gesetzt. */
 @Serializable
-data class Segment(val de: String? = null, val es: String? = null) {
+/** [region]: Stimme einer Region der Zielsprache, z. B. "ES" für Spanien (siehe [LanguagePack.regionalVoices]) */
+data class Segment(val de: String? = null, val es: String? = null, val region: String? = null) {
     val lang: Lang get() = if (es != null) Lang.ES else Lang.DE
     val text: String get() = es ?: de ?: ""
 }

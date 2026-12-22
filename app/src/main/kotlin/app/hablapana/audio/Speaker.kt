@@ -110,10 +110,12 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
     }
 
     /** @param speed festes Tempo statt der Einstellung, z. B. 1.0 für Geschichten in normalem Tempo */
-    suspend fun speak(text: String, lang: Lang, slow: Boolean = false, pitch: Float = 1f, speed: Float? = null) {
+    /** @param region Stimme einer Region der Zielsprache (z. B. "ES" für Spanien), sofern installiert; sonst die normale Stimme */
+    suspend fun speak(text: String, lang: Lang, slow: Boolean = false, pitch: Float = 1f, speed: Float? = null, region: String? = null) {
         if (text.isBlank() || !ready.await()) return
+        val regional = region?.takeIf { lang == Lang.ES }?.let(::regionalLocale)
         val locale = when (lang) {
-            Lang.ES -> spanish ?: Locale.forLanguageTag(Language.current.voiceLanguage)
+            Lang.ES -> regional ?: spanish ?: Locale.forLanguageTag(Language.current.voiceLanguage)
             Lang.DE -> Locale.GERMANY
         }
         val id = UUID.randomUUID().toString()
@@ -124,7 +126,16 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
             Lang.DE -> germanVoiceName
             Lang.ES -> spanishVoiceName
         }?.let { voicesByName[it] }
-        if (chosen != null) tts.setVoice(chosen) else tts.setLanguage(locale)
+        val regionalVoice = regional?.let { r ->
+            voicesByName.values.filter { it.locale.language == r.language && it.locale.country == r.country }
+                .sortedBy { it.isNetworkConnectionRequired }.firstOrNull()
+        }
+        when {
+            regionalVoice != null -> tts.setVoice(regionalVoice)
+            regional != null -> tts.setLanguage(regional)
+            chosen != null -> tts.setVoice(chosen)
+            else -> tts.setLanguage(locale)
+        }
         val base = if (lang == Lang.DE) germanRate else rate
         tts.setSpeechRate(speed ?: if (slow) base * 0.65f else base)
         tts.setPitch(pitch)
@@ -141,6 +152,14 @@ class Speaker(context: Context) : TextToSpeech.OnInitListener {
                 if (currentId == id) tts.stop()
             }
         }
+    }
+
+    private val regionalCache = mutableMapOf<String, Locale?>()
+
+    /** Erste installierte Stimme für die Region, oder null */
+    private fun regionalLocale(region: String): Locale? = regionalCache.getOrPut(region) {
+        Language.current.regionalVoices[region].orEmpty().map { Locale.forLanguageTag(it) }
+            .firstOrNull { tts.isLanguageAvailable(it) >= TextToSpeech.LANG_COUNTRY_AVAILABLE }
     }
 
     fun stop() {

@@ -35,6 +35,8 @@ interface LanguagePack {
     val voiceCountries: List<String>
     /** Sprachcode für die Spracherkennung */
     val recognizerLocale: String
+    /** Stimmen für Regionen, die man nur verstehen soll (Kürzel → Sprachcodes), z. B. "ES" → es-ES */
+    val regionalVoices: Map<String, List<String>>
 
     // ---- Bewertung beim Sprechen (alles ohne Akzente, klein geschrieben)
     /** Subjektpronomen, die am Satzanfang nicht zählen (yo trabajo = trabajo) */

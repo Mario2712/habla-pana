@@ -16,7 +16,7 @@ object Episode {
     fun build(lesson: Lesson, random: Random = Random(lesson.number)): List<Cue> {
         val out = mutableListOf<Cue>()
         fun de(t: String) { clean(t).takeIf { it.isNotBlank() }?.let { out += Cue.Say(it, Lang.DE) } }
-        fun es(t: String, pitch: Float = 1f) { clean(t).takeIf { it.isNotBlank() }?.let { out += Cue.Say(it, Lang.ES, pitch) } }
+        fun es(t: String, pitch: Float = 1f, region: String? = null) { clean(t).takeIf { it.isNotBlank() }?.let { out += Cue.Say(it, Lang.ES, pitch, region) } }
         fun auto(t: String) = if (looksTarget(t)) es(t) else de(t)
         fun prompt(item: RunItem) { out += Cue.Prompt(item.copy(de = clean(item.de), es = clean(item.es), from = item.from?.let(::clean))) }
         fun example(tip: String) {
@@ -34,7 +34,7 @@ object Episode {
                 is Step.Section -> auto(step.title)
                 is Step.Explain -> {
                     step.badge?.let { de("$it.") }
-                    step.segments.forEach { if (it.lang == Lang.ES) es(it.text) else de(it.text) }
+                    step.segments.forEach { if (it.lang == Lang.ES) es(it.text, region = it.region) else de(it.text) }
                 }
                 is Step.Vocab -> {
                     de("Die neuen Wörter.")
@@ -48,12 +48,12 @@ object Episode {
                 is Step.Dialog -> {
                     de(if (step.title.isNotBlank() && !looksTarget(step.title)) "Hör zu: ${step.title}." else "Hör zu.")
                     if (step.title.isNotBlank() && looksTarget(step.title)) es(step.title)
-                    step.lines.forEach { es(it.es, if (step.isFemale(it.speaker)) FEMALE else MALE) }
+                    step.lines.forEach { es(it.es, if (step.isFemale(it.speaker)) FEMALE else MALE, step.regions[it.speaker]) }
                     out += Cue.Pause(600)
                 }
                 is Step.Listen -> {
                     de("Hör zu. Was bedeutet das?")
-                    es(step.es)
+                    es(step.es, region = step.region)
                     out += Cue.Pause(2500)
                     de(step.options[step.answer])
                 }

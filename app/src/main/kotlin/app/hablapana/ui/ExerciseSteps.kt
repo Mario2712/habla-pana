@@ -273,13 +273,13 @@ fun ListenStep(step: Step.Listen, speaker: Speaker, onResult: (Boolean) -> Unit,
     val player = rememberPlayer()
     val order = remember(step) { step.options.indices.shuffled() }
     var chosen by remember { mutableStateOf<Int?>(null) }
-    LaunchedEffect(Unit) { player.play { speaker.speak(step.es, Lang.ES) } }
+    LaunchedEffect(Unit) { player.play { speaker.speak(step.es, Lang.ES, region = step.region) } }
 
     StepLayout(buttons = { BigButton("Weiter", onNext, enabled = chosen != null) }) {
         Label("👂 Hören und wählen · was bedeutet das?")
         ButtonRow {
-            SmallButton("🔊 Nochmal", { player.play { speaker.speak(step.es, Lang.ES) } }, Modifier.weight(1f))
-            SmallButton("🐢 Langsam", { player.play { speaker.speak(step.es, Lang.ES, slow = true) } }, Modifier.weight(1f))
+            SmallButton("🔊 Nochmal", { player.play { speaker.speak(step.es, Lang.ES, region = step.region) } }, Modifier.weight(1f))
+            SmallButton("🐢 Langsam", { player.play { speaker.speak(step.es, Lang.ES, slow = true, region = step.region) } }, Modifier.weight(1f))
         }
         order.forEach { i ->
             val o = step.options[i]

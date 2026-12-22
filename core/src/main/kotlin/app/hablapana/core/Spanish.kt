@@ -26,6 +26,7 @@ object Spanish : LanguagePack {
     override val voiceLanguage = "es"
     override val voiceCountries = listOf("US", "MX", "CO", "VE", "419", "AR", "ES")
     override val recognizerLocale = "es-US"
+    override val regionalVoices = mapOf("ES" to listOf("es-ES"))
 
     override val subjectPronouns = setOf("yo", "tu", "el", "ella", "usted", "nosotros", "nosotras", "ellos", "ellas", "ustedes")
     override val fillers = setOf("si", "bueno", "pues", "oye", "mira", "ah", "eh", "ay", "este", "entonces")

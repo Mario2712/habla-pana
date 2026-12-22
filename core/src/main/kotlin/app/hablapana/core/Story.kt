@@ -21,6 +21,8 @@ data class Story(
     val questions: List<StoryQuestion>,
     /** Worthilfen für neue Wörter */
     val words: List<WordPair> = emptyList(),
+    /** Sprecher → Region ihrer Stimme, z. B. "Pablo" → "ES" */
+    val regions: Map<String, String> = emptyMap(),
 ) {
     fun isFemale(speaker: String) = voices[speaker] == "f"
 }

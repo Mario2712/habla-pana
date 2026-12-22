@@ -13,7 +13,7 @@ data class RunItem(val de: String, val es: String, val from: String? = null)
 /** Ein Baustein dessen, was der Lauf-Modus abspielt. */
 sealed interface Cue {
     /** Etwas vorlesen (Erklärung, Dialogzeile, Ansage). */
-    data class Say(val text: String, val lang: Lang, val pitch: Float = 1f) : Cue
+    data class Say(val text: String, val lang: Lang, val pitch: Float = 1f, val region: String? = null) : Cue
     /** Satz vorlesen, Denkpause, Lösung. */
     data class Prompt(val item: RunItem) : Cue
     /** Stille, z. B. zum freien Sprechen. */

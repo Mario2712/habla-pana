@@ -75,7 +75,7 @@ class RunController(
                 when (val cue = cues[i]) {
                     is Cue.Say -> {
                         _state.update { it.copy(index = i, item = null, text = cue.text, textLang = cue.lang, phase = Phase.NARRATE) }
-                        speaker.speak(cue.text, cue.lang, pitch = cue.pitch)
+                        speaker.speak(cue.text, cue.lang, pitch = cue.pitch, region = cue.region)
                         delay(250)
                     }
                     is Cue.Pause -> {

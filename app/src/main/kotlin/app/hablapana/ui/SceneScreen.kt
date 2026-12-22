@@ -148,7 +148,7 @@ fun SceneScreen(app: HablaApp, scene: Scene, onExit: () -> Unit) {
     // Die Figur spricht, sobald ein neuer Wechsel beginnt
     LaunchedEffect(round, nodeId) {
         messages += Msg(node.speaker, node.es, node.de, mine = false)
-        player.play { app.speaker.speak(node.es, Lang.ES, pitch = pitch(node.speaker)) }
+        player.play { app.speaker.speak(node.es, Lang.ES, pitch = pitch(node.speaker), region = scene.regions[node.speaker]) }
         if (node.isEnd) {
             app.progress.update { it.copy(scenes = it.scenes + (scene.id to ProgressRepository.today())) }
         }
@@ -216,7 +216,7 @@ fun SceneScreen(app: HablaApp, scene: Scene, onExit: () -> Unit) {
                         mine = m.mine,
                         active = false,
                         dim = false,
-                        onClick = { player.play { app.speaker.speak(m.es, Lang.ES, pitch = if (m.mine) 1f else pitch(m.speaker)) } },
+                        onClick = { player.play { app.speaker.speak(m.es, Lang.ES, pitch = if (m.mine) 1f else pitch(m.speaker), region = if (m.mine) null else scene.regions[m.speaker]) } },
                     )
                 }
             }
@@ -265,7 +265,7 @@ fun SceneScreen(app: HablaApp, scene: Scene, onExit: () -> Unit) {
                             SmallButton(if (showHelp) "Hilfe zu" else "💡 Hilfe", { showHelp = !showHelp }, Modifier.weight(0.6f))
                         }
                         SmallButton("🔊 Nochmal hören", {
-                            player.play { app.speaker.speak(node.es, Lang.ES, slow = true, pitch = pitch(node.speaker)) }
+                            player.play { app.speaker.speak(node.es, Lang.ES, slow = true, pitch = pitch(node.speaker), region = scene.regions[node.speaker]) }
                         }, Modifier.fillMaxWidth())
                         if (!canListen) Text("Spracherkennung ist nicht verfügbar: Nimm die Antworten aus der Hilfe.",
                             style = MaterialTheme.typography.bodySmall)

@@ -103,6 +103,15 @@
     "imperativo_usted": [
      "sea"
     ]
+   },
+   "extra": {
+    "presente": "sois",
+    "indefinido": "fuisteis",
+    "imperfecto": "erais",
+    "futuro": "seréis",
+    "condicional": "seríais",
+    "subjuntivo": "seáis",
+    "imperativo_tu": "sed"
    }
   },
   {
@@ -159,6 +168,15 @@
     "imperativo_usted": [
      "esté"
     ]
+   },
+   "extra": {
+    "presente": "estáis",
+    "indefinido": "estuvisteis",
+    "imperfecto": "estabais",
+    "futuro": "estaréis",
+    "condicional": "estaríais",
+    "subjuntivo": "estéis",
+    "imperativo_tu": "estad"
    }
   },
   {
@@ -215,6 +233,15 @@
     "imperativo_usted": [
      "tenga"
     ]
+   },
+   "extra": {
+    "presente": "tenéis",
+    "indefinido": "tuvisteis",
+    "imperfecto": "teníais",
+    "futuro": "tendréis",
+    "condicional": "tendríais",
+    "subjuntivo": "tengáis",
+    "imperativo_tu": "tened"
    }
   },
   {
@@ -271,6 +298,15 @@
     "imperativo_usted": [
      "vaya"
     ]
+   },
+   "extra": {
+    "presente": "vais",
+    "indefinido": "fuisteis",
+    "imperfecto": "ibais",
+    "futuro": "iréis",
+    "condicional": "iríais",
+    "subjuntivo": "vayáis",
+    "imperativo_tu": "id"
    }
   },
   {
@@ -327,6 +363,15 @@
     "imperativo_usted": [
      "haga"
     ]
+   },
+   "extra": {
+    "presente": "hacéis",
+    "indefinido": "hicisteis",
+    "imperfecto": "hacíais",
+    "futuro": "haréis",
+    "condicional": "haríais",
+    "subjuntivo": "hagáis",
+    "imperativo_tu": "haced"
    }
   },
   {
@@ -383,6 +428,15 @@
     "imperativo_usted": [
      "pueda"
     ]
+   },
+   "extra": {
+    "presente": "podéis",
+    "indefinido": "pudisteis",
+    "imperfecto": "podíais",
+    "futuro": "podréis",
+    "condicional": "podríais",
+    "subjuntivo": "podáis",
+    "imperativo_tu": "poded"
    }
   },
   {
@@ -439,6 +493,15 @@
     "imperativo_usted": [
      "quiera"
     ]
+   },
+   "extra": {
+    "presente": "queréis",
+    "indefinido": "quisisteis",
+    "imperfecto": "queríais",
+    "futuro": "querréis",
+    "condicional": "querríais",
+    "subjuntivo": "queráis",
+    "imperativo_tu": "quered"
    }
   },
   {
@@ -495,6 +558,15 @@
     "imperativo_usted": [
      "venga"
     ]
+   },
+   "extra": {
+    "presente": "venís",
+    "indefinido": "vinisteis",
+    "imperfecto": "veníais",
+    "futuro": "vendréis",
+    "condicional": "vendríais",
+    "subjuntivo": "vengáis",
+    "imperativo_tu": "venid"
    }
   },
   {
@@ -551,6 +623,15 @@
     "imperativo_usted": [
      "diga"
     ]
+   },
+   "extra": {
+    "presente": "decís",
+    "indefinido": "dijisteis",
+    "imperfecto": "decíais",
+    "futuro": "diréis",
+    "condicional": "diríais",
+    "subjuntivo": "digáis",
+    "imperativo_tu": "decid"
    }
   },
   {
@@ -607,6 +688,15 @@
     "imperativo_usted": [
      "dé"
     ]
+   },
+   "extra": {
+    "presente": "dais",
+    "indefinido": "disteis",
+    "imperfecto": "dabais",
+    "futuro": "daréis",
+    "condicional": "daríais",
+    "subjuntivo": "deis",
+    "imperativo_tu": "dad"
    }
   },
   {
@@ -663,6 +753,15 @@
     "imperativo_usted": [
      "vea"
     ]
+   },
+   "extra": {
+    "presente": "veis",
+    "indefinido": "visteis",
+    "imperfecto": "veíais",
+    "futuro": "veréis",
+    "condicional": "veríais",
+    "subjuntivo": "veáis",
+    "imperativo_tu": "ved"
    }
   },
   {
@@ -719,6 +818,15 @@
     "imperativo_usted": [
      "sepa"
     ]
+   },
+   "extra": {
+    "presente": "sabéis",
+    "indefinido": "supisteis",
+    "imperfecto": "sabíais",
+    "futuro": "sabréis",
+    "condicional": "sabríais",
+    "subjuntivo": "sepáis",
+    "imperativo_tu": "sabed"
    }
   },
   {
@@ -775,6 +883,15 @@
     "imperativo_usted": [
      "ponga"
     ]
+   },
+   "extra": {
+    "presente": "ponéis",
+    "indefinido": "pusisteis",
+    "imperfecto": "poníais",
+    "futuro": "pondréis",
+    "condicional": "pondríais",
+    "subjuntivo": "pongáis",
+    "imperativo_tu": "poned"
    }
   },
   {
@@ -831,6 +948,15 @@
     "imperativo_usted": [
      "salga"
     ]
+   },
+   "extra": {
+    "presente": "salís",
+    "indefinido": "salisteis",
+    "imperfecto": "salíais",
+    "futuro": "saldréis",
+    "condicional": "saldríais",
+    "subjuntivo": "salgáis",
+    "imperativo_tu": "salid"
    }
   },
   {
@@ -887,6 +1013,15 @@
     "imperativo_usted": [
      "conozca"
     ]
+   },
+   "extra": {
+    "presente": "conocéis",
+    "indefinido": "conocisteis",
+    "imperfecto": "conocíais",
+    "futuro": "conoceréis",
+    "condicional": "conoceríais",
+    "subjuntivo": "conozcáis",
+    "imperativo_tu": "conoced"
    }
   },
   {
@@ -943,6 +1078,15 @@
     "imperativo_usted": [
      "duerma"
     ]
+   },
+   "extra": {
+    "presente": "dormís",
+    "indefinido": "dormisteis",
+    "imperfecto": "dormíais",
+    "futuro": "dormiréis",
+    "condicional": "dormiríais",
+    "subjuntivo": "durmáis",
+    "imperativo_tu": "dormid"
    }
   },
   {
@@ -999,6 +1143,15 @@
     "imperativo_usted": [
      "pida"
     ]
+   },
+   "extra": {
+    "presente": "pedís",
+    "indefinido": "pedisteis",
+    "imperfecto": "pedíais",
+    "futuro": "pediréis",
+    "condicional": "pediríais",
+    "subjuntivo": "pidáis",
+    "imperativo_tu": "pedid"
    }
   },
   {
@@ -1055,6 +1208,15 @@
     "imperativo_usted": [
      "vuelva"
     ]
+   },
+   "extra": {
+    "presente": "volvéis",
+    "indefinido": "volvisteis",
+    "imperfecto": "volvíais",
+    "futuro": "volveréis",
+    "condicional": "volveríais",
+    "subjuntivo": "volváis",
+    "imperativo_tu": "volved"
    }
   },
   {
@@ -1111,6 +1273,15 @@
     "imperativo_usted": [
      "empiece"
     ]
+   },
+   "extra": {
+    "presente": "empezáis",
+    "indefinido": "empezasteis",
+    "imperfecto": "empezabais",
+    "futuro": "empezaréis",
+    "condicional": "empezaríais",
+    "subjuntivo": "empecéis",
+    "imperativo_tu": "empezad"
    }
   },
   {
@@ -1167,6 +1338,15 @@
     "imperativo_usted": [
      "llegue"
     ]
+   },
+   "extra": {
+    "presente": "llegáis",
+    "indefinido": "llegasteis",
+    "imperfecto": "llegabais",
+    "futuro": "llegaréis",
+    "condicional": "llegaríais",
+    "subjuntivo": "lleguéis",
+    "imperativo_tu": "llegad"
    }
   },
   {
@@ -1223,6 +1403,15 @@
     "imperativo_usted": [
      "pague"
     ]
+   },
+   "extra": {
+    "presente": "pagáis",
+    "indefinido": "pagasteis",
+    "imperfecto": "pagabais",
+    "futuro": "pagaréis",
+    "condicional": "pagaríais",
+    "subjuntivo": "paguéis",
+    "imperativo_tu": "pagad"
    }
   },
   {
@@ -1279,6 +1468,15 @@
     "imperativo_usted": [
      "busque"
     ]
+   },
+   "extra": {
+    "presente": "buscáis",
+    "indefinido": "buscasteis",
+    "imperfecto": "buscabais",
+    "futuro": "buscaréis",
+    "condicional": "buscaríais",
+    "subjuntivo": "busquéis",
+    "imperativo_tu": "buscad"
    }
   },
   {
@@ -1335,6 +1533,15 @@
     "imperativo_usted": [
      "hable"
     ]
+   },
+   "extra": {
+    "presente": "habláis",
+    "indefinido": "hablasteis",
+    "imperfecto": "hablabais",
+    "futuro": "hablaréis",
+    "condicional": "hablaríais",
+    "subjuntivo": "habléis",
+    "imperativo_tu": "hablad"
    }
   },
   {
@@ -1391,6 +1598,15 @@
     "imperativo_usted": [
      "coma"
     ]
+   },
+   "extra": {
+    "presente": "coméis",
+    "indefinido": "comisteis",
+    "imperfecto": "comíais",
+    "futuro": "comeréis",
+    "condicional": "comeríais",
+    "subjuntivo": "comáis",
+    "imperativo_tu": "comed"
    }
   },
   {
@@ -1447,7 +1663,21 @@
     "imperativo_usted": [
      "viva"
     ]
+   },
+   "extra": {
+    "presente": "vivís",
+    "indefinido": "vivisteis",
+    "imperfecto": "vivíais",
+    "futuro": "viviréis",
+    "condicional": "viviríais",
+    "subjuntivo": "viváis",
+    "imperativo_tu": "vivid"
    }
   }
- ]
+ ],
+ "extraPerson": {
+  "name": "vosotros",
+  "note": "🇪🇸 Spanien, nur verstehen",
+  "lesson": 7
+ }
 }

@@ -40,6 +40,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -272,14 +273,24 @@ fun VerbScreen(app: HablaApp, verb: Verb, onBack: () -> Unit) {
                     Column(Modifier.padding(12.dp)) {
                         Text(t.de, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
                         Text("seit Lektion ${t.lesson}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        // Nur zum Verstehen (Spanisch: vosotros), grau und mit Hinweis, Stimme der Region
+                        val extra = book.extraPerson?.takeIf { reached >= it.lesson }
+                        val extraForm = extra?.let { verb.extra[t.id] }
+                        val extraRow: @Composable () -> Unit = {
+                            if (extra != null && extraForm != null) ExtraPersonRow(extra.name, extra.note, extraForm) {
+                                player.play { app.speaker.speak(if (forms.size == 1) extraForm else "${extra.name} $extraForm", Lang.ES, region = "ES") }
+                            }
+                        }
                         if (forms.size == 1) {
                             Text(forms[0], Modifier.clickable { player.play { app.speaker.speak(forms[0], Lang.ES) } }.padding(vertical = 4.dp),
                                 style = MaterialTheme.typography.titleMedium)
+                            extraRow()
                         } else forms.forEachIndexed { i, f ->
                             Row(Modifier.fillMaxWidth().clickable { player.play { app.speaker.speak("${pronouns[i]} $f", Lang.ES) } }.padding(vertical = 3.dp)) {
                                 Text(book.persons[i], Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 Text(f, Modifier.weight(1f), fontWeight = FontWeight.SemiBold)
                             }
+                            if (i == 3) extraRow()
                         }
                     }
                 }
@@ -289,5 +300,15 @@ fun VerbScreen(app: HablaApp, verb: Verb, onBack: () -> Unit) {
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
+    }
+}
+
+/** Zeile für eine Person, die man nur verstehen soll (vosotros): grau, kursiv, mit Hinweis. */
+@Composable
+private fun ExtraPersonRow(name: String, note: String, form: String, onClick: () -> Unit) {
+    val muted = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.75f)
+    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 3.dp)) {
+        Text("$name · $note", Modifier.weight(1f), color = muted, style = MaterialTheme.typography.bodySmall)
+        Text(form, Modifier.weight(1f), color = muted, fontStyle = FontStyle.Italic)
     }
 }

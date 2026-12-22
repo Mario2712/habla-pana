@@ -121,7 +121,7 @@ fun StoryScreen(app: HablaApp, story: Story, onExit: () -> Unit) {
             for (i in from until story.lines.size) {
                 current = i
                 val l = story.lines[i]
-                app.speaker.speak(l.es, Lang.ES, pitch = pitch(l.speaker), speed = speed())
+                app.speaker.speak(l.es, Lang.ES, pitch = pitch(l.speaker), speed = speed(), region = story.regions[l.speaker])
                 delay(250)
             }
             heard = true
@@ -133,7 +133,7 @@ fun StoryScreen(app: HablaApp, story: Story, onExit: () -> Unit) {
         current = i
         try {
             val l = story.lines[i]
-            app.speaker.speak(l.es, Lang.ES, pitch = pitch(l.speaker), speed = speed())
+            app.speaker.speak(l.es, Lang.ES, pitch = pitch(l.speaker), speed = speed(), region = story.regions[l.speaker])
         } finally {
             current = -1
         }
