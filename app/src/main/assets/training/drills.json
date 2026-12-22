@@ -2152,5 +2152,341 @@
    "answer": 2,
    "explanation": "Nach dijo que rückt die Gegenwart ins Imperfekt."
   }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "listen",
+   "es": "¿Habláis inglés?",
+   "options": [
+    "Sprecht ihr Englisch?",
+    "Sprichst du Englisch?",
+    "Sprechen wir Englisch?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "listen",
+   "es": "¿De dónde sois?",
+   "options": [
+    "Woher seid ihr?",
+    "Woher bist du?",
+    "Woher sind wir?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "listen",
+   "es": "¿Queréis un café?",
+   "options": [
+    "Wollt ihr einen Kaffee?",
+    "Willst du einen Kaffee?",
+    "Wollen wir einen Kaffee?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "listen",
+   "es": "Os espero en la estación.",
+   "options": [
+    "Ich warte am Bahnhof auf euch.",
+    "Ich warte am Bahnhof auf dich.",
+    "Wir warten am Bahnhof auf dich."
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "listen",
+   "es": "¿Vais a cenar con nosotros?",
+   "options": [
+    "Esst ihr mit uns zu Abend?",
+    "Isst du mit uns zu Abend?",
+    "Essen wir mit euch zu Abend?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 24,
+  "step": {
+   "type": "listen",
+   "es": "¡Venid, la comida está lista!",
+   "options": [
+    "Kommt, das Essen ist fertig!",
+    "Komm, das Essen ist fertig!",
+    "Wir kommen, das Essen ist fertig!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 24,
+  "step": {
+   "type": "listen",
+   "es": "¡Tened cuidado con el coche!",
+   "options": [
+    "Passt auf das Auto auf!",
+    "Pass auf das Auto auf!",
+    "Wir passen auf das Auto auf!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 25,
+  "step": {
+   "type": "listen",
+   "es": "¿Qué hicisteis ayer?",
+   "options": [
+    "Was habt ihr gestern gemacht?",
+    "Was hast du gestern gemacht?",
+    "Was haben wir gestern gemacht?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 25,
+  "step": {
+   "type": "listen",
+   "es": "¿Os gustó la paella?",
+   "options": [
+    "Hat euch die Paella geschmeckt?",
+    "Hat dir die Paella geschmeckt?",
+    "Hat uns die Paella geschmeckt?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 26,
+  "step": {
+   "type": "listen",
+   "es": "Antes vivíais en el centro, ¿no?",
+   "options": [
+    "Früher habt ihr im Zentrum gewohnt, oder?",
+    "Früher hast du im Zentrum gewohnt, oder?",
+    "Früher haben wir im Zentrum gewohnt, oder?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 32,
+  "step": {
+   "type": "listen",
+   "es": "¡Que disfrutéis del viaje!",
+   "options": [
+    "Genießt die Reise!",
+    "Genieß die Reise!",
+    "Wir genießen die Reise!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 34,
+  "step": {
+   "type": "listen",
+   "es": "¿Cuándo volveréis a Madrid?",
+   "options": [
+    "Wann kommt ihr wieder nach Madrid?",
+    "Wann kommst du wieder nach Madrid?",
+    "Wann kommen wir wieder nach Madrid?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 44,
+  "step": {
+   "type": "listen",
+   "es": "¿Os importaría esperar un momento?",
+   "options": [
+    "Würde es euch etwas ausmachen, kurz zu warten?",
+    "Würde es dir etwas ausmachen, kurz zu warten?",
+    "Würde es uns etwas ausmachen, kurz zu warten?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "¿Habláis inglés?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Hablan inglés?",
+   "de": "Sprecht ihr Englisch?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿Ustedes hablan inglés?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "¿De dónde sois?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿De dónde son?",
+   "de": "Woher seid ihr?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿De dónde son ustedes?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "¿Queréis un café?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Quieren un café?",
+   "de": "Wollt ihr einen Kaffee?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿Ustedes quieren un café?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 16,
+  "step": {
+   "type": "transform",
+   "from": "Os espero aquí.",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "Los espero aquí.",
+   "de": "Ich warte hier auf euch.",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "Las espero aquí."
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 24,
+  "step": {
+   "type": "transform",
+   "from": "¡Venid a casa!",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¡Vengan a casa!",
+   "de": "Kommt nach Hause!",
+   "label": "🇪🇸 Spanien → Lateinamerika"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 25,
+  "step": {
+   "type": "transform",
+   "from": "¿Qué hicisteis ayer?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Qué hicieron ayer?",
+   "de": "Was habt ihr gestern gemacht?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿Qué hicieron ustedes ayer?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 26,
+  "step": {
+   "type": "transform",
+   "from": "¿Dónde vivíais antes?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Dónde vivían antes?",
+   "de": "Wo habt ihr früher gewohnt?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿Dónde vivían ustedes antes?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 32,
+  "step": {
+   "type": "transform",
+   "from": "¡Que lo paséis bien!",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¡Que lo pasen bien!",
+   "de": "Viel Spaß euch!",
+   "label": "🇪🇸 Spanien → Lateinamerika"
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 34,
+  "step": {
+   "type": "transform",
+   "from": "¿Cuándo volveréis?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Cuándo volverán?",
+   "de": "Wann kommt ihr wieder?",
+   "label": "🇪🇸 Spanien → Lateinamerika",
+   "alt": [
+    "¿Cuándo volverán ustedes?"
+   ]
+  }
+ },
+ {
+  "category": "spanien",
+  "after": 44,
+  "step": {
+   "type": "transform",
+   "from": "¿Os importaría esperar?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Les importaría esperar?",
+   "de": "Würde es euch etwas ausmachen zu warten?",
+   "label": "🇪🇸 Spanien → Lateinamerika"
+  }
  }
 ]

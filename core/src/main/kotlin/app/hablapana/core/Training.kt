@@ -11,6 +11,8 @@ object Training {
     const val QUESTIONS = "fragen"
     const val PERSONS = "personen"
     const val MISTAKES = "fehler"
+    /** Nur verstehen: Formen einer anderen Variante (Spanisch: vosotros in Spanien), hören und in die eigene umbauen */
+    const val PASSIVE = "spanien"
     const val ROUND = 10
 
     fun unlocked(drills: List<Drill>, category: String, reached: Int) = drills.filter { it.category == category && it.after <= reached }

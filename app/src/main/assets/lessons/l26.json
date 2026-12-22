@@ -3,7 +3,7 @@
  "number": 26,
  "title": "Cuando era niño",
  "subtitle": "Wie es früher war",
- "minutes": 29,
+ "minutes": 30,
  "cover": "🧸",
  "chapter": "Kapitel 6 · Erzählen",
  "goals": [
@@ -678,6 +678,62 @@
    ],
    "female": true,
    "tip": "Zum Beispiel: De niño vivía en un pueblo cerca de Linz."
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Imperfekt für „ihr“ endet in Spanien auf -abais und -íais:"
+    },
+    {
+     "es": "¿Dónde vivíais antes? ¿Jugabais en la calle?",
+     "region": "ES"
+    },
+    {
+     "de": "In Lateinamerika:"
+    },
+    {
+     "es": "¿Dónde vivían antes? ¿Jugaban en la calle?"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "De niños, ¿ibais a la playa?",
+   "options": [
+    "Seid ihr als Kinder an den Strand gefahren?",
+    "Bist du als Kind an den Strand gefahren?",
+    "Sind wir als Kinder an den Strand gefahren?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "Erais muy buenos amigos, ¿no?",
+   "options": [
+    "Ihr wart sehr gute Freunde, oder?",
+    "Wir waren sehr gute Freunde, oder?",
+    "Du warst ein sehr guter Freund, oder?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Dónde vivíais antes?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Dónde vivían antes?",
+   "de": "Wo habt ihr früher gewohnt?",
+   "alt": [
+    "¿Dónde vivían ustedes antes?"
+   ]
   },
   {
    "type": "section",

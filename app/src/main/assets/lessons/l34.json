@@ -3,7 +3,7 @@
  "number": 34,
  "title": "El próximo año",
  "subtitle": "Pläne, Träume, Zukunft",
- "minutes": 28,
+ "minutes": 29,
  "cover": "🔭",
  "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
  "goals": [
@@ -629,6 +629,62 @@
     "visitare"
    ],
    "tip": "Zum Beispiel: El próximo año viajaré a Venezuela, si Dios quiere."
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Das Futur für „ihr“ endet in Spanien auf -éis:"
+    },
+    {
+     "es": "¿Vendréis en verano? ¡Os encantará Madrid!",
+     "region": "ES"
+    },
+    {
+     "de": "In Lateinamerika:"
+    },
+    {
+     "es": "¿Vendrán en verano? ¡Les encantará Madrid!"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "El año que viene viajaréis a España.",
+   "options": [
+    "Nächstes Jahr reist ihr nach Spanien.",
+    "Nächstes Jahr reisen wir nach Spanien.",
+    "Nächstes Jahr reist du nach Spanien."
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¿Tendréis tiempo el sábado?",
+   "options": [
+    "Werdet ihr am Samstag Zeit haben?",
+    "Wirst du am Samstag Zeit haben?",
+    "Werden wir am Samstag Zeit haben?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Vendréis en verano?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Vendrán en verano?",
+   "de": "Werdet ihr im Sommer kommen?",
+   "alt": [
+    "¿Ustedes vendrán en verano?"
+   ]
   },
   {
    "type": "section",

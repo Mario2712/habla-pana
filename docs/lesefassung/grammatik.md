@@ -610,3 +610,44 @@ Im Alltag bleibt nach dijo que oft die Gegenwart, wenn es noch stimmt: Me dijo q
 - „Er hat gesagt, dass es regnen wird.“ → **Dijo que iba a llover.**
 - „Rosa sagt, dass sie Hunger hat.“ → **Rosa dice que tiene hambre.**
 - „Er hat mich gefragt, wo ich wohne.“ → **Me preguntó dónde vivía.**
+
+## 🇪🇸 vosotros verstehen (Spanien) (ab Lektion 16)
+
+*In Spanien sagt man zu mehreren Freunden vosotros, in Lateinamerika immer ustedes. Du sprichst weiter ustedes und lernst vosotros nur zu erkennen.*
+
+Erkennungszeichen: Endungen auf -áis, -éis, -ís und das kleine Wort os (euch). Gemeint ist immer „ihr“ oder „euch“.
+
+|  | Spanien (vosotros) | Lateinamerika (ustedes) |
+|---|---|---|
+| hablar | habláis | hablan |
+| comer | coméis | comen |
+| vivir | vivís | viven |
+| ser | sois | son |
+| ir | vais | van |
+| euch | os | les, los, las |
+
+- **¿De dónde sois?** – Woher seid ihr?
+- **¿Vais a la playa?** – Fahrt ihr an den Strand?
+- **Os espero aquí.** – Ich warte hier auf euch.
+
+Befehl an mehrere: Aus dem r des Infinitivs wird ein d: ¡Venid! ¡Mirad! ¡Comed! In Lateinamerika: ¡Vengan! ¡Miren! ¡Coman!
+
+Vergangenheit: -asteis und -isteis: ¿Llegasteis bien? ¿Qué hicisteis? In Lateinamerika: ¿Llegaron bien? ¿Qué hicieron?
+
+Imperfekt: -abais und -íais: ¿Dónde vivíais antes? In Lateinamerika: ¿Dónde vivían antes?
+
+Wunschform: -éis und -áis: ¡Que tengáis buen viaje! In Lateinamerika: ¡Que tengan buen viaje!
+
+Futur: -éis: ¿Vendréis en verano? In Lateinamerika: ¿Vendrán en verano?
+
+Möglichkeitsform: -íais: ¿Podríais ayudarme? In Lateinamerika: ¿Podrían ayudarme?
+
+In den Verbtabellen steht vosotros als graue Zeile. Der Konjugationstrainer fragt es nie ab.
+
+**Kurztest:**
+
+- Pablo fragt: „¿Tenéis hambre?“ Wen meint er? → **Euch, mehrere Leute**
+- Wie sagst du das in Lateinamerika: „¿Sois de Austria?“ → **¿Son de Austria?**
+- „¡Venid a cenar!“ heißt … → **Kommt zum Abendessen!**
+- Was bedeutet „os“ in „Os espero“? → **euch**
+- „¿Llegasteis bien?“ auf lateinamerikanisch: → **¿Llegaron bien?**

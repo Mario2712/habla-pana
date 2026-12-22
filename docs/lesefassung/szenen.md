@@ -1530,3 +1530,65 @@ Du hast recht, mein Junge! Erzähl mir lieber von Österreich. Stimmt es, dass e
 
 **[fin] Tío Ramón:** **Me cae bien este muchacho. ¡Rosa, tráele otro cafecito!**  
 Der Junge gefällt mir. Rosa, bring ihm noch ein Käffchen!
+
+## 🇪🇸 Pablo aus Madrid (ab Lektion 26)
+
+*Valentinas Freund Pablo aus Madrid ist in Acarigua. Er spricht dich und Ana mit vosotros an. Du verstehst ihn und antwortest ganz normal.*
+
+**[start] Pablo:** **¡Hola! Vosotros sois Lukas y Ana, ¿verdad?**  
+Hallo! Ihr seid Lukas und Ana, oder?
+
+👉 Bestätige und stell euch vor.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Vorstellen | **Sí, somos Lukas y Ana. ¡Mucho gusto!** (Ja, wir sind Lukas und Ana. Freut mich!) | somos, soy, mucho gusto, encantado, encantada | donde |
+
+**[donde] Pablo:** **¡Encantado! ¿Y de dónde sois?**  
+Freut mich! Und woher seid ihr?
+
+👉 Sag, woher ihr kommt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Herkunft | **Yo soy de Austria y Ana es de Venezuela.** (Ich bin aus Österreich, und Ana ist aus Venezuela.) | somos de, soy de, austria, viena, venezuela | cuanto |
+
+**[cuanto] Pablo:** **¡Qué guay! ¿Y cuánto tiempo os quedáis en Acarigua?**  
+Wie cool! Und wie lange bleibt ihr in Acarigua?
+
+👉 Sag, wie lange ihr bleibt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Dauer | **Nos quedamos dos semanas.** (Wir bleiben zwei Wochen.) | semana, semanas, dias, mes, hasta | cena |
+
+**[cena] Pablo:** **¿Os apetece cenar con nosotros esta noche?**  
+Habt ihr Lust, heute Abend mit uns zu essen?
+
+👉 Nimm an oder sag höflich ab.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Zusagen | **¡Claro, con mucho gusto! ¿A qué hora?** (Klar, sehr gern! Um wie viel Uhr?) | claro, con mucho gusto, me encantaria, nos encantaria, si, dale | hora |
+| Absagen | **Lo siento, hoy no podemos. ¿Mañana?** (Tut mir leid, heute können wir nicht. Morgen?) | no podemos, lo siento, otro dia, manana | manana |
+
+**[hora] Pablo:** **A las nueve. Venid a la plaza, ¿vale?**  
+Um neun. Kommt zur Plaza, okay?
+
+👉 Sag zu, und frag, ob ihr etwas mitbringen sollt.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Mitbringen | **¡Dale! ¿Llevamos algo?** (Abgemacht! Sollen wir etwas mitbringen?) | llevamos, llevo, traemos, algo, dale, perfecto | fin |
+
+**[manana] Pablo:** **Vale, mañana entonces. ¡Llamadme cuando podáis!**  
+Okay, dann morgen. Ruft mich an, wenn ihr könnt!
+
+👉 Versprich, dass ihr anruft.
+
+| Antwort | Beispiel | Stichwörter | weiter zu |
+|---|---|---|---|
+| Anrufen | **¡Claro, te llamamos mañana!** (Klar, wir rufen dich morgen an!) | te llamo, te llamamos, te escribo, te escribimos, claro | fin |
+
+**[fin] Pablo:** **¡Genial! ¡Hasta luego, chicos!**  
+Super! Bis später, ihr beiden!

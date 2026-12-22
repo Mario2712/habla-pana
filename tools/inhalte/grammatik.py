@@ -335,6 +335,27 @@ topic("rede", "Weitererzählen: me dijo que …", "🗣️", 48,
     Q("„Er hat mich gefragt, wo ich wohne.“", ["Me preguntó dónde vivía.", "Me preguntó si dónde vivía.", "Me preguntó que vivía."], 0),
 ])
 
+topic("vosotros", "vosotros verstehen (Spanien)", "🇪🇸", 16,
+      "In Spanien sagt man zu mehreren Freunden vosotros, in Lateinamerika immer ustedes. Du sprichst weiter ustedes und lernst vosotros nur zu erkennen.", [
+    TX("Erkennungszeichen: Endungen auf -áis, -éis, -ís und das kleine Wort os (euch). Gemeint ist immer „ihr“ oder „euch“."),
+    TB(["", "Spanien (vosotros)", "Lateinamerika (ustedes)"], [("hablar", "habláis", "hablan"), ("comer", "coméis", "comen"), ("vivir", "vivís", "viven"),
+        ("ser", "sois", "son"), ("ir", "vais", "van"), ("euch", "os", "les, los, las")], speak=(1, 2)),
+    EX(("¿De dónde sois?", "Woher seid ihr?"), ("¿Vais a la playa?", "Fahrt ihr an den Strand?"), ("Os espero aquí.", "Ich warte hier auf euch.")),
+    TX("Befehl an mehrere: Aus dem r des Infinitivs wird ein d: ¡Venid! ¡Mirad! ¡Comed! In Lateinamerika: ¡Vengan! ¡Miren! ¡Coman!", after=24),
+    TX("Vergangenheit: -asteis und -isteis: ¿Llegasteis bien? ¿Qué hicisteis? In Lateinamerika: ¿Llegaron bien? ¿Qué hicieron?", after=25),
+    TX("Imperfekt: -abais und -íais: ¿Dónde vivíais antes? In Lateinamerika: ¿Dónde vivían antes?", after=26),
+    TX("Wunschform: -éis und -áis: ¡Que tengáis buen viaje! In Lateinamerika: ¡Que tengan buen viaje!", after=32),
+    TX("Futur: -éis: ¿Vendréis en verano? In Lateinamerika: ¿Vendrán en verano?", after=34),
+    TX("Möglichkeitsform: -íais: ¿Podríais ayudarme? In Lateinamerika: ¿Podrían ayudarme?", after=44),
+    TX("In den Verbtabellen steht vosotros als graue Zeile. Der Konjugationstrainer fragt es nie ab."),
+], [16, 24, 25, 26, 32, 34, 44], [
+    Q("Pablo fragt: „¿Tenéis hambre?“ Wen meint er?", ["Euch, mehrere Leute", "Dich allein", "Sich selbst"], 0, "-éis = ihr."),
+    Q("Wie sagst du das in Lateinamerika: „¿Sois de Austria?“", ["¿Son de Austria?", "¿Eres de Austria?", "¿Somos de Austria?"], 0, "sois → son (ustedes)."),
+    Q("„¡Venid a cenar!“ heißt …", ["Kommt zum Abendessen!", "Komm zum Abendessen!", "Wir kommen zum Abendessen!"], 0, "Befehl an mehrere: -d."),
+    Q("Was bedeutet „os“ in „Os espero“?", ["euch", "uns", "dich"], 0),
+    Q("„¿Llegasteis bien?“ auf lateinamerikanisch:", ["¿Llegaron bien?", "¿Llegaste bien?", "¿Llegamos bien?"], 0, "-asteis → -aron."),
+])
+
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(TOPICS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("geschrieben:", OUT, len(TOPICS), "Themen")

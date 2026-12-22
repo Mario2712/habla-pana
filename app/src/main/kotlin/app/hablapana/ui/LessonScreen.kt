@@ -923,5 +923,5 @@ private val Step.isRetryable: Boolean
 /** Liest die Aufgabe vor: gemischt nach [Step.Practice.say], sonst den deutschen Satz. */
 private suspend fun speakPrompt(speaker: app.hablapana.audio.Speaker, step: Step.Practice) {
     if (step.say.isEmpty()) speaker.speak(step.de, Lang.DE)
-    else step.say.forEach { speaker.speak(it.text, it.lang) }
+    else step.say.forEach { speaker.speak(it.text, it.lang, region = it.region) }
 }

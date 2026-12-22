@@ -1,0 +1,145 @@
+{
+ "id": "g10-pablo",
+ "title": "Pablo en Acarigua",
+ "subtitle": "Ein Madrileño bei Rosas Familie",
+ "cover": "🇪🇸",
+ "after": 27,
+ "intro": "Valentinas Freund Pablo aus Madrid erzählt von seinem ersten Besuch in Acarigua. Er spricht wie in Spanien: mit vosotros. Nur zum Verstehen.",
+ "voices": {
+  "Pablo": "m"
+ },
+ "lines": [
+  {
+   "speaker": "Pablo",
+   "es": "¡Hola a todos! Soy Pablo y soy de Madrid.",
+   "de": "Hallo zusammen! Ich bin Pablo und komme aus Madrid."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "El mes pasado fui a Venezuela con Valentina.",
+   "de": "Letzten Monat bin ich mit Valentina nach Venezuela gefahren."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "En Acarigua conocí a Rosa, a Andrés y a toda su familia.",
+   "de": "In Acarigua habe ich Rosa, Andrés und die ganze Familie kennengelernt."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "El primer día les dije: «¿Vosotros coméis arepas todos los días?»",
+   "de": "Am ersten Tag habe ich zu ihnen gesagt: „Esst ihr jeden Tag Arepas?“"
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Todos se rieron. Andrés me dijo: «Aquí decimos ustedes, chamo».",
+   "de": "Alle haben gelacht. Andrés hat gesagt: „Hier sagen wir ustedes, Mann.“"
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Y cuando pedí un zumo, la señora me trajo un jugo.",
+   "de": "Und als ich einen zumo bestellt habe, hat mir die Frau einen jugo gebracht."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Es lo mismo, claro. ¡Pero las palabras cambian!",
+   "de": "Das ist natürlich dasselbe. Aber die Wörter ändern sich!"
+  },
+  {
+   "speaker": "Pablo",
+   "es": "En Madrid digo «coche», en Acarigua todos dicen «carro».",
+   "de": "In Madrid sage ich coche, in Acarigua sagen alle carro."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Y ellos no dicen «vale», dicen «dale» o «está bien».",
+   "de": "Und sie sagen nicht vale, sondern dale oder está bien."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Rosa me preguntó: «¿Y ustedes allá qué comen?»",
+   "de": "Rosa hat mich gefragt: „Und was esst ihr dort?“"
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Le hablé de la tortilla de patatas y del jamón.",
+   "de": "Ich habe ihr von der Kartoffeltortilla und vom Schinken erzählt."
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Al final, ella me dijo: «¡Aquí estás en tu casa, mijo!»",
+   "de": "Am Ende hat sie gesagt: „Hier bist du zu Hause, mein Junge!“"
+  },
+  {
+   "speaker": "Pablo",
+   "es": "Y vosotros, ¿cuándo venís a Madrid? ¡Os espero!",
+   "de": "Und ihr, wann kommt ihr nach Madrid? Ich warte auf euch!"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Worüber haben alle gelacht?",
+   "options": [
+    "Pablo hat vosotros gesagt",
+    "Pablo hat keine Arepas gemocht",
+    "Pablo ist zu spät gekommen"
+   ],
+   "answer": 0,
+   "explanation": "Andrés: „Aquí decimos ustedes, chamo.“"
+  },
+  {
+   "question": "Was hat Pablo bestellt und was bekommen?",
+   "options": [
+    "zumo bestellt, jugo bekommen: dasselbe, ein Saft",
+    "Kaffee bestellt, Tee bekommen",
+    "Bier bestellt, Wasser bekommen"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Wie sagt man in Acarigua statt vale?",
+   "options": [
+    "dale oder está bien",
+    "chévere",
+    "ahorita"
+   ],
+   "answer": 0,
+   "explanation": ""
+  },
+  {
+   "question": "Was lädt Pablo am Ende ein?",
+   "options": [
+    "Euch alle nach Madrid",
+    "Rosa zum Essen",
+    "Andrés zum Fußball"
+   ],
+   "answer": 0,
+   "explanation": "„¿Cuándo venís a Madrid? ¡Os espero!“"
+  }
+ ],
+ "words": [
+  {
+   "es": "el zumo",
+   "de": "der Saft (Spanien) = el jugo"
+  },
+  {
+   "es": "el coche",
+   "de": "das Auto (Spanien) = el carro"
+  },
+  {
+   "es": "reírse",
+   "de": "lachen"
+  },
+  {
+   "es": "la tortilla de patatas",
+   "de": "die spanische Kartoffeltortilla"
+  },
+  {
+   "es": "¡Os espero!",
+   "de": "Ich warte auf euch! (Spanien)"
+  }
+ ],
+ "regions": {
+  "Pablo": "ES"
+ }
+}

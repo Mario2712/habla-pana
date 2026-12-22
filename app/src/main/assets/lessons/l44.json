@@ -3,7 +3,7 @@
  "number": 44,
  "title": "¿Podría…?",
  "subtitle": "Höflich bitten, vorschlagen, träumen",
- "minutes": 31,
+ "minutes": 33,
  "cover": "🎩",
  "chapter": "Kapitel 9 · Gespräche meistern",
  "goals": [
@@ -687,6 +687,62 @@
     "me gustaria"
    ],
    "tip": "Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!"
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Die Möglichkeitsform für „ihr“ endet in Spanien auf -íais:"
+    },
+    {
+     "es": "¿Podríais ayudarme? ¿Os gustaría venir?",
+     "region": "ES"
+    },
+    {
+     "de": "In Lateinamerika:"
+    },
+    {
+     "es": "¿Podrían ayudarme? ¿Les gustaría venir?"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "¿Qué haríais vosotros?",
+   "options": [
+    "Was würdet ihr machen?",
+    "Was würdest du machen?",
+    "Was würden wir machen?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "Deberíais probar el cocido.",
+   "options": [
+    "Ihr solltet den Eintopf probieren.",
+    "Du solltest den Eintopf probieren.",
+    "Wir sollten den Eintopf probieren."
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Podríais ayudarme?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Podrían ayudarme?",
+   "de": "Könntet ihr mir helfen?",
+   "alt": [
+    "¿Ustedes podrían ayudarme?"
+   ]
   },
   {
    "type": "section",

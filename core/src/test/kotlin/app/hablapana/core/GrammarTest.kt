@@ -46,7 +46,7 @@ class GrammarTest {
     }
 
     @Test fun `Themen sind gültig`() {
-        assertEquals(19, topics.size)
+        assertEquals(20, topics.size)
         val problems = topics.flatMap { Grammar.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
     }

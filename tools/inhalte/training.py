@@ -196,6 +196,40 @@ fehler(47, "Se me cayó las llaves.", "Se me cayeron las llaves.", ["Se me caí 
 fehler(48, "Me preguntó que si quería café.", "Me preguntó si quería café.", ["Me preguntó sí quería café.", "Me preguntó quería café."], "Ja/Nein-Frage: einfach si (ohne Akzent).")
 fehler(48, "Me dijo que está cansado ayer.", "Ayer me dijo que estaba cansado.", ["Ayer me dijo que esté cansado.", "Ayer me dice que estaba cansado."], "Nach dijo que rückt die Gegenwart ins Imperfekt.")
 
+# ---------------------------------------------------------------- Spanier verstehen (vosotros, nur zum Verstehen)
+def spanien_hoeren(after, es, options):
+    D.append({"category": "spanien", "after": after, "step": {"type": "listen", "es": es, "options": options, "answer": 0, "region": "ES"}})
+
+def spanien_umbau(after, frm, es, de, alt=()):
+    st = {"type": "transform", "from": frm, "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+          "es": es, "de": de, "label": "🇪🇸 Spanien → Lateinamerika"}
+    if alt: st["alt"] = list(alt)
+    D.append({"category": "spanien", "after": after, "step": st})
+
+spanien_hoeren(16, "¿Habláis inglés?", ["Sprecht ihr Englisch?", "Sprichst du Englisch?", "Sprechen wir Englisch?"])
+spanien_hoeren(16, "¿De dónde sois?", ["Woher seid ihr?", "Woher bist du?", "Woher sind wir?"])
+spanien_hoeren(16, "¿Queréis un café?", ["Wollt ihr einen Kaffee?", "Willst du einen Kaffee?", "Wollen wir einen Kaffee?"])
+spanien_hoeren(16, "Os espero en la estación.", ["Ich warte am Bahnhof auf euch.", "Ich warte am Bahnhof auf dich.", "Wir warten am Bahnhof auf dich."])
+spanien_hoeren(16, "¿Vais a cenar con nosotros?", ["Esst ihr mit uns zu Abend?", "Isst du mit uns zu Abend?", "Essen wir mit euch zu Abend?"])
+spanien_hoeren(24, "¡Venid, la comida está lista!", ["Kommt, das Essen ist fertig!", "Komm, das Essen ist fertig!", "Wir kommen, das Essen ist fertig!"])
+spanien_hoeren(24, "¡Tened cuidado con el coche!", ["Passt auf das Auto auf!", "Pass auf das Auto auf!", "Wir passen auf das Auto auf!"])
+spanien_hoeren(25, "¿Qué hicisteis ayer?", ["Was habt ihr gestern gemacht?", "Was hast du gestern gemacht?", "Was haben wir gestern gemacht?"])
+spanien_hoeren(25, "¿Os gustó la paella?", ["Hat euch die Paella geschmeckt?", "Hat dir die Paella geschmeckt?", "Hat uns die Paella geschmeckt?"])
+spanien_hoeren(26, "Antes vivíais en el centro, ¿no?", ["Früher habt ihr im Zentrum gewohnt, oder?", "Früher hast du im Zentrum gewohnt, oder?", "Früher haben wir im Zentrum gewohnt, oder?"])
+spanien_hoeren(32, "¡Que disfrutéis del viaje!", ["Genießt die Reise!", "Genieß die Reise!", "Wir genießen die Reise!"])
+spanien_hoeren(34, "¿Cuándo volveréis a Madrid?", ["Wann kommt ihr wieder nach Madrid?", "Wann kommst du wieder nach Madrid?", "Wann kommen wir wieder nach Madrid?"])
+spanien_hoeren(44, "¿Os importaría esperar un momento?", ["Würde es euch etwas ausmachen, kurz zu warten?", "Würde es dir etwas ausmachen, kurz zu warten?", "Würde es uns etwas ausmachen, kurz zu warten?"])
+spanien_umbau(16, "¿Habláis inglés?", "¿Hablan inglés?", "Sprecht ihr Englisch?", ["¿Ustedes hablan inglés?"])
+spanien_umbau(16, "¿De dónde sois?", "¿De dónde son?", "Woher seid ihr?", ["¿De dónde son ustedes?"])
+spanien_umbau(16, "¿Queréis un café?", "¿Quieren un café?", "Wollt ihr einen Kaffee?", ["¿Ustedes quieren un café?"])
+spanien_umbau(16, "Os espero aquí.", "Los espero aquí.", "Ich warte hier auf euch.", ["Las espero aquí."])
+spanien_umbau(24, "¡Venid a casa!", "¡Vengan a casa!", "Kommt nach Hause!")
+spanien_umbau(25, "¿Qué hicisteis ayer?", "¿Qué hicieron ayer?", "Was habt ihr gestern gemacht?", ["¿Qué hicieron ustedes ayer?"])
+spanien_umbau(26, "¿Dónde vivíais antes?", "¿Dónde vivían antes?", "Wo habt ihr früher gewohnt?", ["¿Dónde vivían ustedes antes?"])
+spanien_umbau(32, "¡Que lo paséis bien!", "¡Que lo pasen bien!", "Viel Spaß euch!")
+spanien_umbau(34, "¿Cuándo volveréis?", "¿Cuándo volverán?", "Wann kommt ihr wieder?", ["¿Cuándo volverán ustedes?"])
+spanien_umbau(44, "¿Os importaría esperar?", "¿Les importaría esperar?", "Würde es euch etwas ausmachen zu warten?")
+
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 from collections import Counter

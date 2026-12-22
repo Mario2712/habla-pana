@@ -710,6 +710,34 @@ scene("s22-sobremesa", "Sobremesa mit der Familie", "Weitererzählen, nachhaken,
     "fin": n(TR2, "Me cae bien este muchacho. ¡Rosa, tráele otro cafecito!", "Der Junge gefällt mir. Rosa, bring ihm noch ein Käffchen!"),
 })
 
+
+PB = "Pablo"
+scene("s23-pablo", "Pablo aus Madrid", "Spanier verstehen, lateinamerikanisch antworten", "🇪🇸", 26,
+      "Valentinas Freund Pablo aus Madrid ist in Acarigua. Er spricht dich und Ana mit vosotros an. Du verstehst ihn und antwortest ganz normal.",
+      {PB: "m"}, {
+    "start": n(PB, "¡Hola! Vosotros sois Lukas y Ana, ¿verdad?", "Hallo! Ihr seid Lukas und Ana, oder?", "Bestätige und stell euch vor.", [
+        o("Vorstellen", ["somos", "soy", "mucho gusto", "encantado", "encantada"], "Sí, somos Lukas y Ana. ¡Mucho gusto!", "Ja, wir sind Lukas und Ana. Freut mich!", "donde"),
+    ]),
+    "donde": n(PB, "¡Encantado! ¿Y de dónde sois?", "Freut mich! Und woher seid ihr?", "Sag, woher ihr kommt.", [
+        o("Herkunft", ["somos de", "soy de", "austria", "viena", "venezuela"], "Yo soy de Austria y Ana es de Venezuela.", "Ich bin aus Österreich, und Ana ist aus Venezuela.", "cuanto"),
+    ]),
+    "cuanto": n(PB, "¡Qué guay! ¿Y cuánto tiempo os quedáis en Acarigua?", "Wie cool! Und wie lange bleibt ihr in Acarigua?", "Sag, wie lange ihr bleibt.", [
+        o("Dauer", ["semana", "semanas", "dias", "mes", "hasta"], "Nos quedamos dos semanas.", "Wir bleiben zwei Wochen.", "cena"),
+    ]),
+    "cena": n(PB, "¿Os apetece cenar con nosotros esta noche?", "Habt ihr Lust, heute Abend mit uns zu essen?", "Nimm an oder sag höflich ab.", [
+        o("Zusagen", ["claro", "con mucho gusto", "me encantaria", "nos encantaria", "si", "dale"], "¡Claro, con mucho gusto! ¿A qué hora?", "Klar, sehr gern! Um wie viel Uhr?", "hora"),
+        o("Absagen", ["no podemos", "lo siento", "otro dia", "manana"], "Lo siento, hoy no podemos. ¿Mañana?", "Tut mir leid, heute können wir nicht. Morgen?", "manana"),
+    ]),
+    "hora": n(PB, "A las nueve. Venid a la plaza, ¿vale?", "Um neun. Kommt zur Plaza, okay?", "Sag zu, und frag, ob ihr etwas mitbringen sollt.", [
+        o("Mitbringen", ["llevamos", "llevo", "traemos", "algo", "dale", "perfecto"], "¡Dale! ¿Llevamos algo?", "Abgemacht! Sollen wir etwas mitbringen?", "fin"),
+    ]),
+    "manana": n(PB, "Vale, mañana entonces. ¡Llamadme cuando podáis!", "Okay, dann morgen. Ruft mich an, wenn ihr könnt!", "Versprich, dass ihr anruft.", [
+        o("Anrufen", ["te llamo", "te llamamos", "te escribo", "te escribimos", "claro"], "¡Claro, te llamamos mañana!", "Klar, wir rufen dich morgen an!", "fin"),
+    ]),
+    "fin": n(PB, "¡Genial! ¡Hasta luego, chicos!", "Super! Bis später, ihr beiden!"),
+})
+SCENES[-1]["regions"] = {PB: "ES"}
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for s in SCENES:

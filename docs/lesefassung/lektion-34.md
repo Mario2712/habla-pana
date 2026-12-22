@@ -121,6 +121,16 @@ Bausteine: {x}: **será un buen año** = es wird ein gutes Jahr / **mañana llov
 💬 **Antworten:** Andrés fragt nach deinen Plänen. Andrés: **¿Qué harás el próximo año?**  
 Gilt als richtig, wenn die Antwort enthält: viajare / hablare / voy a / estudiare / tendre / hare / visitare. Zum Beispiel: El próximo año viajaré a Venezuela, si Dios quiere.
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Das Futur für „ihr“ endet in Spanien auf -éis: **¿Vendréis en verano? ¡Os encantará Madrid!** In Lateinamerika: **¿Vendrán en verano? ¡Les encantará Madrid!**
+
+👂 **Hören:** **El año que viene viajaréis a España.** → Nächstes Jahr reist ihr nach Spanien.  (Auswahl: Nächstes Jahr reist ihr nach Spanien. / Nächstes Jahr reisen wir nach Spanien. / Nächstes Jahr reist du nach Spanien.)
+
+👂 **Hören:** **¿Tendréis tiempo el sábado?** → Werdet ihr am Samstag Zeit haben?  (Auswahl: Werdet ihr am Samstag Zeit haben? / Wirst du am Samstag Zeit haben? / Werden wir am Samstag Zeit haben?)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¿Vendréis en verano?* → **¿Vendrán en verano?** (= Werdet ihr im Sommer kommen?)  (auch richtig: ¿Ustedes vendrán en verano?)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

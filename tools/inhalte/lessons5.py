@@ -194,7 +194,7 @@ L16 = lesson("l16",16,"La posada","Unterkunft","🏨",
   P("Woher kommen Sie?","¿De dónde viene?",alt=["¿De dónde es?"]),
   GR("Du oder Sie?",["tú (du)","usted (Sie)","Deutsch"],[
     ("tienes","tiene","haben"),("puedes","puede","können"),("quieres","quiere","wollen"),("eres","es","sein"),("vienes","viene","kommen")],
-    "In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Vosotros brauchst du hier nicht.",[0,1]),
+    "In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Was Spanier stattdessen sagen (vosotros), lernst du weiter unten zu verstehen.",[0,1]),
   PA("Höflich fragen","¿Me puede + Verb …, por favor?",
      "¿Me puede {act}, por favor?","Können Sie {act}, bitte?",
      {"act":[("ayudar","mir helfen"),("llamar un taxi","mir ein Taxi rufen"),("dar la clave del wifi","mir das WLAN-Passwort geben"),("despertar a las siete","mich um sieben wecken")]},4),

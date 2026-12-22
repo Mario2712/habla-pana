@@ -13,6 +13,7 @@ object Spanish : LanguagePack {
     override val voiceMissing = "Keine spanische Stimme gefunden. Installiere unter „Weitere Stimmen“ Spanisch (USA oder Mexiko)."
     override val flag = "🇪🇸"
     override val mentor = "Andrés"
+    override val passiveBadge = "🇪🇸 In Spanien"
     override val sampleTarget = "¡Epa, pana! ¿Qué más? Quiero una arepa de queso y un marrón, por favor."
     override val sampleGerman = "Hallo! Schön, dass du da bist. Heute gehen wir mit Andrés in die Arepera und bestellen Frühstück."
     override val phrases = Phrases(

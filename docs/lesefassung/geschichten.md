@@ -29,6 +29,35 @@ Hörgeschichten in normalem Tempo. Bitte prüfen: Klingt das natürlich?
 
 **Worthilfen:** **grande** = groß · **ahora** = jetzt · **siempre** = immer
 
+## 🇪🇸 Pablo en Acarigua (ab Lektion 27)
+
+*Valentinas Freund Pablo aus Madrid erzählt von seinem ersten Besuch in Acarigua. Er spricht wie in Spanien: mit vosotros. Nur zum Verstehen.*
+
+| Wer | Spanisch | Deutsch |
+|---|---|---|
+| Pablo | **¡Hola a todos! Soy Pablo y soy de Madrid.** | Hallo zusammen! Ich bin Pablo und komme aus Madrid. |
+| Pablo | **El mes pasado fui a Venezuela con Valentina.** | Letzten Monat bin ich mit Valentina nach Venezuela gefahren. |
+| Pablo | **En Acarigua conocí a Rosa, a Andrés y a toda su familia.** | In Acarigua habe ich Rosa, Andrés und die ganze Familie kennengelernt. |
+| Pablo | **El primer día les dije: «¿Vosotros coméis arepas todos los días?»** | Am ersten Tag habe ich zu ihnen gesagt: „Esst ihr jeden Tag Arepas?“ |
+| Pablo | **Todos se rieron. Andrés me dijo: «Aquí decimos ustedes, chamo».** | Alle haben gelacht. Andrés hat gesagt: „Hier sagen wir ustedes, Mann.“ |
+| Pablo | **Y cuando pedí un zumo, la señora me trajo un jugo.** | Und als ich einen zumo bestellt habe, hat mir die Frau einen jugo gebracht. |
+| Pablo | **Es lo mismo, claro. ¡Pero las palabras cambian!** | Das ist natürlich dasselbe. Aber die Wörter ändern sich! |
+| Pablo | **En Madrid digo «coche», en Acarigua todos dicen «carro».** | In Madrid sage ich coche, in Acarigua sagen alle carro. |
+| Pablo | **Y ellos no dicen «vale», dicen «dale» o «está bien».** | Und sie sagen nicht vale, sondern dale oder está bien. |
+| Pablo | **Rosa me preguntó: «¿Y ustedes allá qué comen?»** | Rosa hat mich gefragt: „Und was esst ihr dort?“ |
+| Pablo | **Le hablé de la tortilla de patatas y del jamón.** | Ich habe ihr von der Kartoffeltortilla und vom Schinken erzählt. |
+| Pablo | **Al final, ella me dijo: «¡Aquí estás en tu casa, mijo!»** | Am Ende hat sie gesagt: „Hier bist du zu Hause, mein Junge!“ |
+| Pablo | **Y vosotros, ¿cuándo venís a Madrid? ¡Os espero!** | Und ihr, wann kommt ihr nach Madrid? Ich warte auf euch! |
+
+**Fragen:**
+
+- Worüber haben alle gelacht? → **Pablo hat vosotros gesagt** (sonst: Pablo hat keine Arepas gemocht, Pablo ist zu spät gekommen)
+- Was hat Pablo bestellt und was bekommen? → **zumo bestellt, jugo bekommen: dasselbe, ein Saft** (sonst: Kaffee bestellt, Tee bekommen, Bier bestellt, Wasser bekommen)
+- Wie sagt man in Acarigua statt vale? → **dale oder está bien** (sonst: chévere, ahorita)
+- Was lädt Pablo am Ende ein? → **Euch alle nach Madrid** (sonst: Rosa zum Essen, Andrés zum Fußball)
+
+**Worthilfen:** **el zumo** = der Saft (Spanien) = el jugo · **el coche** = das Auto (Spanien) = el carro · **reírse** = lachen · **la tortilla de patatas** = die spanische Kartoffeltortilla · **¡Os espero!** = Ich warte auf euch! (Spanien)
+
 ## 🕗 Un lunes en Acarigua (ab Lektion 9)
 
 *Ein Montag im Leben von Andrés: Arbeit, Pause, Abend zu Hause.*

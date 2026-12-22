@@ -2791,5 +2791,174 @@
     "explanation": ""
    }
   ]
+ },
+ {
+  "id": "vosotros",
+  "title": "vosotros verstehen (Spanien)",
+  "cover": "🇪🇸",
+  "after": 16,
+  "intro": "In Spanien sagt man zu mehreren Freunden vosotros, in Lateinamerika immer ustedes. Du sprichst weiter ustedes und lernst vosotros nur zu erkennen.",
+  "blocks": [
+   {
+    "type": "text",
+    "de": "Erkennungszeichen: Endungen auf -áis, -éis, -ís und das kleine Wort os (euch). Gemeint ist immer „ihr“ oder „euch“."
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "Spanien (vosotros)",
+     "Lateinamerika (ustedes)"
+    ],
+    "rows": [
+     [
+      "hablar",
+      "habláis",
+      "hablan"
+     ],
+     [
+      "comer",
+      "coméis",
+      "comen"
+     ],
+     [
+      "vivir",
+      "vivís",
+      "viven"
+     ],
+     [
+      "ser",
+      "sois",
+      "son"
+     ],
+     [
+      "ir",
+      "vais",
+      "van"
+     ],
+     [
+      "euch",
+      "os",
+      "les, los, las"
+     ]
+    ],
+    "speak": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "examples",
+    "items": [
+     {
+      "es": "¿De dónde sois?",
+      "de": "Woher seid ihr?"
+     },
+     {
+      "es": "¿Vais a la playa?",
+      "de": "Fahrt ihr an den Strand?"
+     },
+     {
+      "es": "Os espero aquí.",
+      "de": "Ich warte hier auf euch."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "de": "Befehl an mehrere: Aus dem r des Infinitivs wird ein d: ¡Venid! ¡Mirad! ¡Comed! In Lateinamerika: ¡Vengan! ¡Miren! ¡Coman!",
+    "after": 24
+   },
+   {
+    "type": "text",
+    "de": "Vergangenheit: -asteis und -isteis: ¿Llegasteis bien? ¿Qué hicisteis? In Lateinamerika: ¿Llegaron bien? ¿Qué hicieron?",
+    "after": 25
+   },
+   {
+    "type": "text",
+    "de": "Imperfekt: -abais und -íais: ¿Dónde vivíais antes? In Lateinamerika: ¿Dónde vivían antes?",
+    "after": 26
+   },
+   {
+    "type": "text",
+    "de": "Wunschform: -éis und -áis: ¡Que tengáis buen viaje! In Lateinamerika: ¡Que tengan buen viaje!",
+    "after": 32
+   },
+   {
+    "type": "text",
+    "de": "Futur: -éis: ¿Vendréis en verano? In Lateinamerika: ¿Vendrán en verano?",
+    "after": 34
+   },
+   {
+    "type": "text",
+    "de": "Möglichkeitsform: -íais: ¿Podríais ayudarme? In Lateinamerika: ¿Podrían ayudarme?",
+    "after": 44
+   },
+   {
+    "type": "text",
+    "de": "In den Verbtabellen steht vosotros als graue Zeile. Der Konjugationstrainer fragt es nie ab."
+   }
+  ],
+  "lessons": [
+   16,
+   24,
+   25,
+   26,
+   32,
+   34,
+   44
+  ],
+  "quiz": [
+   {
+    "question": "Pablo fragt: „¿Tenéis hambre?“ Wen meint er?",
+    "options": [
+     "Euch, mehrere Leute",
+     "Dich allein",
+     "Sich selbst"
+    ],
+    "answer": 0,
+    "explanation": "-éis = ihr."
+   },
+   {
+    "question": "Wie sagst du das in Lateinamerika: „¿Sois de Austria?“",
+    "options": [
+     "¿Son de Austria?",
+     "¿Eres de Austria?",
+     "¿Somos de Austria?"
+    ],
+    "answer": 0,
+    "explanation": "sois → son (ustedes)."
+   },
+   {
+    "question": "„¡Venid a cenar!“ heißt …",
+    "options": [
+     "Kommt zum Abendessen!",
+     "Komm zum Abendessen!",
+     "Wir kommen zum Abendessen!"
+    ],
+    "answer": 0,
+    "explanation": "Befehl an mehrere: -d."
+   },
+   {
+    "question": "Was bedeutet „os“ in „Os espero“?",
+    "options": [
+     "euch",
+     "uns",
+     "dich"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "question": "„¿Llegasteis bien?“ auf lateinamerikanisch:",
+    "options": [
+     "¿Llegaron bien?",
+     "¿Llegaste bien?",
+     "¿Llegamos bien?"
+    ],
+    "answer": 0,
+    "explanation": "-asteis → -aron."
+   }
+  ]
  }
 ]

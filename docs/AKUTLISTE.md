@@ -65,12 +65,12 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 49. [x] **Grammatik-Kachel „Konjugieren“:** nicht mehr abgeschnitten, alle drei Kacheln gleich hoch
 50. [x] **Konjugationstrainer vorlesen:** Verb und Person mit spanischer Stimme, nur die Zeitform auf Deutsch
 
-51. [ ] **vosotros verstehen, in Lektionen:** bei jeder neuen Verbform eine Notiz „🇪🇸 In Spanien“ und 1–2 Höraufgaben, nie zum Sprechen
-52. [ ] **vosotros in Grammatikecke und Verbtabellen:** graue Zeile „nur verstehen“, eigenes Thema mit Kurztest; der Trainer fragt es nie ab
-53. [ ] **Werkzeugkasten W11 „Así se habla en España“:** vosotros, Befehlsform, Aussprache (z/c), typische Wörter und Fallen
-54. [ ] **Spanische Figur Pablo aus Madrid:** Hörgeschichte, Szene, Auftritte in späteren Dialogen
-55. [ ] **Stimme aus Spanien für Pablo** (es-ES, falls installiert)
-56. [ ] **Training „Wer ist gemeint?“:** vosotros-Formen erkennen, auch im täglichen Mix
+51. [x] **vosotros verstehen, in Lektionen:** bei jeder neuen Verbform eine Notiz „🇪🇸 In Spanien“ und 1–2 Höraufgaben, nie zum Sprechen
+52. [x] **vosotros in Grammatikecke und Verbtabellen:** graue Zeile „nur verstehen“, eigenes Thema mit Kurztest; der Trainer fragt es nie ab
+53. [x] **Werkzeugkasten W11 „Así se habla en España“:** vosotros, Befehlsform, Aussprache (z/c), typische Wörter und Fallen
+54. [x] **Spanische Figur Pablo aus Madrid:** Hörgeschichte, Szene, Auftritte in späteren Dialogen
+55. [x] **Stimme aus Spanien für Pablo** (es-ES, falls installiert)
+56. [x] **Training „Wer ist gemeint?“:** vosotros-Formen erkennen, auch im täglichen Mix
 
 ## Laufend
 

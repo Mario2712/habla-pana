@@ -15,7 +15,7 @@ class StoryTest {
     }
 
     @Test fun `Geschichten sind gültig, eine pro Kapitel`() {
-        assertEquals(9, stories.size)
+        assertEquals(10, stories.size)
         val problems = stories.flatMap { Stories.validate(it) }
         assertTrue(problems.joinToString("\n"), problems.isEmpty())
         assertEquals(stories.size, stories.map { it.after }.toSet().size)

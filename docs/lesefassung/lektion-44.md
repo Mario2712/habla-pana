@@ -134,6 +134,16 @@ Bausteine: {consejo}: **iría al médico** = würde zum Arzt gehen / **descansar
 💬 **Antworten:** Ein Freund lädt dich zum Grillen ein, aber du hast schon etwas vor. Andrés: **¿Vienes el domingo a la parrilla?**  
 Gilt als richtig, wenn die Antwort enthält: me encantaria / me gustaria. Zum Beispiel: ¡Me encantaría, pero el domingo no puedo!
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Die Möglichkeitsform für „ihr“ endet in Spanien auf -íais: **¿Podríais ayudarme? ¿Os gustaría venir?** In Lateinamerika: **¿Podrían ayudarme? ¿Les gustaría venir?**
+
+👂 **Hören:** **¿Qué haríais vosotros?** → Was würdet ihr machen?  (Auswahl: Was würdet ihr machen? / Was würdest du machen? / Was würden wir machen?)
+
+👂 **Hören:** **Deberíais probar el cocido.** → Ihr solltet den Eintopf probieren.  (Auswahl: Ihr solltet den Eintopf probieren. / Du solltest den Eintopf probieren. / Wir sollten den Eintopf probieren.)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¿Podríais ayudarme?* → **¿Podrían ayudarme?** (= Könntet ihr mir helfen?)  (auch richtig: ¿Ustedes podrían ayudarme?)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

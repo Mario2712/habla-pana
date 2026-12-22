@@ -8,7 +8,8 @@ import kotlin.random.Random
  * Ein Satz im Lauf-Modus: deutsch vorgelesen, spanisch beantwortet.
  * Beim Umbauen ist [de] die Anweisung und [from] der spanische Ausgangssatz.
  */
-data class RunItem(val de: String, val es: String, val from: String? = null)
+/** [say]: wie die Aufgabe vorgelesen wird, wenn sie Deutsch und Zielsprache mischt (sonst [de] auf Deutsch) */
+data class RunItem(val de: String, val es: String, val from: String? = null, val say: List<Segment> = emptyList())
 
 /** Ein Baustein dessen, was der Lauf-Modus abspielt. */
 sealed interface Cue {

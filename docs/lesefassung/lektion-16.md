@@ -81,7 +81,7 @@ Frage: Wie fragt man höflich mit Sie? → Mit der Verbform von er/sie: puede, t
 | eres | es | sein |
 | vienes | viene | kommen |
 
-💡 In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Vosotros brauchst du hier nicht.
+💡 In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Was Spanier stattdessen sagen (vosotros), lernst du weiter unten zu verstehen.
 
 🧱 **Satzbaukasten „Höflich fragen“:** ¿Me puede + Verb …, por favor?  
 Muster: **¿Me puede {act}, por favor?** = Können Sie {act}, bitte?  
@@ -136,6 +136,16 @@ Nichts · ✔ Einen Adapter · Ein Verlängerungskabel
 
 💬 **Antworten:** Du kommst abends in der Posada an. Recepcionista: **Buenas noches, ¿tiene reserva?**  
 Gilt als richtig, wenn die Antwort enthält: tengo una reserva / a nombre de / si. Zum Beispiel: Sí, tengo una reserva a nombre de Lukas.
+
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Valentinas Freund Pablo kommt aus Madrid. In Spanien gibt es für „ihr“ eine eigene Form: **vosotros.** Du sagst weiter ustedes, aber Pablo würde dich und deine Frau so fragen: **¿Cuántas noches os quedáis? ¿Tenéis la reserva?** Das Erkennungszeichen: Endungen auf -áis, -éis und -ís, und os statt se oder les. In Lateinamerika heißt das: **¿Cuántas noches se quedan? ¿Tienen la reserva?**
+
+👂 **Hören:** **¿Tenéis pasaporte?** → Habt ihr einen Pass?  (Auswahl: Habt ihr einen Pass? / Haben wir einen Pass? / Hat er einen Pass?)
+
+👂 **Hören:** **¿Vais a la playa mañana?** → Fahrt ihr morgen an den Strand?  (Auswahl: Fahrt ihr morgen an den Strand? / Fahren wir morgen an den Strand? / Fährt sie morgen an den Strand?)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¿Tenéis la reserva?* → **¿Tienen la reserva?** (= Habt ihr die Reservierung?)  (auch richtig: ¿Ustedes tienen la reserva?)
 
 ## 🔁 Von früher
 

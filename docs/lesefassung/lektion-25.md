@@ -166,6 +166,16 @@ Bausteine: {when}: **ayer** = gestern / **el lunes** = am Montag / **la semana p
 💬 **Antworten:** Rosa bietet dir Nachschlag an. Rosa: **¿Quieres más hallacas?**  
 Gilt als richtig, wenn die Antwort enthält: un poquito / estoy lleno / estoy llena / no, gracias / si. Zum Beispiel: Un poquito, ¡están deliciosas!
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Wenn Pablo euch nach der Reise fragt, hörst du die Vergangenheit für „ihr“: **¿Llegasteis bien? ¿Comisteis algo?** Die Endungen: -asteis und -isteis. In Lateinamerika: **¿Llegaron bien? ¿Comieron algo?**
+
+👂 **Hören:** **¿Visteis el partido ayer?** → Habt ihr gestern das Spiel gesehen?  (Auswahl: Habt ihr gestern das Spiel gesehen? / Hast du gestern das Spiel gesehen? / Haben wir gestern das Spiel gesehen?)
+
+👂 **Hören:** **¿Dónde estuvisteis el fin de semana?** → Wo wart ihr am Wochenende?  (Auswahl: Wo wart ihr am Wochenende? / Wo warst du am Wochenende? / Wo waren wir am Wochenende?)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¿Llegasteis bien?* → **¿Llegaron bien?** (= Seid ihr gut angekommen?)  (auch richtig: ¿Ustedes llegaron bien?)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

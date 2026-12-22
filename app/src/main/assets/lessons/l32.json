@@ -3,7 +3,7 @@
  "number": 32,
  "title": "¡Ojalá!",
  "subtitle": "Wünsche und Hoffnungen",
- "minutes": 27,
+ "minutes": 29,
  "cover": "🌠",
  "chapter": "Kapitel 7 · Wünsche, Rat und Feste",
  "goals": [
@@ -667,6 +667,59 @@
     "que disfrutes"
    ],
    "tip": "Zum Beispiel: ¡Buen viaje! ¡Que disfrutes Viena!"
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wünsche an mehrere Leute klingen in Spanien so:"
+    },
+    {
+     "es": "¡Que tengáis buen viaje! ¡Ojalá os guste Madrid!",
+     "region": "ES"
+    },
+    {
+     "de": "Wunschform für „ihr“: -éis und -áis, dazu os statt les. In Lateinamerika:"
+    },
+    {
+     "es": "¡Que tengan buen viaje! ¡Ojalá les guste Madrid!"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "¡Que lo paséis muy bien!",
+   "options": [
+    "Viel Spaß euch!",
+    "Viel Spaß dir!",
+    "Wir hatten viel Spaß!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "Espero que vengáis pronto.",
+   "options": [
+    "Ich hoffe, ihr kommt bald.",
+    "Ich hoffe, du kommst bald.",
+    "Ich hoffe, sie kommt bald."
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¡Que tengáis buen viaje!",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¡Que tengan buen viaje!",
+   "de": "Gute Reise euch!"
   },
   {
    "type": "section",

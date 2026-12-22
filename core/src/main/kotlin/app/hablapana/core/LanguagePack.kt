@@ -24,6 +24,8 @@ interface LanguagePack {
     /** Beispielsätze zum Anhören der Stimmen in den Einstellungen */
     val sampleTarget: String
     val sampleGerman: String
+    /** Abzeichen für Notizen zu einer Variante, die man nur verstehen soll (Spanisch: vosotros in Spanien) */
+    val passiveBadge: String
     /** Kurze Ausrufe in der Zielsprache, die die Oberfläche einstreut */
     val phrases: Phrases
 

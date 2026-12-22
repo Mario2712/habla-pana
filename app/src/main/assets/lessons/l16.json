@@ -3,7 +3,7 @@
  "number": 16,
  "title": "La posada",
  "subtitle": "Unterkunft",
- "minutes": 29,
+ "minutes": 31,
  "cover": "🏨",
  "chapter": "Kapitel 4 · Unterwegs",
  "goals": [
@@ -373,7 +373,7 @@
      "kommen"
     ]
    ],
-   "note": "In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Vosotros brauchst du hier nicht.",
+   "note": "In Lateinamerika sagt man zu mehreren immer ustedes, auch zu Freunden. Was Spanier stattdessen sagen (vosotros), lernst du weiter unten zu verstehen.",
    "speak": [
     0,
     1
@@ -676,6 +676,68 @@
    ],
    "female": true,
    "tip": "Zum Beispiel: Sí, tengo una reserva a nombre de Lukas."
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Valentinas Freund Pablo kommt aus Madrid. In Spanien gibt es für „ihr“ eine eigene Form:"
+    },
+    {
+     "es": "vosotros."
+    },
+    {
+     "de": "Du sagst weiter ustedes, aber Pablo würde dich und deine Frau so fragen:"
+    },
+    {
+     "es": "¿Cuántas noches os quedáis? ¿Tenéis la reserva?",
+     "region": "ES"
+    },
+    {
+     "de": "Das Erkennungszeichen: Endungen auf -áis, -éis und -ís, und os statt se oder les. In Lateinamerika heißt das:"
+    },
+    {
+     "es": "¿Cuántas noches se quedan? ¿Tienen la reserva?"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "¿Tenéis pasaporte?",
+   "options": [
+    "Habt ihr einen Pass?",
+    "Haben wir einen Pass?",
+    "Hat er einen Pass?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¿Vais a la playa mañana?",
+   "options": [
+    "Fahrt ihr morgen an den Strand?",
+    "Fahren wir morgen an den Strand?",
+    "Fährt sie morgen an den Strand?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Tenéis la reserva?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Tienen la reserva?",
+   "de": "Habt ihr die Reservierung?",
+   "alt": [
+    "¿Ustedes tienen la reserva?"
+   ]
   },
   {
    "type": "section",

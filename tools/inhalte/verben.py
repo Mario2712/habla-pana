@@ -112,6 +112,6 @@ for inf, de, lesson, ov in V:
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"persons": PERSONS, "tenses": [{"id": i, "de": d, "lesson": l} for i, d, l in TENSES], "verbs": verbs,
-                          "extraPerson": {"name": "vosotros", "note": "🇪🇸 Spanien, nur verstehen", "lesson": 7}},
+                          "extraPerson": {"name": "vosotros", "note": "🇪🇸 Spanien, nur verstehen", "lesson": 16}},
                           ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("geschrieben:", OUT, len(verbs), "Verben")

@@ -3,7 +3,7 @@
  "number": 25,
  "title": "Mi casa es tu casa",
  "subtitle": "Zu Gast bei der Familie",
- "minutes": 36,
+ "minutes": 37,
  "cover": "🏡",
  "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
  "goals": [
@@ -895,6 +895,62 @@
    ],
    "female": true,
    "tip": "Zum Beispiel: Un poquito, ¡están deliciosas!"
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Wenn Pablo euch nach der Reise fragt, hörst du die Vergangenheit für „ihr“:"
+    },
+    {
+     "es": "¿Llegasteis bien? ¿Comisteis algo?",
+     "region": "ES"
+    },
+    {
+     "de": "Die Endungen: -asteis und -isteis. In Lateinamerika:"
+    },
+    {
+     "es": "¿Llegaron bien? ¿Comieron algo?"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "¿Visteis el partido ayer?",
+   "options": [
+    "Habt ihr gestern das Spiel gesehen?",
+    "Hast du gestern das Spiel gesehen?",
+    "Haben wir gestern das Spiel gesehen?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¿Dónde estuvisteis el fin de semana?",
+   "options": [
+    "Wo wart ihr am Wochenende?",
+    "Wo warst du am Wochenende?",
+    "Wo waren wir am Wochenende?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Llegasteis bien?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Llegaron bien?",
+   "de": "Seid ihr gut angekommen?",
+   "alt": [
+    "¿Ustedes llegaron bien?"
+   ]
   },
   {
    "type": "section",

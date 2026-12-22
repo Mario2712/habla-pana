@@ -1,0 +1,694 @@
+{
+ "id": "w11",
+ "number": 111,
+ "after": 25,
+ "title": "Así se habla en España",
+ "subtitle": "Spanier verstehen: vosotros, Aussprache, andere Wörter",
+ "minutes": 14,
+ "cover": "🇪🇸",
+ "chapter": "🧰 Werkzeugkasten",
+ "goals": [
+  "Ich erkenne vosotros-Formen und verstehe, wer gemeint ist.",
+  "Ich erkenne die spanische Aussprache von z und c.",
+  "Ich kenne die wichtigsten Wörter, die in Spanien anders heißen."
+ ],
+ "homework": "Schau 10 Minuten eine Serie oder ein Video aus Spanien. Zähl, wie oft du vosotros-Formen hörst (-áis, -éis, -ís) und wie oft vale.",
+ "travel": [
+  {
+   "es": "¿Vale?",
+   "de": "Okay? (Spanien)"
+  },
+  {
+   "es": "el móvil",
+   "de": "das Handy (Spanien) = el celular"
+  },
+  {
+   "es": "el coche",
+   "de": "das Auto (Spanien) = el carro"
+  }
+ ],
+ "steps": [
+  {
+   "type": "section",
+   "title": "Pablo aus Madrid",
+   "text": "Nur zum Verstehen. Sprechen tust du weiter lateinamerikanisch."
+  },
+  {
+   "type": "dialog",
+   "title": "Pablo en Acarigua",
+   "intro": "Valentinas Freund Pablo aus Madrid besucht Acarigua und trifft Lukas und Ana.",
+   "voices": {
+    "Pablo": "m",
+    "Lukas": "m",
+    "Ana": "f"
+   },
+   "regions": {
+    "Pablo": "ES"
+   },
+   "lines": [
+    {
+     "speaker": "Pablo",
+     "es": "¡Hola, chicos! ¿Qué tal? ¿Sois Lukas y Ana?",
+     "de": "Hallo, ihr beiden! Wie geht's? Seid ihr Lukas und Ana?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¡Sí! Mucho gusto, Pablo. ¿Cómo estuvo el viaje?",
+     "de": "Ja! Freut mich, Pablo. Wie war die Reise?"
+    },
+    {
+     "speaker": "Pablo",
+     "es": "Largo, pero vale. Oye, ¿vosotros vivís en Viena?",
+     "de": "Lang, aber okay. Sag mal, wohnt ihr in Wien?"
+    },
+    {
+     "speaker": "Ana",
+     "es": "Sí, desde hace cinco años.",
+     "de": "Ja, seit fünf Jahren."
+    },
+    {
+     "speaker": "Pablo",
+     "es": "¡Qué guay! ¿Y tenéis coche allí?",
+     "de": "Wie cool! Und habt ihr dort ein Auto?"
+    },
+    {
+     "speaker": "Lukas",
+     "es": "¿Coche? Ah, ¿un carro? No, usamos el metro.",
+     "de": "Coche? Ach, ein Auto? Nein, wir nehmen die U-Bahn."
+    },
+    {
+     "speaker": "Pablo",
+     "es": "Vale, vale. ¡Venid esta noche a cenar con Valentina y conmigo!",
+     "de": "Okay, okay. Kommt heute Abend mit Valentina und mir zum Abendessen!"
+    },
+    {
+     "speaker": "Ana",
+     "es": "¡Con mucho gusto! ¿A qué hora?",
+     "de": "Sehr gern! Um wie viel Uhr?"
+    },
+    {
+     "speaker": "Pablo",
+     "es": "A las nueve. ¡Os mando la dirección al móvil!",
+     "de": "Um neun. Ich schicke euch die Adresse aufs Handy!"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "question": "Was fragt Pablo über Wien?",
+   "options": [
+    "Ob Lukas und Ana dort wohnen",
+    "Ob es dort kalt ist",
+    "Wie groß die Stadt ist"
+   ],
+   "answer": 0,
+   "explanation": "„¿Vosotros vivís en Viena?“: vivís = ihr wohnt."
+  },
+  {
+   "type": "quiz",
+   "question": "Wohin schickt Pablo die Adresse?",
+   "options": [
+    "Aufs Handy",
+    "Per Post",
+    "An Valentina"
+   ],
+   "answer": 0,
+   "explanation": "„al móvil“: móvil ist in Spanien das Handy, in Lateinamerika celular."
+  },
+  {
+   "type": "section",
+   "title": "vosotros erkennen",
+   "text": "Die Form für „ihr“ in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Spanien sagt man zu mehreren Freunden"
+    },
+    {
+     "es": "vosotros,"
+    },
+    {
+     "de": "zu mehreren Fremden"
+    },
+    {
+     "es": "ustedes."
+    },
+    {
+     "de": "In Lateinamerika immer"
+    },
+    {
+     "es": "ustedes."
+    },
+    {
+     "de": "Du musst vosotros nicht sprechen. Aber du solltest es erkennen, an diesen Endungen:"
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "vosotros erkennen",
+   "header": [
+    "Zeit",
+    "Spanien (vosotros)",
+    "Lateinamerika (ustedes)"
+   ],
+   "rows": [
+    [
+     "Gegenwart",
+     "habláis, coméis, vivís",
+     "hablan, comen, viven"
+    ],
+    [
+     "Vergangenheit",
+     "hablasteis, comisteis",
+     "hablaron, comieron"
+    ],
+    [
+     "Imperfekt",
+     "hablabais, comíais",
+     "hablaban, comían"
+    ],
+    [
+     "Futur",
+     "hablaréis",
+     "hablarán"
+    ],
+    [
+     "Befehl",
+     "¡hablad! ¡comed! ¡venid!",
+     "¡hablen! ¡coman! ¡vengan!"
+    ],
+    [
+     "euch",
+     "os",
+     "les, los, las"
+    ]
+   ],
+   "note": "Erkennungszeichen: -áis, -éis, -ís, -steis, ein d am Ende eines Befehls und das kleine Wort os.",
+   "speak": [
+    2
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "¿Cuándo llegasteis?",
+   "options": [
+    "Wann seid ihr angekommen?",
+    "Wann bist du angekommen?",
+    "Wann sind wir angekommen?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¿Os apetece un café?",
+   "options": [
+    "Habt ihr Lust auf einen Kaffee?",
+    "Hast du Lust auf einen Kaffee?",
+    "Haben wir Lust auf einen Kaffee?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¡Sentaos, por favor!",
+   "options": [
+    "Setzt euch bitte!",
+    "Setz dich bitte!",
+    "Wir setzen uns bitte!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "Vosotros sois de Austria, ¿verdad?",
+   "options": [
+    "Ihr seid aus Österreich, oder?",
+    "Du bist aus Österreich, oder?",
+    "Wir sind aus Österreich, oder?"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¿Vosotros vivís en Viena?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Ustedes viven en Viena?",
+   "de": "Wohnt ihr in Wien?",
+   "alt": [
+    "¿Viven en Viena?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¿Tenéis coche?",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¿Tienen carro?",
+   "de": "Habt ihr ein Auto?",
+   "alt": [
+    "¿Ustedes tienen carro?",
+    "¿Tienen coche?"
+   ]
+  },
+  {
+   "type": "transform",
+   "from": "¡Venid a cenar!",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¡Vengan a cenar!",
+   "de": "Kommt zum Abendessen!"
+  },
+  {
+   "type": "transform",
+   "from": "Os mando la dirección.",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "Les mando la dirección.",
+   "de": "Ich schicke euch die Adresse."
+  },
+  {
+   "type": "section",
+   "title": "Das gelispelte z",
+   "text": "Die Aussprache in Spanien"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In den meisten Teilen Spaniens klingen z und c vor e und i wie das englische th:"
+    },
+    {
+     "es": "gracias, cerveza, cinco, Zaragoza.",
+     "region": "ES"
+    },
+    {
+     "de": "In Lateinamerika wie ein s:"
+    },
+    {
+     "es": "gracias, cerveza, cinco."
+    },
+    {
+     "de": "Das ist kein Lispeln, sondern ganz normales Spanisch. Und das j klingt in Spanien oft kräftiger, fast wie ein deutsches ch in „Bach“:"
+    },
+    {
+     "es": "jamón, ajo.",
+     "region": "ES"
+    }
+   ]
+  },
+  {
+   "type": "listen",
+   "es": "Una cerveza y un zumo, por favor.",
+   "options": [
+    "Ein Bier und einen Saft, bitte.",
+    "Zwei Bier und einen Kaffee, bitte.",
+    "Ein Bier und eine Zitrone, bitte."
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "Son las doce y cinco.",
+   "options": [
+    "Es ist fünf nach zwölf.",
+    "Es ist fünf vor zwölf.",
+    "Es ist zwölf Uhr fünfzehn."
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "section",
+   "title": "Andere Wörter",
+   "text": "Pablo sagt es anders"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Ein paar Alltagswörter heißen in Spanien anders. Pablo sagt"
+    },
+    {
+     "es": "el coche, el móvil, el ordenador,",
+     "region": "ES"
+    },
+    {
+     "de": "du sagst"
+    },
+    {
+     "es": "el carro, el celular, la computadora."
+    },
+    {
+     "de": "Verstanden wird beides, aber für deinen Urlaub in Lateinamerika bleib bei deinen Wörtern."
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title": "Spanien und Lateinamerika",
+   "header": [
+    "Spanien",
+    "Lateinamerika",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "el coche",
+     "el carro",
+     "das Auto"
+    ],
+    [
+     "el móvil",
+     "el celular",
+     "das Handy"
+    ],
+    [
+     "el ordenador",
+     "la computadora",
+     "der Computer"
+    ],
+    [
+     "el zumo",
+     "el jugo",
+     "der Saft"
+    ],
+    [
+     "el piso",
+     "el apartamento",
+     "die Wohnung"
+    ],
+    [
+     "conducir",
+     "manejar",
+     "Auto fahren"
+    ],
+    [
+     "las gafas",
+     "los lentes",
+     "die Brille"
+    ],
+    [
+     "la patata",
+     "la papa",
+     "die Kartoffel"
+    ],
+    [
+     "vale",
+     "está bien, dale",
+     "okay"
+    ],
+    [
+     "¡Qué guay!",
+     "¡Qué chévere!",
+     "Wie cool!"
+    ],
+    [
+     "tío, tía",
+     "pana, chamo",
+     "Kumpel, Typ"
+    ]
+   ],
+   "note": "Links hörst du in Spanien, rechts sagst du selbst.",
+   "speak": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „el coche“ (das Auto). Wie sagst du in Lateinamerika?",
+   "es": "el carro",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "el coche",
+     "region": "ES"
+    },
+    {
+     "de": "das Auto. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „el móvil“ (das Handy). Wie sagst du in Lateinamerika?",
+   "es": "el celular",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "el móvil",
+     "region": "ES"
+    },
+    {
+     "de": "das Handy. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „el ordenador“ (der Computer). Wie sagst du in Lateinamerika?",
+   "es": "la computadora",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "el ordenador",
+     "region": "ES"
+    },
+    {
+     "de": "der Computer. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „el zumo“ (der Saft). Wie sagst du in Lateinamerika?",
+   "es": "el jugo",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "el zumo",
+     "region": "ES"
+    },
+    {
+     "de": "der Saft. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „conducir“ (Auto fahren). Wie sagst du in Lateinamerika?",
+   "es": "manejar",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "conducir",
+     "region": "ES"
+    },
+    {
+     "de": "Auto fahren. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „las gafas“ (die Brille). Wie sagst du in Lateinamerika?",
+   "es": "los lentes",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "las gafas",
+     "region": "ES"
+    },
+    {
+     "de": "die Brille. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "de": "Pablo sagt „¡Qué guay!“ (wie cool). Wie sagst du in Lateinamerika?",
+   "es": "¡Qué chévere!",
+   "say": [
+    {
+     "de": "Pablo sagt"
+    },
+    {
+     "es": "¡Qué guay!",
+     "region": "ES"
+    },
+    {
+     "de": "wie cool. Wie sagst du in Lateinamerika?"
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    {
+     "es": "el coche",
+     "de": "el carro"
+    },
+    {
+     "es": "el móvil",
+     "de": "el celular"
+    },
+    {
+     "es": "el zumo",
+     "de": "el jugo"
+    },
+    {
+     "es": "la patata",
+     "de": "la papa"
+    },
+    {
+     "es": "vale",
+     "de": "está bien"
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "de": "Pablo: „Vale, nos vemos a las nueve.“ Was heißt vale?",
+   "es": "Vale heißt hier: ___.",
+   "options": [
+    "okay, einverstanden",
+    "gültig",
+    "teuer"
+   ],
+   "answer": 0,
+   "explanation": "vale ist das spanische „okay“."
+  },
+  {
+   "type": "section",
+   "title": "Vorsicht: coger",
+   "text": "Ein Wort, zwei Welten"
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Spanien heißt"
+    },
+    {
+     "es": "coger el autobús",
+     "region": "ES"
+    },
+    {
+     "de": "einfach: den Bus nehmen. In vielen Ländern Lateinamerikas ist"
+    },
+    {
+     "es": "coger"
+    },
+    {
+     "de": "aber ein vulgäres Wort. Sag deshalb immer"
+    },
+    {
+     "es": "tomar el autobús."
+    },
+    {
+     "de": "Wenn Pablo es sagt, schmunzel einfach."
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "practice",
+   "de": "Ich nehme den Bus.",
+   "es": "Tomo el autobús."
+  },
+  {
+   "type": "practice",
+   "de": "Wir nehmen ein Taxi.",
+   "es": "Tomamos un taxi."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "In Spanien hörst du für Heutiges oft eine eigene Vergangenheit:"
+    },
+    {
+     "es": "¿Habéis comido? Hoy he trabajado mucho.",
+     "region": "ES"
+    },
+    {
+     "de": "In Lateinamerika sagt man meist einfach"
+    },
+    {
+     "es": "¿Ya comieron? Hoy trabajé mucho."
+    },
+    {
+     "de": "Gemeint ist dasselbe."
+    }
+   ],
+   "badge": "🌎 Gut zu wissen"
+  },
+  {
+   "type": "vocab",
+   "words": [
+    {
+     "es": "vosotros",
+     "de": "ihr (Spanien)",
+     "note": "nur verstehen"
+    },
+    {
+     "es": "os",
+     "de": "euch (Spanien)",
+     "note": "Lateinamerika: les, los"
+    },
+    {
+     "es": "vale",
+     "de": "okay (Spanien)"
+    },
+    {
+     "es": "el coche",
+     "de": "das Auto (Spanien)",
+     "note": "Lateinamerika: el carro"
+    },
+    {
+     "es": "el móvil",
+     "de": "das Handy (Spanien)",
+     "note": "Lateinamerika: el celular"
+    },
+    {
+     "es": "el ordenador",
+     "de": "der Computer (Spanien)",
+     "note": "Lateinamerika: la computadora"
+    },
+    {
+     "es": "el zumo",
+     "de": "der Saft (Spanien)",
+     "note": "Lateinamerika: el jugo"
+    },
+    {
+     "es": "¡Qué guay!",
+     "de": "Wie cool! (Spanien)",
+     "note": "Venezuela: ¡Qué chévere!"
+    },
+    {
+     "es": "apetecer",
+     "de": "Lust haben auf (Spanien)",
+     "note": "Venezuela: provocar"
+    }
+   ]
+  }
+ ],
+ "exercises": []
+}

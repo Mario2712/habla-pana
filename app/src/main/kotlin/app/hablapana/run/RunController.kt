@@ -85,7 +85,8 @@ class RunController(
                     is Cue.Prompt -> {
                         val item = cue.item
                         _state.update { it.copy(index = i, item = item, text = null, phase = Phase.PROMPT) }
-                        speaker.speak(item.de, Lang.DE)
+                        if (item.say.isEmpty()) speaker.speak(item.de, Lang.DE)
+                        else item.say.forEach { speaker.speak(it.text, it.lang, region = it.region) }
                         item.from?.let { speaker.speak(it, Lang.ES) }
                         _state.update { it.copy(phase = Phase.THINK) }
                         delay(RunPlan.pauseMillis(item.es, pauseFactor))

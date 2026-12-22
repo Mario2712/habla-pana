@@ -125,6 +125,16 @@ Bausteine: {x}: **te vaya bien** = alles Gute / **tengas un buen viaje** = gute 
 💬 **Antworten:** Andrés fliegt morgen nach Wien. Andrés: **Mañana viajo a Viena.**  
 Gilt als richtig, wenn die Antwort enthält: buen viaje / que te vaya bien / que disfrutes. Zum Beispiel: ¡Buen viaje! ¡Que disfrutes Viena!
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Wünsche an mehrere Leute klingen in Spanien so: **¡Que tengáis buen viaje! ¡Ojalá os guste Madrid!** Wunschform für „ihr“: -éis und -áis, dazu os statt les. In Lateinamerika: **¡Que tengan buen viaje! ¡Ojalá les guste Madrid!**
+
+👂 **Hören:** **¡Que lo paséis muy bien!** → Viel Spaß euch!  (Auswahl: Viel Spaß euch! / Viel Spaß dir! / Wir hatten viel Spaß!)
+
+👂 **Hören:** **Espero que vengáis pronto.** → Ich hoffe, ihr kommt bald.  (Auswahl: Ich hoffe, ihr kommt bald. / Ich hoffe, du kommst bald. / Ich hoffe, sie kommt bald.)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¡Que tengáis buen viaje!* → **¡Que tengan buen viaje!** (= Gute Reise euch!)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

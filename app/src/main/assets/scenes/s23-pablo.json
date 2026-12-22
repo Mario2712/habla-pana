@@ -1,0 +1,162 @@
+{
+ "id": "s23-pablo",
+ "title": "Pablo aus Madrid",
+ "subtitle": "Spanier verstehen, lateinamerikanisch antworten",
+ "cover": "🇪🇸",
+ "after": 26,
+ "setting": "Valentinas Freund Pablo aus Madrid ist in Acarigua. Er spricht dich und Ana mit vosotros an. Du verstehst ihn und antwortest ganz normal.",
+ "voices": {
+  "Pablo": "m"
+ },
+ "start": "start",
+ "nodes": {
+  "start": {
+   "speaker": "Pablo",
+   "es": "¡Hola! Vosotros sois Lukas y Ana, ¿verdad?",
+   "de": "Hallo! Ihr seid Lukas und Ana, oder?",
+   "task": "Bestätige und stell euch vor.",
+   "options": [
+    {
+     "label": "Vorstellen",
+     "keywords": [
+      "somos",
+      "soy",
+      "mucho gusto",
+      "encantado",
+      "encantada"
+     ],
+     "example": "Sí, somos Lukas y Ana. ¡Mucho gusto!",
+     "exampleDe": "Ja, wir sind Lukas und Ana. Freut mich!",
+     "next": "donde"
+    }
+   ]
+  },
+  "donde": {
+   "speaker": "Pablo",
+   "es": "¡Encantado! ¿Y de dónde sois?",
+   "de": "Freut mich! Und woher seid ihr?",
+   "task": "Sag, woher ihr kommt.",
+   "options": [
+    {
+     "label": "Herkunft",
+     "keywords": [
+      "somos de",
+      "soy de",
+      "austria",
+      "viena",
+      "venezuela"
+     ],
+     "example": "Yo soy de Austria y Ana es de Venezuela.",
+     "exampleDe": "Ich bin aus Österreich, und Ana ist aus Venezuela.",
+     "next": "cuanto"
+    }
+   ]
+  },
+  "cuanto": {
+   "speaker": "Pablo",
+   "es": "¡Qué guay! ¿Y cuánto tiempo os quedáis en Acarigua?",
+   "de": "Wie cool! Und wie lange bleibt ihr in Acarigua?",
+   "task": "Sag, wie lange ihr bleibt.",
+   "options": [
+    {
+     "label": "Dauer",
+     "keywords": [
+      "semana",
+      "semanas",
+      "dias",
+      "mes",
+      "hasta"
+     ],
+     "example": "Nos quedamos dos semanas.",
+     "exampleDe": "Wir bleiben zwei Wochen.",
+     "next": "cena"
+    }
+   ]
+  },
+  "cena": {
+   "speaker": "Pablo",
+   "es": "¿Os apetece cenar con nosotros esta noche?",
+   "de": "Habt ihr Lust, heute Abend mit uns zu essen?",
+   "task": "Nimm an oder sag höflich ab.",
+   "options": [
+    {
+     "label": "Zusagen",
+     "keywords": [
+      "claro",
+      "con mucho gusto",
+      "me encantaria",
+      "nos encantaria",
+      "si",
+      "dale"
+     ],
+     "example": "¡Claro, con mucho gusto! ¿A qué hora?",
+     "exampleDe": "Klar, sehr gern! Um wie viel Uhr?",
+     "next": "hora"
+    },
+    {
+     "label": "Absagen",
+     "keywords": [
+      "no podemos",
+      "lo siento",
+      "otro dia",
+      "manana"
+     ],
+     "example": "Lo siento, hoy no podemos. ¿Mañana?",
+     "exampleDe": "Tut mir leid, heute können wir nicht. Morgen?",
+     "next": "manana"
+    }
+   ]
+  },
+  "hora": {
+   "speaker": "Pablo",
+   "es": "A las nueve. Venid a la plaza, ¿vale?",
+   "de": "Um neun. Kommt zur Plaza, okay?",
+   "task": "Sag zu, und frag, ob ihr etwas mitbringen sollt.",
+   "options": [
+    {
+     "label": "Mitbringen",
+     "keywords": [
+      "llevamos",
+      "llevo",
+      "traemos",
+      "algo",
+      "dale",
+      "perfecto"
+     ],
+     "example": "¡Dale! ¿Llevamos algo?",
+     "exampleDe": "Abgemacht! Sollen wir etwas mitbringen?",
+     "next": "fin"
+    }
+   ]
+  },
+  "manana": {
+   "speaker": "Pablo",
+   "es": "Vale, mañana entonces. ¡Llamadme cuando podáis!",
+   "de": "Okay, dann morgen. Ruft mich an, wenn ihr könnt!",
+   "task": "Versprich, dass ihr anruft.",
+   "options": [
+    {
+     "label": "Anrufen",
+     "keywords": [
+      "te llamo",
+      "te llamamos",
+      "te escribo",
+      "te escribimos",
+      "claro"
+     ],
+     "example": "¡Claro, te llamamos mañana!",
+     "exampleDe": "Klar, wir rufen dich morgen an!",
+     "next": "fin"
+    }
+   ]
+  },
+  "fin": {
+   "speaker": "Pablo",
+   "es": "¡Genial! ¡Hasta luego, chicos!",
+   "de": "Super! Bis später, ihr beiden!"
+  }
+ },
+ "regions": {
+  "Pablo": "ES"
+ }
+}

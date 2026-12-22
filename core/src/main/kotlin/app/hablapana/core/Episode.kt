@@ -40,7 +40,7 @@ object Episode {
                     de("Die neuen Wörter.")
                     step.words.forEach { w -> es(w.es); de(w.de) }
                 }
-                is Step.Practice -> prompt(RunItem(step.de, step.es))
+                is Step.Practice -> prompt(RunItem(step.de, step.es, say = step.say))
                 is Step.Transform -> prompt(RunItem(step.task, step.es, from = step.from))
                 is Step.Build -> prompt(RunItem(step.de, step.es))
                 is Step.Gap -> prompt(RunItem(step.de, step.solved))

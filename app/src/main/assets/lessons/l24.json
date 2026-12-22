@@ -3,7 +3,7 @@
  "number": 24,
  "title": "¿Aló?",
  "subtitle": "Telefonieren und Nachrichten",
- "minutes": 28,
+ "minutes": 30,
  "cover": "📱",
  "chapter": "Kapitel 5 · Gut versorgt und zu Gast",
  "goals": [
@@ -658,6 +658,59 @@
    ],
    "female": true,
    "tip": "Zum Beispiel: Hola, Valentina, habla Lukas."
+  },
+  {
+   "type": "section",
+   "title": "🇪🇸 Spanier verstehen",
+   "text": "Nur zum Verstehen: So klingt es in Spanien."
+  },
+  {
+   "type": "explain",
+   "segments": [
+    {
+     "de": "Befehle an mehrere Leute klingen in Spanien so:"
+    },
+    {
+     "es": "¡Venid a casa! ¡Mirad esto! ¡Llamadme mañana!",
+     "region": "ES"
+    },
+    {
+     "de": "Ganz einfach: Aus dem r des Infinitivs wird ein d. In Lateinamerika nimmt man die Befehlsform mit ustedes:"
+    },
+    {
+     "es": "¡Vengan a casa! ¡Miren esto! ¡Llámenme mañana!"
+    }
+   ],
+   "badge": "🇪🇸 In Spanien"
+  },
+  {
+   "type": "listen",
+   "es": "¡Llamadme esta noche!",
+   "options": [
+    "Ruft mich heute Abend an!",
+    "Ruf mich heute Abend an!",
+    "Wir rufen heute Abend an!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "listen",
+   "es": "¡Mirad, ahí está el autobús!",
+   "options": [
+    "Schaut, da ist der Bus!",
+    "Schau, da ist der Bus!",
+    "Schauen wir, wo der Bus ist!"
+   ],
+   "answer": 0,
+   "region": "ES"
+  },
+  {
+   "type": "transform",
+   "from": "¡Llamadme mañana!",
+   "task": "So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).",
+   "es": "¡Llámenme mañana!",
+   "de": "Ruft mich morgen an!"
   },
   {
    "type": "section",

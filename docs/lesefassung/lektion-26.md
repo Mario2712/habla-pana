@@ -123,6 +123,16 @@ Land der Sonne · ✔ Klein-Venedig · Großer Fluss
 💬 **Antworten:** Andrés' Mama fragt nach deiner Kindheit. Rosa: **¿Y dónde vivías de niño?**  
 Gilt als richtig, wenn die Antwort enthält: vivia / viviamos. Zum Beispiel: De niño vivía en un pueblo cerca de Linz.
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Das Imperfekt für „ihr“ endet in Spanien auf -abais und -íais: **¿Dónde vivíais antes? ¿Jugabais en la calle?** In Lateinamerika: **¿Dónde vivían antes? ¿Jugaban en la calle?**
+
+👂 **Hören:** **De niños, ¿ibais a la playa?** → Seid ihr als Kinder an den Strand gefahren?  (Auswahl: Seid ihr als Kinder an den Strand gefahren? / Bist du als Kind an den Strand gefahren? / Sind wir als Kinder an den Strand gefahren?)
+
+👂 **Hören:** **Erais muy buenos amigos, ¿no?** → Ihr wart sehr gute Freunde, oder?  (Auswahl: Ihr wart sehr gute Freunde, oder? / Wir waren sehr gute Freunde, oder? / Du warst ein sehr guter Freund, oder?)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¿Dónde vivíais antes?* → **¿Dónde vivían antes?** (= Wo habt ihr früher gewohnt?)  (auch richtig: ¿Dónde vivían ustedes antes?)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

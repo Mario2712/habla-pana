@@ -89,7 +89,7 @@ sealed class Step {
     @Serializable
     @SerialName("explain")
     data class Explain(val segments: List<Segment>, val badge: String? = null) : Step() {
-        val isCulture: Boolean get() = badge == CULTURE_BADGE
+        val isCulture: Boolean get() = badge == CULTURE_BADGE || badge == Language.current.passiveBadge
     }
 
     /** Neue Wörter; sie landen danach im Wiederholungsstapel. */

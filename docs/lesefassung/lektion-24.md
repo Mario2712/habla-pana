@@ -129,6 +129,16 @@ Bausteine: {a}: **escríbeme** = schreib mir / **ayúdame** = hilf mir / **cont�
 💬 **Antworten:** Das Telefon klingelt. Valentina: **¿Aló? ¿Quién habla?**  
 Gilt als richtig, wenn die Antwort enthält: habla / soy. Zum Beispiel: Hola, Valentina, habla Lukas.
 
+## 🇪🇸 Spanier verstehen
+
+> **🇪🇸 In Spanien** Befehle an mehrere Leute klingen in Spanien so: **¡Venid a casa! ¡Mirad esto! ¡Llamadme mañana!** Ganz einfach: Aus dem r des Infinitivs wird ein d. In Lateinamerika nimmt man die Befehlsform mit ustedes: **¡Vengan a casa! ¡Miren esto! ¡Llámenme mañana!**
+
+👂 **Hören:** **¡Llamadme esta noche!** → Ruft mich heute Abend an!  (Auswahl: Ruft mich heute Abend an! / Ruf mich heute Abend an! / Wir rufen heute Abend an!)
+
+👂 **Hören:** **¡Mirad, ahí está el autobús!** → Schaut, da ist der Bus!  (Auswahl: Schaut, da ist der Bus! / Schau, da ist der Bus! / Schauen wir, wo der Bus ist!)
+
+🔄 **Umbauen:** So sagt man es in Spanien. Sag es auf lateinamerikanisch (ustedes).: *¡Llamadme mañana!* → **¡Llámenme mañana!** (= Ruft mich morgen an!)
+
 ## 🔁 Von früher
 
 | Nr. | Deutsch | Spanisch | Auch richtig | Anmerkung |

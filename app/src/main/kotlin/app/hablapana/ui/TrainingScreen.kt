@@ -40,6 +40,7 @@ val TRAINING_KINDS = listOf(
     TrainingKind(Training.PERSONS, "👥", "Andere Personen", "Sätze für wir, ihr (ustedes) und sie umbauen."),
     TrainingKind("zahlen", "🔢", "Zahlen hören", "Preise, Uhrzeiten, Daten und Telefonnummern heraushören, jedes Mal neu."),
     TrainingKind(Training.MISTAKES, "🕵️", "Fehlerjagd", "Typische Fehler Deutschsprachiger und falsche Freunde."),
+    TrainingKind(Training.PASSIVE, "🇪🇸", "Spanier verstehen", "vosotros hören und erkennen, dann auf lateinamerikanisch sagen. Nur zum Verstehen."),
 )
 
 /** Übersicht: vier Trainingsarten, jeweils eine Runde mit 10 Aufgaben. */

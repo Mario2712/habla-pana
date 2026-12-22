@@ -47,6 +47,8 @@ Ohne Android SDK lassen sich die Kerntests mit einem eigenen Gradle-Projekt ausf
 - Mindestens doppelt so viele Übungen wie Erklärungen, höchstens 30 neue Wörter pro Lektion, Sätze bis 16 Wörter.
 - „Antworten“-Stichwörter verlangen das Muster der Lektion, nie nur „sí“ oder „no“. Jedes Beispiel muss die eigene
   Bewertung bestehen (Test vorhanden).
+- vosotros (Spanien) nur zum Verstehen: Notizen „🇪🇸 In Spanien“, Höraufgaben und Umbau nach ustedes, Stimme mit
+  `region: "ES"`; nie als Lösung einer Sprechaufgabe (Test vorhanden). Ab Lektion 16, wo ustedes eingeführt wird.
 - Grammatik und Module werden erst nach der Lektion freigeschaltet, in der der Stoff vorkommt.
 - Nach jedem neuen Teil eine Audit-Runde (KONZEPT.md, „Qualitätssicherung“). Fakten mit Quelle in
   `docs/FAKTENPRUEFUNG.md`.
