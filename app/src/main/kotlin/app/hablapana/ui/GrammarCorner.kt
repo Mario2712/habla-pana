@@ -5,6 +5,9 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -38,6 +41,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.hablapana.HablaApp
@@ -81,8 +85,8 @@ fun GrammarCornerScreen(
             }
             item {
                 val anyVerb = app.grammar.verbs.verbs.any { it.lesson <= reached }
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    MenuCard("🏋️", "Konjugations-trainer", Modifier.weight(1f), reached >= 2, openTrainer)
+                Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    MenuCard("🏋️", "Konjugieren", Modifier.weight(1f), reached >= 2, openTrainer)
                     MenuCard("📚", "Verbtabellen", Modifier.weight(1f), anyVerb, openVerbs)
                     MenuCard("📐", "Musterbuch", Modifier.weight(1f), true, openBook)
                 }
@@ -116,11 +120,11 @@ fun GrammarCornerScreen(
 
 @Composable
 private fun MenuCard(icon: String, label: String, modifier: Modifier, enabled: Boolean, onClick: () -> Unit) {
-    Card(onClick = onClick, enabled = enabled, modifier = modifier.alpha(if (enabled) 1f else 0.5f), shape = RoundedCornerShape(16.dp),
+    Card(onClick = onClick, enabled = enabled, modifier = modifier.fillMaxHeight().alpha(if (enabled) 1f else 0.5f), shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
         Column(Modifier.fillMaxWidth().padding(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(icon, fontSize = 26.sp)
-            Text(label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+            Text(label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1, softWrap = false)
         }
     }
 }

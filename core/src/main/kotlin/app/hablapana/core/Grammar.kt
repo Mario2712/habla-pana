@@ -122,6 +122,8 @@ object ConjugationTrainer {
                 alt = listOf(form) + ALT_PRONOUNS[i].orEmpty().map { "$it $form" },
                 hint = "${v.infinitive} = ${v.de}",
                 note = if (v.irregular) "unregelmäßig" else null,
+                // Verb und Person in der Zielsprache vorlesen, die Zeitform auf Deutsch
+                say = listOf(Segment(es = v.infinitive), Segment(es = book.persons[i].replace(" / ", " o ")), Segment(de = t.de)),
             )
         }
         return out

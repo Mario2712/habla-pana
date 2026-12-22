@@ -106,6 +106,8 @@ sealed class Step {
         val alt: List<String> = emptyList(),
         val hint: String? = null,
         val note: String? = null,
+        /** Wie die Aufgabe vorgelesen wird, wenn sie Deutsch und Zielsprache mischt (sonst wird [de] deutsch gelesen) */
+        val say: List<Segment> = emptyList(),
     ) : Step() {
         val accepted: List<String> get() = listOf(es) + alt
     }

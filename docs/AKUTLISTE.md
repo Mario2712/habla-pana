@@ -62,6 +62,9 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 48. [x] **Übernahme in `main`:** Pull Request #2 übernommen (Teil 4, Lauf-Modus-Fix, Sprachpaket, Konzept, Checkliste, CLAUDE.md)
 
+49. [x] **Grammatik-Kachel „Konjugieren“:** nicht mehr abgeschnitten, alle drei Kacheln gleich hoch
+50. [x] **Konjugationstrainer vorlesen:** Verb und Person mit spanischer Stimme, nur die Zeitform auf Deutsch
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

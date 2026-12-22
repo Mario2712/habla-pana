@@ -471,7 +471,7 @@ internal fun PracticeStep(
 
     LaunchedEffect(Unit) {
         if (autoPlay) player.play {
-            speaker.speak(step.de, Lang.DE)
+            speakPrompt(speaker, step)
             if (from != null) speaker.speak(from, Lang.ES)
         }
     }
@@ -489,7 +489,7 @@ internal fun PracticeStep(
                 style = MaterialTheme.typography.headlineMedium,
                 fontWeight = FontWeight.ExtraBold,
                 textAlign = TextAlign.Center,
-                modifier = Modifier.clickable { player.play { speaker.speak(step.de, Lang.DE) } },
+                modifier = Modifier.clickable { player.play { speakPrompt(speaker, step) } },
             )
             if (from != null) {
                 Surface(
@@ -919,3 +919,9 @@ private fun nextSteps(app: HablaApp, lesson: Lesson): List<Pair<String, Screen>>
 private val Step.isRetryable: Boolean
     get() = this is Step.Practice || this is Step.Transform || this is Step.Build || this is Step.Gap ||
         this is Step.Listen || this is Step.Respond
+
+/** Liest die Aufgabe vor: gemischt nach [Step.Practice.say], sonst den deutschen Satz. */
+private suspend fun speakPrompt(speaker: app.hablapana.audio.Speaker, step: Step.Practice) {
+    if (step.say.isEmpty()) speaker.speak(step.de, Lang.DE)
+    else step.say.forEach { speaker.speak(it.text, it.lang) }
+}

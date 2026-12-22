@@ -76,4 +76,13 @@ class GrammarTest {
         assertEquals(4, all.map { it.de.substringAfterLast(" · ") }.toSet().size)
         assertTrue(all.all { p -> p.alt.first() == p.es.substringAfter(" ") })
     }
+
+    @Test fun `Konjugationstrainer liest Verb und Person in der Zielsprache vor`() {
+        val r = ConjugationTrainer.round(book, 48, kotlin.random.Random(1))
+        assertTrue(r.isNotEmpty())
+        r.forEach { p ->
+            assertEquals(listOf(Lang.ES, Lang.ES, Lang.DE), p.say.map { it.lang })
+            assertTrue(p.say[1].text, " / " !in p.say[1].text)
+        }
+    }
 }
