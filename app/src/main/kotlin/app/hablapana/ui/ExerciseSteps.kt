@@ -336,7 +336,7 @@ fun GapStep(step: Step.Gap, speaker: Speaker, onResult: (Boolean) -> Unit, onNex
 // ---------------------------------------------------------------- Antworten
 
 @Composable
-fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResult: (Boolean) -> Unit, onNext: () -> Unit) {
+fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResult: (Boolean) -> Unit, onNext: () -> Unit, quiet: Boolean = false, quietKey: String? = null) {
     val player = rememberPlayer()
     var heard by remember { mutableStateOf<String?>(null) }
     var ok by remember { mutableStateOf<Boolean?>(null) }
@@ -345,6 +345,12 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
     val canListen = remember { listener.isAvailable() }
     val pitch = if (step.female) 1.25f else 0.85f
     val ask = { player.play { speaker.speak(step.prompt, Lang.ES, pitch = pitch) } }
+    val recordQuiet = LocalQuiet.current
+    fun rate(r: app.hablapana.core.SelfRating) {
+        if (!reported) { reported = true; onResult(r != app.hablapana.core.SelfRating.MISSED) }
+        recordQuiet(quietKey, r)
+        onNext()
+    }
 
     val mic = rememberMic(listener) { alternatives ->
         val good = AnswerMatcher.acceptsResponse(alternatives, step.accepted)
@@ -356,7 +362,11 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
     LaunchedEffect(Unit) { ask() }
 
     StepLayout(buttons = {
-        if (mic.listening) {
+        if (quiet) {
+            if (!showTip) BigButton("Beispiel aufdecken", { showTip = true })
+            else SelfRatingButtons(::rate)
+            SmallButton("🔊 Frage", { ask() }, Modifier.fillMaxWidth())
+        } else if (mic.listening) {
             BigButton("Abbrechen", { mic.cancel() })
         } else {
             if (canListen) BigButton(if (heard == null) "🎤 Antworten" else "🎤 Nochmal antworten", { player.stop(); mic.start() })
@@ -367,7 +377,7 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
             if (heard != null || showTip || !canListen) BigButton("Weiter", onNext)
         }
     }) {
-        Label("💬 Antworten · sprich frei")
+        Label(if (quiet) "💬 Antworten · 🤫 im Kopf oder flüsternd" else "💬 Antworten · sprich frei")
         Text(step.situation)
         Card(Modifier.fillMaxWidth().clickable { ask() }) {
             Column(Modifier.padding(16.dp)) {

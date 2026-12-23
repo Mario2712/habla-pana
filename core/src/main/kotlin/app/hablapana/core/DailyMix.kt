@@ -38,17 +38,18 @@ object DailyMix {
 
     /** Alle Aufgaben, die in den Mix kommen können. */
     fun pool(lessons: List<Lesson>): List<DailyTask> = lessons.flatMap { lesson ->
-        (lesson.steps + lesson.exercises).mapNotNull { step ->
-            when (step) {
-                is Step.Practice -> if (words(step.es) in 2..12) DailyTask("p:${step.es}", step, lesson.number) else null
-                is Step.Transform -> DailyTask("t:${step.from}→${step.es}", step, lesson.number)
-                is Step.Gap -> DailyTask("g:${step.es}", step, lesson.number)
-                is Step.Listen -> DailyTask("l:${step.es}", step, lesson.number)
-                is Step.Respond -> DailyTask("r:${step.prompt}", step, lesson.number)
-                else -> null
-            }
-        }
+        (lesson.steps + lesson.exercises).mapNotNull { step -> keyOf(step)?.let { DailyTask(it, step, lesson.number) } }
     }.distinctBy { it.key }
+
+    /** Schlüssel einer Aufgabe im Mix, oder null, wenn sie nicht in den Mix kommt. */
+    fun keyOf(step: Step): String? = when (step) {
+        is Step.Practice -> if (words(step.es) in 2..12) "p:${step.es}" else null
+        is Step.Transform -> "t:${step.from}→${step.es}"
+        is Step.Gap -> "g:${step.es}"
+        is Step.Listen -> "l:${step.es}"
+        is Step.Respond -> "r:${step.prompt}"
+        else -> null
+    }
 
     fun build(
         lessons: List<Lesson>,
@@ -56,6 +57,8 @@ object DailyMix {
         today: Long,
         random: Random = Random.Default,
         size: Int = SIZE,
+        /** Nur leise geübte Aufgaben: kommen unter den fälligen zuerst, damit sie bald laut dran sind */
+        quiet: Set<String> = emptySet(),
     ): List<DailyTask> {
         val pool = pool(lessons)
         if (pool.isEmpty()) return emptyList()
@@ -66,7 +69,7 @@ object DailyMix {
 
         // 1. Fällig: am längsten überfällig und am häufigsten falsch zuerst
         val due = pool.filter { stats[it.key]?.let { s -> s.due <= today } == true }
-            .sortedWith(compareBy<DailyTask>({ stats.getValue(it.key).due }, { -stats.getValue(it.key).wrong }, { it.key }))
+            .sortedWith(compareBy<DailyTask>({ it.key !in quiet }, { stats.getValue(it.key).due }, { -stats.getValue(it.key).wrong }, { it.key }))
         add(due, (size * 0.6).toInt())
 
         // 2. Neu: aus den zuletzt gelernten Lektionen

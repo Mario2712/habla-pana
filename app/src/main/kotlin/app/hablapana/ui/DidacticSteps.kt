@@ -74,7 +74,7 @@ fun DiscoverStep(step: Step.Discover, speaker: Speaker, onResult: (Boolean) -> U
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun PatternStep(step: Step.Pattern, speaker: Speaker, listener: Listener, autoPlay: Boolean, onNext: () -> Unit) {
+fun PatternStep(step: Step.Pattern, speaker: Speaker, listener: Listener, autoPlay: Boolean, onNext: () -> Unit, quiet: Boolean = false) {
     val player = rememberPlayer()
     val sentences = remember { Patterns.generate(step) }
     var index by remember { mutableIntStateOf(-1) }
@@ -112,6 +112,7 @@ fun PatternStep(step: Step.Pattern, speaker: Speaker, listener: Listener, autoPl
                 autoPlay = autoPlay,
                 label = "🧱 Neuer Satz ${index + 1} von ${sentences.size} · sag auf ${Language.current.name}:",
                 onNext = { if (index < sentences.lastIndex) index++ else onNext() },
+                quiet = quiet,
             )
         }
     }
@@ -120,11 +121,13 @@ fun PatternStep(step: Step.Pattern, speaker: Speaker, listener: Listener, autoPl
 // ---------------------------------------------------------------- Erzähl mal
 
 @Composable
-fun SpeakStep(step: Step.Speak, speaker: Speaker, listener: Listener, onNext: () -> Unit) {
+fun SpeakStep(step: Step.Speak, speaker: Speaker, listener: Listener, onNext: () -> Unit, quiet: Boolean = false) {
     val player = rememberPlayer()
     val said = remember { mutableStateListOf<String>() }
     var showExample by remember { mutableStateOf(false) }
-    val done = Patterns.checked(step, said)
+    // Leise-Modus: Punkte der Checkliste selbst abhaken
+    val ticked = remember { mutableStateListOf<Int>() }
+    val done = if (quiet) ticked.toSet() else Patterns.checked(step, said)
     val all = done.size == step.checks.size
 
     val mic = rememberMic(listener, longForm = true) { alternatives ->
@@ -137,7 +140,7 @@ fun SpeakStep(step: Step.Speak, speaker: Speaker, listener: Listener, onNext: ()
         if (mic.listening) {
             BigButton("Abbrechen", { mic.cancel() })
         } else {
-            BigButton(if (said.isEmpty()) "🎤 Erzählen" else "🎤 Weitererzählen", { player.stop(); mic.start() })
+            if (!quiet) BigButton(if (said.isEmpty()) "🎤 Erzählen" else "🎤 Weitererzählen", { player.stop(); mic.start() })
             ButtonRow {
                 SmallButton("💡 Beispiel", {
                     showExample = true
@@ -149,12 +152,14 @@ fun SpeakStep(step: Step.Speak, speaker: Speaker, listener: Listener, onNext: ()
     }) {
         Label("🗣️ Erzähl mal · sprich frei, Satz für Satz")
         Text(step.situation, style = MaterialTheme.typography.titleMedium)
-        Text("Sprich ein, zwei Sätze, dann tipp wieder aufs Mikrofon. Die Liste hakt ab, was schon drin war.",
+        Text(if (quiet) "🤫 Erzähl im Kopf oder flüsternd und tipp an, was du schon drin hattest."
+            else "Sprich ein, zwei Sätze, dann tipp wieder aufs Mikrofon. Die Liste hakt ab, was schon drin war.",
             style = MaterialTheme.typography.bodySmall)
         Card(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 step.checks.forEachIndexed { i, c ->
-                    Row(verticalAlignment = Alignment.CenterVertically) {
+                    Row(verticalAlignment = Alignment.CenterVertically,
+                        modifier = if (quiet) Modifier.fillMaxWidth().clickable { if (i in ticked) ticked.remove(i) else ticked.add(i) } else Modifier) {
                         Text(if (i in done) "✅" else "⬜")
                         Text(c.label, modifier = Modifier.padding(start = 8.dp),
                             fontWeight = if (i in done) FontWeight.Bold else FontWeight.Normal)

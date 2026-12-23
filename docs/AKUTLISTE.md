@@ -72,6 +72,8 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 55. [x] **Stimme aus Spanien für Pablo** (es-ES, falls installiert)
 56. [x] **Training „Wer ist gemeint?“:** vosotros-Formen erkennen, auch im täglichen Mix
 
+57. [x] **Leise-Modus 🤫:** Sprechübungen ohne Mikrofon mit Selbstbewertung (Gewusst / Fast / Nicht gewusst), Schalter in jeder Lektion; leise geübte Sätze kommen in den nächsten Mix als echte Sprechaufgabe
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

@@ -48,4 +48,20 @@ class DailyMixTest {
         val mix = DailyMix.build(lessons.take(20), emptyMap(), 100, Random(9))
         assertTrue(mix.map { it.step::class }.toSet().size >= 3)
     }
+
+    @Test fun `leise Geübtes kommt am nächsten Tag zuerst und zählt erst laut`() {
+        val pool = DailyMix.pool(lessons.take(5))
+        val task = pool.first { it.step is Step.Practice }
+        var p = Progress().withQuietResult(task.key, SelfRating.KNEW, 100)
+        assertTrue(task.key in p.quiet)
+        assertEquals(101, p.items.getValue(task.key).due)
+        assertEquals(0, p.items.getValue(task.key).wrong)
+        // viele andere fällige Aufgaben: die leise geübte steht trotzdem vorne
+        val others = pool.filter { it.key != task.key }.take(30).associate { it.key to ItemStat(due = 90) }
+        val mix = DailyMix.build(lessons.take(5), others + p.items, 101, Random(1), quiet = p.quiet)
+        assertEquals(task.key, mix.first().key)
+        p = p.withItemResult(task.key, true, 101)
+        assertTrue(task.key !in p.quiet)
+        assertEquals(1, Progress().withQuietResult(task.key, SelfRating.MISSED, 100).items.getValue(task.key).wrong)
+    }
 }

@@ -136,6 +136,9 @@ fun SettingsScreen(app: HablaApp, onBack: () -> Unit) {
             SwitchRow("Übersetzung in Dialogen sofort zeigen", "Sonst erst auf Knopfdruck.", settings.showTranslations) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(showTranslations = v)) }
             }
+            SwitchRow("🤫 Leise-Modus", "Sprechübungen ohne Mikrofon: im Kopf oder flüsternd antworten, Lösung aufdecken und selbst bewerten. Leise Geübtes kommt im täglichen Mix laut dran. Auch über 🔈 oben in jeder Lektion.", settings.quiet) { v ->
+                app.progress.update { it.copy(settings = it.settings.copy(quiet = v)) }
+            }
             SwitchRow("Lösung zuerst nur hören", "Bei Sprechübungen kommt die Lösung erst als Ton, den Text zeigt ein Antippen. Trainiert das Hörverstehen.", settings.listenFirst) { v ->
                 app.progress.update { it.copy(settings = it.settings.copy(listenFirst = v)) }
             }

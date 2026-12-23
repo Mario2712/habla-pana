@@ -1,5 +1,7 @@
 package app.hablapana.ui
 
+import app.hablapana.core.DailyMix
+import app.hablapana.core.SelfRating
 import app.hablapana.core.Language
 import android.Manifest
 import android.os.Build
@@ -176,6 +178,7 @@ fun LessonScreen(app: HablaApp, lesson: Lesson, onExit: () -> Unit, onExercises:
                     }
                 },
                 actions = {
+                    if (!finished) QuietToggle(app)
                     if (!finished) {
                         val (es, de) = Reports.describe(reviewStep ?: lesson.steps[index])
                         ReportButton(app, "${lesson.label} (${lesson.title}), Schritt ${index + 1}", es, de)
@@ -227,19 +230,21 @@ internal fun StepView(
     onNext: () -> Unit,
     goals: List<String> = emptyList(),
 ) {
+    val quiet = settings.quiet
+    val quietKey = remember(step) { DailyMix.keyOf(step) }
     when (step) {
         is Step.Goals -> GoalsStep(step, onNext)
         is Step.Build -> BuildStep(step, names, speaker, onResult, onNext)
         is Step.Match -> MatchStep(step, speaker, onResult, onNext)
         is Step.Listen -> ListenStep(step, speaker, onResult, onNext)
         is Step.Gap -> GapStep(step, speaker, onResult, onNext)
-        is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext)
+        is Step.Respond -> RespondStep(step, speaker, listener, onResult, onNext, quiet = quiet, quietKey = quietKey)
         is Step.Section -> SectionStep(step, onNext, goals)
         is Step.Explain -> ExplainStep(step, speaker, settings.autoPlay, onNext)
-        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult, listenFirst = settings.listenFirst)
+        is Step.Practice -> PracticeStep(step, speaker, listener, settings.autoPlay, onNext, onResult = onResult, listenFirst = settings.listenFirst, quiet = quiet, quietKey = quietKey)
         is Step.Discover -> DiscoverStep(step, speaker, onResult, onNext)
-        is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext)
-        is Step.Speak -> SpeakStep(step, speaker, listener, onNext)
+        is Step.Pattern -> PatternStep(step, speaker, listener, settings.autoPlay, onNext, quiet = quiet)
+        is Step.Speak -> SpeakStep(step, speaker, listener, onNext, quiet = quiet)
         is Step.Grammar -> GrammarStep(step, speaker, onNext)
         is Step.Vocab -> VocabStep(step, speaker, onNext)
         is Step.Dialog -> DialogStep(step, speaker, settings, onNext)
@@ -257,6 +262,8 @@ internal fun StepView(
             from = step.from,
             listenFirst = settings.listenFirst,
             onResult = onResult,
+            quiet = quiet,
+            quietKey = quietKey,
         )
     }
 }
@@ -396,6 +403,10 @@ internal fun PracticeStep(
     from: String? = null,
     /** Lösung zuerst nur hören, Text erst auf Antippen */
     listenFirst: Boolean = false,
+    /** Leise-Modus: kein Mikrofon, Lösung aufdecken und selbst bewerten */
+    quiet: Boolean = false,
+    /** Schlüssel der Aufgabe im täglichen Mix, damit leise Geübtes später laut drankommt */
+    quietKey: String? = null,
 ) {
     val context = LocalContext.current
     val view = LocalView.current
@@ -411,6 +422,8 @@ internal fun PracticeStep(
     val canListen = remember { listener.isAvailable() }
     var reported by remember { mutableStateOf(false) }
     val recordAttempt = LocalAttempts.current
+    val recordQuiet = LocalQuiet.current
+    var selfRate by remember { mutableStateOf(false) }
 
     fun report(ok: Boolean) {
         if (!reported) {
@@ -432,6 +445,19 @@ internal fun PracticeStep(
         report(false)
         phase = Phase.REVEALED
         player.play { speaker.speak(step.es, Lang.ES) }
+    }
+
+    /** Leise-Modus: aufdecken, ohne als Fehler zu zählen; bewertet wird danach selbst. */
+    fun revealQuiet() {
+        selfRate = true
+        phase = Phase.REVEALED
+        player.play { speaker.speak(step.es, Lang.ES) }
+    }
+
+    fun rate(rating: SelfRating) {
+        report(rating != SelfRating.MISSED)
+        recordQuiet(quietKey, rating)
+        onNext()
     }
 
     fun startListening() {
@@ -510,7 +536,14 @@ internal fun PracticeStep(
             error?.let { Text(it, color = Feedback.wrong, textAlign = TextAlign.Center) }
         }
         Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
-            if (phase != Phase.REVEALED) {
+            if (phase != Phase.REVEALED && quiet) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Text("🤫", fontSize = 56.sp)
+                    Text("Sag es im Kopf oder flüstere es,\ndann deck die Lösung auf.", textAlign = TextAlign.Center,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    BigButton("Lösung aufdecken", ::revealQuiet)
+                }
+            } else if (phase != Phase.REVEALED) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     MicButton(
                         listening = phase == Phase.LISTENING,
@@ -541,7 +574,7 @@ internal fun PracticeStep(
         if (phase != Phase.REVEALED) {
             Row(Modifier.fillMaxWidth().padding(bottom = 12.dp), horizontalArrangement = Arrangement.Center) {
                 if (step.hint != null) TextButton(onClick = { showHint = true }) { Text("💡 Tipp") }
-                TextButton(onClick = { listenJob?.cancel(); reveal() }) { Text("Lösung zeigen") }
+                if (!quiet) TextButton(onClick = { listenJob?.cancel(); reveal() }) { Text("Lösung zeigen") }
             }
         }
         AnimatedVisibility(
@@ -555,8 +588,9 @@ internal fun PracticeStep(
                 note = step.note,
                 onReplay = { player.play { speaker.speak(step.es, Lang.ES) } },
                 onSlow = { player.play { speaker.speak(step.es, Lang.ES, slow = true) } },
-                onRetry = if (canListen) ({ onMic() }) else null,
+                onRetry = if (canListen && !selfRate) ({ onMic() }) else null,
                 onNext = onNext,
+                onRate = if (selfRate) ::rate else null,
             )
         }
     }
@@ -598,6 +632,8 @@ private fun ResultSheet(
     onSlow: () -> Unit,
     onRetry: (() -> Unit)?,
     onNext: () -> Unit,
+    /** Leise-Modus: statt „Weiter“ selbst bewerten */
+    onRate: ((SelfRating) -> Unit)? = null,
 ) {
     val (bg, title) = when (result?.verdict) {
         AnswerMatcher.Verdict.CORRECT -> Feedback.good to "✅ ${Language.current.phrases.veryGood}"
@@ -645,12 +681,25 @@ private fun ResultSheet(
             SheetButton("🔊", Modifier.weight(1f), onClick = onReplay)
             SheetButton("🐢", Modifier.weight(1f), onClick = onSlow)
             if (onRetry != null) SheetButton("🎤", Modifier.weight(1f), onClick = onRetry)
-            Button(
+            if (onRate == null) Button(
                 onClick = onNext,
                 modifier = Modifier.weight(1.6f).height(50.dp),
                 shape = RoundedCornerShape(14.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = bg),
             ) { Text("Weiter →", fontWeight = FontWeight.ExtraBold) }
+        }
+        if (onRate != null) {
+            Text("Hattest du es?", color = Color.White, fontWeight = FontWeight.Bold)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf(SelfRating.KNEW to "✅ Ja", SelfRating.ALMOST to "🟡 Fast", SelfRating.MISSED to "❌ Nein").forEach { (r, label) ->
+                    Button(
+                        onClick = { onRate(r) },
+                        modifier = Modifier.weight(1f).height(50.dp),
+                        shape = RoundedCornerShape(14.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = bg),
+                    ) { Text(label, fontWeight = FontWeight.ExtraBold) }
+                }
+            }
         }
     }
 }

@@ -166,7 +166,7 @@ fun DailyMixScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
         names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
         makeTasks = {
             val reached = app.progress.state.value.reachedLesson(app.lessons.all)
-            val mix = DailyMix.build(lessons + Training.asLesson(app.training.drills, reached), app.progress.state.value.items, today)
+            val mix = DailyMix.build(lessons + Training.asLesson(app.training.drills, reached), app.progress.state.value.items, today, quiet = app.progress.state.value.quiet)
             current.clear()
             current.addAll(mix)
             mix.map { it.step }
@@ -207,6 +207,7 @@ private fun TaskScreen(
             TopAppBar(
                 navigationIcon = { IconButton(onClick = onExit) { Icon(Icons.Filled.Close, contentDescription = "Schließen") } },
                 actions = {
+                    if (!finished) QuietToggle(app)
                     if (!finished && tasks.isNotEmpty()) {
                         val (es, de) = Reports.describe(tasks[index])
                         ReportButton(app, "$title, Aufgabe ${index + 1}", es, de)

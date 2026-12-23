@@ -100,6 +100,7 @@ fun ShadowScreen(app: HablaApp, lessons: List<Lesson>, onExit: () -> Unit) {
             Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
+            QuietNotice(app, "Nachsprechen")
             if (sentences.isEmpty()) {
                 Text("Schließ zuerst eine Lektion ab, dann gibt es hier Sätze zum Nachsprechen.")
                 return@Column

@@ -82,7 +82,10 @@ private fun AppContent(app: HablaApp) {
     val attempts: (String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit = remember {
         { es, de, r -> app.progress.update { it.withAttempt(es, de, r.verdict, r.heard) } }
     }
-    androidx.compose.runtime.CompositionLocalProvider(LocalAttempts provides attempts) { Screens(app, screenState) }
+    val quiet: (String?, app.hablapana.core.SelfRating) -> Unit = remember {
+        { key, rating -> if (key != null) app.progress.update { it.withQuietResult(key, rating, app.hablapana.data.ProgressRepository.today()) } }
+    }
+    androidx.compose.runtime.CompositionLocalProvider(LocalAttempts provides attempts, LocalQuiet provides quiet) { Screens(app, screenState) }
 }
 
 @Composable

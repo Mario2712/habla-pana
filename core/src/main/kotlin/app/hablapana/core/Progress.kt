@@ -28,6 +28,8 @@ data class Settings(
     /** Tägliche Erinnerung und ihre Uhrzeit in Minuten nach Mitternacht */
     val reminder: Boolean = false,
     val reminderMinute: Int = 18 * 60,
+    /** Leise-Modus: Sprechübungen ohne Mikrofon, mit Selbstbewertung */
+    val quiet: Boolean = false,
 )
 
 /** Der gesamte Lernstand; wird als JSON-Datei auf dem Gerät gespeichert. */
@@ -58,6 +60,8 @@ data class Progress(
     val attempts: Map<String, Attempts> = emptyMap(),
     /** Gemeldete Stellen („Stimmt nicht“) */
     val reports: List<Report> = emptyList(),
+    /** Im Leise-Modus geübte Aufgaben (Schlüssel des täglichen Mix); kommen bald laut im Mix dran */
+    val quiet: Set<String> = emptySet(),
     /** Tag der letzten Sicherung (-1 = noch nie) */
     val lastBackup: Long = -1,
 ) {
@@ -114,8 +118,23 @@ data class Progress(
     fun isSceneUnlocked(scene: Scene, lessons: List<Lesson>): Boolean =
         settings.unlockAll || lessons.getOrNull(scene.after - 1)?.let { isCompleted(it.id) } == true
 
+    /** Laut im Mix geübt: Lernstand fortschreiben, die Aufgabe ist nicht mehr „nur leise geübt“. */
     fun withItemResult(key: String, ok: Boolean, today: Long): Progress =
-        copy(items = items + (key to (items[key] ?: ItemStat()).after(ok, today)))
+        copy(items = items + (key to (items[key] ?: ItemStat()).after(ok, today)), quiet = quiet - key)
+
+    /**
+     * Im Leise-Modus geübt: Die Aufgabe kommt morgen laut im Mix dran. Gewusst und fast lassen das Fach stehen
+     * (fast: zurück auf Anfang, ohne Fehler), nicht gewusst zählt wie ein Fehler.
+     */
+    fun withQuietResult(key: String, rating: SelfRating, today: Long): Progress {
+        val old = items[key] ?: ItemStat()
+        val stat = when (rating) {
+            SelfRating.KNEW -> old.copy(due = today + 1, seen = old.seen + 1)
+            SelfRating.ALMOST -> old.copy(box = 0, due = today + 1, seen = old.seen + 1)
+            SelfRating.MISSED -> old.after(false, today)
+        }
+        return copy(items = items + (key to stat), quiet = quiet + key)
+    }
 
     /** Aufgaben im täglichen Mix, die heute dran sind */
     fun dueItems(today: Long): Int = items.values.count { it.due <= today }
@@ -185,3 +204,6 @@ data class Progress(
 }
 
 data class CardStats(val total: Int, val due: Int, val learned: Int)
+
+/** Selbstbewertung im Leise-Modus. */
+enum class SelfRating { KNEW, ALMOST, MISSED }
