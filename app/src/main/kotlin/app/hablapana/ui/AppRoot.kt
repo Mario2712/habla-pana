@@ -17,6 +17,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Modifier
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import app.hablapana.core.SelfRating
 import app.hablapana.HablaApp
 import app.hablapana.reminder.Reminder
 import androidx.compose.ui.platform.LocalContext
@@ -82,8 +83,8 @@ private fun AppContent(app: HablaApp) {
     val attempts: (String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit = remember {
         { es, de, r -> app.progress.update { it.withAttempt(es, de, r.verdict, r.heard) } }
     }
-    val quiet: (String?, app.hablapana.core.SelfRating) -> Unit = remember {
-        { key, rating -> if (key != null) app.progress.update { it.withQuietResult(key, rating, app.hablapana.data.ProgressRepository.today()) } }
+    val quiet: (String?, SelfRating) -> Unit = remember {
+        { key, rating -> if (key != null) app.progress.update { it.withQuietResult(key, rating, ProgressRepository.today()) } }
     }
     androidx.compose.runtime.CompositionLocalProvider(LocalAttempts provides attempts, LocalQuiet provides quiet) { Screens(app, screenState) }
 }

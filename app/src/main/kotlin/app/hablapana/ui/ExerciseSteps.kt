@@ -1,5 +1,6 @@
 package app.hablapana.ui
 
+import app.hablapana.core.SelfRating
 import app.hablapana.core.Language
 import android.Manifest
 import android.content.pm.PackageManager
@@ -346,8 +347,8 @@ fun RespondStep(step: Step.Respond, speaker: Speaker, listener: Listener, onResu
     val pitch = if (step.female) 1.25f else 0.85f
     val ask = { player.play { speaker.speak(step.prompt, Lang.ES, pitch = pitch) } }
     val recordQuiet = LocalQuiet.current
-    fun rate(r: app.hablapana.core.SelfRating) {
-        if (!reported) { reported = true; onResult(r != app.hablapana.core.SelfRating.MISSED) }
+    fun rate(r: SelfRating) {
+        if (!reported) { reported = true; onResult(r != SelfRating.MISSED) }
         recordQuiet(quietKey, r)
         onNext()
     }

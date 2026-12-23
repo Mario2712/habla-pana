@@ -1,5 +1,7 @@
 package app.hablapana.ui
 
+import app.hablapana.HablaApp
+import app.hablapana.core.SelfRating
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
@@ -91,11 +93,11 @@ fun rememberPlayer(): Player {
 val LocalAttempts = androidx.compose.runtime.staticCompositionLocalOf<(String, String, app.hablapana.core.AnswerMatcher.Result) -> Unit> { { _, _, _ -> } }
 
 /** Leise-Modus: speichert eine Selbstbewertung (Schlüssel der Aufgabe im täglichen Mix, oder null). */
-val LocalQuiet = androidx.compose.runtime.staticCompositionLocalOf<(String?, app.hablapana.core.SelfRating) -> Unit> { { _, _ -> } }
+val LocalQuiet = androidx.compose.runtime.staticCompositionLocalOf<(String?, SelfRating) -> Unit> { { _, _ -> } }
 
 /** 🤫-Schalter für die obere Leiste: Leise-Modus an oder aus. */
 @androidx.compose.runtime.Composable
-fun QuietToggle(app: app.hablapana.HablaApp) {
+fun QuietToggle(app: HablaApp) {
     val progress by app.progress.state.collectAsState()
     val on = progress.settings.quiet
     androidx.compose.material3.TextButton(onClick = { app.progress.update { it.copy(settings = it.settings.copy(quiet = !on)) } }) {
@@ -105,20 +107,20 @@ fun QuietToggle(app: app.hablapana.HablaApp) {
 
 /** Selbstbewertung im Leise-Modus: drei Knöpfe. */
 @androidx.compose.runtime.Composable
-fun SelfRatingButtons(onRate: (app.hablapana.core.SelfRating) -> Unit) {
+fun SelfRatingButtons(onRate: (SelfRating) -> Unit) {
     androidx.compose.foundation.layout.Column(verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {
         androidx.compose.material3.Text("Gewusst?", style = androidx.compose.material3.MaterialTheme.typography.labelLarge)
         androidx.compose.foundation.layout.Row(horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {
-            SmallButton("✅ Ja", { onRate(app.hablapana.core.SelfRating.KNEW) }, Modifier.weight(1f))
-            SmallButton("🟡 Fast", { onRate(app.hablapana.core.SelfRating.ALMOST) }, Modifier.weight(1f))
-            SmallButton("❌ Nein", { onRate(app.hablapana.core.SelfRating.MISSED) }, Modifier.weight(1f))
+            SmallButton("✅ Ja", { onRate(SelfRating.KNEW) }, Modifier.weight(1f))
+            SmallButton("🟡 Fast", { onRate(SelfRating.ALMOST) }, Modifier.weight(1f))
+            SmallButton("❌ Nein", { onRate(SelfRating.MISSED) }, Modifier.weight(1f))
         }
     }
 }
 
 /** Hinweis in Bereichen, die die eigene Stimme brauchen (Nachsprechen, Sprechprobe), wenn der Leise-Modus an ist. */
 @androidx.compose.runtime.Composable
-fun QuietNotice(app: app.hablapana.HablaApp, what: String) {
+fun QuietNotice(app: HablaApp, what: String) {
     val progress by app.progress.state.collectAsState()
     if (!progress.settings.quiet) return
     androidx.compose.material3.Card(colors = androidx.compose.material3.CardDefaults.cardColors(
