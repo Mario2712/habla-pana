@@ -119,7 +119,7 @@ Die Lektionen sind das Rückgrat; 15 weitere Module verwenden deren Inhalte neu 
 | Musterbuch | Alle Satzbaukästen zum Wiederholen | Lektionen |
 | Training | Fragen stellen, Andere Personen, Zahlen hören (zufällig erzeugt), Fehlerjagd mit falschen Freunden | eigene Datei, Zahlen per Code |
 | Werkzeugkasten | 10 Zusatzlektionen, siehe Kursaufbau | Lektions-Dateien |
-| Kapiteltest | 15 gemischte Aufgaben pro Kapitel, Auswertung pro Lektion | Lektionen, automatisch |
+| Kapiteltest | Rund 44 Aufgaben in sechs Teilen (Wörter, Hören, Sätze bilden, Umbauen und Muster, Antworten, Rückblick auf frühere Kapitel); Auswertung je Teil, Lektion und verpasstem Wort | Lektionen, automatisch |
 | Sprechprobe | Einmal pro Kapitel eine Minute aufnehmen und später anhören | 9 Themen im Code |
 | Nachsprechen | Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert | Lektionen |
 | Statistik | Lernminuten pro Woche, Serien, Fortschritt, sichere Wörter, Mix-Fehlerquote | Fortschritt |

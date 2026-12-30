@@ -26,7 +26,7 @@ data class ItemStat(val box: Int = 0, val due: Long = 0, val seen: Int = 0, val 
 }
 
 /** Eine Aufgabe im täglichen Mix; [key] verbindet sie mit ihrem Lernstand. */
-data class DailyTask(val key: String, val step: Step, val lesson: Int)
+data class DailyTask(val key: String, val step: Step, val lesson: Int, val part: String = "")
 
 /**
  * Täglicher Mix: Sätze, Umbau-Aufgaben, Lückentexte und Hörübungen aus allen abgeschlossenen

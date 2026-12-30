@@ -12,24 +12,36 @@ class ChapterTestTest {
         dir.listFiles { f -> f.extension == "json" }!!.sortedBy { it.name }.map { Content.parseLesson(it.readText()) }
     }
 
-    @Test fun `neun Kapitel, jeder Test deckt alle Lektionen ab`() {
+    @Test fun `neun Kapitel, jeder Test ist ausführlich und deckt alle Lektionen ab`() {
         val chapters = ChapterTests.chapters(lessons)
         assertEquals(9, chapters.size)
-        chapters.forEach { (name, ls) ->
-            val test = ChapterTests.build(ls, Random(1))
-            assertEquals(name, ChapterTests.SIZE, test.size)
-            assertEquals(name, ls.map { it.number }.toSet(), test.map { it.lesson }.toSet())
+        chapters.forEachIndexed { i, (name, ls) ->
+            val earlier = chapters.take(i).flatMap { it.second }
+            val test = ChapterTests.build(ls, earlier, Random(1))
+            val scored = test.filter { ChapterTests.isScored(it) }
+            val parts = test.count { it.step is Step.Section }
+            assertEquals(name, if (i == 0) 5 else 6, parts)
+            assertTrue("$name: ${scored.size}", scored.size >= if (i == 0) 34 else 43)
+            assertTrue(name, ls.map { it.number }.toSet().all { n -> scored.any { it.lesson == n } })
             assertEquals(name, test.size, test.map { it.key }.toSet().size)
+            assertTrue(name, test.first().step is Step.Section)
+            val problems = scored.flatMap { Content.checkStep(it.step, "$name ${it.key}") }
+            assertTrue(problems.joinToString("\n"), problems.isEmpty())
+            if (i > 0) assertTrue(name, scored.filter { it.part == "rueckblick" }.all { t -> earlier.any { it.number == t.lesson } })
         }
     }
 
-    @Test fun `Auswertung je Lektion`() {
-        val ls = ChapterTests.chapters(lessons).first().second
-        val test = ChapterTests.build(ls, Random(2))
-        val results = test.indices.associateWith { it % 3 != 0 }
-        val by = ChapterTests.byLesson(test, results)
-        assertEquals(test.size, by.values.sumOf { it.second })
-        assertEquals(results.values.count { it }, by.values.sumOf { it.first })
+    @Test fun `Auswertung je Lektion, je Teil und verpasste Wörter`() {
+        val chapters = ChapterTests.chapters(lessons)
+        val ls = chapters[1].second
+        val test = ChapterTests.build(ls, chapters[0].second, Random(2))
+        val results = test.indices.filter { ChapterTests.isScored(test[it]) }.associateWith { it % 3 != 0 }
+        val by = ChapterTests.byLesson(test, results, ls.map { it.number }.toSet())
+        assertTrue(by.keys.all { n -> ls.any { it.number == n } })
+        val parts = ChapterTests.byPart(test, results)
+        assertEquals(results.size, parts.sumOf { it.second.second })
+        assertEquals(results.values.count { it }, parts.sumOf { it.second.first })
         assertTrue(ChapterTests.percent(results) in 60..70)
+        ChapterTests.missedWords(test, results).forEach { w -> assertTrue(w, (ls + chapters[0].second).flatMap { it.words }.any { it.es == w }) }
     }
 }

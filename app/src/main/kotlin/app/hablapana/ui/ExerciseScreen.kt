@@ -37,6 +37,7 @@ import app.hablapana.HablaApp
 import app.hablapana.audio.Listener
 import app.hablapana.data.ProgressRepository
 import app.hablapana.core.ChapterTests
+import app.hablapana.core.Grade
 import app.hablapana.core.ConjugationTrainer
 import app.hablapana.core.DailyMix
 import app.hablapana.core.NumberDrills
@@ -88,39 +89,63 @@ fun TrainingRoundScreen(app: HablaApp, category: String, title: String, reached:
     )
 }
 
-/** Kapiteltest: 15 gemischte Aufgaben aus dem ganzen Kapitel, Auswertung je Lektion. */
+/** Kapiteltest: rund 44 Aufgaben in sechs Teilen, mit Rückblick auf frühere Kapitel; Auswertung je Teil, Lektion und Wort. */
 @Composable
 fun ChapterTestScreen(app: HablaApp, chapter: String, lessons: List<Lesson>, onExit: () -> Unit) {
     val today = remember { ProgressRepository.today() }
     val current = remember { mutableListOf<DailyTask>() }
+    val first = lessons.minOfOrNull { it.number } ?: 0
+    val earlier = remember(chapter) { app.lessons.all.filter { !it.isToolbox && it.number < first } }
+    val numbers = remember(chapter) { lessons.map { it.number }.toSet() }
     TaskScreen(
         app = app,
         title = "📝 Kapiteltest",
-        names = remember { lessons.flatMap { Exercises.names(it) }.toSet() },
+        names = remember { (lessons + earlier).flatMap { Exercises.names(it) }.toSet() },
         makeTasks = {
-            val test = ChapterTests.build(lessons)
+            val test = ChapterTests.build(lessons, earlier)
             current.clear()
             current.addAll(test)
             test.map { it.step }
         },
-        onTaskResult = { i, ok -> current.getOrNull(i)?.let { t -> app.progress.update { it.withItemResult(t.key, ok, today) } } },
+        onTaskResult = { i, ok ->
+            current.getOrNull(i)?.let { t ->
+                app.progress.update { p ->
+                    when {
+                        // Wörter: in die Lernkarten
+                        t.key.startsWith("c:") -> p.cards[t.key.removePrefix("c:")]?.let { c -> p.withReview(c, if (ok) Grade.GOOD else Grade.AGAIN, today) } ?: p
+                        // Diktat und Satzbau: gleicher Satz wie im Mix
+                        t.key.startsWith("d:") || t.key.startsWith("b:") -> p.withItemResult(t.key.substring(2), ok, today)
+                        // Überschriften, Paare finden, Satzbaukasten: nicht im Mix
+                        t.key.startsWith("s:") || t.key.startsWith("m:") || t.key.startsWith("pa:") -> p
+                        else -> p.withItemResult(t.key, ok, today)
+                    }
+                }
+            }
+        },
         onFinishedResults = { results ->
             val pct = ChapterTests.percent(results)
             app.progress.update { p -> p.copy(chapterTests = p.chapterTests + (chapter to maxOf(pct, p.chapterTests[chapter] ?: 0))) }
         },
+        againLabel = "🔁 Test wiederholen",
         summary = { results ->
-            val by = ChapterTests.byLesson(current, results)
+            fun mark(right: Int, total: Int) = if (right == total) "✅" else if (right * 2 >= total) "🟡" else "🔁"
             Text("$chapter · ${ChapterTests.percent(results)} %", fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
-            by.forEach { (n, r) ->
-                val (right, total) = r
-                val title = lessons.firstOrNull { it.number == n }?.title.orEmpty()
-                Text(
-                    (if (right == total) "✅" else if (right * 2 >= total) "🟡" else "🔁") + " Lektion $n · $title: $right von $total",
-                    modifier = Modifier.fillMaxWidth(),
-                )
+            Text("Nach Teilen", style = MaterialTheme.typography.labelLarge, modifier = Modifier.fillMaxWidth())
+            ChapterTests.byPart(current, results).forEach { (part, r) ->
+                Text("${mark(r.first, r.second)} ${part.title}: ${r.first} von ${r.second}", modifier = Modifier.fillMaxWidth())
             }
-            if (by.values.any { it.first < it.second }) {
-                Text("Was nicht geklappt hat, kommt ab morgen verstärkt im täglichen Mix.", style = MaterialTheme.typography.bodySmall,
+            val by = ChapterTests.byLesson(current, results, numbers)
+            Text("Nach Lektionen", style = MaterialTheme.typography.labelLarge, modifier = Modifier.fillMaxWidth())
+            by.forEach { (n, r) ->
+                val title = lessons.firstOrNull { it.number == n }?.title.orEmpty()
+                Text("${mark(r.first, r.second)} Lektion $n · $title: ${r.first} von ${r.second}", modifier = Modifier.fillMaxWidth())
+            }
+            val missed = ChapterTests.missedWords(current, results)
+            if (missed.isNotEmpty()) {
+                Text("Wörter zum Wiederholen: " + missed.joinToString(", "), modifier = Modifier.fillMaxWidth())
+            }
+            if (results.values.any { !it }) {
+                Text("Was nicht geklappt hat, kommt ab morgen verstärkt im täglichen Mix und bei den Wörtern.", style = MaterialTheme.typography.bodySmall,
                     textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
             }
         },
@@ -191,6 +216,7 @@ private fun TaskScreen(
     onFinished: () -> Unit = {},
     onFinishedResults: (Map<Int, Boolean>) -> Unit = {},
     summary: (@Composable (Map<Int, Boolean>) -> Unit)? = null,
+    againLabel: String = "🔁 Neuer Mix",
 ) {
     val progress by app.progress.state.collectAsState()
     val context = LocalContext.current
@@ -229,7 +255,7 @@ private fun TaskScreen(
             if (finished) {
                 val right = results.values.count { it }
                 StepLayout(buttons = {
-                    BigButton("🔁 Neuer Mix", { round++ })
+                    BigButton(againLabel, { round++ })
                     SmallButton("Zur Übersicht", onExit, Modifier.fillMaxWidth())
                 }) {
                     Spacer(Modifier.height(60.dp))

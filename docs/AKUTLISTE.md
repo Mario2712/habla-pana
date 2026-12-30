@@ -74,6 +74,8 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 57. [x] **Leise-Modus 🤫:** Sprechübungen ohne Mikrofon mit Selbstbewertung (Gewusst / Fast / Nicht gewusst), Schalter in jeder Lektion; leise geübte Sätze kommen in den nächsten Mix als echte Sprechaufgabe
 
+58. [x] **Kapiteltest ausführlicher:** rund 44 Aufgaben in sechs Teilen mit Überschriften, Rückblick auf frühere Kapitel (Sätze und Wörter), Auswertung je Teil, Lektion und verpasstem Wort; Wörter fließen in die Lernkarten
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)
