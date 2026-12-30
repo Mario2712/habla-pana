@@ -107,11 +107,14 @@ fun StatsScreen(app: HablaApp, onBack: () -> Unit, openLesson: (String) -> Unit 
                     Text("Nach zwei abgeschlossenen Lektionen siehst du hier, wann du bei deinem Tempo wo ankommst.")
                 } else {
                     Text("Dein Tempo: ${"%.1f".format(forecast.perWeek).replace('.', ',')} Lektionen pro Woche (letzte 4 Wochen).", fontWeight = FontWeight.Bold)
-                    if (forecast.chapter != null && forecast.chapterDay != null) {
-                        Text("${forecast.chapter}: noch ${forecast.chapterLeft} ${if (forecast.chapterLeft == 1) "Lektion" else "Lektionen"}, fertig ${aboutDate(forecast.chapterDay)}.")
+                    val chapterName = forecast.chapter
+                    val chapterDay = forecast.chapterDay
+                    val courseDay = forecast.courseDay
+                    if (chapterName != null && chapterDay != null) {
+                        Text("$chapterName: noch ${forecast.chapterLeft} ${if (forecast.chapterLeft == 1) "Lektion" else "Lektionen"}, fertig ${aboutDate(chapterDay)}.")
                     }
-                    if (forecast.courseDay != null) {
-                        Text("Ganzer Kurs: noch ${forecast.courseLeft} Lektionen, fertig ${aboutDate(forecast.courseDay)}.")
+                    if (courseDay != null) {
+                        Text("Ganzer Kurs: noch ${forecast.courseLeft} Lektionen, fertig ${aboutDate(courseDay)}.")
                     } else {
                         Text("Alle Lektionen geschafft!")
                     }
