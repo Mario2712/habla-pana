@@ -76,6 +76,11 @@ Was als Nächstes ansteht, in dieser Reihenfolge. Erledigtes wird abgehakt und w
 
 58. [x] **Kapiteltest ausführlicher:** rund 44 Aufgaben in sechs Teilen mit Überschriften, Rückblick auf frühere Kapitel (Sätze und Wörter), Auswertung je Teil, Lektion und verpasstem Wort; Wörter fließen in die Lernkarten
 
+59. [x] **Statistik: Stärken nach Übungsart** (Sprechen, Umbauen, Hören, Lückentext, Antworten)
+60. [x] **Statistik: Wortschatz nach Kapiteln** (neu, am Lernen, sicher)
+61. [x] **Statistik: schwierigste Lektionen** mit Knopf zum Wiederholen
+62. [x] **Statistik: Prognose** bis zum Ende des Kapitels und des Kurses
+
 ## Laufend
 
 - [ ] Gegenlesen durch eine Muttersprachlerin: Lektionen (`docs/lesefassung/lektion-*.md`), Werkzeugkasten (`werkzeugkasten-*.md`), Szenen (`szenen.md`), Geschichten (`geschichten.md`), Grammatik (`grammatik.md`) und Training (`training.md`)

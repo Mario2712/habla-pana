@@ -122,7 +122,7 @@ Die Lektionen sind das Rückgrat; 15 weitere Module verwenden deren Inhalte neu 
 | Kapiteltest | Rund 44 Aufgaben in sechs Teilen (Wörter, Hören, Sätze bilden, Umbauen und Muster, Antworten, Rückblick auf frühere Kapitel); Auswertung je Teil, Lektion und verpasstem Wort | Lektionen, automatisch |
 | Sprechprobe | Einmal pro Kapitel eine Minute aufnehmen und später anhören | 9 Themen im Code |
 | Nachsprechen | Satz hören, sofort mitsprechen, nicht erkannte Wörter werden markiert | Lektionen |
-| Statistik | Lernminuten pro Woche, Serien, Fortschritt, sichere Wörter, Mix-Fehlerquote | Fortschritt |
+| Statistik | Lernminuten pro Woche, Serien, Fortschritt, Prognose bis Kapitel- und Kursende, Wortschatz je Kapitel (sicher, am Lernen, neu), Stärken nach Übungsart, schwierigste Lektionen zum Wiederholen, Mix-Fehlerquote | Fortschritt |
 | Erinnerung und Sicherung | Tägliche Benachrichtigung zur gewählten Zeit; Lernstand als Datei exportieren und importieren | Fortschritt |
 | Meldungen ⚑ und Problemstellen | Fehler an jeder Stelle melden; Sätze, die oft scheitern, mit dem Gehörten sammeln; alles als Text teilen | Nutzung |
 

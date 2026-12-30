@@ -146,7 +146,7 @@ private fun Screens(app: HablaApp, screenState: androidx.compose.runtime.Mutable
             StudyTimer(app)
             SpeakingScreen(app, onBack = home)
         }
-        Screen.Stats -> StatsScreen(app, onBack = home)
+        Screen.Stats -> StatsScreen(app, onBack = home, openLesson = { screen = Screen.Lesson(it) })
         Screen.Grammar -> GrammarCornerScreen(
             app,
             openTopic = { screen = Screen.Topic(it) },
